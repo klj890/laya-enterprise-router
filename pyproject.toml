@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "laya-enterprise-router"
+version = "0.1.0"
+description = "Local multilingual domain adaptation for enterprise knowledge routing"
+requires-python = ">=3.13"
+dependencies = ["laya[serve]==0.3.21", "torch==2.11.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

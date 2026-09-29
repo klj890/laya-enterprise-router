@@ -1,0 +1,286 @@
+{
+  "scope": "v2 seen diagnostic baseline; not v3 acceptance",
+  "device_evidence": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.2",
+    "cpu": "Apple M3 Pro",
+    "ram_bytes": 19327352832,
+    "logical_cpu": 11,
+    "mps_available": true,
+    "torch": "2.11.0",
+    "laya": "0.3.21",
+    "api_fees_incurred": 0
+  },
+  "precision": "fp32",
+  "data_manifest_sha256": {
+    "train": "c7ac2946649e39cc34f087f16887d9da5dbfed0ff36e88e9ade26315da988bae",
+    "validation": "b7d553b53f3665f5ef68b5a523ff2e6156f01457061de205b271ec0a344e38b5",
+    "calibration": "e5469b26b607eb0a78f0921dc45159e1397b39c612756adbbdf17867a132b910",
+    "test": "d76652992b9170a2c271382399b41c8c0d4271e968dd5caec4d2024dabfd2191"
+  },
+  "models": {
+    "baseline": {
+      "checkpoint": "/private/tmp/laya-enterprise-router-build/checkpoints/base",
+      "raw": {
+        "n": 72,
+        "accuracy": 0.2916666666666667,
+        "macro_f1": 0.244181607271339,
+        "class_metrics": {
+          "retrieve": {
+            "precision": 0.25,
+            "recall": 0.041666666666666664,
+            "f1": 0.07142857142857142,
+            "support": 24
+          },
+          "skip": {
+            "precision": 0.2608695652173913,
+            "recall": 0.25,
+            "f1": 0.2553191489361702,
+            "support": 24
+          },
+          "clarify": {
+            "precision": 0.3111111111111111,
+            "recall": 0.5833333333333334,
+            "f1": 0.4057971014492754,
+            "support": 24
+          }
+        },
+        "confusion_matrix": [
+          [
+            1,
+            8,
+            15
+          ],
+          [
+            2,
+            6,
+            16
+          ],
+          [
+            1,
+            9,
+            14
+          ]
+        ],
+        "confusion_order": [
+          "retrieve",
+          "skip",
+          "clarify"
+        ],
+        "confusion_rows": "actual",
+        "confusion_columns": "predicted"
+      },
+      "final_policy": {
+        "n": 72,
+        "accuracy": 0.3194444444444444,
+        "macro_f1": 0.2529127593066212,
+        "class_metrics": {
+          "retrieve": {
+            "precision": 0.3333333333333333,
+            "recall": 0.375,
+            "f1": 0.35294117647058826,
+            "support": 24
+          },
+          "skip": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 24
+          },
+          "clarify": {
+            "precision": 0.3111111111111111,
+            "recall": 0.5833333333333334,
+            "f1": 0.4057971014492754,
+            "support": 24
+          }
+        },
+        "confusion_matrix": [
+          [
+            9,
+            0,
+            15
+          ],
+          [
+            8,
+            0,
+            16
+          ],
+          [
+            10,
+            0,
+            14
+          ]
+        ],
+        "confusion_order": [
+          "retrieve",
+          "skip",
+          "clarify"
+        ],
+        "confusion_rows": "actual",
+        "confusion_columns": "predicted"
+      },
+      "routing": {
+        "auto_skip_count": 0,
+        "auto_skip_coverage": 0.0,
+        "auto_skip_correct": 0,
+        "auto_skip_precision": null,
+        "missed_retrieval_count": 15,
+        "missed_retrieval_rate": 0.625,
+        "retrieve_misrouted_to_skip": 0,
+        "excessive_clarify_count": 31,
+        "excessive_clarify_rate": 0.4305555555555556
+      },
+      "deployment_timing": {
+        "scope": "single request Agent tokenization/forward/decode/policy; checkpoint load excluded",
+        "calls": 72,
+        "total_seconds": 2.7782491261605173,
+        "mean_ms": 38.58679341889607,
+        "p50_ms": 35.23464550380595,
+        "p95_ms": 50.55504199117422,
+        "examples_per_second": 25.915602500162578
+      },
+      "truncated_rows": 0
+    },
+    "trained": {
+      "checkpoint": "/private/tmp/laya-enterprise-router-build/checkpoints/run-3",
+      "raw": {
+        "n": 72,
+        "accuracy": 0.6388888888888888,
+        "macro_f1": 0.6205669760857854,
+        "class_metrics": {
+          "retrieve": {
+            "precision": 0.6571428571428571,
+            "recall": 0.9583333333333334,
+            "f1": 0.7796610169491525,
+            "support": 24
+          },
+          "skip": {
+            "precision": 0.6,
+            "recall": 0.5,
+            "f1": 0.5454545454545454,
+            "support": 24
+          },
+          "clarify": {
+            "precision": 0.6470588235294118,
+            "recall": 0.4583333333333333,
+            "f1": 0.5365853658536585,
+            "support": 24
+          }
+        },
+        "confusion_matrix": [
+          [
+            23,
+            1,
+            0
+          ],
+          [
+            6,
+            12,
+            6
+          ],
+          [
+            6,
+            7,
+            11
+          ]
+        ],
+        "confusion_order": [
+          "retrieve",
+          "skip",
+          "clarify"
+        ],
+        "confusion_rows": "actual",
+        "confusion_columns": "predicted"
+      },
+      "final_policy": {
+        "n": 72,
+        "accuracy": 0.4861111111111111,
+        "macro_f1": 0.38139343418750643,
+        "class_metrics": {
+          "retrieve": {
+            "precision": 0.43636363636363634,
+            "recall": 1.0,
+            "f1": 0.6075949367088608,
+            "support": 24
+          },
+          "skip": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 24
+          },
+          "clarify": {
+            "precision": 0.6470588235294118,
+            "recall": 0.4583333333333333,
+            "f1": 0.5365853658536585,
+            "support": 24
+          }
+        },
+        "confusion_matrix": [
+          [
+            24,
+            0,
+            0
+          ],
+          [
+            18,
+            0,
+            6
+          ],
+          [
+            13,
+            0,
+            11
+          ]
+        ],
+        "confusion_order": [
+          "retrieve",
+          "skip",
+          "clarify"
+        ],
+        "confusion_rows": "actual",
+        "confusion_columns": "predicted"
+      },
+      "routing": {
+        "auto_skip_count": 0,
+        "auto_skip_coverage": 0.0,
+        "auto_skip_correct": 0,
+        "auto_skip_precision": null,
+        "missed_retrieval_count": 0,
+        "missed_retrieval_rate": 0.0,
+        "retrieve_misrouted_to_skip": 0,
+        "excessive_clarify_count": 6,
+        "excessive_clarify_rate": 0.08333333333333333
+      },
+      "deployment_timing": {
+        "scope": "single request Agent tokenization/forward/decode/policy; checkpoint load excluded",
+        "calls": 72,
+        "total_seconds": 2.3929193730000407,
+        "mean_ms": 33.23499129166723,
+        "p50_ms": 32.78660451178439,
+        "p95_ms": 38.68845896795392,
+        "examples_per_second": 30.08876973139821
+      },
+      "truncated_rows": 0
+    }
+  },
+  "diagnostic_intervals": {
+    "trained_retrieve_recall": {
+      "status": "ok",
+      "numerator": 23,
+      "denominator": 24,
+      "estimate": 0.9583333333333334,
+      "lower": 0.7975819352134406,
+      "upper": 0.9926065438344942
+    },
+    "trained_clarify_recall": {
+      "status": "ok",
+      "numerator": 11,
+      "denominator": 24,
+      "estimate": 0.4583333333333333,
+      "lower": 0.2789133373121099,
+      "upper": 0.6492513464108051
+    }
+  }
+}

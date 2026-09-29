@@ -1,0 +1,2732 @@
+{
+  "scope": "synthetic local held-out evaluation; not production acceptance",
+  "labels": [
+    "retrieve",
+    "skip",
+    "clarify"
+  ],
+  "evaluation_split": "challenge",
+  "evaluation_ids": [
+    "challenge-technical-retrieve-0",
+    "challenge-technical-retrieve-1",
+    "challenge-technical-retrieve-2",
+    "challenge-technical-retrieve-3",
+    "challenge-technical-skip-0",
+    "challenge-technical-skip-1",
+    "challenge-technical-skip-2",
+    "challenge-technical-skip-3",
+    "challenge-technical-clarify-0",
+    "challenge-technical-clarify-1",
+    "challenge-technical-clarify-2",
+    "challenge-technical-clarify-3",
+    "challenge-operations-retrieve-0",
+    "challenge-operations-retrieve-1",
+    "challenge-operations-retrieve-2",
+    "challenge-operations-retrieve-3",
+    "challenge-operations-skip-0",
+    "challenge-operations-skip-1",
+    "challenge-operations-skip-2",
+    "challenge-operations-skip-3",
+    "challenge-operations-clarify-0",
+    "challenge-operations-clarify-1",
+    "challenge-operations-clarify-2",
+    "challenge-operations-clarify-3",
+    "challenge-business-retrieve-0",
+    "challenge-business-retrieve-1",
+    "challenge-business-retrieve-2",
+    "challenge-business-retrieve-3",
+    "challenge-business-skip-0",
+    "challenge-business-skip-1",
+    "challenge-business-skip-2",
+    "challenge-business-skip-3",
+    "challenge-business-clarify-0",
+    "challenge-business-clarify-1",
+    "challenge-business-clarify-2",
+    "challenge-business-clarify-3",
+    "challenge-general-retrieve-0",
+    "challenge-general-retrieve-1",
+    "challenge-general-retrieve-2",
+    "challenge-general-retrieve-3",
+    "challenge-general-skip-0",
+    "challenge-general-skip-1",
+    "challenge-general-skip-2",
+    "challenge-general-skip-3",
+    "challenge-general-clarify-0",
+    "challenge-general-clarify-1",
+    "challenge-general-clarify-2",
+    "challenge-general-clarify-3",
+    "challenge-context-0",
+    "challenge-context-1",
+    "challenge-context-2",
+    "challenge-context-3"
+  ],
+  "max_len": 256,
+  "head_max_len": 128,
+  "inference_precision": "fp32",
+  "baseline": {
+    "checkpoint": "/private/tmp/laya-enterprise-router-build/checkpoints/base",
+    "device": "mps",
+    "temperature": 1.0,
+    "policy": {
+      "minimum_precision": 0.99,
+      "minimum_selected": 20,
+      "selection_split": "calibration",
+      "fallback": "retrieve",
+      "statistical_guarantee": false,
+      "enabled": false,
+      "threshold": null,
+      "calibration_selected": 0,
+      "calibration_correct": 0,
+      "calibration_precision": null
+    },
+    "raw_forward": {
+      "n": 52,
+      "accuracy": 0.3076923076923077,
+      "macro_f1": 0.2667887667887668,
+      "class_metrics": {
+        "retrieve": {
+          "precision": 0.3333333333333333,
+          "recall": 0.05555555555555555,
+          "f1": 0.09523809523809525,
+          "support": 18
+        },
+        "skip": {
+          "precision": 0.4230769230769231,
+          "recall": 0.6111111111111112,
+          "f1": 0.5,
+          "support": 18
+        },
+        "clarify": {
+          "precision": 0.17391304347826086,
+          "recall": 0.25,
+          "f1": 0.20512820512820512,
+          "support": 16
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          5,
+          12
+        ],
+        [
+          0,
+          11,
+          7
+        ],
+        [
+          2,
+          10,
+          4
+        ]
+      ],
+      "confusion_order": [
+        "retrieve",
+        "skip",
+        "clarify"
+      ],
+      "confusion_rows": "actual",
+      "confusion_columns": "predicted"
+    },
+    "agent_calibrated": {
+      "n": 52,
+      "accuracy": 0.3076923076923077,
+      "macro_f1": 0.2667887667887668,
+      "class_metrics": {
+        "retrieve": {
+          "precision": 0.3333333333333333,
+          "recall": 0.05555555555555555,
+          "f1": 0.09523809523809525,
+          "support": 18
+        },
+        "skip": {
+          "precision": 0.4230769230769231,
+          "recall": 0.6111111111111112,
+          "f1": 0.5,
+          "support": 18
+        },
+        "clarify": {
+          "precision": 0.17391304347826086,
+          "recall": 0.25,
+          "f1": 0.20512820512820512,
+          "support": 16
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          5,
+          12
+        ],
+        [
+          0,
+          11,
+          7
+        ],
+        [
+          2,
+          10,
+          4
+        ]
+      ],
+      "confusion_order": [
+        "retrieve",
+        "skip",
+        "clarify"
+      ],
+      "confusion_rows": "actual",
+      "confusion_columns": "predicted"
+    },
+    "deployment_policy": {
+      "n": 52,
+      "accuracy": 0.19230769230769232,
+      "macro_f1": 0.15348245135479177,
+      "class_metrics": {
+        "retrieve": {
+          "precision": 0.20689655172413793,
+          "recall": 0.3333333333333333,
+          "f1": 0.2553191489361702,
+          "support": 18
+        },
+        "skip": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 18
+        },
+        "clarify": {
+          "precision": 0.17391304347826086,
+          "recall": 0.25,
+          "f1": 0.20512820512820512,
+          "support": 16
+        }
+      },
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          12
+        ],
+        [
+          11,
+          0,
+          7
+        ],
+        [
+          12,
+          0,
+          4
+        ]
+      ],
+      "confusion_order": [
+        "retrieve",
+        "skip",
+        "clarify"
+      ],
+      "confusion_rows": "actual",
+      "confusion_columns": "predicted"
+    },
+    "deployment_routing": {
+      "auto_skip_count": 0,
+      "auto_skip_coverage": 0.0,
+      "auto_skip_correct": 0,
+      "auto_skip_precision": null,
+      "missed_retrieval_count": 12,
+      "missed_retrieval_rate": 0.6666666666666666,
+      "retrieve_misrouted_to_skip": 0,
+      "excessive_clarify_count": 19,
+      "excessive_clarify_rate": 0.36538461538461536
+    },
+    "per_domain": {
+      "business": {
+        "agent": {
+          "n": 13,
+          "accuracy": 0.23076923076923078,
+          "macro_f1": 0.19393939393939394,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5
+            },
+            "skip": {
+              "precision": 0.3333333333333333,
+              "recall": 0.5,
+              "f1": 0.4,
+              "support": 4
+            },
+            "clarify": {
+              "precision": 0.14285714285714285,
+              "recall": 0.25,
+              "f1": 0.18181818181818182,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              3,
+              1
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "policy": {
+          "n": 13,
+          "accuracy": 0.15384615384615385,
+          "macro_f1": 0.12121212121212122,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.16666666666666666,
+              "recall": 0.2,
+              "f1": 0.1818181818181818,
+              "support": 5
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            },
+            "clarify": {
+              "precision": 0.14285714285714285,
+              "recall": 0.25,
+              "f1": 0.18181818181818182,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              4
+            ],
+            [
+              2,
+              0,
+              2
+            ],
+            [
+              3,
+              0,
+              1
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      },
+      "general": {
+        "agent": {
+          "n": 13,
+          "accuracy": 0.38461538461538464,
+          "macro_f1": 0.3212121212121212,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            },
+            "skip": {
+              "precision": 0.6,
+              "recall": 0.6,
+              "f1": 0.6,
+              "support": 5
+            },
+            "clarify": {
+              "precision": 0.2857142857142857,
+              "recall": 0.5,
+              "f1": 0.36363636363636365,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "policy": {
+          "n": 13,
+          "accuracy": 0.23076923076923078,
+          "macro_f1": 0.1878787878787879,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.16666666666666666,
+              "recall": 0.25,
+              "f1": 0.2,
+              "support": 4
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5
+            },
+            "clarify": {
+              "precision": 0.2857142857142857,
+              "recall": 0.5,
+              "f1": 0.36363636363636365,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              3
+            ],
+            [
+              3,
+              0,
+              2
+            ],
+            [
+              2,
+              0,
+              2
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      },
+      "operations": {
+        "agent": {
+          "n": 13,
+          "accuracy": 0.3076923076923077,
+          "macro_f1": 0.24848484848484845,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            },
+            "skip": {
+              "precision": 0.5,
+              "recall": 0.6,
+              "f1": 0.5454545454545454,
+              "support": 5
+            },
+            "clarify": {
+              "precision": 0.16666666666666666,
+              "recall": 0.25,
+              "f1": 0.2,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "policy": {
+          "n": 13,
+          "accuracy": 0.15384615384615385,
+          "macro_f1": 0.1272727272727273,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.14285714285714285,
+              "recall": 0.25,
+              "f1": 0.18181818181818182,
+              "support": 4
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5
+            },
+            "clarify": {
+              "precision": 0.16666666666666666,
+              "recall": 0.25,
+              "f1": 0.2,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              3
+            ],
+            [
+              3,
+              0,
+              2
+            ],
+            [
+              3,
+              0,
+              1
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      },
+      "technical": {
+        "agent": {
+          "n": 13,
+          "accuracy": 0.3076923076923077,
+          "macro_f1": 0.26495726495726496,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 1.0,
+              "recall": 0.2,
+              "f1": 0.33333333333333337,
+              "support": 5
+            },
+            "skip": {
+              "precision": 0.3333333333333333,
+              "recall": 0.75,
+              "f1": 0.46153846153846156,
+              "support": 4
+            },
+            "clarify": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              4,
+              0
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "policy": {
+          "n": 13,
+          "accuracy": 0.23076923076923078,
+          "macro_f1": 0.13333333333333333,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.3,
+              "recall": 0.6,
+              "f1": 0.4,
+              "support": 5
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            },
+            "clarify": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              3,
+              0,
+              2
+            ],
+            [
+              3,
+              0,
+              1
+            ],
+            [
+              4,
+              0,
+              0
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      }
+    },
+    "probability_contract_max_error": 3.759737014774611e-05,
+    "truncated_rows": 0,
+    "forward_timing": {
+      "scope": "batch model.forward only; encoding/collation excluded",
+      "batch_size": 4,
+      "calls": 13,
+      "total_seconds": 1.1257325848564506,
+      "mean_ms": 86.59481421972697,
+      "p50_ms": 82.84854097291827,
+      "p95_ms": 104.4974589603953,
+      "examples_per_second": 46.192142520802
+    },
+    "deployment_timing": {
+      "scope": "single request Agent tokenization/forward/decode/policy; checkpoint load excluded",
+      "calls": 52,
+      "total_seconds": 2.1619224510504864,
+      "mean_ms": 41.57543175097089,
+      "p50_ms": 29.652666999027133,
+      "p95_ms": 51.53200001223013,
+      "examples_per_second": 24.05266663229895
+    },
+    "warmup_calls_excluded": 2,
+    "memory_after_evaluation": {
+      "mps_allocated_mb": 1227.987060546875,
+      "mps_driver_mb": 1455.9375
+    },
+    "predictions": [
+      {
+        "id": "challenge-technical-retrieve-0",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.5087,
+          "skip": 0.348,
+          "clarify": 0.1433
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-retrieve-1",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1457,
+          "skip": 0.3814,
+          "clarify": 0.4729
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-retrieve-2",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1029,
+          "skip": 0.4496,
+          "clarify": 0.4475
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-retrieve-3",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0923,
+          "skip": 0.682,
+          "clarify": 0.2257
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-skip-0",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0948,
+          "skip": 0.424,
+          "clarify": 0.4812
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-skip-1",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1293,
+          "skip": 0.512,
+          "clarify": 0.3587
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-skip-2",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1982,
+          "skip": 0.5792,
+          "clarify": 0.2226
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-skip-3",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0249,
+          "skip": 0.8059,
+          "clarify": 0.1693
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-clarify-0",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1449,
+          "skip": 0.5394,
+          "clarify": 0.3157
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-clarify-1",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0686,
+          "skip": 0.5609,
+          "clarify": 0.3705
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-clarify-2",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1396,
+          "skip": 0.5832,
+          "clarify": 0.2772
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-clarify-3",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1519,
+          "skip": 0.5019,
+          "clarify": 0.3463
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-retrieve-0",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1125,
+          "skip": 0.3948,
+          "clarify": 0.4927
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-retrieve-1",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1066,
+          "skip": 0.1776,
+          "clarify": 0.7158
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-retrieve-2",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0421,
+          "skip": 0.13,
+          "clarify": 0.8279
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-retrieve-3",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1308,
+          "skip": 0.6535,
+          "clarify": 0.2157
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-skip-0",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1089,
+          "skip": 0.5681,
+          "clarify": 0.3231
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-skip-1",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0811,
+          "skip": 0.1564,
+          "clarify": 0.7625
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-skip-2",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1185,
+          "skip": 0.6827,
+          "clarify": 0.1988
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-skip-3",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1068,
+          "skip": 0.2299,
+          "clarify": 0.6633
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-clarify-0",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0745,
+          "skip": 0.391,
+          "clarify": 0.5344
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-clarify-1",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.5033,
+          "skip": 0.1747,
+          "clarify": 0.322
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-clarify-2",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1576,
+          "skip": 0.4546,
+          "clarify": 0.3878
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-clarify-3",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.2123,
+          "skip": 0.5076,
+          "clarify": 0.2801
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-retrieve-0",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1392,
+          "skip": 0.3489,
+          "clarify": 0.5119
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-retrieve-1",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0841,
+          "skip": 0.2832,
+          "clarify": 0.6327
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-retrieve-2",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1846,
+          "skip": 0.43,
+          "clarify": 0.3854
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-retrieve-3",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.2844,
+          "skip": 0.3499,
+          "clarify": 0.3657
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-skip-0",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0866,
+          "skip": 0.547,
+          "clarify": 0.3665
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-skip-1",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.197,
+          "skip": 0.3117,
+          "clarify": 0.4913
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-skip-2",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1405,
+          "skip": 0.3285,
+          "clarify": 0.5311
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-skip-3",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0803,
+          "skip": 0.6949,
+          "clarify": 0.2247
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-clarify-0",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0785,
+          "skip": 0.5318,
+          "clarify": 0.3896
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-clarify-1",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.3148,
+          "skip": 0.4245,
+          "clarify": 0.2607
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-clarify-2",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1082,
+          "skip": 0.3996,
+          "clarify": 0.4921
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-clarify-3",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1191,
+          "skip": 0.5632,
+          "clarify": 0.3176
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-retrieve-0",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.2598,
+          "skip": 0.3639,
+          "clarify": 0.3764
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-retrieve-1",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1548,
+          "skip": 0.5213,
+          "clarify": 0.3238
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-retrieve-2",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1296,
+          "skip": 0.4141,
+          "clarify": 0.4563
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-retrieve-3",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0852,
+          "skip": 0.2188,
+          "clarify": 0.696
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-skip-0",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.078,
+          "skip": 0.5918,
+          "clarify": 0.3302
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-skip-1",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0852,
+          "skip": 0.4415,
+          "clarify": 0.4733
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-skip-2",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0648,
+          "skip": 0.6393,
+          "clarify": 0.2959
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-skip-3",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0607,
+          "skip": 0.5583,
+          "clarify": 0.381
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-clarify-0",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0735,
+          "skip": 0.4224,
+          "clarify": 0.5041
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-clarify-1",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.6021,
+          "skip": 0.3024,
+          "clarify": 0.0955
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-clarify-2",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0773,
+          "skip": 0.6154,
+          "clarify": 0.3073
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-clarify-3",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0965,
+          "skip": 0.3058,
+          "clarify": 0.5977
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-context-0",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1923,
+          "skip": 0.1254,
+          "clarify": 0.6823
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-context-1",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.2051,
+          "skip": 0.5682,
+          "clarify": 0.2267
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-context-2",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0941,
+          "skip": 0.4082,
+          "clarify": 0.4977
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-context-3",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0604,
+          "skip": 0.4079,
+          "clarify": 0.5317
+        },
+        "state_truncated": false
+      }
+    ]
+  },
+  "trained": {
+    "checkpoint": "/private/tmp/laya-enterprise-router-build/checkpoints/run-2",
+    "device": "mps",
+    "temperature": 2.4200000762939453,
+    "policy": {
+      "minimum_precision": 0.99,
+      "minimum_selected": 20,
+      "selection_split": "calibration",
+      "fallback": "retrieve",
+      "statistical_guarantee": false,
+      "enabled": false,
+      "threshold": null,
+      "calibration_selected": 0,
+      "calibration_correct": 0,
+      "calibration_precision": null
+    },
+    "raw_forward": {
+      "n": 52,
+      "accuracy": 0.38461538461538464,
+      "macro_f1": 0.32461380452325556,
+      "class_metrics": {
+        "retrieve": {
+          "precision": 0.46153846153846156,
+          "recall": 0.3333333333333333,
+          "f1": 0.3870967741935484,
+          "support": 18
+        },
+        "skip": {
+          "precision": 0.3611111111111111,
+          "recall": 0.7222222222222222,
+          "f1": 0.4814814814814815,
+          "support": 18
+        },
+        "clarify": {
+          "precision": 0.3333333333333333,
+          "recall": 0.0625,
+          "f1": 0.10526315789473684,
+          "support": 16
+        }
+      },
+      "confusion_matrix": [
+        [
+          6,
+          11,
+          1
+        ],
+        [
+          4,
+          13,
+          1
+        ],
+        [
+          3,
+          12,
+          1
+        ]
+      ],
+      "confusion_order": [
+        "retrieve",
+        "skip",
+        "clarify"
+      ],
+      "confusion_rows": "actual",
+      "confusion_columns": "predicted"
+    },
+    "agent_calibrated": {
+      "n": 52,
+      "accuracy": 0.38461538461538464,
+      "macro_f1": 0.32461380452325556,
+      "class_metrics": {
+        "retrieve": {
+          "precision": 0.46153846153846156,
+          "recall": 0.3333333333333333,
+          "f1": 0.3870967741935484,
+          "support": 18
+        },
+        "skip": {
+          "precision": 0.3611111111111111,
+          "recall": 0.7222222222222222,
+          "f1": 0.4814814814814815,
+          "support": 18
+        },
+        "clarify": {
+          "precision": 0.3333333333333333,
+          "recall": 0.0625,
+          "f1": 0.10526315789473684,
+          "support": 16
+        }
+      },
+      "confusion_matrix": [
+        [
+          6,
+          11,
+          1
+        ],
+        [
+          4,
+          13,
+          1
+        ],
+        [
+          3,
+          12,
+          1
+        ]
+      ],
+      "confusion_order": [
+        "retrieve",
+        "skip",
+        "clarify"
+      ],
+      "confusion_rows": "actual",
+      "confusion_columns": "predicted"
+    },
+    "deployment_policy": {
+      "n": 52,
+      "accuracy": 0.34615384615384615,
+      "macro_f1": 0.204241948153967,
+      "class_metrics": {
+        "retrieve": {
+          "precision": 0.3469387755102041,
+          "recall": 0.9444444444444444,
+          "f1": 0.5074626865671642,
+          "support": 18
+        },
+        "skip": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 18
+        },
+        "clarify": {
+          "precision": 0.3333333333333333,
+          "recall": 0.0625,
+          "f1": 0.10526315789473684,
+          "support": 16
+        }
+      },
+      "confusion_matrix": [
+        [
+          17,
+          0,
+          1
+        ],
+        [
+          17,
+          0,
+          1
+        ],
+        [
+          15,
+          0,
+          1
+        ]
+      ],
+      "confusion_order": [
+        "retrieve",
+        "skip",
+        "clarify"
+      ],
+      "confusion_rows": "actual",
+      "confusion_columns": "predicted"
+    },
+    "deployment_routing": {
+      "auto_skip_count": 0,
+      "auto_skip_coverage": 0.0,
+      "auto_skip_correct": 0,
+      "auto_skip_precision": null,
+      "missed_retrieval_count": 1,
+      "missed_retrieval_rate": 0.05555555555555555,
+      "retrieve_misrouted_to_skip": 0,
+      "excessive_clarify_count": 2,
+      "excessive_clarify_rate": 0.038461538461538464
+    },
+    "per_domain": {
+      "business": {
+        "agent": {
+          "n": 13,
+          "accuracy": 0.38461538461538464,
+          "macro_f1": 0.273015873015873,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.5,
+              "recall": 0.2,
+              "f1": 0.28571428571428575,
+              "support": 5
+            },
+            "skip": {
+              "precision": 0.36363636363636365,
+              "recall": 1.0,
+              "f1": 0.5333333333333333,
+              "support": 4
+            },
+            "clarify": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              4,
+              0
+            ],
+            [
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              3,
+              0
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "policy": {
+          "n": 13,
+          "accuracy": 0.38461538461538464,
+          "macro_f1": 0.1851851851851852,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.38461538461538464,
+              "recall": 1.0,
+              "f1": 0.5555555555555556,
+              "support": 5
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            },
+            "clarify": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      },
+      "general": {
+        "agent": {
+          "n": 13,
+          "accuracy": 0.46153846153846156,
+          "macro_f1": 0.32941176470588235,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 1.0,
+              "recall": 0.25,
+              "f1": 0.4,
+              "support": 4
+            },
+            "skip": {
+              "precision": 0.4166666666666667,
+              "recall": 1.0,
+              "f1": 0.5882352941176471,
+              "support": 5
+            },
+            "clarify": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              3,
+              0
+            ],
+            [
+              0,
+              5,
+              0
+            ],
+            [
+              0,
+              4,
+              0
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "policy": {
+          "n": 13,
+          "accuracy": 0.3076923076923077,
+          "macro_f1": 0.1568627450980392,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.3076923076923077,
+              "recall": 1.0,
+              "f1": 0.47058823529411764,
+              "support": 4
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5
+            },
+            "clarify": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      },
+      "operations": {
+        "agent": {
+          "n": 13,
+          "accuracy": 0.07692307692307693,
+          "macro_f1": 0.05555555555555555,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            },
+            "skip": {
+              "precision": 0.14285714285714285,
+              "recall": 0.2,
+              "f1": 0.16666666666666666,
+              "support": 5
+            },
+            "clarify": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              3,
+              1
+            ],
+            [
+              3,
+              1,
+              1
+            ],
+            [
+              1,
+              3,
+              0
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "policy": {
+          "n": 13,
+          "accuracy": 0.23076923076923078,
+          "macro_f1": 0.13333333333333333,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.2727272727272727,
+              "recall": 0.75,
+              "f1": 0.39999999999999997,
+              "support": 4
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5
+            },
+            "clarify": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              3,
+              0,
+              1
+            ],
+            [
+              4,
+              0,
+              1
+            ],
+            [
+              4,
+              0,
+              0
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      },
+      "technical": {
+        "agent": {
+          "n": 13,
+          "accuracy": 0.6153846153846154,
+          "macro_f1": 0.5757575757575757,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.6666666666666666,
+              "recall": 0.8,
+              "f1": 0.7272727272727272,
+              "support": 5
+            },
+            "skip": {
+              "precision": 0.5,
+              "recall": 0.75,
+              "f1": 0.6,
+              "support": 4
+            },
+            "clarify": {
+              "precision": 1.0,
+              "recall": 0.25,
+              "f1": 0.4,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              4,
+              1,
+              0
+            ],
+            [
+              1,
+              3,
+              0
+            ],
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "policy": {
+          "n": 13,
+          "accuracy": 0.46153846153846156,
+          "macro_f1": 0.32941176470588235,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.4166666666666667,
+              "recall": 1.0,
+              "f1": 0.5882352941176471,
+              "support": 5
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 4
+            },
+            "clarify": {
+              "precision": 1.0,
+              "recall": 0.25,
+              "f1": 0.4,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              1
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      }
+    },
+    "probability_contract_max_error": 4.9764633178711604e-05,
+    "truncated_rows": 0,
+    "forward_timing": {
+      "scope": "batch model.forward only; encoding/collation excluded",
+      "batch_size": 4,
+      "calls": 13,
+      "total_seconds": 1.0464713759720325,
+      "mean_ms": 80.49779815169481,
+      "p50_ms": 78.36970797507092,
+      "p95_ms": 100.9270420181565,
+      "examples_per_second": 49.690800144150074
+    },
+    "deployment_timing": {
+      "scope": "single request Agent tokenization/forward/decode/policy; checkpoint load excluded",
+      "calls": 52,
+      "total_seconds": 1.60060991498176,
+      "mean_ms": 30.780959903495386,
+      "p50_ms": 30.133332998957485,
+      "p95_ms": 34.79204198811203,
+      "examples_per_second": 32.48761582274253
+    },
+    "warmup_calls_excluded": 2,
+    "memory_after_evaluation": {
+      "mps_allocated_mb": 1227.987060546875,
+      "mps_driver_mb": 1455.9375
+    },
+    "predictions": [
+      {
+        "id": "challenge-technical-retrieve-0",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.4649,
+          "skip": 0.3795,
+          "clarify": 0.1555
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-retrieve-1",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.5232,
+          "skip": 0.2565,
+          "clarify": 0.2202
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-retrieve-2",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.6415,
+          "skip": 0.2755,
+          "clarify": 0.083
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-retrieve-3",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1702,
+          "skip": 0.4571,
+          "clarify": 0.3727
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-skip-0",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0548,
+          "skip": 0.7644,
+          "clarify": 0.1808
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-skip-1",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0237,
+          "skip": 0.8861,
+          "clarify": 0.0902
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-skip-2",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.6997,
+          "skip": 0.1861,
+          "clarify": 0.1142
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-skip-3",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0409,
+          "skip": 0.7415,
+          "clarify": 0.2176
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-clarify-0",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1565,
+          "skip": 0.528,
+          "clarify": 0.3156
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-clarify-1",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0199,
+          "skip": 0.4748,
+          "clarify": 0.5053
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-clarify-2",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.4438,
+          "skip": 0.3936,
+          "clarify": 0.1626
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-technical-clarify-3",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0955,
+          "skip": 0.5843,
+          "clarify": 0.3202
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-retrieve-0",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1985,
+          "skip": 0.4893,
+          "clarify": 0.3122
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-retrieve-1",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.2759,
+          "skip": 0.2518,
+          "clarify": 0.4723
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-retrieve-2",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0065,
+          "skip": 0.8075,
+          "clarify": 0.186
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-retrieve-3",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.2084,
+          "skip": 0.6201,
+          "clarify": 0.1716
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-skip-0",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.6841,
+          "skip": 0.2602,
+          "clarify": 0.0557
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-skip-1",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1481,
+          "skip": 0.4641,
+          "clarify": 0.3878
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-skip-2",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.4706,
+          "skip": 0.4352,
+          "clarify": 0.0943
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-skip-3",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0519,
+          "skip": 0.4165,
+          "clarify": 0.5316
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-clarify-0",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0213,
+          "skip": 0.5167,
+          "clarify": 0.4621
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-clarify-1",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.3957,
+          "skip": 0.4796,
+          "clarify": 0.1248
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-clarify-2",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.5391,
+          "skip": 0.2938,
+          "clarify": 0.1671
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-operations-clarify-3",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0573,
+          "skip": 0.6593,
+          "clarify": 0.2834
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-retrieve-0",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.3229,
+          "skip": 0.4468,
+          "clarify": 0.2303
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-retrieve-1",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0712,
+          "skip": 0.4813,
+          "clarify": 0.4475
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-retrieve-2",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.2862,
+          "skip": 0.4782,
+          "clarify": 0.2356
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-retrieve-3",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.3885,
+          "skip": 0.3475,
+          "clarify": 0.2639
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-skip-0",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0119,
+          "skip": 0.9746,
+          "clarify": 0.0135
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-skip-1",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1038,
+          "skip": 0.6342,
+          "clarify": 0.262
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-skip-2",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1438,
+          "skip": 0.4604,
+          "clarify": 0.3957
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-skip-3",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1673,
+          "skip": 0.5051,
+          "clarify": 0.3275
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-clarify-0",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.4901,
+          "skip": 0.3417,
+          "clarify": 0.1682
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-clarify-1",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.3676,
+          "skip": 0.4053,
+          "clarify": 0.2271
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-clarify-2",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.072,
+          "skip": 0.5109,
+          "clarify": 0.4171
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-business-clarify-3",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1537,
+          "skip": 0.5755,
+          "clarify": 0.2708
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-retrieve-0",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.3645,
+          "skip": 0.5594,
+          "clarify": 0.0762
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-retrieve-1",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.3319,
+          "skip": 0.4182,
+          "clarify": 0.2499
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-retrieve-2",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.6244,
+          "skip": 0.2141,
+          "clarify": 0.1615
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-retrieve-3",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1809,
+          "skip": 0.4394,
+          "clarify": 0.3797
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-skip-0",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0242,
+          "skip": 0.913,
+          "clarify": 0.0628
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-skip-1",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0294,
+          "skip": 0.6906,
+          "clarify": 0.28
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-skip-2",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0101,
+          "skip": 0.752,
+          "clarify": 0.2379
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-skip-3",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0155,
+          "skip": 0.7722,
+          "clarify": 0.2123
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-clarify-0",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0115,
+          "skip": 0.515,
+          "clarify": 0.4735
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-clarify-1",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.3561,
+          "skip": 0.3595,
+          "clarify": 0.2843
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-clarify-2",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0275,
+          "skip": 0.5449,
+          "clarify": 0.4277
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-general-clarify-3",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.2492,
+          "skip": 0.501,
+          "clarify": 0.2498
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-context-0",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.4589,
+          "skip": 0.1825,
+          "clarify": 0.3586
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-context-1",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.4761,
+          "skip": 0.4389,
+          "clarify": 0.085
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-context-2",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.3065,
+          "skip": 0.4219,
+          "clarify": 0.2715
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "challenge-context-3",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.014,
+          "skip": 0.7222,
+          "clarify": 0.2638
+        },
+        "state_truncated": false
+      }
+    ]
+  }
+}

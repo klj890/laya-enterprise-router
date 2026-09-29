@@ -1,0 +1,109 @@
+{
+  "version": 2,
+  "synthetic": true,
+  "human_expert_verified": false,
+  "real_customer_rows": 0,
+  "authorship": "AI-designed distinct fictional scenarios; no decorative variant expansion",
+  "rows": 516,
+  "scenario_families": 516,
+  "v1_rows_mixed": 0,
+  "heldout_authoring": "Separate authored scenario tables; new test not a reused v1 challenge",
+  "split_counts": {
+    "train": 300,
+    "validation": 72,
+    "calibration": 72,
+    "test": 72
+  },
+  "distribution": {
+    "train": {
+      "technical:retrieve": 25,
+      "technical:skip": 25,
+      "technical:clarify": 25,
+      "operations:retrieve": 25,
+      "operations:skip": 25,
+      "operations:clarify": 25,
+      "business:retrieve": 25,
+      "business:skip": 25,
+      "business:clarify": 25,
+      "general:retrieve": 25,
+      "general:skip": 25,
+      "general:clarify": 25
+    },
+    "validation": {
+      "technical:retrieve": 6,
+      "technical:skip": 6,
+      "technical:clarify": 6,
+      "operations:retrieve": 6,
+      "operations:skip": 6,
+      "operations:clarify": 6,
+      "business:retrieve": 6,
+      "business:skip": 6,
+      "business:clarify": 6,
+      "general:retrieve": 6,
+      "general:skip": 6,
+      "general:clarify": 6
+    },
+    "calibration": {
+      "technical:retrieve": 6,
+      "technical:skip": 6,
+      "technical:clarify": 6,
+      "operations:retrieve": 6,
+      "operations:skip": 6,
+      "operations:clarify": 6,
+      "business:retrieve": 6,
+      "business:skip": 6,
+      "business:clarify": 6,
+      "general:retrieve": 6,
+      "general:skip": 6,
+      "general:clarify": 6
+    },
+    "test": {
+      "technical:retrieve": 6,
+      "technical:skip": 6,
+      "technical:clarify": 6,
+      "operations:retrieve": 6,
+      "operations:skip": 6,
+      "operations:clarify": 6,
+      "business:retrieve": 6,
+      "business:skip": 6,
+      "business:clarify": 6,
+      "general:retrieve": 6,
+      "general:skip": 6,
+      "general:clarify": 6
+    }
+  },
+  "conversation_lengths": {
+    "train": {
+      "2": 36,
+      "3": 48,
+      "1": 216
+    },
+    "validation": {
+      "2": 12,
+      "3": 12,
+      "1": 48
+    },
+    "calibration": {
+      "2": 12,
+      "3": 12,
+      "1": 48
+    },
+    "test": {
+      "2": 12,
+      "3": 12,
+      "1": 48
+    }
+  },
+  "sha256": {
+    "train": "c7ac2946649e39cc34f087f16887d9da5dbfed0ff36e88e9ade26315da988bae",
+    "validation": "b7d553b53f3665f5ef68b5a523ff2e6156f01457061de205b271ec0a344e38b5",
+    "calibration": "e5469b26b607eb0a78f0921dc45159e1397b39c612756adbbdf17867a132b910",
+    "test": "d76652992b9170a2c271382399b41c8c0d4271e968dd5caec4d2024dabfd2191"
+  },
+  "limitations": [
+    "AI-authored synthetic labels are not human domain-expert acceptance.",
+    "Equal label priors are experimental, not measured enterprise traffic.",
+    "Task categories remain correlated; scenario counts do not establish production accuracy.",
+    "Do not use held-out data or the old challenge for training or calibration."
+  ]
+}

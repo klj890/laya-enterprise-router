@@ -1,0 +1,82 @@
+{
+  "seed": 42,
+  "synthetic": true,
+  "real_customer_rows": 0,
+  "rows": 1344,
+  "scenario_families": 80,
+  "split_counts": {
+    "train": 720,
+    "validation": 208,
+    "test": 208,
+    "calibration": 208
+  },
+  "distribution": {
+    "train": {
+      "business:retrieve": 80,
+      "operations:retrieve": 80,
+      "technical:skip": 80,
+      "general:skip": 80,
+      "general:clarify": 20,
+      "business:clarify": 20,
+      "technical:retrieve": 80,
+      "general:retrieve": 80,
+      "operations:skip": 80,
+      "business:skip": 80,
+      "operations:clarify": 20,
+      "technical:clarify": 20
+    },
+    "validation": {
+      "business:clarify": 20,
+      "business:skip": 16,
+      "technical:skip": 16,
+      "general:clarify": 20,
+      "operations:retrieve": 16,
+      "technical:retrieve": 16,
+      "operations:clarify": 20,
+      "general:skip": 16,
+      "operations:skip": 16,
+      "general:retrieve": 16,
+      "business:retrieve": 16,
+      "technical:clarify": 20
+    },
+    "calibration": {
+      "technical:retrieve": 16,
+      "business:clarify": 20,
+      "general:clarify": 20,
+      "operations:skip": 16,
+      "general:retrieve": 16,
+      "technical:skip": 16,
+      "technical:clarify": 20,
+      "operations:clarify": 20,
+      "operations:retrieve": 16,
+      "business:skip": 16,
+      "business:retrieve": 16,
+      "general:skip": 16
+    },
+    "test": {
+      "business:retrieve": 16,
+      "operations:retrieve": 16,
+      "business:skip": 16,
+      "general:skip": 16,
+      "operations:skip": 16,
+      "technical:skip": 16,
+      "operations:clarify": 20,
+      "technical:retrieve": 16,
+      "business:clarify": 20,
+      "general:clarify": 20,
+      "technical:clarify": 20,
+      "general:retrieve": 16
+    }
+  },
+  "limitations": [
+    "Template variants are correlated, not independent user observations.",
+    "Family-disjoint synthetic evaluation does not establish production accuracy.",
+    "No company facts or customer messages are included."
+  ],
+  "sha256": {
+    "train": "fe170b059df57eb27ee129e85e25904a92b264759436497a09035833136f9fda",
+    "validation": "56f73e8e9d2484bdaa5e4f0682a4957f1cda17dea89657d9d5d390acc9062dac",
+    "calibration": "a9e540bd3661b493c2178ee0f09edcb114f7de370addec01f279913f622722c0",
+    "test": "e0a7f0a84301532e59ce6466eaa3558d71d058aa0060b04f05a23538a7296ea4"
+  }
+}

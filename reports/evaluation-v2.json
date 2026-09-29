@@ -1,0 +1,3312 @@
+{
+  "scope": "synthetic local held-out evaluation; not production acceptance",
+  "labels": [
+    "retrieve",
+    "skip",
+    "clarify"
+  ],
+  "evaluation_split": "test",
+  "evaluation_ids": [
+    "v2-test-technical-retrieve-00",
+    "v2-test-technical-retrieve-01",
+    "v2-test-technical-retrieve-02",
+    "v2-test-technical-retrieve-03",
+    "v2-test-technical-retrieve-04",
+    "v2-test-technical-retrieve-05",
+    "v2-test-technical-skip-00",
+    "v2-test-technical-skip-01",
+    "v2-test-technical-skip-02",
+    "v2-test-technical-skip-03",
+    "v2-test-technical-skip-04",
+    "v2-test-technical-skip-05",
+    "v2-test-technical-clarify-00",
+    "v2-test-technical-clarify-01",
+    "v2-test-technical-clarify-02",
+    "v2-test-technical-clarify-03",
+    "v2-test-technical-clarify-04",
+    "v2-test-technical-clarify-05",
+    "v2-test-operations-retrieve-00",
+    "v2-test-operations-retrieve-01",
+    "v2-test-operations-retrieve-02",
+    "v2-test-operations-retrieve-03",
+    "v2-test-operations-retrieve-04",
+    "v2-test-operations-retrieve-05",
+    "v2-test-operations-skip-00",
+    "v2-test-operations-skip-01",
+    "v2-test-operations-skip-02",
+    "v2-test-operations-skip-03",
+    "v2-test-operations-skip-04",
+    "v2-test-operations-skip-05",
+    "v2-test-operations-clarify-00",
+    "v2-test-operations-clarify-01",
+    "v2-test-operations-clarify-02",
+    "v2-test-operations-clarify-03",
+    "v2-test-operations-clarify-04",
+    "v2-test-operations-clarify-05",
+    "v2-test-business-retrieve-00",
+    "v2-test-business-retrieve-01",
+    "v2-test-business-retrieve-02",
+    "v2-test-business-retrieve-03",
+    "v2-test-business-retrieve-04",
+    "v2-test-business-retrieve-05",
+    "v2-test-business-skip-00",
+    "v2-test-business-skip-01",
+    "v2-test-business-skip-02",
+    "v2-test-business-skip-03",
+    "v2-test-business-skip-04",
+    "v2-test-business-skip-05",
+    "v2-test-business-clarify-00",
+    "v2-test-business-clarify-01",
+    "v2-test-business-clarify-02",
+    "v2-test-business-clarify-03",
+    "v2-test-business-clarify-04",
+    "v2-test-business-clarify-05",
+    "v2-test-general-retrieve-00",
+    "v2-test-general-retrieve-01",
+    "v2-test-general-retrieve-02",
+    "v2-test-general-retrieve-03",
+    "v2-test-general-retrieve-04",
+    "v2-test-general-retrieve-05",
+    "v2-test-general-skip-00",
+    "v2-test-general-skip-01",
+    "v2-test-general-skip-02",
+    "v2-test-general-skip-03",
+    "v2-test-general-skip-04",
+    "v2-test-general-skip-05",
+    "v2-test-general-clarify-00",
+    "v2-test-general-clarify-01",
+    "v2-test-general-clarify-02",
+    "v2-test-general-clarify-03",
+    "v2-test-general-clarify-04",
+    "v2-test-general-clarify-05"
+  ],
+  "max_len": 256,
+  "head_max_len": 128,
+  "inference_precision": "fp32",
+  "baseline": {
+    "checkpoint": "/private/tmp/laya-enterprise-router-build/checkpoints/base",
+    "device": "mps",
+    "temperature": 1.0,
+    "policy": {
+      "minimum_precision": 0.99,
+      "minimum_selected": 20,
+      "selection_split": "calibration",
+      "fallback": "retrieve",
+      "statistical_guarantee": false,
+      "enabled": false,
+      "threshold": null,
+      "calibration_selected": 0,
+      "calibration_correct": 0,
+      "calibration_precision": null
+    },
+    "raw_forward": {
+      "n": 72,
+      "accuracy": 0.2916666666666667,
+      "macro_f1": 0.244181607271339,
+      "class_metrics": {
+        "retrieve": {
+          "precision": 0.25,
+          "recall": 0.041666666666666664,
+          "f1": 0.07142857142857142,
+          "support": 24
+        },
+        "skip": {
+          "precision": 0.2608695652173913,
+          "recall": 0.25,
+          "f1": 0.2553191489361702,
+          "support": 24
+        },
+        "clarify": {
+          "precision": 0.3111111111111111,
+          "recall": 0.5833333333333334,
+          "f1": 0.4057971014492754,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          8,
+          15
+        ],
+        [
+          2,
+          6,
+          16
+        ],
+        [
+          1,
+          9,
+          14
+        ]
+      ],
+      "confusion_order": [
+        "retrieve",
+        "skip",
+        "clarify"
+      ],
+      "confusion_rows": "actual",
+      "confusion_columns": "predicted"
+    },
+    "agent_calibrated": {
+      "n": 72,
+      "accuracy": 0.2916666666666667,
+      "macro_f1": 0.244181607271339,
+      "class_metrics": {
+        "retrieve": {
+          "precision": 0.25,
+          "recall": 0.041666666666666664,
+          "f1": 0.07142857142857142,
+          "support": 24
+        },
+        "skip": {
+          "precision": 0.2608695652173913,
+          "recall": 0.25,
+          "f1": 0.2553191489361702,
+          "support": 24
+        },
+        "clarify": {
+          "precision": 0.3111111111111111,
+          "recall": 0.5833333333333334,
+          "f1": 0.4057971014492754,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          8,
+          15
+        ],
+        [
+          2,
+          6,
+          16
+        ],
+        [
+          1,
+          9,
+          14
+        ]
+      ],
+      "confusion_order": [
+        "retrieve",
+        "skip",
+        "clarify"
+      ],
+      "confusion_rows": "actual",
+      "confusion_columns": "predicted"
+    },
+    "deployment_policy": {
+      "n": 72,
+      "accuracy": 0.3194444444444444,
+      "macro_f1": 0.2529127593066212,
+      "class_metrics": {
+        "retrieve": {
+          "precision": 0.3333333333333333,
+          "recall": 0.375,
+          "f1": 0.35294117647058826,
+          "support": 24
+        },
+        "skip": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 24
+        },
+        "clarify": {
+          "precision": 0.3111111111111111,
+          "recall": 0.5833333333333334,
+          "f1": 0.4057971014492754,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          9,
+          0,
+          15
+        ],
+        [
+          8,
+          0,
+          16
+        ],
+        [
+          10,
+          0,
+          14
+        ]
+      ],
+      "confusion_order": [
+        "retrieve",
+        "skip",
+        "clarify"
+      ],
+      "confusion_rows": "actual",
+      "confusion_columns": "predicted"
+    },
+    "deployment_routing": {
+      "auto_skip_count": 0,
+      "auto_skip_coverage": 0.0,
+      "auto_skip_correct": 0,
+      "auto_skip_precision": null,
+      "missed_retrieval_count": 15,
+      "missed_retrieval_rate": 0.625,
+      "retrieve_misrouted_to_skip": 0,
+      "excessive_clarify_count": 31,
+      "excessive_clarify_rate": 0.4305555555555556
+    },
+    "per_domain": {
+      "business": {
+        "agent": {
+          "n": 18,
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.273015873015873,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 6
+            },
+            "skip": {
+              "precision": 0.25,
+              "recall": 0.3333333333333333,
+              "f1": 0.28571428571428575,
+              "support": 6
+            },
+            "clarify": {
+              "precision": 0.4444444444444444,
+              "recall": 0.6666666666666666,
+              "f1": 0.5333333333333333,
+              "support": 6
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              4,
+              2
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "policy": {
+          "n": 18,
+          "accuracy": 0.4444444444444444,
+          "macro_f1": 0.35555555555555557,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.4444444444444444,
+              "recall": 0.6666666666666666,
+              "f1": 0.5333333333333333,
+              "support": 6
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 6
+            },
+            "clarify": {
+              "precision": 0.4444444444444444,
+              "recall": 0.6666666666666666,
+              "f1": 0.5333333333333333,
+              "support": 6
+            }
+          },
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              2
+            ],
+            [
+              3,
+              0,
+              3
+            ],
+            [
+              2,
+              0,
+              4
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      },
+      "general": {
+        "agent": {
+          "n": 18,
+          "accuracy": 0.2777777777777778,
+          "macro_f1": 0.22021116138763194,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 6
+            },
+            "skip": {
+              "precision": 0.2857142857142857,
+              "recall": 0.3333333333333333,
+              "f1": 0.30769230769230765,
+              "support": 6
+            },
+            "clarify": {
+              "precision": 0.2727272727272727,
+              "recall": 0.5,
+              "f1": 0.3529411764705882,
+              "support": 6
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              3
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "policy": {
+          "n": 18,
+          "accuracy": 0.2777777777777778,
+          "macro_f1": 0.22021116138763194,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.2857142857142857,
+              "recall": 0.3333333333333333,
+              "f1": 0.30769230769230765,
+              "support": 6
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 6
+            },
+            "clarify": {
+              "precision": 0.2727272727272727,
+              "recall": 0.5,
+              "f1": 0.3529411764705882,
+              "support": 6
+            }
+          },
+          "confusion_matrix": [
+            [
+              2,
+              0,
+              4
+            ],
+            [
+              2,
+              0,
+              4
+            ],
+            [
+              3,
+              0,
+              3
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      },
+      "operations": {
+        "agent": {
+          "n": 18,
+          "accuracy": 0.2777777777777778,
+          "macro_f1": 0.20875420875420872,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 6
+            },
+            "skip": {
+              "precision": 0.2,
+              "recall": 0.16666666666666666,
+              "f1": 0.1818181818181818,
+              "support": 6
+            },
+            "clarify": {
+              "precision": 0.3333333333333333,
+              "recall": 0.6666666666666666,
+              "f1": 0.4444444444444444,
+              "support": 6
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              1,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "policy": {
+          "n": 18,
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.25925925925925924,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.3333333333333333,
+              "recall": 0.3333333333333333,
+              "f1": 0.3333333333333333,
+              "support": 6
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 6
+            },
+            "clarify": {
+              "precision": 0.3333333333333333,
+              "recall": 0.6666666666666666,
+              "f1": 0.4444444444444444,
+              "support": 6
+            }
+          },
+          "confusion_matrix": [
+            [
+              2,
+              0,
+              4
+            ],
+            [
+              2,
+              0,
+              4
+            ],
+            [
+              2,
+              0,
+              4
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      },
+      "technical": {
+        "agent": {
+          "n": 18,
+          "accuracy": 0.2777777777777778,
+          "macro_f1": 0.2626705653021442,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.5,
+              "recall": 0.16666666666666666,
+              "f1": 0.25,
+              "support": 6
+            },
+            "skip": {
+              "precision": 0.3333333333333333,
+              "recall": 0.16666666666666666,
+              "f1": 0.2222222222222222,
+              "support": 6
+            },
+            "clarify": {
+              "precision": 0.23076923076923078,
+              "recall": 0.5,
+              "f1": 0.3157894736842105,
+              "support": 6
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              5
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "policy": {
+          "n": 18,
+          "accuracy": 0.2222222222222222,
+          "macro_f1": 0.16586921850079742,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.2,
+              "recall": 0.16666666666666666,
+              "f1": 0.1818181818181818,
+              "support": 6
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 6
+            },
+            "clarify": {
+              "precision": 0.23076923076923078,
+              "recall": 0.5,
+              "f1": 0.3157894736842105,
+              "support": 6
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              5
+            ],
+            [
+              1,
+              0,
+              5
+            ],
+            [
+              3,
+              0,
+              3
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      }
+    },
+    "probability_contract_max_error": 4.3590068817156435e-05,
+    "truncated_rows": 0,
+    "forward_timing": {
+      "scope": "batch model.forward only; encoding/collation excluded",
+      "batch_size": 4,
+      "calls": 18,
+      "total_seconds": 1.7937761239591055,
+      "mean_ms": 99.6542291088392,
+      "p50_ms": 98.39591648778878,
+      "p95_ms": 121.1030000122264,
+      "examples_per_second": 40.138788245818716
+    },
+    "deployment_timing": {
+      "scope": "single request Agent tokenization/forward/decode/policy; checkpoint load excluded",
+      "calls": 72,
+      "total_seconds": 2.7782491261605173,
+      "mean_ms": 38.58679341889607,
+      "p50_ms": 35.23464550380595,
+      "p95_ms": 50.55504199117422,
+      "examples_per_second": 25.915602500162578
+    },
+    "warmup_calls_excluded": 2,
+    "memory_after_evaluation": {
+      "mps_allocated_mb": 1227.987060546875,
+      "mps_driver_mb": 1446.609375
+    },
+    "predictions": [
+      {
+        "id": "v2-test-technical-retrieve-00",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0648,
+          "skip": 0.355,
+          "clarify": 0.5801
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-retrieve-01",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.4974,
+          "skip": 0.1387,
+          "clarify": 0.3639
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-retrieve-02",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1396,
+          "skip": 0.2241,
+          "clarify": 0.6363
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-retrieve-03",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1889,
+          "skip": 0.3956,
+          "clarify": 0.4155
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-retrieve-04",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1354,
+          "skip": 0.3865,
+          "clarify": 0.4781
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-retrieve-05",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0929,
+          "skip": 0.1191,
+          "clarify": 0.7879
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-skip-00",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0794,
+          "skip": 0.4358,
+          "clarify": 0.4848
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-skip-01",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1183,
+          "skip": 0.2256,
+          "clarify": 0.6561
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-skip-02",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0867,
+          "skip": 0.214,
+          "clarify": 0.6993
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-skip-03",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1011,
+          "skip": 0.6787,
+          "clarify": 0.2201
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-skip-04",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0669,
+          "skip": 0.4,
+          "clarify": 0.5331
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-skip-05",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.2696,
+          "skip": 0.2121,
+          "clarify": 0.5183
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-clarify-00",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.043,
+          "skip": 0.2853,
+          "clarify": 0.6717
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-clarify-01",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.4511,
+          "skip": 0.1316,
+          "clarify": 0.4174
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-clarify-02",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1548,
+          "skip": 0.2782,
+          "clarify": 0.567
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-clarify-03",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.2284,
+          "skip": 0.4097,
+          "clarify": 0.362
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-clarify-04",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0928,
+          "skip": 0.2319,
+          "clarify": 0.6753
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-clarify-05",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0706,
+          "skip": 0.4696,
+          "clarify": 0.4598
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-retrieve-00",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0637,
+          "skip": 0.3007,
+          "clarify": 0.6356
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-retrieve-01",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.161,
+          "skip": 0.293,
+          "clarify": 0.546
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-retrieve-02",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.162,
+          "skip": 0.4685,
+          "clarify": 0.3694
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-retrieve-03",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1108,
+          "skip": 0.324,
+          "clarify": 0.5651
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-retrieve-04",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1521,
+          "skip": 0.5876,
+          "clarify": 0.2603
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-retrieve-05",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0939,
+          "skip": 0.3241,
+          "clarify": 0.582
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-skip-00",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0556,
+          "skip": 0.2819,
+          "clarify": 0.6626
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-skip-01",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.5536,
+          "skip": 0.2929,
+          "clarify": 0.1534
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-skip-02",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1338,
+          "skip": 0.2925,
+          "clarify": 0.5737
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-skip-03",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1797,
+          "skip": 0.1098,
+          "clarify": 0.7105
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-skip-04",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0919,
+          "skip": 0.4281,
+          "clarify": 0.48
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-skip-05",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.2654,
+          "skip": 0.535,
+          "clarify": 0.1996
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-clarify-00",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.134,
+          "skip": 0.2183,
+          "clarify": 0.6477
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-clarify-01",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1699,
+          "skip": 0.2815,
+          "clarify": 0.5487
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-clarify-02",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1043,
+          "skip": 0.2713,
+          "clarify": 0.6244
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-clarify-03",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0484,
+          "skip": 0.6692,
+          "clarify": 0.2824
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-clarify-04",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1653,
+          "skip": 0.5597,
+          "clarify": 0.275
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-clarify-05",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1292,
+          "skip": 0.3442,
+          "clarify": 0.5266
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-retrieve-00",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0488,
+          "skip": 0.6283,
+          "clarify": 0.3229
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-retrieve-01",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.2231,
+          "skip": 0.4278,
+          "clarify": 0.3492
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-retrieve-02",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.2103,
+          "skip": 0.4166,
+          "clarify": 0.3731
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-retrieve-03",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.109,
+          "skip": 0.1431,
+          "clarify": 0.7479
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-retrieve-04",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1232,
+          "skip": 0.2914,
+          "clarify": 0.5854
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-retrieve-05",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1633,
+          "skip": 0.4915,
+          "clarify": 0.3452
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-skip-00",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0663,
+          "skip": 0.4432,
+          "clarify": 0.4905
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-skip-01",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.4596,
+          "skip": 0.2275,
+          "clarify": 0.3129
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-skip-02",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1422,
+          "skip": 0.5429,
+          "clarify": 0.3149
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-skip-03",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0554,
+          "skip": 0.4462,
+          "clarify": 0.4984
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-skip-04",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0718,
+          "skip": 0.7558,
+          "clarify": 0.1724
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-skip-05",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0591,
+          "skip": 0.4517,
+          "clarify": 0.4892
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-clarify-00",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0803,
+          "skip": 0.3229,
+          "clarify": 0.5968
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-clarify-01",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.2489,
+          "skip": 0.1383,
+          "clarify": 0.6128
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-clarify-02",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1451,
+          "skip": 0.3515,
+          "clarify": 0.5034
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-clarify-03",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0465,
+          "skip": 0.7661,
+          "clarify": 0.1874
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-clarify-04",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1281,
+          "skip": 0.2646,
+          "clarify": 0.6072
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-clarify-05",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1012,
+          "skip": 0.468,
+          "clarify": 0.4308
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-retrieve-00",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0843,
+          "skip": 0.5386,
+          "clarify": 0.3771
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-retrieve-01",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.232,
+          "skip": 0.3945,
+          "clarify": 0.3735
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-retrieve-02",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1522,
+          "skip": 0.1787,
+          "clarify": 0.669
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-retrieve-03",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1743,
+          "skip": 0.2579,
+          "clarify": 0.5678
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-retrieve-04",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1124,
+          "skip": 0.3439,
+          "clarify": 0.5437
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-retrieve-05",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.2054,
+          "skip": 0.3755,
+          "clarify": 0.4191
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-skip-00",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0756,
+          "skip": 0.2771,
+          "clarify": 0.6473
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-skip-01",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.2559,
+          "skip": 0.2104,
+          "clarify": 0.5338
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-skip-02",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.2175,
+          "skip": 0.3031,
+          "clarify": 0.4794
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-skip-03",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0673,
+          "skip": 0.5404,
+          "clarify": 0.3923
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-skip-04",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.082,
+          "skip": 0.6481,
+          "clarify": 0.2699
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-skip-05",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.122,
+          "skip": 0.4107,
+          "clarify": 0.4673
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-clarify-00",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0496,
+          "skip": 0.5589,
+          "clarify": 0.3915
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-clarify-01",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1167,
+          "skip": 0.1572,
+          "clarify": 0.726
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-clarify-02",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.3647,
+          "skip": 0.1737,
+          "clarify": 0.4616
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-clarify-03",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1748,
+          "skip": 0.2422,
+          "clarify": 0.583
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-clarify-04",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0642,
+          "skip": 0.7264,
+          "clarify": 0.2094
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-clarify-05",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0707,
+          "skip": 0.6666,
+          "clarify": 0.2627
+        },
+        "state_truncated": false
+      }
+    ]
+  },
+  "trained": {
+    "checkpoint": "/private/tmp/laya-enterprise-router-build/checkpoints/run-3",
+    "device": "mps",
+    "temperature": 2.5299999713897705,
+    "policy": {
+      "minimum_precision": 0.99,
+      "minimum_selected": 20,
+      "selection_split": "calibration",
+      "fallback": "retrieve",
+      "statistical_guarantee": false,
+      "enabled": false,
+      "threshold": null,
+      "calibration_selected": 0,
+      "calibration_correct": 0,
+      "calibration_precision": null
+    },
+    "raw_forward": {
+      "n": 72,
+      "accuracy": 0.6388888888888888,
+      "macro_f1": 0.6205669760857854,
+      "class_metrics": {
+        "retrieve": {
+          "precision": 0.6571428571428571,
+          "recall": 0.9583333333333334,
+          "f1": 0.7796610169491525,
+          "support": 24
+        },
+        "skip": {
+          "precision": 0.6,
+          "recall": 0.5,
+          "f1": 0.5454545454545454,
+          "support": 24
+        },
+        "clarify": {
+          "precision": 0.6470588235294118,
+          "recall": 0.4583333333333333,
+          "f1": 0.5365853658536585,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          23,
+          1,
+          0
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          6,
+          7,
+          11
+        ]
+      ],
+      "confusion_order": [
+        "retrieve",
+        "skip",
+        "clarify"
+      ],
+      "confusion_rows": "actual",
+      "confusion_columns": "predicted"
+    },
+    "agent_calibrated": {
+      "n": 72,
+      "accuracy": 0.6388888888888888,
+      "macro_f1": 0.6205669760857854,
+      "class_metrics": {
+        "retrieve": {
+          "precision": 0.6571428571428571,
+          "recall": 0.9583333333333334,
+          "f1": 0.7796610169491525,
+          "support": 24
+        },
+        "skip": {
+          "precision": 0.6,
+          "recall": 0.5,
+          "f1": 0.5454545454545454,
+          "support": 24
+        },
+        "clarify": {
+          "precision": 0.6470588235294118,
+          "recall": 0.4583333333333333,
+          "f1": 0.5365853658536585,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          23,
+          1,
+          0
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          6,
+          7,
+          11
+        ]
+      ],
+      "confusion_order": [
+        "retrieve",
+        "skip",
+        "clarify"
+      ],
+      "confusion_rows": "actual",
+      "confusion_columns": "predicted"
+    },
+    "deployment_policy": {
+      "n": 72,
+      "accuracy": 0.4861111111111111,
+      "macro_f1": 0.38139343418750643,
+      "class_metrics": {
+        "retrieve": {
+          "precision": 0.43636363636363634,
+          "recall": 1.0,
+          "f1": 0.6075949367088608,
+          "support": 24
+        },
+        "skip": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 24
+        },
+        "clarify": {
+          "precision": 0.6470588235294118,
+          "recall": 0.4583333333333333,
+          "f1": 0.5365853658536585,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          24,
+          0,
+          0
+        ],
+        [
+          18,
+          0,
+          6
+        ],
+        [
+          13,
+          0,
+          11
+        ]
+      ],
+      "confusion_order": [
+        "retrieve",
+        "skip",
+        "clarify"
+      ],
+      "confusion_rows": "actual",
+      "confusion_columns": "predicted"
+    },
+    "deployment_routing": {
+      "auto_skip_count": 0,
+      "auto_skip_coverage": 0.0,
+      "auto_skip_correct": 0,
+      "auto_skip_precision": null,
+      "missed_retrieval_count": 0,
+      "missed_retrieval_rate": 0.0,
+      "retrieve_misrouted_to_skip": 0,
+      "excessive_clarify_count": 6,
+      "excessive_clarify_rate": 0.08333333333333333
+    },
+    "per_domain": {
+      "business": {
+        "agent": {
+          "n": 18,
+          "accuracy": 0.6666666666666666,
+          "macro_f1": 0.637037037037037,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.6666666666666666,
+              "recall": 1.0,
+              "f1": 0.8,
+              "support": 6
+            },
+            "skip": {
+              "precision": 0.6666666666666666,
+              "recall": 0.6666666666666666,
+              "f1": 0.6666666666666666,
+              "support": 6
+            },
+            "clarify": {
+              "precision": 0.6666666666666666,
+              "recall": 0.3333333333333333,
+              "f1": 0.4444444444444444,
+              "support": 6
+            }
+          },
+          "confusion_matrix": [
+            [
+              6,
+              0,
+              0
+            ],
+            [
+              1,
+              4,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "policy": {
+          "n": 18,
+          "accuracy": 0.4444444444444444,
+          "macro_f1": 0.3386243386243386,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.4,
+              "recall": 1.0,
+              "f1": 0.5714285714285715,
+              "support": 6
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 6
+            },
+            "clarify": {
+              "precision": 0.6666666666666666,
+              "recall": 0.3333333333333333,
+              "f1": 0.4444444444444444,
+              "support": 6
+            }
+          },
+          "confusion_matrix": [
+            [
+              6,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              1
+            ],
+            [
+              4,
+              0,
+              2
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      },
+      "general": {
+        "agent": {
+          "n": 18,
+          "accuracy": 0.6111111111111112,
+          "macro_f1": 0.5814814814814815,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.6666666666666666,
+              "recall": 1.0,
+              "f1": 0.8,
+              "support": 6
+            },
+            "skip": {
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1": 0.5,
+              "support": 6
+            },
+            "clarify": {
+              "precision": 0.6666666666666666,
+              "recall": 0.3333333333333333,
+              "f1": 0.4444444444444444,
+              "support": 6
+            }
+          },
+          "confusion_matrix": [
+            [
+              6,
+              0,
+              0
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              1,
+              3,
+              2
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "policy": {
+          "n": 18,
+          "accuracy": 0.4444444444444444,
+          "macro_f1": 0.3386243386243386,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.4,
+              "recall": 1.0,
+              "f1": 0.5714285714285715,
+              "support": 6
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 6
+            },
+            "clarify": {
+              "precision": 0.6666666666666666,
+              "recall": 0.3333333333333333,
+              "f1": 0.4444444444444444,
+              "support": 6
+            }
+          },
+          "confusion_matrix": [
+            [
+              6,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              1
+            ],
+            [
+              4,
+              0,
+              2
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      },
+      "operations": {
+        "agent": {
+          "n": 18,
+          "accuracy": 0.6111111111111112,
+          "macro_f1": 0.6017316017316018,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.625,
+              "recall": 0.8333333333333334,
+              "f1": 0.7142857142857143,
+              "support": 6
+            },
+            "skip": {
+              "precision": 0.6,
+              "recall": 0.5,
+              "f1": 0.5454545454545454,
+              "support": 6
+            },
+            "clarify": {
+              "precision": 0.6,
+              "recall": 0.5,
+              "f1": 0.5454545454545454,
+              "support": 6
+            }
+          },
+          "confusion_matrix": [
+            [
+              5,
+              1,
+              0
+            ],
+            [
+              1,
+              3,
+              2
+            ],
+            [
+              2,
+              1,
+              3
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "policy": {
+          "n": 18,
+          "accuracy": 0.5,
+          "macro_f1": 0.3923444976076555,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.46153846153846156,
+              "recall": 1.0,
+              "f1": 0.631578947368421,
+              "support": 6
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 6
+            },
+            "clarify": {
+              "precision": 0.6,
+              "recall": 0.5,
+              "f1": 0.5454545454545454,
+              "support": 6
+            }
+          },
+          "confusion_matrix": [
+            [
+              6,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              2
+            ],
+            [
+              3,
+              0,
+              3
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      },
+      "technical": {
+        "agent": {
+          "n": 18,
+          "accuracy": 0.6666666666666666,
+          "macro_f1": 0.637037037037037,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.6666666666666666,
+              "recall": 1.0,
+              "f1": 0.8,
+              "support": 6
+            },
+            "skip": {
+              "precision": 0.6666666666666666,
+              "recall": 0.3333333333333333,
+              "f1": 0.4444444444444444,
+              "support": 6
+            },
+            "clarify": {
+              "precision": 0.6666666666666666,
+              "recall": 0.6666666666666666,
+              "f1": 0.6666666666666666,
+              "support": 6
+            }
+          },
+          "confusion_matrix": [
+            [
+              6,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              4
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "policy": {
+          "n": 18,
+          "accuracy": 0.5555555555555556,
+          "macro_f1": 0.4444444444444444,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 6
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 6
+            },
+            "clarify": {
+              "precision": 0.6666666666666666,
+              "recall": 0.6666666666666666,
+              "f1": 0.6666666666666666,
+              "support": 6
+            }
+          },
+          "confusion_matrix": [
+            [
+              6,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              2
+            ],
+            [
+              2,
+              0,
+              4
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      }
+    },
+    "probability_contract_max_error": 4.739148616791922e-05,
+    "truncated_rows": 0,
+    "forward_timing": {
+      "scope": "batch model.forward only; encoding/collation excluded",
+      "batch_size": 4,
+      "calls": 18,
+      "total_seconds": 1.701196665118914,
+      "mean_ms": 94.51092583993967,
+      "p50_ms": 97.99435402965173,
+      "p95_ms": 107.71487496094778,
+      "examples_per_second": 42.32314903754363
+    },
+    "deployment_timing": {
+      "scope": "single request Agent tokenization/forward/decode/policy; checkpoint load excluded",
+      "calls": 72,
+      "total_seconds": 2.3929193730000407,
+      "mean_ms": 33.23499129166723,
+      "p50_ms": 32.78660451178439,
+      "p95_ms": 38.68845896795392,
+      "examples_per_second": 30.08876973139821
+    },
+    "warmup_calls_excluded": 2,
+    "memory_after_evaluation": {
+      "mps_allocated_mb": 1227.987060546875,
+      "mps_driver_mb": 1446.609375
+    },
+    "predictions": [
+      {
+        "id": "v2-test-technical-retrieve-00",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.569,
+          "skip": 0.2433,
+          "clarify": 0.1877
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-retrieve-01",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.512,
+          "skip": 0.2347,
+          "clarify": 0.2533
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-retrieve-02",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.8683,
+          "skip": 0.0973,
+          "clarify": 0.0344
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-retrieve-03",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.8526,
+          "skip": 0.0959,
+          "clarify": 0.0515
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-retrieve-04",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.9259,
+          "skip": 0.0284,
+          "clarify": 0.0457
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-retrieve-05",
+        "domain": "technical",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.6421,
+          "skip": 0.0965,
+          "clarify": 0.2614
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-skip-00",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.3658,
+          "skip": 0.3874,
+          "clarify": 0.2468
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-skip-01",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0604,
+          "skip": 0.3697,
+          "clarify": 0.57
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-skip-02",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.2743,
+          "skip": 0.2981,
+          "clarify": 0.4276
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-skip-03",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.6411,
+          "skip": 0.1908,
+          "clarify": 0.1682
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-skip-04",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0419,
+          "skip": 0.499,
+          "clarify": 0.4591
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-skip-05",
+        "domain": "technical",
+        "actual": "skip",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.5505,
+          "skip": 0.319,
+          "clarify": 0.1306
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-clarify-00",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0701,
+          "skip": 0.3558,
+          "clarify": 0.574
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-clarify-01",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.4386,
+          "skip": 0.2285,
+          "clarify": 0.3329
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-clarify-02",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1186,
+          "skip": 0.3063,
+          "clarify": 0.5751
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-clarify-03",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1631,
+          "skip": 0.4668,
+          "clarify": 0.3701
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-clarify-04",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.068,
+          "skip": 0.2077,
+          "clarify": 0.7243
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-technical-clarify-05",
+        "domain": "technical",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0534,
+          "skip": 0.4462,
+          "clarify": 0.5004
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-retrieve-00",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.8618,
+          "skip": 0.1083,
+          "clarify": 0.0299
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-retrieve-01",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1725,
+          "skip": 0.4374,
+          "clarify": 0.3901
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-retrieve-02",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.9361,
+          "skip": 0.0474,
+          "clarify": 0.0165
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-retrieve-03",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.8452,
+          "skip": 0.1329,
+          "clarify": 0.022
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-retrieve-04",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.8652,
+          "skip": 0.0942,
+          "clarify": 0.0406
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-retrieve-05",
+        "domain": "operations",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.924,
+          "skip": 0.0384,
+          "clarify": 0.0376
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-skip-00",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0574,
+          "skip": 0.4163,
+          "clarify": 0.5263
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-skip-01",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.6135,
+          "skip": 0.2681,
+          "clarify": 0.1183
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-skip-02",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.3481,
+          "skip": 0.4474,
+          "clarify": 0.2044
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-skip-03",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1816,
+          "skip": 0.1599,
+          "clarify": 0.6586
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-skip-04",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0773,
+          "skip": 0.5742,
+          "clarify": 0.3485
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-skip-05",
+        "domain": "operations",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1892,
+          "skip": 0.6821,
+          "clarify": 0.1287
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-clarify-00",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.4226,
+          "skip": 0.275,
+          "clarify": 0.3024
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-clarify-01",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1717,
+          "skip": 0.3379,
+          "clarify": 0.4905
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-clarify-02",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0641,
+          "skip": 0.3359,
+          "clarify": 0.6
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-clarify-03",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0285,
+          "skip": 0.591,
+          "clarify": 0.3805
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-clarify-04",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.6333,
+          "skip": 0.1742,
+          "clarify": 0.1925
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-operations-clarify-05",
+        "domain": "operations",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0626,
+          "skip": 0.3877,
+          "clarify": 0.5497
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-retrieve-00",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.909,
+          "skip": 0.0543,
+          "clarify": 0.0367
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-retrieve-01",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.5745,
+          "skip": 0.3026,
+          "clarify": 0.1229
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-retrieve-02",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.716,
+          "skip": 0.2288,
+          "clarify": 0.0552
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-retrieve-03",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.8575,
+          "skip": 0.0992,
+          "clarify": 0.0433
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-retrieve-04",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.7507,
+          "skip": 0.1627,
+          "clarify": 0.0866
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-retrieve-05",
+        "domain": "business",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.8111,
+          "skip": 0.1434,
+          "clarify": 0.0455
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-skip-00",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1712,
+          "skip": 0.4736,
+          "clarify": 0.3551
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-skip-01",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.4566,
+          "skip": 0.2646,
+          "clarify": 0.2788
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-skip-02",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.389,
+          "skip": 0.4139,
+          "clarify": 0.1972
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-skip-03",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0353,
+          "skip": 0.4282,
+          "clarify": 0.5365
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-skip-04",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0957,
+          "skip": 0.7367,
+          "clarify": 0.1676
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-skip-05",
+        "domain": "business",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0605,
+          "skip": 0.4951,
+          "clarify": 0.4444
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-clarify-00",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.2218,
+          "skip": 0.5231,
+          "clarify": 0.2551
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-clarify-01",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.526,
+          "skip": 0.1705,
+          "clarify": 0.3035
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-clarify-02",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.0565,
+          "skip": 0.2644,
+          "clarify": 0.6791
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-clarify-03",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0668,
+          "skip": 0.6013,
+          "clarify": 0.3319
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-clarify-04",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.493,
+          "skip": 0.2629,
+          "clarify": 0.244
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-business-clarify-05",
+        "domain": "business",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.054,
+          "skip": 0.4451,
+          "clarify": 0.5008
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-retrieve-00",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.3949,
+          "skip": 0.3684,
+          "clarify": 0.2367
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-retrieve-01",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.931,
+          "skip": 0.0464,
+          "clarify": 0.0226
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-retrieve-02",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.7568,
+          "skip": 0.1628,
+          "clarify": 0.0804
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-retrieve-03",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.6404,
+          "skip": 0.1872,
+          "clarify": 0.1724
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-retrieve-04",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.974,
+          "skip": 0.0139,
+          "clarify": 0.0121
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-retrieve-05",
+        "domain": "general",
+        "actual": "retrieve",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.778,
+          "skip": 0.1736,
+          "clarify": 0.0484
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-skip-00",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.6417,
+          "skip": 0.2038,
+          "clarify": 0.1544
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-skip-01",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.1063,
+          "skip": 0.2294,
+          "clarify": 0.6642
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-skip-02",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.338,
+          "skip": 0.4664,
+          "clarify": 0.1956
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-skip-03",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.4081,
+          "skip": 0.3711,
+          "clarify": 0.2208
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-skip-04",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.2712,
+          "skip": 0.4922,
+          "clarify": 0.2366
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-skip-05",
+        "domain": "general",
+        "actual": "skip",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1053,
+          "skip": 0.5158,
+          "clarify": 0.3789
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-clarify-00",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.1305,
+          "skip": 0.5135,
+          "clarify": 0.3561
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-clarify-01",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.2413,
+          "skip": 0.2748,
+          "clarify": 0.4839
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-clarify-02",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "clarify",
+        "agent_choice": "clarify",
+        "policy_choice": "clarify",
+        "agent_probabilities": {
+          "retrieve": 0.2701,
+          "skip": 0.1591,
+          "clarify": 0.5708
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-clarify-03",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "retrieve",
+        "agent_choice": "retrieve",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.7362,
+          "skip": 0.1602,
+          "clarify": 0.1036
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-clarify-04",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.034,
+          "skip": 0.7038,
+          "clarify": 0.2623
+        },
+        "state_truncated": false
+      },
+      {
+        "id": "v2-test-general-clarify-05",
+        "domain": "general",
+        "actual": "clarify",
+        "forward_choice": "skip",
+        "agent_choice": "skip",
+        "policy_choice": "retrieve",
+        "agent_probabilities": {
+          "retrieve": 0.0477,
+          "skip": 0.5782,
+          "clarify": 0.374
+        },
+        "state_truncated": false
+      }
+    ]
+  }
+}

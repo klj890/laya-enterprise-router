@@ -1,0 +1,36 @@
+{
+  "scope": "data-v3 validation-only architecture screening",
+  "selection_metric": "request-weighted validation NLL at temperature 1",
+  "screening_seed": 42,
+  "candidates": {
+    "E1": {
+      "checkpoint": "checkpoints/e1-v3-seed42",
+      "validation_nll": 0.7491782903671265,
+      "validation_accuracy": 0.637499988079071,
+      "per_class_recall": {
+        "retrieve": 0.9875,
+        "skip": 0.4375,
+        "clarify": 0.4875
+      },
+      "verification": "reports/e1-v3-seed42-verification.json"
+    },
+    "E2": {
+      "checkpoint": "checkpoints/e2-v3-seed42",
+      "validation_nll": 0.9196388721466064,
+      "validation_accuracy": 0.5333333611488342,
+      "per_class_recall": {
+        "retrieve": 0.8500000238418579,
+        "skip": 0.48750001192092896,
+        "clarify": 0.26249998807907104
+      },
+      "verification": "reports/e2-v3-seed42-verification.json"
+    }
+  },
+  "selected": "E1",
+  "selected_checkpoint": "checkpoints/e1-v3-seed42",
+  "e2_minus_e1_validation_nll": 0.17046058177947998,
+  "calibration_used": false,
+  "test_used": false,
+  "challenge_used": false,
+  "deployment_ready": false
+}

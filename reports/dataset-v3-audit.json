@@ -1,0 +1,275 @@
+{
+  "scope": "deterministic structural audit; no model or semantic acceptance",
+  "passed": true,
+  "checks": {
+    "base_counts": {
+      "train": 1200,
+      "validation": 240,
+      "calibration": 360,
+      "test": 600
+    },
+    "long_counts": {
+      "train": 200,
+      "validation": 80,
+      "calibration": 80,
+      "test": 240
+    },
+    "base_rule_family_overlap": {
+      "train/validation": 0,
+      "train/calibration": 0,
+      "train/test": 0,
+      "validation/calibration": 0,
+      "validation/test": 0,
+      "calibration/test": 0
+    },
+    "base_template_family_overlap": {
+      "train/validation": 0,
+      "train/calibration": 0,
+      "train/test": 0,
+      "validation/calibration": 0,
+      "validation/test": 0,
+      "calibration/test": 0
+    },
+    "base_exact_state_overlap": {
+      "train/validation": 0,
+      "train/calibration": 0,
+      "train/test": 0,
+      "validation/calibration": 0,
+      "validation/test": 0,
+      "calibration/test": 0
+    },
+    "leaked_base_groups": [],
+    "factorization_errors": [],
+    "execution_errors": [],
+    "lexical_presence": {
+      "retrieve": {
+        "公司": 0,
+        "组织": 132,
+        "本单位": 0,
+        "内部": 576,
+        "未": 0,
+        "没有": 0,
+        "多个": 0,
+        "完整": 0,
+        "当前": 800
+      },
+      "skip": {
+        "公司": 0,
+        "组织": 0,
+        "本单位": 0,
+        "内部": 0,
+        "未": 0,
+        "没有": 0,
+        "多个": 0,
+        "完整": 64,
+        "当前": 800
+      },
+      "clarify": {
+        "公司": 0,
+        "组织": 0,
+        "本单位": 0,
+        "内部": 0,
+        "未": 192,
+        "没有": 264,
+        "多个": 64,
+        "完整": 0,
+        "当前": 268
+      }
+    },
+    "long_normalized_prefix_overlap": {
+      "train/validation": 0,
+      "train/calibration": 0,
+      "train/test": 0,
+      "validation/calibration": 0,
+      "validation/test": 0,
+      "calibration/test": 0
+    },
+    "long_prompt_family_overlap": {
+      "train/validation": 0,
+      "train/calibration": 0,
+      "train/test": 0,
+      "validation/calibration": 0,
+      "validation/test": 0,
+      "calibration/test": 0
+    },
+    "long_task_template_family_overlap": {
+      "train/validation": 0,
+      "train/calibration": 0,
+      "train/test": 0,
+      "validation/calibration": 0,
+      "validation/test": 0,
+      "calibration/test": 0
+    },
+    "combined_template_family_overlap": {
+      "train/validation": 0,
+      "train/calibration": 0,
+      "train/test": 0,
+      "validation/calibration": 0,
+      "validation/test": 0,
+      "calibration/test": 0
+    },
+    "long_matrix": {
+      "train": {
+        "2x512": 23,
+        "2x1024": 22,
+        "2x4096": 22,
+        "4x512": 23,
+        "4x1024": 22,
+        "4x4096": 22,
+        "8x512": 22,
+        "8x1024": 22,
+        "8x4096": 22
+      },
+      "validation": {
+        "2x512": 9,
+        "2x1024": 9,
+        "2x4096": 9,
+        "4x512": 9,
+        "4x1024": 9,
+        "4x4096": 9,
+        "8x512": 8,
+        "8x1024": 9,
+        "8x4096": 9
+      },
+      "calibration": {
+        "2x512": 9,
+        "2x1024": 9,
+        "2x4096": 9,
+        "4x512": 9,
+        "4x1024": 9,
+        "4x4096": 9,
+        "8x512": 8,
+        "8x1024": 9,
+        "8x4096": 9
+      },
+      "test": {
+        "2x512": 26,
+        "2x1024": 27,
+        "2x4096": 27,
+        "4x512": 26,
+        "4x1024": 27,
+        "4x4096": 27,
+        "8x512": 26,
+        "8x1024": 27,
+        "8x4096": 27
+      }
+    },
+    "long_action_mixtures": {
+      "train": {
+        "skip": 20,
+        "retrieve": 20,
+        "clarify": 20,
+        "clarify/skip": 15,
+        "clarify/retrieve/skip": 93,
+        "clarify/retrieve": 16,
+        "retrieve/skip": 16
+      },
+      "validation": {
+        "skip": 8,
+        "retrieve": 8,
+        "clarify": 8,
+        "clarify/skip": 6,
+        "clarify/retrieve/skip": 37,
+        "clarify/retrieve": 6,
+        "retrieve/skip": 7
+      },
+      "calibration": {
+        "skip": 8,
+        "retrieve": 8,
+        "clarify": 8,
+        "clarify/skip": 6,
+        "clarify/retrieve/skip": 37,
+        "clarify/retrieve": 6,
+        "retrieve/skip": 7
+      },
+      "test": {
+        "skip": 24,
+        "retrieve": 24,
+        "clarify": 24,
+        "clarify/skip": 18,
+        "clarify/retrieve": 18,
+        "retrieve/skip": 20,
+        "clarify/retrieve/skip": 112
+      }
+    },
+    "long_all_skip_task_counts": {
+      "train": {
+        "2": 7,
+        "4": 7,
+        "8": 6
+      },
+      "validation": {
+        "2": 3,
+        "4": 3,
+        "8": 2
+      },
+      "calibration": {
+        "2": 3,
+        "4": 3,
+        "8": 2
+      },
+      "test": {
+        "2": 8,
+        "4": 8,
+        "8": 8
+      }
+    },
+    "long_background_position_counts": {
+      "train": {
+        "start": 67,
+        "middle": 67,
+        "end": 66
+      },
+      "validation": {
+        "end": 27,
+        "start": 27,
+        "middle": 26
+      },
+      "calibration": {
+        "middle": 27,
+        "end": 27,
+        "start": 26
+      },
+      "test": {
+        "start": 80,
+        "middle": 80,
+        "end": 80
+      }
+    },
+    "long_errors": []
+  },
+  "manifests": {
+    "base": {
+      "dataset": "data-v3-base-paired",
+      "synthetic": true,
+      "counts": {
+        "train": 1200,
+        "validation": 240,
+        "calibration": 360,
+        "test": 600
+      },
+      "sha256": {
+        "train": "61a5af9265186fa785d347811fd531d835bd8b40899ff6629175fe6dd81460ea",
+        "validation": "7bd6d7fc16d1739474350ba4ff25ec9677179611e1fadb2c2f1fa50ae42f1abb",
+        "calibration": "f6e9f42b62231e0cf713fd79d3a72e4a2ca8e5ad6c927b8415778179dc4c7a2b",
+        "test": "31ec5f0962fea090cfeb50c931741eed9ddf5ab45386f2b2af273c9595460dba"
+      }
+    },
+    "long": {
+      "dataset": "data-v3-long-requests",
+      "synthetic": true,
+      "counts": {
+        "train": 200,
+        "validation": 80,
+        "calibration": 80,
+        "test": 240
+      },
+      "sha256": {
+        "train": "5fdef0fb50b4efbf7e391bb879ffa83dfabe2fc33097ce96df2eb6d4c4fbae45",
+        "validation": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9",
+        "calibration": "189caa3f4508dece5158186b9e7d93582d13a068c7702fca21dfb764e69ceac9",
+        "test": "16d795ae0a9d32f7fec8aef229772409881a2e6e033441236cdd68cf3a11b7f5"
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "scope": "data-v3 validation-only training selection; synthetic local development evidence",
+  "selection_metric": "request-weighted validation NLL at temperature 1",
+  "training_run_budget": {
+    "maximum": 7,
+    "used": 7,
+    "remaining": 0
+  },
+  "configurations": {
+    "E1_frozen_encoder": {
+      "seeds": [42, 17, 73],
+      "validation_nlls": [0.7491782903671265, 0.7987174987792969, 0.7760990262031555],
+      "mean_validation_nll": 0.7746649384498596,
+      "lowest_nll_seed": 42
+    },
+    "E2_factorized": {
+      "screening_seed": 42,
+      "validation_nll": 0.9196388721466064,
+      "selected_for_confirmation": false
+    },
+    "E3_final_encoder_layer_unfrozen": {
+      "source_checkpoint": "checkpoints/e1-v3-seed42",
+      "seeds": [42, 17, 73],
+      "validation_nlls": [0.6430925130844116, 0.7243393063545227, 0.496555894613266],
+      "mean_validation_nll": 0.6213292380174001,
+      "lowest_nll_seed": 73,
+      "export_checkpoint": "checkpoints/e3-v3-seed73"
+    }
+  },
+  "selected_configuration": "E3_final_encoder_layer_unfrozen",
+  "e3_minus_e1_mean_validation_nll": -0.15333570043245948,
+  "relative_mean_nll_reduction": 0.19793809274405957,
+  "selected_export_checkpoint": "checkpoints/e3-v3-seed73",
+  "selected_export_seed": 73,
+  "selection_uses_validation_only": true,
+  "calibration_used": false,
+  "test_used": false,
+  "challenge_used": false,
+  "deployment_ready": false,
+  "limitations": [
+    "All data are AI-authored synthetic scenarios, not customer records or company facts.",
+    "Validation selection is not independent test or customer acceptance evidence.",
+    "Calibration, long-path integration, held-out acceptance, and production validation remain pending."
+  ]
+}

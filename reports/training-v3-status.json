@@ -1,0 +1,159 @@
+{
+  "scope": "synthetic local development experiments; no test acceptance or deployment",
+  "training_run_budget": {
+    "maximum": 7,
+    "used": 7,
+    "remaining": 0
+  },
+  "experiments": {
+    "E0": {
+      "status": "completed_failed_gates",
+      "weights_updated": false,
+      "artifact": "reports/e0-policy-v3.json",
+      "deployment_ready": false
+    },
+    "E1_seed42": {
+      "status": "completed_candidate",
+      "source": "checkpoints/run-3",
+      "data": "data-v3 train/validation only",
+      "checkpoint": "checkpoints/e1-v3-seed42",
+      "device": "mps",
+      "precision": "fp32",
+      "epochs_executed": 5,
+      "best_epoch": 2,
+      "optimizer_steps": 375,
+      "best_validation_nll_temperature_1": 0.7491782903671265,
+      "run_wall_seconds": 279.31820300000254,
+      "calibration_used": false,
+      "test_used": false,
+      "deployment_ready": false,
+      "verification": "reports/e1-v3-seed42-verification.json"
+    },
+    "E2_seed42": {
+      "status": "completed_not_selected",
+      "source": "checkpoints/run-3",
+      "data": "data-v3 train/validation only",
+      "checkpoint": "checkpoints/e2-v3-seed42",
+      "device": "mps",
+      "precision": "fp32",
+      "epochs_executed": 4,
+      "best_epoch": 1,
+      "optimizer_steps": 300,
+      "best_validation_nll_temperature_1": 0.9196388721466064,
+      "run_wall_seconds": 269.84972816699883,
+      "calibration_used": false,
+      "test_used": false,
+      "challenge_used": false,
+      "deployment_ready": false,
+      "verification": "reports/e2-v3-seed42-verification.json"
+    },
+    "E1_seed17": {
+      "status": "completed_confirmation",
+      "source": "checkpoints/run-3",
+      "data": "data-v3 train/validation only",
+      "checkpoint": "checkpoints/e1-v3-seed17",
+      "device": "mps",
+      "precision": "fp32",
+      "epochs_executed": 5,
+      "best_epoch": 2,
+      "optimizer_steps": 375,
+      "best_validation_nll_temperature_1": 0.7987174987792969,
+      "run_wall_seconds": 308.99028862500563,
+      "calibration_used": false,
+      "test_used": false,
+      "deployment_ready": false,
+      "verification": "reports/e1-v3-seed17-verification.json"
+    },
+    "E1_seed73": {
+      "status": "completed_confirmation",
+      "source": "checkpoints/run-3",
+      "data": "data-v3 train/validation only",
+      "checkpoint": "checkpoints/e1-v3-seed73",
+      "device": "mps",
+      "precision": "fp32",
+      "epochs_executed": 5,
+      "best_epoch": 2,
+      "optimizer_steps": 375,
+      "best_validation_nll_temperature_1": 0.7760990262031555,
+      "run_wall_seconds": 293.74026574997697,
+      "calibration_used": false,
+      "test_used": false,
+      "deployment_ready": false,
+      "verification": "reports/e1-v3-seed73-verification.json"
+    },
+    "E3": {
+      "status": "completed_selected_configuration",
+      "configuration": "unfreeze final encoder layer only",
+      "source": "checkpoints/e1-v3-seed42",
+      "seeds": {
+        "42": {
+          "checkpoint": "checkpoints/e3-v3-seed42",
+          "best_epoch": 1,
+          "optimizer_steps": 300,
+          "best_validation_nll_temperature_1": 0.6430925130844116,
+          "run_wall_seconds": 253.8932797499583,
+          "verification": "reports/e3-v3-seed42-verification.json"
+        },
+        "17": {
+          "checkpoint": "checkpoints/e3-v3-seed17",
+          "best_epoch": 1,
+          "optimizer_steps": 300,
+          "best_validation_nll_temperature_1": 0.7243393063545227,
+          "run_wall_seconds": 243.33990708302008,
+          "verification": "reports/e3-v3-seed17-verification.json"
+        },
+        "73": {
+          "checkpoint": "checkpoints/e3-v3-seed73",
+          "best_epoch": 3,
+          "optimizer_steps": 450,
+          "best_validation_nll_temperature_1": 0.496555894613266,
+          "run_wall_seconds": 365.15145316696726,
+          "verification": "reports/e3-v3-seed73-verification.json"
+        }
+      },
+      "mean_validation_nll": 0.6213292380174001,
+      "export_seed": 73,
+      "export_checkpoint": "checkpoints/e3-v3-seed73",
+      "calibration_used": false,
+      "test_used": false,
+      "challenge_used": false,
+      "deployment_ready": false
+    }
+  },
+  "screening_selection": {
+    "metric": "request-weighted validation NLL at temperature 1",
+    "selected_architecture": "E1",
+    "selected_seed42_checkpoint": "checkpoints/e1-v3-seed42",
+    "e1_validation_nll": 0.7491782903671265,
+    "e2_validation_nll": 0.9196388721466064,
+    "e2_minus_e1": 0.17046058177947998,
+    "calibration_used": false,
+    "test_used": false
+  },
+  "e1_confirmation": {
+    "seeds": [42, 17, 73],
+    "validation_nlls": [
+      0.7491782903671265,
+      0.7987174987792969,
+      0.7760990262031555
+    ],
+    "mean_validation_nll": 0.7746649384498596,
+    "export_seed": 42,
+    "export_checkpoint": "checkpoints/e1-v3-seed42",
+    "selection_rule": "lowest three-seed mean for configuration; lowest-NLL seed for export",
+    "calibration_used": false,
+    "test_used": false
+  },
+  "final_training_selection": {
+    "selected_configuration": "E3 final encoder layer unfrozen",
+    "e1_mean_validation_nll": 0.7746649384498596,
+    "e3_mean_validation_nll": 0.6213292380174001,
+    "e3_minus_e1_mean_validation_nll": -0.15333570043245948,
+    "relative_nll_reduction": 0.19793809274405957,
+    "export_seed": 73,
+    "export_checkpoint": "checkpoints/e3-v3-seed73",
+    "selection_uses_validation_only": true,
+    "calibration_pending": true,
+    "deployment_ready": false
+  }
+}

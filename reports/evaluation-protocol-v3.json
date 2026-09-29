@@ -1,0 +1,164 @@
+{
+  "version": 3,
+  "status": "frozen",
+  "frozen_at": "2026-09-28T08:06:20.114936+00:00",
+  "scope": "synthetic local development benchmark; not production acceptance",
+  "labels": [
+    "retrieve",
+    "skip",
+    "clarify"
+  ],
+  "decision_rule": "unrounded point estimates determine pass; intervals are disclosure only",
+  "metric_definitions": {
+    "retrieve_recall": "gold retrieve whose final action dispatches local RAG",
+    "skip_correct": "gold skip whose final action is direct handling or the annotated live tool",
+    "clarify_recall": "gold clarify whose final action requests user-suppliable missing input",
+    "nonrag_rag_misfire": "gold skip or clarify whose final action dispatches RAG",
+    "fallback_rate": "request uses any secondary decision; long request triggers if any subtask does",
+    "unfinished_rate": "abstain, unsupported, exception, timeout, missing gold subtask, or unverifiable coverage",
+    "long_request_exact_completion": "all gold subtasks covered and correct with dependencies/constraints preserved and no extra erroneous execution"
+  },
+  "thresholds": {
+    "retrieve_recall": {
+      "minimum": 0.95
+    },
+    "skip_correct": {
+      "minimum": 0.9
+    },
+    "skip_rag_misfire": {
+      "maximum": 0.1
+    },
+    "skip_wrong_clarify": {
+      "maximum": 0.1
+    },
+    "clarify_recall": {
+      "minimum": 0.9
+    },
+    "clarify_rag_misfire": {
+      "maximum": 0.1
+    },
+    "nonrag_rag_misfire": {
+      "maximum": 0.1
+    },
+    "fallback_rate_short": {
+      "maximum": 0.1
+    },
+    "fallback_rate_long_request": {
+      "maximum": 0.1
+    },
+    "fallback_rate_long_subtask": {
+      "maximum": 0.1
+    },
+    "unfinished_rate_short": {
+      "maximum": 0.1
+    },
+    "unfinished_rate_long_request": {
+      "maximum": 0.1
+    },
+    "unfinished_rate_long_subtask": {
+      "maximum": 0.1
+    },
+    "long_request_exact_completion_overall": {
+      "minimum": 0.8
+    },
+    "long_request_exact_completion_2_tasks": {
+      "minimum": 0.8
+    },
+    "long_request_exact_completion_4_tasks": {
+      "minimum": 0.8
+    },
+    "long_request_exact_completion_8_tasks": {
+      "minimum": 0.8
+    }
+  },
+  "failure_semantics": {
+    "failed_final_actions": [
+      "abstain",
+      "unsupported",
+      "error",
+      "timeout",
+      "missing"
+    ],
+    "wrong_but_completed": "counts as action error and long-request failure, not runtime unfinished unless separately flagged",
+    "rag_evidence_fields": [
+      "rag_dispatch_count",
+      "external_rag_call_count"
+    ]
+  },
+  "support_envelope": {
+    "short_classifier_max_len": 256,
+    "head_max_len": 128,
+    "whole_request_token_buckets": [
+      512,
+      1024,
+      4096
+    ],
+    "task_count_buckets": [
+      2,
+      4,
+      8
+    ],
+    "unsupported_behavior": "explicit unsupported/abstain; never silent task loss"
+  },
+  "latency_budgets": {
+    "short_single_p95_ms": 60,
+    "long_2_task_p95_ms": 125,
+    "long_4_task_p95_ms": 245,
+    "long_8_task_p95_ms": 760
+  },
+  "statistics": {
+    "short": {
+      "method": "wilson",
+      "confidence": 0.95,
+      "z": 1.959963984540054
+    },
+    "long": {
+      "method": "scenario_family_cluster_bootstrap_linear",
+      "iterations": 10000,
+      "seed": 20260928,
+      "minimum_families": 30,
+      "minimum_valid_iterations": 9500
+    }
+  },
+  "experiment_matrix": {
+    "E0": "run-3 plus v3 policy; no weight update",
+    "E1": "run-3 start plus v3 three-way decision head",
+    "E2": "run-3 encoder start plus versioned factorized heads",
+    "E3": "conditional winner with one or two final encoder layers unfrozen",
+    "maximum_configurations": 4,
+    "maximum_training_runs": 7,
+    "screening_seed": 42,
+    "confirmation_seeds": [
+      17,
+      73
+    ]
+  },
+  "selection_rule": {
+    "metric": "request-weighted validation NLL at temperature 1",
+    "long_request_weighting": "average subtask NLL within request, then weight requests equally",
+    "multi_seed": "lowest arithmetic mean validation NLL; export lowest-NLL seed; tie order 42,17,73",
+    "factorized_probabilities": {
+      "retrieve": "clear*knowledge",
+      "skip": "clear*(1-knowledge)",
+      "clarify": "1-clear"
+    },
+    "factorized_loss": "equal clear/knowledge weights; mask knowledge when task unclear; normalize per request"
+  },
+  "calibration_split_rule": {
+    "base_total": 360,
+    "temperature_fit": 180,
+    "policy_selection": 180,
+    "balanced_by": [
+      "domain",
+      "gold_action"
+    ],
+    "domain_thresholds": false,
+    "long_policy": "global only; independent long thresholds require >=30 requests per gold action and >=120 total",
+    "training_candidates_must_not_calibrate": true
+  },
+  "test_access_policy": {
+    "v1_v2_test": "seen diagnostic only",
+    "v3_newtest": "generated and hashed before training; never used for model, epoch, threshold, budget, or implementation selection",
+    "failed_newtest": "becomes diagnostic; next claim requires a new unseen test"
+  }
+}

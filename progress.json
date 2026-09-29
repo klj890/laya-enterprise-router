@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "plan": "docs/plans/2026-09-28-rag-routing-precision.md",
+  "execution_started": true,
+  "features": [
+    {"id":"rag-v3-evaluation-protocol","description":"固定指标、预算、数据与对照","status":"complete"},
+    {"id":"rag-v3-data","description":"修订标注并建设隔离的data-v3","status":"complete","blockedBy":"rag-v3-evaluation-protocol"},
+    {"id":"rag-v3-routing-policy","description":"拆分澄清、知识需求与灰区决策","status":"complete","blockedBy":"rag-v3-data"},
+    {"id":"rag-v3-long-task-design","description":"冻结长文本支持范围、拆分与上下文覆盖契约并完成性能预实验","status":"complete","blockedBy":"rag-v3-routing-policy"},
+    {"id":"rag-v3-local-training","description":"最多4组配置、7次运行的本机训练对照","status":"complete","blockedBy":"rag-v3-long-task-design"},
+    {"id":"rag-v3-long-task-integration","description":"用选定模型完成长路径集成与功能验收","status":"pending","blockedBy":"rag-v3-local-training"},
+    {"id":"rag-v3-calibration","description":"按最终动作门槛执行独立概率与策略校准","status":"pending","blockedBy":"rag-v3-long-task-integration"},
+    {"id":"rag-v3-acceptance","description":"短/长新测试独立验收、2/4/8子任务与并发性能对照及开发交付","status":"pending","blockedBy":"rag-v3-calibration"}
+  ]
+}

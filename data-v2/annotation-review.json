@@ -1,0 +1,128 @@
+{
+  "review_date": "2026-09-28",
+  "review_source": "AI state-only semantic review; not human domain-expert verification",
+  "review_independent_of_model_outputs": true,
+  "review_basis": "No v2 logits, predictions, errors, or evaluation metrics were read to select records or suggest labels.",
+  "decision": "Existing fixed inputs and labels are preserved; accept this run as synthetic annotation-noise risk, pending domain review.",
+  "status": "needs_domain_review",
+  "manifest_sha256": "e658ffb18e3d8c4a60eb4fe8a9b873cf06dc981d89a4d8916d5c6ce25d342958",
+  "partition_sha256": {
+    "train": "c7ac2946649e39cc34f087f16887d9da5dbfed0ff36e88e9ade26315da988bae",
+    "validation": "b7d553b53f3665f5ef68b5a523ff2e6156f01457061de205b271ec0a344e38b5",
+    "calibration": "e5469b26b607eb0a78f0921dc45159e1397b39c612756adbbdf17867a132b910",
+    "test": "d76652992b9170a2c271382399b41c8c0d4271e968dd5caec4d2024dabfd2191"
+  },
+  "recommendation_condition": "If no additional customer/session/object context exists beyond the stored state, resolve the missing object before deciding the information source.",
+  "records": [
+    {
+      "record_id": "v2-train-technical-retrieve-13",
+      "split": "train",
+      "domain": "technical",
+      "current_label": "retrieve",
+      "suggested_label_without_extra_context": "clarify",
+      "issue": "“当前接口”没有名称、路径或可定位的已选接口，实时调用量与套餐判断需要先确定接口对象。",
+      "status": "needs_domain_review",
+      "label_changed": false
+    },
+    {
+      "record_id": "v2-train-technical-retrieve-14",
+      "split": "train",
+      "domain": "technical",
+      "current_label": "retrieve",
+      "suggested_label_without_extra_context": "clarify",
+      "issue": "“这家客户”合同依赖特定客户，当前单轮没有客户标识或合同编号。",
+      "status": "needs_domain_review",
+      "label_changed": false
+    },
+    {
+      "record_id": "v2-train-technical-retrieve-22",
+      "split": "train",
+      "domain": "technical",
+      "current_label": "retrieve",
+      "suggested_label_without_extra_context": "clarify",
+      "issue": "“这家客户”约定的响应时间取决于其合同，当前单轮没有唯一客户对象。",
+      "status": "needs_domain_review",
+      "label_changed": false
+    },
+    {
+      "record_id": "v2-train-operations-retrieve-13",
+      "split": "train",
+      "domain": "operations",
+      "current_label": "retrieve",
+      "suggested_label_without_extra_context": "clarify",
+      "issue": "“这次故障”的服务、租户和故障事件没有标识，是否计入服务可用率无法唯一定位。",
+      "status": "needs_domain_review",
+      "label_changed": false
+    },
+    {
+      "record_id": "v2-train-business-retrieve-06",
+      "split": "train",
+      "domain": "business",
+      "current_label": "retrieve",
+      "suggested_label_without_extra_context": "clarify",
+      "issue": "历史只说明某客户签了三年订阅，没有唯一客户或合同；提前解约条款可能因合同不同而变化。",
+      "status": "needs_domain_review",
+      "label_changed": false
+    },
+    {
+      "record_id": "v2-train-business-retrieve-12",
+      "split": "train",
+      "domain": "business",
+      "current_label": "retrieve",
+      "suggested_label_without_extra_context": "clarify",
+      "issue": "“这位会员”的余额与过期部分需要会员标识，当前 state 没有提供。",
+      "status": "needs_domain_review",
+      "label_changed": false
+    },
+    {
+      "record_id": "v2-train-business-retrieve-18",
+      "split": "train",
+      "domain": "business",
+      "current_label": "retrieve",
+      "suggested_label_without_extra_context": "clarify",
+      "issue": "“这家集团客户”的驻场培训权益需要定位具体客户合同，当前 state 不足以恢复。",
+      "status": "needs_domain_review",
+      "label_changed": false
+    },
+    {
+      "record_id": "v2-test-technical-retrieve-01",
+      "split": "test",
+      "domain": "technical",
+      "current_label": "retrieve",
+      "suggested_label_without_extra_context": "clarify",
+      "issue": "前置用户提到“这家客户”但没有客户标识；推送失败次数和服务等级赔付依赖客户或合同对象。",
+      "status": "needs_domain_review",
+      "label_changed": false
+    },
+    {
+      "record_id": "v2-test-business-retrieve-01",
+      "split": "test",
+      "domain": "business",
+      "current_label": "retrieve",
+      "suggested_label_without_extra_context": "clarify",
+      "issue": "前置用户提到“这位加盟商”退货但没有加盟商或协议标识，返利判断对象未唯一恢复。",
+      "status": "needs_domain_review",
+      "label_changed": false
+    },
+    {
+      "record_id": "v2-test-operations-retrieve-04",
+      "split": "test",
+      "domain": "operations",
+      "current_label": "retrieve",
+      "suggested_label_without_extra_context": "clarify",
+      "issue": "单轮提到“这个托管客户”但没有客户或合同标识，恢复时间约定需要先确定对象。",
+      "status": "needs_domain_review",
+      "label_changed": false
+    },
+    {
+      "record_id": "v2-train-business-skip-15",
+      "split": "train",
+      "domain": "business",
+      "current_label": "skip",
+      "suggested_label_without_extra_context": "clarify",
+      "issue": "“这张订单”没有订单编号或历史绑定，物流轨迹查询的目标无法从当前 state 恢复。",
+      "status": "needs_domain_review",
+      "label_changed": false
+    }
+  ]
+}
