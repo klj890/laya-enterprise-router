@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "provenance",
+    "request_count",
+    "family_count",
+    "partition_counts",
+    "domain_counts",
+    "files",
+    "schemas",
+    "protocol_source_sha256",
+    "verifier_source_sha256",
+    "data_ready",
+    "execution_ready",
+    "training_ready",
+    "outcome_count",
+    "input_max_tokens_recommended",
+    "max_new_tokens_recommended",
+    "expansion_gates",
+    "scope",
+    "input_policy",
+    "difficulty_gradient"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "bridge-seed-v1"
+    },
+    "provenance": {
+      "const": "ai_synthetic"
+    },
+    "request_count": {
+      "const": 60
+    },
+    "family_count": {
+      "const": 15
+    },
+    "partition_counts": {
+      "const": {
+        "train": 40,
+        "validation": 20
+      }
+    },
+    "domain_counts": {
+      "const": {
+        "state_arithmetic": 12,
+        "constraint_selection": 12,
+        "policy_resolution": 12,
+        "context_aggregation": 12,
+        "clarification": 12
+      }
+    },
+    "files": {
+      "type": "object",
+      "minProperties": 4,
+      "maxProperties": 4,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "schemas": {
+      "type": "object",
+      "minProperties": 4,
+      "maxProperties": 4,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "protocol_source_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "verifier_source_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "data_ready": {
+      "const": true
+    },
+    "execution_ready": {
+      "const": false
+    },
+    "training_ready": {
+      "const": false
+    },
+    "outcome_count": {
+      "const": 0
+    },
+    "input_max_tokens_recommended": {
+      "const": 4096
+    },
+    "max_new_tokens_recommended": {
+      "const": 128
+    },
+    "expansion_gates": {
+      "const": {
+        "run_9b": "strict_pass_25_to_53_and_at_least_6_semantic_failures_across_at_least_2_domains",
+        "pause_expansion": "strict_pass_at_least_54_of_60_and_semantic_failures_at_most_3",
+        "audit_difficulty_first": "strict_pass_at_most_24_of_60"
+      }
+    },
+    "scope": {
+      "const": "ai_synthetic_feasibility_only"
+    },
+    "input_policy": {
+      "const": "generated_in_memory_no_existing_partition_reads"
+    },
+    "difficulty_gradient": {
+      "const": {
+        "stock_lookup": "single_step",
+        "single_change_balance": "single_condition",
+        "quantity_price_total": "two_step",
+        "smallest_cost_comparison": "single_step",
+        "capacity_single_filter": "single_condition",
+        "eligible_cost_choice": "two_step",
+        "policy_id_lookup": "single_step",
+        "active_policy_filter": "single_condition",
+        "latest_eligible_policy": "two_step",
+        "record_value_lookup": "single_step",
+        "single_tag_sum": "single_condition",
+        "linked_value_addition": "two_step",
+        "missing_field_lookup": "single_step",
+        "name_match_resolution": "single_condition",
+        "scoped_unit_conversion": "two_step"
+      }
+    }
+  }
+}

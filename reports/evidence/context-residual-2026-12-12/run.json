@@ -1,0 +1,40 @@
+{
+  "study": "context-residual",
+  "start": "2026-12-12T17:37:21.289+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_context_residual.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/context-residual-2026-12-12/results.json"
+  ],
+  "cwd": "project root",
+  "environment": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "runner_sha256": "1600e22a05669bdaaf0db75231db4d8c09cbcc2c71d1d3ca9e03aad8bfdcc7f6",
+  "code_sha256": "7acbcb060eb758047adb982737c6c451d8d0202f4cfe01554fcc0914b66c5aaa",
+  "plan_sha256": "8e33103eac49ade61f71370ab33d228931450f220c29f62da49975c6baef6065",
+  "os": "Darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "python": "3.13.2",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.17.0",
+    "numpy": "2.5.3",
+    "laya": "0.3.21",
+    "tokenizers": "0.23.2"
+  },
+  "mps_available": true,
+  "returncode": 0,
+  "stdout": "H 92 72 103 241 118 35 311 26\nQ 41 37 127 241 152 24 276 24\nJ 80 67 111 241 138 32 301 25\nD 84 77 95 241 110 35 298 21\nI 71 46 82 241 119 19 288 22\nHI 93 68 104 241 117 32 311 26\n",
+  "stderr": "\nLoading weights:   0%|          | 0/199 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 199/199 [00:00<00:00, 22747.91it/s]\n",
+  "result_sha256": "97d98e32291392e4383b52dbd4c18e7e0f1018531c17cc741120a95d99e9a0fa",
+  "finish": "2026-12-12T17:37:41.699+08:00",
+  "process_seconds": 20.400002834001498
+}

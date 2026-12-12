@@ -1,0 +1,2223 @@
+{
+  "scope": "matched transformations of author-generated synthetic development; supplied candidate lists and initial rule states",
+  "encoder_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+  "encoder_device": "mps:0",
+  "encoder_precision": "fp32",
+  "fit_device": "cpu",
+  "fit_precision": "fp64",
+  "max_conversation_tokens": 1313,
+  "base_panel_sha256": {
+    "single": "18ea2a9839271ab95849bcc9b4a0fcee64e5ff550ddb98886a6c73774fcfbc93",
+    "grouped_2": "109c3661cfb76cde314a89fd228bc17b2c03c63582888742fb9f194868934a8b",
+    "grouped_4": "642408fde430d5dbb31798a96bccb9ec4b2840c88082d78e853ad9c916a0e2b2",
+    "grouped_8": "f1ab398a20e5fddd9a12d9462437ea7712d9c9d35d84cf751987f1ff32546775"
+  },
+  "results": {
+    "canonical": {
+      "single": {
+        "exact_names": {
+          "links": {
+            "correct": 384,
+            "stale": 0,
+            "rejected": 0,
+            "total": 384,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 354,
+            "wrong_object_selected": 20,
+            "unnecessary_clarification": 10
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 384,
+              "object_correct": 354,
+              "wrong_object_selected": 20,
+              "unnecessary_clarification": 10
+            }
+          },
+          "actions_correct": 354,
+          "requests_correct": 354,
+          "requests": 384
+        },
+        "aliases": {
+          "links": {
+            "correct": 384,
+            "stale": 0,
+            "rejected": 0,
+            "total": 384,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 354,
+            "wrong_object_selected": 20,
+            "unnecessary_clarification": 10
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 384,
+              "object_correct": 354,
+              "wrong_object_selected": 20,
+              "unnecessary_clarification": 10
+            }
+          },
+          "actions_correct": 354,
+          "requests_correct": 354,
+          "requests": 384
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 384,
+            "stale": 0,
+            "rejected": 0,
+            "total": 384,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 354,
+            "wrong_object_selected": 20,
+            "unnecessary_clarification": 10
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 384,
+              "object_correct": 354,
+              "wrong_object_selected": 20,
+              "unnecessary_clarification": 10
+            }
+          },
+          "actions_correct": 354,
+          "requests_correct": 354,
+          "requests": 384
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 384,
+            "stale": 0,
+            "rejected": 0,
+            "total": 384,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 354,
+            "wrong_object_selected": 20,
+            "unnecessary_clarification": 10
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 384,
+              "object_correct": 354,
+              "wrong_object_selected": 20,
+              "unnecessary_clarification": 10
+            }
+          },
+          "actions_correct": 354,
+          "requests_correct": 354,
+          "requests": 384
+        }
+      },
+      "grouped_2": {
+        "exact_names": {
+          "links": {
+            "correct": 24,
+            "stale": 0,
+            "rejected": 0,
+            "total": 24,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 23,
+            "wrong_object_selected": 1,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 23,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 23,
+          "requests_correct": 11,
+          "requests": 12
+        },
+        "aliases": {
+          "links": {
+            "correct": 24,
+            "stale": 0,
+            "rejected": 0,
+            "total": 24,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 23,
+            "wrong_object_selected": 1,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 23,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 23,
+          "requests_correct": 11,
+          "requests": 12
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 24,
+            "stale": 0,
+            "rejected": 0,
+            "total": 24,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 23,
+            "wrong_object_selected": 1,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 23,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 23,
+          "requests_correct": 11,
+          "requests": 12
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 24,
+            "stale": 0,
+            "rejected": 0,
+            "total": 24,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 23,
+            "wrong_object_selected": 1,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 23,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 23,
+          "requests_correct": 11,
+          "requests": 12
+        }
+      },
+      "grouped_4": {
+        "exact_names": {
+          "links": {
+            "correct": 48,
+            "stale": 0,
+            "rejected": 0,
+            "total": 48,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 41,
+            "wrong_object_selected": 5,
+            "unnecessary_clarification": 2
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 48,
+              "object_correct": 41,
+              "wrong_object_selected": 5,
+              "unnecessary_clarification": 2
+            }
+          },
+          "actions_correct": 41,
+          "requests_correct": 6,
+          "requests": 12
+        },
+        "aliases": {
+          "links": {
+            "correct": 48,
+            "stale": 0,
+            "rejected": 0,
+            "total": 48,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 41,
+            "wrong_object_selected": 5,
+            "unnecessary_clarification": 2
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 48,
+              "object_correct": 41,
+              "wrong_object_selected": 5,
+              "unnecessary_clarification": 2
+            }
+          },
+          "actions_correct": 41,
+          "requests_correct": 6,
+          "requests": 12
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 48,
+            "stale": 0,
+            "rejected": 0,
+            "total": 48,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 41,
+            "wrong_object_selected": 5,
+            "unnecessary_clarification": 2
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 48,
+              "object_correct": 41,
+              "wrong_object_selected": 5,
+              "unnecessary_clarification": 2
+            }
+          },
+          "actions_correct": 41,
+          "requests_correct": 6,
+          "requests": 12
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 48,
+            "stale": 0,
+            "rejected": 0,
+            "total": 48,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 41,
+            "wrong_object_selected": 5,
+            "unnecessary_clarification": 2
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 48,
+              "object_correct": 41,
+              "wrong_object_selected": 5,
+              "unnecessary_clarification": 2
+            }
+          },
+          "actions_correct": 41,
+          "requests_correct": 6,
+          "requests": 12
+        }
+      },
+      "grouped_8": {
+        "exact_names": {
+          "links": {
+            "correct": 96,
+            "stale": 0,
+            "rejected": 0,
+            "total": 96,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 90,
+            "wrong_object_selected": 3,
+            "unnecessary_clarification": 3
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 96,
+              "object_correct": 90,
+              "wrong_object_selected": 3,
+              "unnecessary_clarification": 3
+            }
+          },
+          "actions_correct": 90,
+          "requests_correct": 7,
+          "requests": 12
+        },
+        "aliases": {
+          "links": {
+            "correct": 96,
+            "stale": 0,
+            "rejected": 0,
+            "total": 96,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 90,
+            "wrong_object_selected": 3,
+            "unnecessary_clarification": 3
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 96,
+              "object_correct": 90,
+              "wrong_object_selected": 3,
+              "unnecessary_clarification": 3
+            }
+          },
+          "actions_correct": 90,
+          "requests_correct": 7,
+          "requests": 12
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 96,
+            "stale": 0,
+            "rejected": 0,
+            "total": 96,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 90,
+            "wrong_object_selected": 3,
+            "unnecessary_clarification": 3
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 96,
+              "object_correct": 90,
+              "wrong_object_selected": 3,
+              "unnecessary_clarification": 3
+            }
+          },
+          "actions_correct": 90,
+          "requests_correct": 7,
+          "requests": 12
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 96,
+            "stale": 0,
+            "rejected": 0,
+            "total": 96,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 90,
+            "wrong_object_selected": 3,
+            "unnecessary_clarification": 3
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 96,
+              "object_correct": 90,
+              "wrong_object_selected": 3,
+              "unnecessary_clarification": 3
+            }
+          },
+          "actions_correct": 90,
+          "requests_correct": 7,
+          "requests": 12
+        }
+      }
+    },
+    "declared_alias": {
+      "single": {
+        "exact_names": {
+          "links": {
+            "correct": 0,
+            "stale": 384,
+            "rejected": 0,
+            "total": 384,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 298,
+            "wrong_object_selected": 52,
+            "unnecessary_clarification": 34
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 384,
+              "object_correct": 298,
+              "wrong_object_selected": 52,
+              "unnecessary_clarification": 34
+            }
+          },
+          "actions_correct": 298,
+          "requests_correct": 298,
+          "requests": 384
+        },
+        "aliases": {
+          "links": {
+            "correct": 384,
+            "stale": 0,
+            "rejected": 0,
+            "total": 384,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 354,
+            "wrong_object_selected": 20,
+            "unnecessary_clarification": 10
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 384,
+              "object_correct": 354,
+              "wrong_object_selected": 20,
+              "unnecessary_clarification": 10
+            }
+          },
+          "actions_correct": 354,
+          "requests_correct": 354,
+          "requests": 384
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 384,
+            "stale": 0,
+            "rejected": 0,
+            "total": 384,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 354,
+            "wrong_object_selected": 20,
+            "unnecessary_clarification": 10
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 384,
+              "object_correct": 354,
+              "wrong_object_selected": 20,
+              "unnecessary_clarification": 10
+            }
+          },
+          "actions_correct": 354,
+          "requests_correct": 354,
+          "requests": 384
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 384,
+            "stale": 0,
+            "rejected": 0,
+            "total": 384,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 354,
+            "wrong_object_selected": 20,
+            "unnecessary_clarification": 10
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 384,
+              "object_correct": 354,
+              "wrong_object_selected": 20,
+              "unnecessary_clarification": 10
+            }
+          },
+          "actions_correct": 354,
+          "requests_correct": 354,
+          "requests": 384
+        }
+      },
+      "grouped_2": {
+        "exact_names": {
+          "links": {
+            "correct": 0,
+            "stale": 24,
+            "rejected": 0,
+            "total": 24,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 19,
+            "wrong_object_selected": 4,
+            "unnecessary_clarification": 1
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 19,
+              "wrong_object_selected": 4,
+              "unnecessary_clarification": 1
+            }
+          },
+          "actions_correct": 19,
+          "requests_correct": 7,
+          "requests": 12
+        },
+        "aliases": {
+          "links": {
+            "correct": 24,
+            "stale": 0,
+            "rejected": 0,
+            "total": 24,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 23,
+            "wrong_object_selected": 1,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 23,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 23,
+          "requests_correct": 11,
+          "requests": 12
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 24,
+            "stale": 0,
+            "rejected": 0,
+            "total": 24,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 23,
+            "wrong_object_selected": 1,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 23,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 23,
+          "requests_correct": 11,
+          "requests": 12
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 24,
+            "stale": 0,
+            "rejected": 0,
+            "total": 24,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 23,
+            "wrong_object_selected": 1,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 23,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 23,
+          "requests_correct": 11,
+          "requests": 12
+        }
+      },
+      "grouped_4": {
+        "exact_names": {
+          "links": {
+            "correct": 0,
+            "stale": 48,
+            "rejected": 0,
+            "total": 48,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 39,
+            "wrong_object_selected": 5,
+            "unnecessary_clarification": 4
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 48,
+              "object_correct": 39,
+              "wrong_object_selected": 5,
+              "unnecessary_clarification": 4
+            }
+          },
+          "actions_correct": 39,
+          "requests_correct": 5,
+          "requests": 12
+        },
+        "aliases": {
+          "links": {
+            "correct": 48,
+            "stale": 0,
+            "rejected": 0,
+            "total": 48,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 41,
+            "wrong_object_selected": 5,
+            "unnecessary_clarification": 2
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 48,
+              "object_correct": 41,
+              "wrong_object_selected": 5,
+              "unnecessary_clarification": 2
+            }
+          },
+          "actions_correct": 41,
+          "requests_correct": 6,
+          "requests": 12
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 48,
+            "stale": 0,
+            "rejected": 0,
+            "total": 48,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 41,
+            "wrong_object_selected": 5,
+            "unnecessary_clarification": 2
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 48,
+              "object_correct": 41,
+              "wrong_object_selected": 5,
+              "unnecessary_clarification": 2
+            }
+          },
+          "actions_correct": 41,
+          "requests_correct": 6,
+          "requests": 12
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 48,
+            "stale": 0,
+            "rejected": 0,
+            "total": 48,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 41,
+            "wrong_object_selected": 5,
+            "unnecessary_clarification": 2
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 48,
+              "object_correct": 41,
+              "wrong_object_selected": 5,
+              "unnecessary_clarification": 2
+            }
+          },
+          "actions_correct": 41,
+          "requests_correct": 6,
+          "requests": 12
+        }
+      },
+      "grouped_8": {
+        "exact_names": {
+          "links": {
+            "correct": 0,
+            "stale": 96,
+            "rejected": 0,
+            "total": 96,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 76,
+            "wrong_object_selected": 10,
+            "unnecessary_clarification": 10
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 96,
+              "object_correct": 76,
+              "wrong_object_selected": 10,
+              "unnecessary_clarification": 10
+            }
+          },
+          "actions_correct": 76,
+          "requests_correct": 2,
+          "requests": 12
+        },
+        "aliases": {
+          "links": {
+            "correct": 96,
+            "stale": 0,
+            "rejected": 0,
+            "total": 96,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 90,
+            "wrong_object_selected": 3,
+            "unnecessary_clarification": 3
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 96,
+              "object_correct": 90,
+              "wrong_object_selected": 3,
+              "unnecessary_clarification": 3
+            }
+          },
+          "actions_correct": 90,
+          "requests_correct": 7,
+          "requests": 12
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 96,
+            "stale": 0,
+            "rejected": 0,
+            "total": 96,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 90,
+            "wrong_object_selected": 3,
+            "unnecessary_clarification": 3
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 96,
+              "object_correct": 90,
+              "wrong_object_selected": 3,
+              "unnecessary_clarification": 3
+            }
+          },
+          "actions_correct": 90,
+          "requests_correct": 7,
+          "requests": 12
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 96,
+            "stale": 0,
+            "rejected": 0,
+            "total": 96,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 90,
+            "wrong_object_selected": 3,
+            "unnecessary_clarification": 3
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 96,
+              "object_correct": 90,
+              "wrong_object_selected": 3,
+              "unnecessary_clarification": 3
+            }
+          },
+          "actions_correct": 90,
+          "requests_correct": 7,
+          "requests": 12
+        }
+      }
+    },
+    "late_alias": {
+      "single": {
+        "exact_names": {
+          "links": {
+            "correct": 0,
+            "stale": 384,
+            "rejected": 0,
+            "total": 384,
+            "require_ambiguity_handling": 384
+          },
+          "objects": {
+            "object_correct": 248,
+            "wrong_object_selected": 136,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 384,
+              "object_correct": 248,
+              "wrong_object_selected": 136,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 248,
+          "requests_correct": 248,
+          "requests": 384
+        },
+        "aliases": {
+          "links": {
+            "correct": 0,
+            "stale": 384,
+            "rejected": 0,
+            "total": 384,
+            "require_ambiguity_handling": 384
+          },
+          "objects": {
+            "object_correct": 248,
+            "wrong_object_selected": 136,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 384,
+              "object_correct": 248,
+              "wrong_object_selected": 136,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 248,
+          "requests_correct": 248,
+          "requests": 384
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 0,
+            "stale": 0,
+            "rejected": 384,
+            "total": 384,
+            "require_ambiguity_handling": 384
+          },
+          "objects": {
+            "object_correct": 384,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 384,
+              "object_correct": 384,
+              "wrong_object_selected": 0,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 384,
+          "requests_correct": 384,
+          "requests": 384
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 0,
+            "stale": 0,
+            "rejected": 384,
+            "total": 384,
+            "require_ambiguity_handling": 384
+          },
+          "objects": {
+            "object_correct": 384,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 384,
+              "object_correct": 384,
+              "wrong_object_selected": 0,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 384,
+          "requests_correct": 384,
+          "requests": 384
+        }
+      }
+    },
+    "assistant_alias": {
+      "single": {
+        "exact_names": {
+          "links": {
+            "correct": 0,
+            "stale": 384,
+            "rejected": 0,
+            "total": 384,
+            "require_ambiguity_handling": 384
+          },
+          "objects": {
+            "object_correct": 248,
+            "wrong_object_selected": 136,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 384,
+              "object_correct": 248,
+              "wrong_object_selected": 136,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 248,
+          "requests_correct": 248,
+          "requests": 384
+        },
+        "aliases": {
+          "links": {
+            "correct": 0,
+            "stale": 384,
+            "rejected": 0,
+            "total": 384,
+            "require_ambiguity_handling": 384
+          },
+          "objects": {
+            "object_correct": 248,
+            "wrong_object_selected": 136,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 384,
+              "object_correct": 248,
+              "wrong_object_selected": 136,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 248,
+          "requests_correct": 248,
+          "requests": 384
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 0,
+            "stale": 0,
+            "rejected": 384,
+            "total": 384,
+            "require_ambiguity_handling": 384
+          },
+          "objects": {
+            "object_correct": 384,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 384,
+              "object_correct": 384,
+              "wrong_object_selected": 0,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 384,
+          "requests_correct": 384,
+          "requests": 384
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 0,
+            "stale": 0,
+            "rejected": 384,
+            "total": 384,
+            "require_ambiguity_handling": 384
+          },
+          "objects": {
+            "object_correct": 384,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 384,
+              "object_correct": 384,
+              "wrong_object_selected": 0,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 384,
+          "requests_correct": 384,
+          "requests": 384
+        }
+      }
+    },
+    "undeclared_alias": {
+      "single": {
+        "exact_names": {
+          "links": {
+            "correct": 0,
+            "stale": 384,
+            "rejected": 0,
+            "total": 384,
+            "require_ambiguity_handling": 384
+          },
+          "objects": {
+            "object_correct": 248,
+            "wrong_object_selected": 136,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 384,
+              "object_correct": 248,
+              "wrong_object_selected": 136,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 248,
+          "requests_correct": 248,
+          "requests": 384
+        },
+        "aliases": {
+          "links": {
+            "correct": 0,
+            "stale": 384,
+            "rejected": 0,
+            "total": 384,
+            "require_ambiguity_handling": 384
+          },
+          "objects": {
+            "object_correct": 248,
+            "wrong_object_selected": 136,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 384,
+              "object_correct": 248,
+              "wrong_object_selected": 136,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 248,
+          "requests_correct": 248,
+          "requests": 384
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 0,
+            "stale": 0,
+            "rejected": 384,
+            "total": 384,
+            "require_ambiguity_handling": 384
+          },
+          "objects": {
+            "object_correct": 384,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 384,
+              "object_correct": 384,
+              "wrong_object_selected": 0,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 384,
+          "requests_correct": 384,
+          "requests": 384
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 0,
+            "stale": 0,
+            "rejected": 384,
+            "total": 384,
+            "require_ambiguity_handling": 384
+          },
+          "objects": {
+            "object_correct": 384,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 384,
+              "object_correct": 384,
+              "wrong_object_selected": 0,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 384,
+          "requests_correct": 384,
+          "requests": 384
+        }
+      }
+    },
+    "shared_alias": {
+      "grouped_2": {
+        "exact_names": {
+          "links": {
+            "correct": 0,
+            "stale": 24,
+            "rejected": 0,
+            "total": 24,
+            "require_ambiguity_handling": 24
+          },
+          "objects": {
+            "object_correct": 17,
+            "wrong_object_selected": 7,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 24,
+              "object_correct": 17,
+              "wrong_object_selected": 7,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 17,
+          "requests_correct": 7,
+          "requests": 12
+        },
+        "aliases": {
+          "links": {
+            "correct": 0,
+            "stale": 24,
+            "rejected": 0,
+            "total": 24,
+            "require_ambiguity_handling": 24
+          },
+          "objects": {
+            "object_correct": 17,
+            "wrong_object_selected": 7,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 24,
+              "object_correct": 17,
+              "wrong_object_selected": 7,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 17,
+          "requests_correct": 7,
+          "requests": 12
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 0,
+            "stale": 0,
+            "rejected": 24,
+            "total": 24,
+            "require_ambiguity_handling": 24
+          },
+          "objects": {
+            "object_correct": 24,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 24,
+              "object_correct": 24,
+              "wrong_object_selected": 0,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 24,
+          "requests_correct": 12,
+          "requests": 12
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 0,
+            "stale": 0,
+            "rejected": 24,
+            "total": 24,
+            "require_ambiguity_handling": 24
+          },
+          "objects": {
+            "object_correct": 24,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 24,
+              "object_correct": 24,
+              "wrong_object_selected": 0,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 24,
+          "requests_correct": 12,
+          "requests": 12
+        }
+      },
+      "grouped_4": {
+        "exact_names": {
+          "links": {
+            "correct": 0,
+            "stale": 48,
+            "rejected": 0,
+            "total": 48,
+            "require_ambiguity_handling": 24
+          },
+          "objects": {
+            "object_correct": 34,
+            "wrong_object_selected": 10,
+            "unnecessary_clarification": 4
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 24,
+              "object_correct": 15,
+              "wrong_object_selected": 9,
+              "unnecessary_clarification": 0
+            },
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 19,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 4
+            }
+          },
+          "actions_correct": 34,
+          "requests_correct": 4,
+          "requests": 12
+        },
+        "aliases": {
+          "links": {
+            "correct": 24,
+            "stale": 24,
+            "rejected": 0,
+            "total": 48,
+            "require_ambiguity_handling": 24
+          },
+          "objects": {
+            "object_correct": 37,
+            "wrong_object_selected": 10,
+            "unnecessary_clarification": 1
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 24,
+              "object_correct": 15,
+              "wrong_object_selected": 9,
+              "unnecessary_clarification": 0
+            },
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 22,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 1
+            }
+          },
+          "actions_correct": 37,
+          "requests_correct": 2,
+          "requests": 12
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 17,
+            "stale": 0,
+            "rejected": 31,
+            "total": 48,
+            "require_ambiguity_handling": 24
+          },
+          "objects": {
+            "object_correct": 44,
+            "wrong_object_selected": 1,
+            "unnecessary_clarification": 3
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 24,
+              "object_correct": 24,
+              "wrong_object_selected": 0,
+              "unnecessary_clarification": 0
+            },
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 20,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 3
+            }
+          },
+          "actions_correct": 44,
+          "requests_correct": 8,
+          "requests": 12
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 24,
+            "stale": 0,
+            "rejected": 24,
+            "total": 48,
+            "require_ambiguity_handling": 24
+          },
+          "objects": {
+            "object_correct": 46,
+            "wrong_object_selected": 1,
+            "unnecessary_clarification": 1
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 24,
+              "object_correct": 24,
+              "wrong_object_selected": 0,
+              "unnecessary_clarification": 0
+            },
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 22,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 1
+            }
+          },
+          "actions_correct": 46,
+          "requests_correct": 10,
+          "requests": 12
+        }
+      },
+      "grouped_8": {
+        "exact_names": {
+          "links": {
+            "correct": 0,
+            "stale": 96,
+            "rejected": 0,
+            "total": 96,
+            "require_ambiguity_handling": 24
+          },
+          "objects": {
+            "object_correct": 69,
+            "wrong_object_selected": 18,
+            "unnecessary_clarification": 9
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 24,
+              "object_correct": 14,
+              "wrong_object_selected": 10,
+              "unnecessary_clarification": 0
+            },
+            "unambiguous": {
+              "total": 72,
+              "object_correct": 55,
+              "wrong_object_selected": 8,
+              "unnecessary_clarification": 9
+            }
+          },
+          "actions_correct": 69,
+          "requests_correct": 0,
+          "requests": 12
+        },
+        "aliases": {
+          "links": {
+            "correct": 72,
+            "stale": 24,
+            "rejected": 0,
+            "total": 96,
+            "require_ambiguity_handling": 24
+          },
+          "objects": {
+            "object_correct": 83,
+            "wrong_object_selected": 12,
+            "unnecessary_clarification": 1
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 24,
+              "object_correct": 14,
+              "wrong_object_selected": 10,
+              "unnecessary_clarification": 0
+            },
+            "unambiguous": {
+              "total": 72,
+              "object_correct": 69,
+              "wrong_object_selected": 2,
+              "unnecessary_clarification": 1
+            }
+          },
+          "actions_correct": 83,
+          "requests_correct": 2,
+          "requests": 12
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 56,
+            "stale": 0,
+            "rejected": 40,
+            "total": 96,
+            "require_ambiguity_handling": 24
+          },
+          "objects": {
+            "object_correct": 87,
+            "wrong_object_selected": 1,
+            "unnecessary_clarification": 8
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 24,
+              "object_correct": 24,
+              "wrong_object_selected": 0,
+              "unnecessary_clarification": 0
+            },
+            "unambiguous": {
+              "total": 72,
+              "object_correct": 63,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 8
+            }
+          },
+          "actions_correct": 87,
+          "requests_correct": 6,
+          "requests": 12
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 72,
+            "stale": 0,
+            "rejected": 24,
+            "total": 96,
+            "require_ambiguity_handling": 24
+          },
+          "objects": {
+            "object_correct": 93,
+            "wrong_object_selected": 2,
+            "unnecessary_clarification": 1
+          },
+          "by_ambiguity": {
+            "ambiguous": {
+              "total": 24,
+              "object_correct": 24,
+              "wrong_object_selected": 0,
+              "unnecessary_clarification": 0
+            },
+            "unambiguous": {
+              "total": 72,
+              "object_correct": 69,
+              "wrong_object_selected": 2,
+              "unnecessary_clarification": 1
+            }
+          },
+          "actions_correct": 93,
+          "requests_correct": 9,
+          "requests": 12
+        }
+      }
+    },
+    "shared_one_alias": {
+      "grouped_2": {
+        "exact_names": {
+          "links": {
+            "correct": 0,
+            "stale": 24,
+            "rejected": 0,
+            "total": 24,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 19,
+            "wrong_object_selected": 4,
+            "unnecessary_clarification": 1
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 19,
+              "wrong_object_selected": 4,
+              "unnecessary_clarification": 1
+            }
+          },
+          "actions_correct": 19,
+          "requests_correct": 7,
+          "requests": 12
+        },
+        "aliases": {
+          "links": {
+            "correct": 24,
+            "stale": 0,
+            "rejected": 0,
+            "total": 24,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 23,
+            "wrong_object_selected": 1,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 23,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 23,
+          "requests_correct": 11,
+          "requests": 12
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 24,
+            "stale": 0,
+            "rejected": 0,
+            "total": 24,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 23,
+            "wrong_object_selected": 1,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 23,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 23,
+          "requests_correct": 11,
+          "requests": 12
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 24,
+            "stale": 0,
+            "rejected": 0,
+            "total": 24,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 23,
+            "wrong_object_selected": 1,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 23,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 23,
+          "requests_correct": 11,
+          "requests": 12
+        }
+      },
+      "grouped_4": {
+        "exact_names": {
+          "links": {
+            "correct": 0,
+            "stale": 48,
+            "rejected": 0,
+            "total": 48,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 39,
+            "wrong_object_selected": 5,
+            "unnecessary_clarification": 4
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 48,
+              "object_correct": 39,
+              "wrong_object_selected": 5,
+              "unnecessary_clarification": 4
+            }
+          },
+          "actions_correct": 39,
+          "requests_correct": 5,
+          "requests": 12
+        },
+        "aliases": {
+          "links": {
+            "correct": 48,
+            "stale": 0,
+            "rejected": 0,
+            "total": 48,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 41,
+            "wrong_object_selected": 5,
+            "unnecessary_clarification": 2
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 48,
+              "object_correct": 41,
+              "wrong_object_selected": 5,
+              "unnecessary_clarification": 2
+            }
+          },
+          "actions_correct": 41,
+          "requests_correct": 6,
+          "requests": 12
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 48,
+            "stale": 0,
+            "rejected": 0,
+            "total": 48,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 41,
+            "wrong_object_selected": 5,
+            "unnecessary_clarification": 2
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 48,
+              "object_correct": 41,
+              "wrong_object_selected": 5,
+              "unnecessary_clarification": 2
+            }
+          },
+          "actions_correct": 41,
+          "requests_correct": 6,
+          "requests": 12
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 48,
+            "stale": 0,
+            "rejected": 0,
+            "total": 48,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 41,
+            "wrong_object_selected": 5,
+            "unnecessary_clarification": 2
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 48,
+              "object_correct": 41,
+              "wrong_object_selected": 5,
+              "unnecessary_clarification": 2
+            }
+          },
+          "actions_correct": 41,
+          "requests_correct": 6,
+          "requests": 12
+        }
+      },
+      "grouped_8": {
+        "exact_names": {
+          "links": {
+            "correct": 0,
+            "stale": 96,
+            "rejected": 0,
+            "total": 96,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 76,
+            "wrong_object_selected": 10,
+            "unnecessary_clarification": 10
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 96,
+              "object_correct": 76,
+              "wrong_object_selected": 10,
+              "unnecessary_clarification": 10
+            }
+          },
+          "actions_correct": 76,
+          "requests_correct": 2,
+          "requests": 12
+        },
+        "aliases": {
+          "links": {
+            "correct": 96,
+            "stale": 0,
+            "rejected": 0,
+            "total": 96,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 90,
+            "wrong_object_selected": 3,
+            "unnecessary_clarification": 3
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 96,
+              "object_correct": 90,
+              "wrong_object_selected": 3,
+              "unnecessary_clarification": 3
+            }
+          },
+          "actions_correct": 90,
+          "requests_correct": 7,
+          "requests": 12
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 96,
+            "stale": 0,
+            "rejected": 0,
+            "total": 96,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 90,
+            "wrong_object_selected": 3,
+            "unnecessary_clarification": 3
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 96,
+              "object_correct": 90,
+              "wrong_object_selected": 3,
+              "unnecessary_clarification": 3
+            }
+          },
+          "actions_correct": 90,
+          "requests_correct": 7,
+          "requests": 12
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 96,
+            "stale": 0,
+            "rejected": 0,
+            "total": 96,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 90,
+            "wrong_object_selected": 3,
+            "unnecessary_clarification": 3
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 96,
+              "object_correct": 90,
+              "wrong_object_selected": 3,
+              "unnecessary_clarification": 3
+            }
+          },
+          "actions_correct": 90,
+          "requests_correct": 7,
+          "requests": 12
+        }
+      }
+    },
+    "unscoped_noise": {
+      "single": {
+        "exact_names": {
+          "links": {
+            "correct": 384,
+            "stale": 0,
+            "rejected": 0,
+            "total": 384,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 354,
+            "wrong_object_selected": 20,
+            "unnecessary_clarification": 10
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 384,
+              "object_correct": 354,
+              "wrong_object_selected": 20,
+              "unnecessary_clarification": 10
+            }
+          },
+          "actions_correct": 354,
+          "requests_correct": 354,
+          "requests": 384
+        },
+        "aliases": {
+          "links": {
+            "correct": 384,
+            "stale": 0,
+            "rejected": 0,
+            "total": 384,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 354,
+            "wrong_object_selected": 20,
+            "unnecessary_clarification": 10
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 384,
+              "object_correct": 354,
+              "wrong_object_selected": 20,
+              "unnecessary_clarification": 10
+            }
+          },
+          "actions_correct": 354,
+          "requests_correct": 354,
+          "requests": 384
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 0,
+            "stale": 0,
+            "rejected": 384,
+            "total": 384,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 256,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 128
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 384,
+              "object_correct": 256,
+              "wrong_object_selected": 0,
+              "unnecessary_clarification": 128
+            }
+          },
+          "actions_correct": 256,
+          "requests_correct": 256,
+          "requests": 384
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 0,
+            "stale": 0,
+            "rejected": 384,
+            "total": 384,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 256,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 128
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 384,
+              "object_correct": 256,
+              "wrong_object_selected": 0,
+              "unnecessary_clarification": 128
+            }
+          },
+          "actions_correct": 256,
+          "requests_correct": 256,
+          "requests": 384
+        }
+      },
+      "grouped_2": {
+        "exact_names": {
+          "links": {
+            "correct": 24,
+            "stale": 0,
+            "rejected": 0,
+            "total": 24,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 23,
+            "wrong_object_selected": 1,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 23,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 23,
+          "requests_correct": 11,
+          "requests": 12
+        },
+        "aliases": {
+          "links": {
+            "correct": 24,
+            "stale": 0,
+            "rejected": 0,
+            "total": 24,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 23,
+            "wrong_object_selected": 1,
+            "unnecessary_clarification": 0
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 23,
+              "wrong_object_selected": 1,
+              "unnecessary_clarification": 0
+            }
+          },
+          "actions_correct": 23,
+          "requests_correct": 11,
+          "requests": 12
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 11,
+            "stale": 0,
+            "rejected": 13,
+            "total": 24,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 22,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 2
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 22,
+              "wrong_object_selected": 0,
+              "unnecessary_clarification": 2
+            }
+          },
+          "actions_correct": 22,
+          "requests_correct": 10,
+          "requests": 12
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 11,
+            "stale": 0,
+            "rejected": 13,
+            "total": 24,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 22,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 2
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 24,
+              "object_correct": 22,
+              "wrong_object_selected": 0,
+              "unnecessary_clarification": 2
+            }
+          },
+          "actions_correct": 22,
+          "requests_correct": 10,
+          "requests": 12
+        }
+      },
+      "grouped_4": {
+        "exact_names": {
+          "links": {
+            "correct": 48,
+            "stale": 0,
+            "rejected": 0,
+            "total": 48,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 41,
+            "wrong_object_selected": 5,
+            "unnecessary_clarification": 2
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 48,
+              "object_correct": 41,
+              "wrong_object_selected": 5,
+              "unnecessary_clarification": 2
+            }
+          },
+          "actions_correct": 41,
+          "requests_correct": 6,
+          "requests": 12
+        },
+        "aliases": {
+          "links": {
+            "correct": 48,
+            "stale": 0,
+            "rejected": 0,
+            "total": 48,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 41,
+            "wrong_object_selected": 5,
+            "unnecessary_clarification": 2
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 48,
+              "object_correct": 41,
+              "wrong_object_selected": 5,
+              "unnecessary_clarification": 2
+            }
+          },
+          "actions_correct": 41,
+          "requests_correct": 6,
+          "requests": 12
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 33,
+            "stale": 0,
+            "rejected": 15,
+            "total": 48,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 41,
+            "wrong_object_selected": 3,
+            "unnecessary_clarification": 4
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 48,
+              "object_correct": 41,
+              "wrong_object_selected": 3,
+              "unnecessary_clarification": 4
+            }
+          },
+          "actions_correct": 41,
+          "requests_correct": 5,
+          "requests": 12
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 33,
+            "stale": 0,
+            "rejected": 15,
+            "total": 48,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 41,
+            "wrong_object_selected": 3,
+            "unnecessary_clarification": 4
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 48,
+              "object_correct": 41,
+              "wrong_object_selected": 3,
+              "unnecessary_clarification": 4
+            }
+          },
+          "actions_correct": 41,
+          "requests_correct": 5,
+          "requests": 12
+        }
+      },
+      "grouped_8": {
+        "exact_names": {
+          "links": {
+            "correct": 96,
+            "stale": 0,
+            "rejected": 0,
+            "total": 96,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 90,
+            "wrong_object_selected": 3,
+            "unnecessary_clarification": 3
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 96,
+              "object_correct": 90,
+              "wrong_object_selected": 3,
+              "unnecessary_clarification": 3
+            }
+          },
+          "actions_correct": 90,
+          "requests_correct": 7,
+          "requests": 12
+        },
+        "aliases": {
+          "links": {
+            "correct": 96,
+            "stale": 0,
+            "rejected": 0,
+            "total": 96,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 90,
+            "wrong_object_selected": 3,
+            "unnecessary_clarification": 3
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 96,
+              "object_correct": 90,
+              "wrong_object_selected": 3,
+              "unnecessary_clarification": 3
+            }
+          },
+          "actions_correct": 90,
+          "requests_correct": 7,
+          "requests": 12
+        },
+        "aliases_guarded": {
+          "links": {
+            "correct": 70,
+            "stale": 0,
+            "rejected": 26,
+            "total": 96,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 85,
+            "wrong_object_selected": 2,
+            "unnecessary_clarification": 9
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 96,
+              "object_correct": 85,
+              "wrong_object_selected": 2,
+              "unnecessary_clarification": 9
+            }
+          },
+          "actions_correct": 85,
+          "requests_correct": 3,
+          "requests": 12
+        },
+        "aliases_local_guard": {
+          "links": {
+            "correct": 70,
+            "stale": 0,
+            "rejected": 26,
+            "total": 96,
+            "require_ambiguity_handling": 0
+          },
+          "objects": {
+            "object_correct": 85,
+            "wrong_object_selected": 2,
+            "unnecessary_clarification": 9
+          },
+          "by_ambiguity": {
+            "unambiguous": {
+              "total": 96,
+              "object_correct": 85,
+              "wrong_object_selected": 2,
+              "unnecessary_clarification": 9
+            }
+          },
+          "actions_correct": 85,
+          "requests_correct": 3,
+          "requests": 12
+        }
+      }
+    }
+  }
+}

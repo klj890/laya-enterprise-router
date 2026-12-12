@@ -1,0 +1,17 @@
+{
+  "version": "public-screen-v3b-native-sampler-feasibility",
+  "base_plan_file_sha256": "b03a15eded167e1793612978fdbb67c827a59c7915c8eaeec0904f29a7cdf725",
+  "candidate": "Qwen/Qwen3.5-4B",
+  "engine": "vllm==0.30.0",
+  "environment_delta": {
+    "VLLM_USE_FLASHINFER_SAMPLER": "0",
+    "PATH_prefix": "/root/vllm-0.30.0-env/bin",
+    "CUDA_HOME": "unset"
+  },
+  "rationale": "Three prior attempts failed before generation in FlashInfer sampling JIT due to absent ninja, CUDA 12.1 nvcc option mismatch, then CUDA 13.4 compiler versus 13.0 header mismatch. Disable only the FlashInfer sampler; retain vLLM and the frozen model, data, generation, deadlines and gates.",
+  "scope": "Exploratory capacity feasibility only; not formal public quality evidence.",
+  "budget": {
+    "global_seconds": 180,
+    "retry_count": 0
+  }
+}

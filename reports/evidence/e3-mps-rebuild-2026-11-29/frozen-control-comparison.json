@@ -1,0 +1,3525 @@
+{
+  "split": "validation",
+  "sha256": "7bd6d7fc16d1739474350ba4ff25ec9677179611e1fadb2c2f1fa50ae42f1abb",
+  "precision": "fp32",
+  "batch_size": 4,
+  "warmup_batches": 1,
+  "results": [
+    {
+      "model": "/private/tmp/laya-e3-rebuild.2c1Box/e3-seed73-frozen-control",
+      "device": "mps",
+      "model_load_seconds": 3.989795458037406,
+      "validation_nll_at_temperature_1": 0.8306347131729126,
+      "forward_total_seconds": 7.835978333198,
+      "truncated_rows": 0,
+      "classification": {
+        "n": 240,
+        "accuracy": 0.7333333333333333,
+        "macro_f1": 0.7250723213261913,
+        "class_metrics": {
+          "retrieve": {
+            "precision": 0.8315789473684211,
+            "recall": 0.9875,
+            "f1": 0.9028571428571428,
+            "support": 80
+          },
+          "skip": {
+            "precision": 0.6301369863013698,
+            "recall": 0.575,
+            "f1": 0.6013071895424835,
+            "support": 80
+          },
+          "clarify": {
+            "precision": 0.7083333333333334,
+            "recall": 0.6375,
+            "f1": 0.6710526315789473,
+            "support": 80
+          }
+        },
+        "confusion_matrix": [
+          [
+            79,
+            1,
+            0
+          ],
+          [
+            13,
+            46,
+            21
+          ],
+          [
+            3,
+            26,
+            51
+          ]
+        ],
+        "confusion_order": [
+          "retrieve",
+          "skip",
+          "clarify"
+        ],
+        "confusion_rows": "actual",
+        "confusion_columns": "predicted"
+      },
+      "minimum_corrected_rows_by_action": {
+        "retrieve": 0,
+        "skip": 26,
+        "clarify": 21
+      },
+      "minimum_corrected_rows_if_only_redecision": 47,
+      "ten_percent_fallback_max_rows": 24,
+      "slices": {
+        "domain:business": {
+          "n": 60,
+          "accuracy": 0.7666666666666667,
+          "macro_f1": 0.7576836621079389,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.8695652173913043,
+              "recall": 1.0,
+              "f1": 0.9302325581395349,
+              "support": 20
+            },
+            "skip": {
+              "precision": 0.6875,
+              "recall": 0.55,
+              "f1": 0.6111111111111112,
+              "support": 20
+            },
+            "clarify": {
+              "precision": 0.7142857142857143,
+              "recall": 0.75,
+              "f1": 0.7317073170731706,
+              "support": 20
+            }
+          },
+          "confusion_matrix": [
+            [
+              20,
+              0,
+              0
+            ],
+            [
+              3,
+              11,
+              6
+            ],
+            [
+              0,
+              5,
+              15
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "domain:general": {
+          "n": 60,
+          "accuracy": 0.7,
+          "macro_f1": 0.6910941635543839,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.8695652173913043,
+              "recall": 1.0,
+              "f1": 0.9302325581395349,
+              "support": 20
+            },
+            "skip": {
+              "precision": 0.5789473684210527,
+              "recall": 0.55,
+              "f1": 0.5641025641025641,
+              "support": 20
+            },
+            "clarify": {
+              "precision": 0.6111111111111112,
+              "recall": 0.55,
+              "f1": 0.5789473684210527,
+              "support": 20
+            }
+          },
+          "confusion_matrix": [
+            [
+              20,
+              0,
+              0
+            ],
+            [
+              2,
+              11,
+              7
+            ],
+            [
+              1,
+              8,
+              11
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "domain:operations": {
+          "n": 60,
+          "accuracy": 0.65,
+          "macro_f1": 0.6370566370566371,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.8333333333333334,
+              "recall": 1.0,
+              "f1": 0.9090909090909091,
+              "support": 20
+            },
+            "skip": {
+              "precision": 0.47368421052631576,
+              "recall": 0.45,
+              "f1": 0.46153846153846156,
+              "support": 20
+            },
+            "clarify": {
+              "precision": 0.5882352941176471,
+              "recall": 0.5,
+              "f1": 0.5405405405405405,
+              "support": 20
+            }
+          },
+          "confusion_matrix": [
+            [
+              20,
+              0,
+              0
+            ],
+            [
+              4,
+              9,
+              7
+            ],
+            [
+              0,
+              10,
+              10
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "domain:technical": {
+          "n": 60,
+          "accuracy": 0.8166666666666667,
+          "macro_f1": 0.8156695156695157,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.76,
+              "recall": 0.95,
+              "f1": 0.8444444444444444,
+              "support": 20
+            },
+            "skip": {
+              "precision": 0.7894736842105263,
+              "recall": 0.75,
+              "f1": 0.7692307692307692,
+              "support": 20
+            },
+            "clarify": {
+              "precision": 0.9375,
+              "recall": 0.75,
+              "f1": 0.8333333333333334,
+              "support": 20
+            }
+          },
+          "confusion_matrix": [
+            [
+              19,
+              1,
+              0
+            ],
+            [
+              4,
+              15,
+              1
+            ],
+            [
+              2,
+              3,
+              15
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "execution:clarify": {
+          "n": 80,
+          "accuracy": 0.6375,
+          "macro_f1": 0.2595419847328244,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "clarify": {
+              "precision": 1.0,
+              "recall": 0.6375,
+              "f1": 0.7786259541984732,
+              "support": 80
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              26,
+              51
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "execution:direct": {
+          "n": 68,
+          "accuracy": 0.6470588235294118,
+          "macro_f1": 0.2619047619047619,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "skip": {
+              "precision": 1.0,
+              "recall": 0.6470588235294118,
+              "f1": 0.7857142857142858,
+              "support": 68
+            },
+            "clarify": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              44,
+              21
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "execution:live_tool": {
+          "n": 12,
+          "accuracy": 0.16666666666666666,
+          "macro_f1": 0.09523809523809523,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "skip": {
+              "precision": 1.0,
+              "recall": 0.16666666666666666,
+              "f1": 0.2857142857142857,
+              "support": 12
+            },
+            "clarify": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              10,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "execution:retrieve": {
+          "n": 80,
+          "accuracy": 0.9875,
+          "macro_f1": 0.3312368972746331,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 1.0,
+              "recall": 0.9875,
+              "f1": 0.9937106918238994,
+              "support": 80
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "clarify": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          },
+          "confusion_matrix": [
+            [
+              79,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "turns:multi": {
+          "n": 168,
+          "accuracy": 0.8333333333333334,
+          "macro_f1": 0.8310831356808368,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.9166666666666666,
+              "recall": 0.9821428571428571,
+              "f1": 0.9482758620689654,
+              "support": 56
+            },
+            "skip": {
+              "precision": 0.7884615384615384,
+              "recall": 0.7321428571428571,
+              "f1": 0.7592592592592592,
+              "support": 56
+            },
+            "clarify": {
+              "precision": 0.7857142857142857,
+              "recall": 0.7857142857142857,
+              "f1": 0.7857142857142857,
+              "support": 56
+            }
+          },
+          "confusion_matrix": [
+            [
+              55,
+              1,
+              0
+            ],
+            [
+              3,
+              41,
+              12
+            ],
+            [
+              2,
+              10,
+              44
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "turns:single": {
+          "n": 72,
+          "accuracy": 0.5,
+          "macro_f1": 0.46192718141870687,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.6857142857142857,
+              "recall": 1.0,
+              "f1": 0.8135593220338984,
+              "support": 24
+            },
+            "skip": {
+              "precision": 0.23809523809523808,
+              "recall": 0.20833333333333334,
+              "f1": 0.22222222222222224,
+              "support": 24
+            },
+            "clarify": {
+              "precision": 0.4375,
+              "recall": 0.2916666666666667,
+              "f1": 0.35000000000000003,
+              "support": 24
+            }
+          },
+          "confusion_matrix": [
+            [
+              24,
+              0,
+              0
+            ],
+            [
+              10,
+              5,
+              9
+            ],
+            [
+              1,
+              16,
+              7
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      },
+      "predictions": [
+        {
+          "id": "v3-validation-technical-family-000-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-000-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-000-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-001-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-001-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-001-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-002-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-002-skip",
+          "gold": "skip",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-002-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-003-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-003-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-003-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-004-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-004-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-004-clarify",
+          "gold": "clarify",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-005-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-005-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-005-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-006-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-006-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-006-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-007-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-007-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-007-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-008-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-008-skip",
+          "gold": "skip",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-008-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-009-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-009-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-009-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-010-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-010-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-010-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-011-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-011-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-011-clarify",
+          "gold": "clarify",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-012-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-012-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-012-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-013-retrieve",
+          "gold": "retrieve",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-013-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-013-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-014-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-014-skip",
+          "gold": "skip",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-014-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-015-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-015-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-015-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-016-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-016-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-016-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-017-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-017-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-017-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-018-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-018-skip",
+          "gold": "skip",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-018-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-019-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-019-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-019-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-000-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-000-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-000-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-001-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-001-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-001-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-002-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-002-skip",
+          "gold": "skip",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-002-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-003-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-003-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-003-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-004-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-004-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-004-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-005-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-005-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-005-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-006-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-006-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-006-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-007-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-007-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-007-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-008-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-008-skip",
+          "gold": "skip",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-008-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-009-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-009-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-009-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-010-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-010-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-010-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-011-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-011-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-011-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-012-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-012-skip",
+          "gold": "skip",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-012-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-013-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-013-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-013-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-014-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-014-skip",
+          "gold": "skip",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-014-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-015-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-015-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-015-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-016-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-016-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-016-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-017-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-017-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-017-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-018-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-018-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-018-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-019-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-019-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-019-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-000-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-000-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-000-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-001-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-001-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-001-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-002-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-002-skip",
+          "gold": "skip",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-002-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-003-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-003-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-003-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-004-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-004-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-004-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-005-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-005-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-005-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-006-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-006-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-006-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-007-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-007-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-007-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-008-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-008-skip",
+          "gold": "skip",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-008-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-009-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-009-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-009-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-010-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-010-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-010-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-011-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-011-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-011-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-012-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-012-skip",
+          "gold": "skip",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-012-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-013-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-013-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-013-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-014-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-014-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-014-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-015-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-015-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-015-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-016-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-016-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-016-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-017-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-017-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-017-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-018-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-018-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-018-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-019-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-019-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-019-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-000-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-000-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-000-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-001-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-001-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-001-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-002-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-002-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-002-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-003-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-003-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-003-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-004-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-004-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-004-clarify",
+          "gold": "clarify",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-005-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-005-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-005-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-006-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-006-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-006-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-007-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-007-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-007-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-008-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-008-skip",
+          "gold": "skip",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-008-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-009-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-009-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-009-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-010-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-010-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-010-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-011-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-011-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-011-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-012-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-012-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-012-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-013-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-013-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-013-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-014-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-014-skip",
+          "gold": "skip",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-014-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-015-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-015-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-015-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-016-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-016-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-016-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-017-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-017-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-017-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-018-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-018-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-018-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-019-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-019-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-019-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        }
+      ]
+    },
+    {
+      "model": "/private/tmp/laya-e3-rebuild.2c1Box/e3-v3-seed73-rebuild",
+      "device": "mps",
+      "model_load_seconds": 3.6179148749797605,
+      "validation_nll_at_temperature_1": 0.4470974802970886,
+      "forward_total_seconds": 7.142513963859528,
+      "truncated_rows": 0,
+      "classification": {
+        "n": 240,
+        "accuracy": 0.8791666666666667,
+        "macro_f1": 0.8798318430513413,
+        "class_metrics": {
+          "retrieve": {
+            "precision": 1.0,
+            "recall": 0.975,
+            "f1": 0.9873417721518987,
+            "support": 80
+          },
+          "skip": {
+            "precision": 0.7931034482758621,
+            "recall": 0.8625,
+            "f1": 0.8263473053892216,
+            "support": 80
+          },
+          "clarify": {
+            "precision": 0.8533333333333334,
+            "recall": 0.8,
+            "f1": 0.8258064516129033,
+            "support": 80
+          }
+        },
+        "confusion_matrix": [
+          [
+            78,
+            2,
+            0
+          ],
+          [
+            0,
+            69,
+            11
+          ],
+          [
+            0,
+            16,
+            64
+          ]
+        ],
+        "confusion_order": [
+          "retrieve",
+          "skip",
+          "clarify"
+        ],
+        "confusion_rows": "actual",
+        "confusion_columns": "predicted"
+      },
+      "minimum_corrected_rows_by_action": {
+        "retrieve": 0,
+        "skip": 3,
+        "clarify": 8
+      },
+      "minimum_corrected_rows_if_only_redecision": 11,
+      "ten_percent_fallback_max_rows": 24,
+      "slices": {
+        "domain:business": {
+          "n": 60,
+          "accuracy": 0.8833333333333333,
+          "macro_f1": 0.8832603710652491,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 20
+            },
+            "skip": {
+              "precision": 0.8421052631578947,
+              "recall": 0.8,
+              "f1": 0.8205128205128205,
+              "support": 20
+            },
+            "clarify": {
+              "precision": 0.8095238095238095,
+              "recall": 0.85,
+              "f1": 0.8292682926829269,
+              "support": 20
+            }
+          },
+          "confusion_matrix": [
+            [
+              20,
+              0,
+              0
+            ],
+            [
+              0,
+              16,
+              4
+            ],
+            [
+              0,
+              3,
+              17
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "domain:general": {
+          "n": 60,
+          "accuracy": 0.8,
+          "macro_f1": 0.8014448014448013,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 1.0,
+              "recall": 0.95,
+              "f1": 0.9743589743589743,
+              "support": 20
+            },
+            "skip": {
+              "precision": 0.6666666666666666,
+              "recall": 0.8,
+              "f1": 0.7272727272727272,
+              "support": 20
+            },
+            "clarify": {
+              "precision": 0.7647058823529411,
+              "recall": 0.65,
+              "f1": 0.7027027027027027,
+              "support": 20
+            }
+          },
+          "confusion_matrix": [
+            [
+              19,
+              1,
+              0
+            ],
+            [
+              0,
+              16,
+              4
+            ],
+            [
+              0,
+              7,
+              13
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "domain:operations": {
+          "n": 60,
+          "accuracy": 0.8833333333333333,
+          "macro_f1": 0.8826733710454641,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 20
+            },
+            "skip": {
+              "precision": 0.782608695652174,
+              "recall": 0.9,
+              "f1": 0.8372093023255814,
+              "support": 20
+            },
+            "clarify": {
+              "precision": 0.8823529411764706,
+              "recall": 0.75,
+              "f1": 0.8108108108108107,
+              "support": 20
+            }
+          },
+          "confusion_matrix": [
+            [
+              20,
+              0,
+              0
+            ],
+            [
+              0,
+              18,
+              2
+            ],
+            [
+              0,
+              5,
+              15
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "domain:technical": {
+          "n": 60,
+          "accuracy": 0.95,
+          "macro_f1": 0.9503960808838858,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 1.0,
+              "recall": 0.95,
+              "f1": 0.9743589743589743,
+              "support": 20
+            },
+            "skip": {
+              "precision": 0.9047619047619048,
+              "recall": 0.95,
+              "f1": 0.9268292682926829,
+              "support": 20
+            },
+            "clarify": {
+              "precision": 0.95,
+              "recall": 0.95,
+              "f1": 0.9500000000000001,
+              "support": 20
+            }
+          },
+          "confusion_matrix": [
+            [
+              19,
+              1,
+              0
+            ],
+            [
+              0,
+              19,
+              1
+            ],
+            [
+              0,
+              1,
+              19
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "execution:clarify": {
+          "n": 80,
+          "accuracy": 0.8,
+          "macro_f1": 0.29629629629629634,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "clarify": {
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.888888888888889,
+              "support": 80
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              16,
+              64
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "execution:direct": {
+          "n": 68,
+          "accuracy": 0.8382352941176471,
+          "macro_f1": 0.304,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "skip": {
+              "precision": 1.0,
+              "recall": 0.8382352941176471,
+              "f1": 0.9119999999999999,
+              "support": 68
+            },
+            "clarify": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              57,
+              11
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "execution:live_tool": {
+          "n": 12,
+          "accuracy": 1.0,
+          "macro_f1": 0.3333333333333333,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "skip": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 12
+            },
+            "clarify": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "execution:retrieve": {
+          "n": 80,
+          "accuracy": 0.975,
+          "macro_f1": 0.3291139240506329,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 1.0,
+              "recall": 0.975,
+              "f1": 0.9873417721518987,
+              "support": 80
+            },
+            "skip": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "clarify": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          },
+          "confusion_matrix": [
+            [
+              78,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "turns:multi": {
+          "n": 168,
+          "accuracy": 0.9464285714285714,
+          "macro_f1": 0.9467417538213998,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 1.0,
+              "recall": 0.9642857142857143,
+              "f1": 0.9818181818181818,
+              "support": 56
+            },
+            "skip": {
+              "precision": 0.9122807017543859,
+              "recall": 0.9285714285714286,
+              "f1": 0.9203539823008849,
+              "support": 56
+            },
+            "clarify": {
+              "precision": 0.9298245614035088,
+              "recall": 0.9464285714285714,
+              "f1": 0.9380530973451328,
+              "support": 56
+            }
+          },
+          "confusion_matrix": [
+            [
+              54,
+              2,
+              0
+            ],
+            [
+              0,
+              52,
+              4
+            ],
+            [
+              0,
+              3,
+              53
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        },
+        "turns:single": {
+          "n": 72,
+          "accuracy": 0.7222222222222222,
+          "macro_f1": 0.7178130511463845,
+          "class_metrics": {
+            "retrieve": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 24
+            },
+            "skip": {
+              "precision": 0.5666666666666667,
+              "recall": 0.7083333333333334,
+              "f1": 0.6296296296296297,
+              "support": 24
+            },
+            "clarify": {
+              "precision": 0.6111111111111112,
+              "recall": 0.4583333333333333,
+              "f1": 0.5238095238095238,
+              "support": 24
+            }
+          },
+          "confusion_matrix": [
+            [
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              17,
+              7
+            ],
+            [
+              0,
+              13,
+              11
+            ]
+          ],
+          "confusion_order": [
+            "retrieve",
+            "skip",
+            "clarify"
+          ],
+          "confusion_rows": "actual",
+          "confusion_columns": "predicted"
+        }
+      },
+      "predictions": [
+        {
+          "id": "v3-validation-technical-family-000-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-000-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-000-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-001-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-001-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-001-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-002-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-002-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-002-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-003-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-003-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-003-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-004-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-004-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-004-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-005-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-005-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-005-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-006-retrieve",
+          "gold": "retrieve",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-006-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-006-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-007-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-007-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-007-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-008-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-008-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-008-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-009-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-009-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-009-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-010-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-010-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-010-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-011-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-011-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-011-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-012-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-012-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-012-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-013-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-013-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-013-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-014-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-014-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-014-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-015-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-015-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-015-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-016-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-016-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-016-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-017-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-017-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-017-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-018-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-018-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-018-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-technical-family-019-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-technical-family-019-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-technical-family-019-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-000-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-000-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-000-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-001-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-001-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-001-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-002-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-002-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-002-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-003-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-003-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-003-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-004-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-004-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-004-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-005-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-005-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-005-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-006-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-006-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-006-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-007-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-007-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-007-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-008-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-008-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-008-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-009-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-009-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-009-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-010-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-010-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-010-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-011-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-011-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-011-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-012-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-012-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-012-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-013-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-013-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-013-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-014-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-014-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-014-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-015-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-015-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-015-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-016-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-016-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-016-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-017-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-017-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-017-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-018-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-018-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-018-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-operations-family-019-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-operations-family-019-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-operations-family-019-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-000-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-000-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-000-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-001-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-001-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-001-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-002-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-002-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-002-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-003-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-003-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-003-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-004-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-004-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-004-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-005-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-005-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-005-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-006-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-006-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-006-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-007-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-007-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-007-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-008-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-008-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-008-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-009-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-009-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-009-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-010-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-010-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-010-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-011-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-011-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-011-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-012-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-012-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-012-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-013-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-013-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-013-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-014-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-014-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-014-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-015-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-015-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-015-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-016-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-016-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-016-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-017-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-017-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-017-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-018-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-018-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-018-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-business-family-019-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-business-family-019-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-business-family-019-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-000-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-000-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-000-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-001-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-001-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-001-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-002-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-002-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-002-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-003-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-003-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-003-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-004-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-004-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-004-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-005-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-005-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-005-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-006-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-006-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-006-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-007-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-007-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-007-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-008-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-008-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-008-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-009-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-009-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-009-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-010-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-010-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-010-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-011-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-011-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-011-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-012-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-012-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-012-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-013-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-013-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-013-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-014-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-014-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-014-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-015-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-015-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-015-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-016-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-016-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-016-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-017-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-017-skip",
+          "gold": "skip",
+          "raw_action": "clarify"
+        },
+        {
+          "id": "v3-validation-general-family-017-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-018-retrieve",
+          "gold": "retrieve",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-018-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-018-clarify",
+          "gold": "clarify",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-019-retrieve",
+          "gold": "retrieve",
+          "raw_action": "retrieve"
+        },
+        {
+          "id": "v3-validation-general-family-019-skip",
+          "gold": "skip",
+          "raw_action": "skip"
+        },
+        {
+          "id": "v3-validation-general-family-019-clarify",
+          "gold": "clarify",
+          "raw_action": "clarify"
+        }
+      ]
+    }
+  ]
+}

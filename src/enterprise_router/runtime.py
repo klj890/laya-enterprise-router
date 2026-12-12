@@ -1,6 +1,7 @@
 """Local-only Laya encoding, calibration, and conservative deployment policy."""
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import os
@@ -61,6 +62,21 @@ def load_questions(path):
     if question.get("type") != "choice" or tuple(question.get("criteria", ())) != LABELS:
         raise ValueError(f"criteria order must be {LABELS}")
     return questions
+
+
+def checkpoint_artifact_hashes(path):
+    """Identify self-contained checkpoints used by the raw validation entry points."""
+    checkpoint = Path(path)
+    tokenizer_files = sorted(file for file in (checkpoint / "tokenizer").rglob("*") if file.is_file())
+    paths = [checkpoint / name for name in ("model.safetensors", "schema.json", "rl_agent_config.json", "encoder/config.json")]
+    if not tokenizer_files or any(not file.is_file() for file in paths):
+        # Agent can load some components from its offline cache. Those inputs are not bound here.
+        return None
+    hashes = {}
+    for file in [*paths, *tokenizer_files]:
+        with file.open("rb") as stream:
+            hashes[file.relative_to(checkpoint).as_posix()] = hashlib.file_digest(stream, "sha256").hexdigest()
+    return hashes
 
 
 def load_agent(path, device):

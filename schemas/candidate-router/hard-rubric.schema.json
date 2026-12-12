@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "type": "object", "additionalProperties": false,
+  "required": ["rubric_id", "request_id", "expected", "scoring"],
+  "properties": {
+    "rubric_id": {"type": "string", "pattern": "^hard-seed-v1-"},
+    "request_id": {"type": "string", "pattern": "^hard-seed-v1-"},
+    "scoring": {"const": "binary_exact"},
+    "expected": {"type": "object", "additionalProperties": false, "required": ["answer"], "properties": {"answer": {"oneOf": [{"type": "integer"}, {"type": "string", "minLength": 1, "maxLength": 32, "pattern": "^[A-Za-z0-9_]+$"}]}}}
+  }
+}

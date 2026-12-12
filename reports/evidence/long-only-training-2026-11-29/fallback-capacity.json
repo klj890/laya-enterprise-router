@@ -1,0 +1,39 @@
+{
+  "scope": "fixed raw decisions; an ideal fallback completely repairs any selected request",
+  "completion_minimum": 0.8,
+  "request_fallback_maximum": 0.1,
+  "validation_sha256": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9",
+  "results": {
+    "long-only": {
+      "raw_complete": 9,
+      "requests": 80,
+      "max_fallback_requests": 8,
+      "max_complete_with_ideal_fallback": 17,
+      "required_complete": 64,
+      "min_fallback_requests_for_all_completion_gates": 56,
+      "min_fallback_rate_for_all_completion_gates": 0.7,
+      "all_completion_gates_possible": false,
+      "buckets": {
+        "2": {
+          "complete": 5,
+          "requests": 27,
+          "required": 22,
+          "repairs_needed": 17
+        },
+        "4": {
+          "complete": 3,
+          "requests": 27,
+          "required": 22,
+          "repairs_needed": 19
+        },
+        "8": {
+          "complete": 1,
+          "requests": 26,
+          "required": 21,
+          "repairs_needed": 20
+        }
+      },
+      "source_sha256": "0f0334d458994436086621873447513f04ce046939023d9d635721c765630c87"
+    }
+  }
+}

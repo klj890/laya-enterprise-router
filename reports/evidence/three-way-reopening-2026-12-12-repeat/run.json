@@ -1,0 +1,40 @@
+{
+  "study": "three-way-reopening",
+  "start": "2026-12-12T17:03:40.599+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_three_way_reopening.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/three-way-reopening-2026-12-12-repeat/results.json"
+  ],
+  "cwd": "project root",
+  "environment": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "runner_sha256": "1600e22a05669bdaaf0db75231db4d8c09cbcc2c71d1d3ca9e03aad8bfdcc7f6",
+  "code_sha256": "18ecf892aa84d160e229964878ac6daf07b0254ca6b8899f399315ca9ef92ffa",
+  "plan_sha256": "e5a5037bf616ab9afe15fb1d5d31e91c73b40438094c1287cbb954e0ca377f77",
+  "os": "Darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "python": "3.13.2",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.17.0",
+    "numpy": "2.5.3",
+    "laya": "0.3.21",
+    "tokenizers": "0.23.2"
+  },
+  "mps_available": true,
+  "returncode": 0,
+  "stdout": "full_mixed 233 15 131 101 16 2\nfull_expanded 220 20 174 145 17 7\ntask_mixed 233 17 162 125 24 7\ntask_expanded 209 19 212 143 24 5\nhistory_mixed 80 22 128 48 20 3\nhistory_expanded 80 20 128 96 14 3\ndual_mixed 235 12 144 112 21 5\ndual_expanded 215 17 229 149 17 5\n",
+  "stderr": "",
+  "result_sha256": "469188fa98c9c40aa5ddd0e4f627a6a5fca902d9abe49eb7302663a224876813",
+  "finish": "2026-12-12T17:05:02.002+08:00",
+  "process_seconds": 81.39004837500033
+}

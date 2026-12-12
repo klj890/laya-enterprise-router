@@ -1,0 +1,40 @@
+{
+  "study": "template-transfer",
+  "start": "2026-12-12T15:25:27.600+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_template_transfer.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/template-transfer-2026-12-12-repeat/results.json"
+  ],
+  "cwd": "project root",
+  "environment": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "runner_sha256": "1600e22a05669bdaaf0db75231db4d8c09cbcc2c71d1d3ca9e03aad8bfdcc7f6",
+  "code_sha256": "9db5fab8be4902fb459dc3bc9623cb0306d216f4ce99d588b54f2a54483287a1",
+  "plan_sha256": "b88c21e8c35b66fc448fc844469a5f0eeb45c7a56b63b5f4cff984cd1bba3e37",
+  "os": "Darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "python": "3.13.2",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.17.0",
+    "numpy": "2.5.3",
+    "laya": "0.3.21",
+    "tokenizers": "0.23.2"
+  },
+  "mps_available": true,
+  "returncode": 0,
+  "stdout": "coverage_ridge 168 20 14 24\ncoverage_template_ridge 161 18 13 24\ncoverage_execution_cosine 153 12 16 24\ncoverage_template_cosine 155 14 15 15\ncombined_ridge 165 18 20 24\ncombined_template_ridge 159 16 18 24\ncombined_execution_cosine 155 15 17 24\ncombined_template_cosine 155 15 16 15\n",
+  "stderr": "\nLoading weights:   0%|          | 0/199 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 199/199 [00:00<00:00, 25532.00it/s]\n",
+  "result_sha256": "eb2ff7d9c49246d7bfa762ae08b5079d8a3ed8694171ad1e3e541659671d1a52",
+  "finish": "2026-12-12T15:25:38.000+08:00",
+  "process_seconds": 10.388724207999985
+}

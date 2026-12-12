@@ -1,0 +1,93 @@
+{
+  "method": "supervised_cross_entropy_not_RLCD",
+  "arguments": {
+    "base_model": "/private/tmp/laya-coverage-route.uWHZ8n/e3-v3-seed73-rebuild",
+    "data_dir": "/private/tmp/laya-coverage-route.uWHZ8n/work/data",
+    "schema": "schema.json",
+    "output": "/private/tmp/laya-coverage-route.uWHZ8n/work/long-v3-coverage-augmented-seed73",
+    "device": "mps",
+    "epochs": 3,
+    "batch_size": 4,
+    "accumulation": 4,
+    "max_len": 256,
+    "head_max_len": 128,
+    "lr": 5e-05,
+    "seed": 73,
+    "patience": 2,
+    "clip_grad": 1.0,
+    "balanced_loss": false,
+    "calibrate_only": false,
+    "candidate_only": true,
+    "unfreeze_last_encoder_layers": 0,
+    "max_steps": 0,
+    "requests_per_step": 16
+  },
+  "trainable_parameters": 14770945,
+  "optimizer_steps": 300,
+  "best_validation_nll": 0.5169215202331543,
+  "best_epoch": 3,
+  "validation_history": [
+    {
+      "epoch": 1,
+      "validation_nll": 0.5944358706474304,
+      "validation_accuracy": 0.6918032765388489
+    },
+    {
+      "epoch": 2,
+      "validation_nll": 0.5937627553939819,
+      "validation_accuracy": 0.6590163707733154
+    },
+    {
+      "epoch": 3,
+      "validation_nll": 0.5169215202331543,
+      "validation_accuracy": 0.7409836053848267
+    }
+  ],
+  "train_size": 2322,
+  "split_sizes": {
+    "train": 2322,
+    "validation": 610
+  },
+  "class_counts": {
+    "train": {
+      "retrieve": 760,
+      "skip": 802,
+      "clarify": 760
+    },
+    "validation": {
+      "retrieve": 206,
+      "skip": 201,
+      "clarify": 203
+    }
+  },
+  "class_weights": null,
+  "calibration": null,
+  "temperature": 1.0,
+  "test_used": false,
+  "labels": [
+    "retrieve",
+    "skip",
+    "clarify"
+  ],
+  "inference_precision": "fp32",
+  "policy_rounding": "Agent_4_decimals",
+  "training_mode": "candidate_only",
+  "experiment": "E1",
+  "dataset_version": 3,
+  "deployment_ready": false,
+  "calibration_used": false,
+  "selection_metric": "request_weighted_validation_nll",
+  "selection_temperature": 1.0,
+  "source_checkpoint": {
+    "path": "/private/tmp/laya-coverage-route.uWHZ8n/e3-v3-seed73-rebuild",
+    "sha256": {
+      "model.safetensors": "5e1163ae6cd2b40e35d3949c8de5b2a3001c74001b6e2afb4e82dbfd9141af6f",
+      "rl_agent_config.json": "51651152345913a0ccc84c9384b893a20e4f29c76cd8274a9a918660f8001b73"
+    }
+  },
+  "challenge_used": false,
+  "unfreeze_last_encoder_layers": 0,
+  "unfrozen_encoder_parameter_names": [],
+  "run_wall_seconds": 326.39998595800716,
+  "wall_seconds": 326.39998595800716
+}

@@ -1,0 +1,40 @@
+{
+  "study": "clause-evidence",
+  "start": "2026-12-12T16:50:35.531+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_clause_evidence.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/clause-evidence-2026-12-12-repeat/results.json"
+  ],
+  "cwd": "project root",
+  "environment": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "runner_sha256": "1600e22a05669bdaaf0db75231db4d8c09cbcc2c71d1d3ca9e03aad8bfdcc7f6",
+  "code_sha256": "16de8a3d7d276dcf01dbfdfcbb5607a031d8ed4f9163c9ffd772dcef730a41cd",
+  "plan_sha256": "9bd67cadcfd7da31764137082d6697020b2c7cb77374760cab1102148454d672",
+  "os": "Darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "python": "3.13.2",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.17.0",
+    "numpy": "2.5.3",
+    "laya": "0.3.21",
+    "tokenizers": "0.23.2"
+  },
+  "mps_available": true,
+  "returncode": 0,
+  "stdout": "full_000 33 31 41 157\nfull_101 44 31 77 156\nmean_000 31 30 35 152\nmean_101 55 31 97 149\njoint_000 31 31 40 158\njoint_101 47 31 85 158\nposition_000 20 31 0 147\nposition_101 20 31 0 140\n",
+  "stderr": "\nLoading weights:   0%|          | 0/199 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 199/199 [00:00<00:00, 18646.77it/s]\n",
+  "result_sha256": "ae5f03b1901232f9559a39e4bcc232511b78db6b9aaee0100c5c39aa6caa7a76",
+  "finish": "2026-12-12T16:50:59.807+08:00",
+  "process_seconds": 24.26563887500015
+}

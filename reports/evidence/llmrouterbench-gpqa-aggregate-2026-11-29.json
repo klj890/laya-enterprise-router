@@ -1,0 +1,284 @@
+{
+  "source": "https://huggingface.co/datasets/NPULH/LLMRouterBench/resolve/b95870f9e60c589e82f7972c91ffa8de9ca89f85/bench-release.tar.gz",
+  "sha256": "b79f8cde1a6f029c2efa663a3a3b6f7748defb22341fe59f328cebef6648c8f1",
+  "license": "LLMRouterBench contributions MIT; GPQA CC BY 4.0",
+  "scope": "archived public GPQA aggregate replay; no fitting, inference, or target candidate evidence",
+  "slices": [
+    {
+      "dataset": "gpqa",
+      "upstream_split": "test",
+      "matched_requests": 198,
+      "candidates": {
+        "DeepHermes-3-Llama-3-8B-Preview": {
+          "source_file": "gpqa-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064112.json",
+          "total_source_rows": 198,
+          "correct": 55,
+          "priced_rows": 198,
+          "mean_archived_cost": 6.173181818181818e-05
+        },
+        "DeepSeek-R1-0528-Qwen3-8B": {
+          "source_file": "gpqa-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064111.json",
+          "total_source_rows": 198,
+          "correct": 120,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0010215637373737374
+        },
+        "DeepSeek-R1-Distill-Qwen-7B": {
+          "source_file": "gpqa-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064108.json",
+          "total_source_rows": 198,
+          "correct": 71,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0015997956565656567
+        },
+        "Fin-R1": {
+          "source_file": "gpqa-test-Fin-R1-20251019_064104.json",
+          "total_source_rows": 198,
+          "correct": 54,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0004493768686868687
+        },
+        "GLM-Z1-9B-0414": {
+          "source_file": "gpqa-test-GLM-Z1-9B-0414-20251019_064113.json",
+          "total_source_rows": 198,
+          "correct": 111,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0
+        },
+        "Intern-S1-mini": {
+          "source_file": "gpqa-test-Intern-S1-mini-20251019_064107.json",
+          "total_source_rows": 198,
+          "correct": 97,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0017499062121212124
+        },
+        "Llama-3.1-8B-Instruct": {
+          "source_file": "gpqa-test-Llama-3.1-8B-Instruct-20251019_064105.json",
+          "total_source_rows": 198,
+          "correct": 52,
+          "priced_rows": 198,
+          "mean_archived_cost": 4.596515151515152e-05
+        },
+        "Llama-3.1-8B-UltraMedical": {
+          "source_file": "gpqa-test-Llama-3.1-8B-UltraMedical-20251019_064105.json",
+          "total_source_rows": 198,
+          "correct": 46,
+          "priced_rows": 198,
+          "mean_archived_cost": 2.794429292929293e-05
+        },
+        "Llama-3.1-Nemotron-Nano-8B-v1": {
+          "source_file": "gpqa-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064109.json",
+          "total_source_rows": 198,
+          "correct": 67,
+          "priced_rows": 198,
+          "mean_archived_cost": 9.155575757575758e-05
+        },
+        "MiMo-7B-RL-0530": {
+          "source_file": "gpqa-test-MiMo-7B-RL-0530-20251019_064114.json",
+          "total_source_rows": 198,
+          "correct": 8,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0
+        },
+        "MiniCPM4.1-8B": {
+          "source_file": "gpqa-test-MiniCPM4.1-8B-20251019_064114.json",
+          "total_source_rows": 198,
+          "correct": 103,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0
+        },
+        "NVIDIA-Nemotron-Nano-9B-v2": {
+          "source_file": "gpqa-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064112.json",
+          "total_source_rows": 198,
+          "correct": 103,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0012346755555555555
+        },
+        "OpenThinker3-7B": {
+          "source_file": "gpqa-test-OpenThinker3-7B-20251019_064115.json",
+          "total_source_rows": 198,
+          "correct": 63,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0
+        },
+        "Qwen2.5-Coder-7B-Instruct": {
+          "source_file": "gpqa-test-Qwen2.5-Coder-7B-Instruct-20251019_064115.json",
+          "total_source_rows": 198,
+          "correct": 64,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0
+        },
+        "Qwen3-8B": {
+          "source_file": "gpqa-test-Qwen3-8B-20251019_064106.json",
+          "total_source_rows": 198,
+          "correct": 114,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.001121066585858586
+        },
+        "claude-sonnet-4": {
+          "source_file": "gpqa-test-claude-sonnet-4-20251019_024115.json",
+          "total_source_rows": 198,
+          "correct": 136,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.013359136363636365
+        },
+        "cogito-v1-preview-llama-8B": {
+          "source_file": "gpqa-test-cogito-v1-preview-llama-8B-20251019_064111.json",
+          "total_source_rows": 198,
+          "correct": 70,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0
+        },
+        "deepseek-r1-0528": {
+          "source_file": "gpqa-test-deepseek-r1-0528-20251019_024125.json",
+          "total_source_rows": 198,
+          "correct": 158,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.016406702272727273
+        },
+        "deepseek-v3-0324": {
+          "source_file": "gpqa-test-deepseek-v3-0324-20251019_024125.json",
+          "total_source_rows": 198,
+          "correct": 118,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0008963777777777778
+        },
+        "deepseek-v3.1-terminus": {
+          "source_file": "gpqa-test-deepseek-v3.1-terminus-20251024_090057.json",
+          "total_source_rows": 198,
+          "correct": 151,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0012388558585858585
+        },
+        "gemini-2.5-flash": {
+          "source_file": "gpqa-test-gemini-2.5-flash-20251019_024111.json",
+          "total_source_rows": 198,
+          "correct": 131,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.01340243484848485
+        },
+        "gemini-2.5-pro": {
+          "source_file": "gpqa-test-gemini-2.5-pro-20251019_024114.json",
+          "total_source_rows": 198,
+          "correct": 168,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0838122601010101
+        },
+        "gemma-2-9b-it": {
+          "source_file": "gpqa-test-gemma-2-9b-it-20251019_064104.json",
+          "total_source_rows": 198,
+          "correct": 55,
+          "priced_rows": 198,
+          "mean_archived_cost": 1.6284969696969696e-05
+        },
+        "glm-4-9b-chat": {
+          "source_file": "gpqa-test-glm-4-9b-chat-20251019_064110.json",
+          "total_source_rows": 198,
+          "correct": 46,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0
+        },
+        "glm-4.6": {
+          "source_file": "gpqa-test-glm-4.6-20251109_073508.json",
+          "total_source_rows": 198,
+          "correct": 149,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.02701929898989899
+        },
+        "gpt-4.1": {
+          "source_file": "gpqa-test-gpt-4.1-20251019_025543.json",
+          "total_source_rows": 198,
+          "correct": 133,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.00641719191919192
+        },
+        "gpt-5": {
+          "source_file": "gpqa-test-gpt-5-20251019_024120.json",
+          "total_source_rows": 198,
+          "correct": 168,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.04010564393939394
+        },
+        "gpt-5-chat": {
+          "source_file": "gpqa-test-gpt-5-chat-20251019_024120.json",
+          "total_source_rows": 198,
+          "correct": 146,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.009353712121212122
+        },
+        "granite-3.3-8b-instruct": {
+          "source_file": "gpqa-test-granite-3.3-8b-instruct-20251019_064111.json",
+          "total_source_rows": 198,
+          "correct": 63,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0
+        },
+        "intern-s1": {
+          "source_file": "gpqa-test-intern-s1-20251019_024125.json",
+          "total_source_rows": 198,
+          "correct": 130,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.00410703
+        },
+        "intern-s1-new": {
+          "source_file": "gpqa-test-intern-s1-new-20251023_193844.json",
+          "total_source_rows": 198,
+          "correct": 138,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.003686828181818182
+        },
+        "internlm3-8b-instruct": {
+          "source_file": "gpqa-test-internlm3-8b-instruct-20251019_064113.json",
+          "total_source_rows": 198,
+          "correct": 67,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0
+        },
+        "kimi-k2-0905": {
+          "source_file": "gpqa-test-kimi-k2-0905-20251019_024122.json",
+          "total_source_rows": 198,
+          "correct": 145,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.00319544696969697
+        },
+        "openrouter": {
+          "source_file": "gpqa-test-openrouter-20251125_104433.json",
+          "total_source_rows": 198,
+          "correct": 152,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.043142988636363636
+        },
+        "qwen3-235b-a22b-2507": {
+          "source_file": "gpqa-test-qwen3-235b-a22b-2507-20251019_024118.json",
+          "total_source_rows": 198,
+          "correct": 116,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.00033164757575757575
+        },
+        "qwen3-235b-a22b-no-thinking": {
+          "source_file": "gpqa-test-qwen3-235b-a22b-no-thinking-20251019_025313.json",
+          "total_source_rows": 198,
+          "correct": 92,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.0005662272727272727
+        },
+        "qwen3-235b-a22b-thinking": {
+          "source_file": "gpqa-test-qwen3-235b-a22b-thinking-20251019_083719.json",
+          "total_source_rows": 198,
+          "correct": 137,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.003657786363636364
+        },
+        "qwen3-235b-a22b-thinking-2507": {
+          "source_file": "gpqa-test-qwen3-235b-a22b-thinking-2507-20251019_142809.json",
+          "total_source_rows": 198,
+          "correct": 159,
+          "priced_rows": 198,
+          "mean_archived_cost": 0.012230622727272728
+        }
+      },
+      "uniform_random_expected_correct": 104.10526315789474,
+      "oracle_correct": 198,
+      "jointly_priced_requests": 198
+    }
+  ]
+}

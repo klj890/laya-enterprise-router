@@ -1,0 +1,40 @@
+{
+  "study": "record-alignment",
+  "start": "2026-12-12T17:22:19.762+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_record_alignment.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/record-alignment-2026-12-12/results.json"
+  ],
+  "cwd": "project root",
+  "environment": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "runner_sha256": "1600e22a05669bdaaf0db75231db4d8c09cbcc2c71d1d3ca9e03aad8bfdcc7f6",
+  "code_sha256": "27117a0e70153594666d63ecac745b66e81558c3d50699f155e1a78c0aba83ee",
+  "plan_sha256": "745a73f9ef88d96fa874b0e93cb3a3fd352c5a935ab70f0a549fa1ebf420ec75",
+  "os": "Darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "python": "3.13.2",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.17.0",
+    "numpy": "2.5.3",
+    "laya": "0.3.21",
+    "tokenizers": "0.23.2"
+  },
+  "mps_available": true,
+  "returncode": 0,
+  "stdout": "A 157 224 295 191 26 248 26 924 253 57\nB 159 195 134 177 33 181 22 1078 226 62\nC 161 212 175 311 33 168 22 1408 317 60\nD 161 214 191 354 33 169 23 1622 384 61\nE 161 213 191 384 33 169 22 1568 380 62\nF 159 208 172 257 33 166 23 1367 262 59\n",
+  "stderr": "\nLoading weights:   0%|          | 0/199 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 199/199 [00:00<00:00, 17651.08it/s]\n",
+  "result_sha256": "c03944face8f5866a344ef9f156e55948b0e10b49b5e91de556c53a1331393f8",
+  "finish": "2026-12-12T17:23:22.995+08:00",
+  "process_seconds": 63.22269620899897
+}

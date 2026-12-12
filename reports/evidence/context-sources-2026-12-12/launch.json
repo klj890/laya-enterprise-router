@@ -1,0 +1,34 @@
+{
+  "study": "context-sources",
+  "start": "2026-12-12T17:47:35.346+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_context_sources.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/context-sources-2026-12-12/results.json"
+  ],
+  "cwd": "project root",
+  "environment": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "runner_sha256": "1600e22a05669bdaaf0db75231db4d8c09cbcc2c71d1d3ca9e03aad8bfdcc7f6",
+  "code_sha256": "be76d0dc01541b994a6a27b61ee32a2b6ab27a855f7c5784768715a2ead87412",
+  "plan_sha256": "7881693d7836a1306163b3b05902f2d017a5958d3eb21f328eae24566f4a421e",
+  "os": "Darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "python": "3.13.2",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.17.0",
+    "numpy": "2.5.3",
+    "laya": "0.3.21",
+    "tokenizers": "0.23.2"
+  },
+  "mps_available": true
+}

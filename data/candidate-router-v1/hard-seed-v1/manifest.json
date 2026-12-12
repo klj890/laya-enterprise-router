@@ -1,0 +1,44 @@
+{
+  "data_ready": true,
+  "domain_counts": {
+    "clarification": 12,
+    "constraint_selection": 12,
+    "context_aggregation": 12,
+    "policy_resolution": 12,
+    "state_arithmetic": 12
+  },
+  "execution_ready": false,
+  "expansion_gates": {
+    "audit_difficulty_first": "strict_pass_at_most_24_of_60",
+    "pause_expansion": "strict_pass_at_least_57_of_60_and_semantic_failures_at_most_3",
+    "run_9b": "at_least_6_semantic_failures_across_at_least_2_domains"
+  },
+  "family_count": 15,
+  "files": {
+    "requests/train.jsonl": "bb29dc9ff8c89788574c8a9631e618e91a8d16f113432c666d07ba40eb8d794e",
+    "requests/validation.jsonl": "bc4c4aac721a14fc49ffb43b9ff7400587d57f8659a34020d69cd1414d104f8d",
+    "rubrics.jsonl": "7accadb741b82752abca2d2f4924eab39fd755cbc8380fb5b2b9701e2e38a98c",
+    "verifiers.jsonl": "cc27d9b55dfd976e3ec8fd64b49d436aeeead17035d3f9c6a9cdea1cfd901833"
+  },
+  "input_max_tokens_recommended": 4096,
+  "input_policy": "generated_in_memory_no_existing_partition_reads",
+  "max_new_tokens_recommended": 128,
+  "outcome_count": 0,
+  "partition_counts": {
+    "train": 40,
+    "validation": 20
+  },
+  "protocol_source_sha256": "27d40e89b72f0a40b535acd565e97d058091fff35498c4e819d5d7ffe493e21c",
+  "provenance": "ai_synthetic",
+  "request_count": 60,
+  "schema_version": "hard-seed-v1",
+  "schemas": {
+    "hard-manifest.schema.json": "54d84e0394a9946baecae8d824981b3b3015f92263e9f3d56b5d2320f4ad9956",
+    "hard-request.schema.json": "127e31bbb712b86d6ee06de3b779da45d70b0becbd04c99c8de6158074c8b7fb",
+    "hard-rubric.schema.json": "9e163259fcbf514efc672e7e13419dae80c045c88dfc8d4ac2c2a169a13006c7",
+    "hard-verifier.schema.json": "feba9228cb05bc8d3ec2e41ed93b5e2f5c95547888ac76196ebcf6891533c06e"
+  },
+  "scope": "ai_synthetic_feasibility_only",
+  "training_ready": false,
+  "verifier_source_sha256": "eab12da53a61cdf139cd7882bf97f90ba8da8b95260c7d9b9405100401a9a349"
+}

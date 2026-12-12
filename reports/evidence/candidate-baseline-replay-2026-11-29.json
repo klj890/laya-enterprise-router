@@ -1,0 +1,56 @@
+{
+  "requests": 120,
+  "strict_pass_count": {
+    "fixed_4b": 67,
+    "fixed_9b": 68,
+    "source_rule": 67,
+    "random_seed_42": 69,
+    "oracle": 81
+  },
+  "four_b_selections": {
+    "fixed_4b": 120,
+    "fixed_9b": 0,
+    "source_rule": 40,
+    "random_seed_42": 57
+  },
+  "per_source": {
+    "ifeval": {
+      "requests": 40,
+      "fixed_4b": 31,
+      "fixed_9b": 32,
+      "source_rule": 31,
+      "random_seed_42": 32,
+      "oracle": 36
+    },
+    "gsm8k": {
+      "requests": 40,
+      "fixed_4b": 21,
+      "fixed_9b": 21,
+      "source_rule": 21,
+      "random_seed_42": 22,
+      "oracle": 24
+    },
+    "bbh": {
+      "requests": 40,
+      "fixed_4b": 15,
+      "fixed_9b": 15,
+      "source_rule": 15,
+      "random_seed_42": 15,
+      "oracle": 21
+    }
+  },
+  "uniform_random_expected_pass_count": 67.5,
+  "oracle_gate": {
+    "required_rate": 0.8,
+    "passed": false
+  },
+  "scope": "retrospective CPU replay of frozen public screening_dev, batch-8 outcome labels",
+  "source_rule": "4B for IFEval, 9B for other sources; retrospective comparator",
+  "outcomes_sha256": {
+    "4b": "cfac594723e49af3a85e41fbe2a9e773f3e661a0df8e1b82028b4273de7e81b0",
+    "9b": "65cd92c61509ec08ea4ac80df5505503e21a92aa98d5207625de7a1589a17aee"
+  },
+  "cost": null,
+  "online_latency": null,
+  "training_ready": false
+}

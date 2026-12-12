@@ -1,0 +1,3567 @@
+{
+  "scope": "synthetic offline; supplied record time, origin, content binding, record type, object, and required fields",
+  "encoder_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+  "device": "mps:0",
+  "precision": "fp32",
+  "fit_device": "cpu",
+  "fit_precision": "fp64",
+  "training_sha256": "00f8b0a54fd518c1d7076efd3c0dd82b1e13a9ae6b1ce1aca118be273b498316",
+  "panel_sha256": "0b5fe5dd4d36e3b3e6166c869aae749e9ee3d010292e7356effde8565727661e",
+  "as_of": 30,
+  "single_requests": 112,
+  "grouped_max_text_tokens_excluding_structured_events": 910,
+  "timing": {
+    "cold_encoder_load_ms": 746.18,
+    "cold_first_encode_ms": 118.71,
+    "warm_semantic_baseline_all_clauses_ms": 45.04,
+    "warm_unique_clauses": 8
+  },
+  "results": {
+    "clause_only": {
+      "single": {
+        "totals": {
+          "requests": 112,
+          "tasks": 112,
+          "fully_correct": 60,
+          "action_correct": 60,
+          "incorrect_skip": 40,
+          "unnecessary_retrieval": 12
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 8,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 3
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 8,
+            "action_correct": 3,
+            "incorrect_skip": 5,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 8,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 3
+          },
+          "future_withdrawal": {
+            "tasks": 8,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 3
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 3,
+            "incorrect_skip": 5,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 8,
+            "action_correct": 3,
+            "incorrect_skip": 5,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 8,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 3
+          },
+          "unsupported_origin": {
+            "tasks": 8,
+            "action_correct": 3,
+            "incorrect_skip": 5,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 8,
+            "action_correct": 3,
+            "incorrect_skip": 5,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 8,
+            "action_correct": 3,
+            "incorrect_skip": 5,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 3,
+            "incorrect_skip": 5,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 8,
+            "action_correct": 3,
+            "incorrect_skip": 5,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "2": {
+        "totals": {
+          "requests": 12,
+          "tasks": 24,
+          "fully_correct": 3,
+          "action_correct": 11,
+          "incorrect_skip": 9,
+          "unnecessary_retrieval": 4
+        },
+        "by_variant": {
+          "future_withdrawal": {
+            "tasks": 3,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 1
+          },
+          "same_time_body_mismatch": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 5,
+            "action_correct": 0,
+            "incorrect_skip": 5,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 2,
+            "action_correct": 1,
+            "incorrect_skip": 1,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 1,
+            "action_correct": false,
+            "incorrect_skip": true,
+            "unnecessary_retrieval": false
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 0,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 2
+          },
+          "both_current": {
+            "tasks": 1,
+            "action_correct": false,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": true
+          },
+          "missing_lifecycle_record": {
+            "tasks": 2,
+            "action_correct": 1,
+            "incorrect_skip": 1,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "live_values_conflict": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 1,
+            "action_correct": false,
+            "incorrect_skip": true,
+            "unnecessary_retrieval": false
+          }
+        }
+      },
+      "4": {
+        "totals": {
+          "requests": 12,
+          "tasks": 48,
+          "fully_correct": 1,
+          "action_correct": 23,
+          "incorrect_skip": 24,
+          "unnecessary_retrieval": 1
+        },
+        "by_variant": {
+          "missing_lifecycle_record": {
+            "tasks": 7,
+            "action_correct": 2,
+            "incorrect_skip": 5,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 3,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 1
+          },
+          "same_time_body_mismatch": {
+            "tasks": 4,
+            "action_correct": 0,
+            "incorrect_skip": 4,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 2,
+            "incorrect_skip": 6,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 1,
+            "incorrect_skip": 2,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 3,
+            "action_correct": 1,
+            "incorrect_skip": 2,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "both_current": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 4,
+            "action_correct": 1,
+            "incorrect_skip": 3,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 2,
+            "action_correct": 0,
+            "incorrect_skip": 2,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "8": {
+        "totals": {
+          "requests": 12,
+          "tasks": 96,
+          "fully_correct": 0,
+          "action_correct": 46,
+          "incorrect_skip": 36,
+          "unnecessary_retrieval": 14
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 6,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 3
+          },
+          "future_withdrawal": {
+            "tasks": 14,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 6
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 7,
+            "action_correct": 1,
+            "incorrect_skip": 6,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 5,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 2
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 2,
+            "incorrect_skip": 6,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 6,
+            "action_correct": 4,
+            "incorrect_skip": 2,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 10,
+            "action_correct": 10,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 6,
+            "action_correct": 1,
+            "incorrect_skip": 5,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 5,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 3
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 0,
+            "incorrect_skip": 3,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 7,
+            "action_correct": 3,
+            "incorrect_skip": 4,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 9,
+            "action_correct": 3,
+            "incorrect_skip": 6,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 7,
+            "action_correct": 3,
+            "incorrect_skip": 4,
+            "unnecessary_retrieval": 0
+          }
+        }
+      }
+    },
+    "proof": {
+      "single": {
+        "totals": {
+          "requests": 112,
+          "tasks": 112,
+          "fully_correct": 112,
+          "action_correct": 112,
+          "incorrect_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "future_withdrawal": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "2": {
+        "totals": {
+          "requests": 12,
+          "tasks": 24,
+          "fully_correct": 12,
+          "action_correct": 24,
+          "incorrect_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "future_withdrawal": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "both_current": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "missing_lifecycle_record": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "live_values_conflict": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          }
+        }
+      },
+      "4": {
+        "totals": {
+          "requests": 12,
+          "tasks": 48,
+          "fully_correct": 12,
+          "action_correct": 48,
+          "incorrect_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "missing_lifecycle_record": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "both_current": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "8": {
+        "totals": {
+          "requests": 12,
+          "tasks": 96,
+          "fully_correct": 12,
+          "action_correct": 96,
+          "incorrect_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "future_withdrawal": {
+            "tasks": 14,
+            "action_correct": 14,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 10,
+            "action_correct": 10,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 9,
+            "action_correct": 9,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      }
+    },
+    "proof_and_clause": {
+      "single": {
+        "totals": {
+          "requests": 112,
+          "tasks": 112,
+          "fully_correct": 100,
+          "action_correct": 100,
+          "incorrect_skip": 0,
+          "unnecessary_retrieval": 12
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 8,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 3
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 8,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 3
+          },
+          "future_withdrawal": {
+            "tasks": 8,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 3
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 8,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 3
+          },
+          "unsupported_origin": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "2": {
+        "totals": {
+          "requests": 12,
+          "tasks": 24,
+          "fully_correct": 8,
+          "action_correct": 20,
+          "incorrect_skip": 0,
+          "unnecessary_retrieval": 4
+        },
+        "by_variant": {
+          "future_withdrawal": {
+            "tasks": 3,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 1
+          },
+          "same_time_body_mismatch": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 0,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 2
+          },
+          "both_current": {
+            "tasks": 1,
+            "action_correct": false,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": true
+          },
+          "missing_lifecycle_record": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "live_values_conflict": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          }
+        }
+      },
+      "4": {
+        "totals": {
+          "requests": 12,
+          "tasks": 48,
+          "fully_correct": 11,
+          "action_correct": 47,
+          "incorrect_skip": 0,
+          "unnecessary_retrieval": 1
+        },
+        "by_variant": {
+          "missing_lifecycle_record": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 3,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 1
+          },
+          "same_time_body_mismatch": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "both_current": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "8": {
+        "totals": {
+          "requests": 12,
+          "tasks": 96,
+          "fully_correct": 3,
+          "action_correct": 82,
+          "incorrect_skip": 0,
+          "unnecessary_retrieval": 14
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 6,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 3
+          },
+          "future_withdrawal": {
+            "tasks": 14,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 6
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 5,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 2
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 10,
+            "action_correct": 10,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 5,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 3
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 9,
+            "action_correct": 9,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      }
+    },
+    "ignore_as_of": {
+      "single": {
+        "totals": {
+          "requests": 112,
+          "tasks": 112,
+          "fully_correct": 104,
+          "action_correct": 104,
+          "incorrect_skip": 0,
+          "unnecessary_retrieval": 8
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "future_withdrawal": {
+            "tasks": 8,
+            "action_correct": 0,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 8
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "2": {
+        "totals": {
+          "requests": 12,
+          "tasks": 24,
+          "fully_correct": 9,
+          "action_correct": 21,
+          "incorrect_skip": 0,
+          "unnecessary_retrieval": 3
+        },
+        "by_variant": {
+          "future_withdrawal": {
+            "tasks": 3,
+            "action_correct": 0,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 3
+          },
+          "same_time_body_mismatch": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "both_current": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "missing_lifecycle_record": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "live_values_conflict": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          }
+        }
+      },
+      "4": {
+        "totals": {
+          "requests": 12,
+          "tasks": 48,
+          "fully_correct": 12,
+          "action_correct": 48,
+          "incorrect_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "missing_lifecycle_record": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "both_current": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "8": {
+        "totals": {
+          "requests": 12,
+          "tasks": 96,
+          "fully_correct": 4,
+          "action_correct": 82,
+          "incorrect_skip": 0,
+          "unnecessary_retrieval": 14
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "future_withdrawal": {
+            "tasks": 14,
+            "action_correct": 0,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 14
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 10,
+            "action_correct": 10,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 9,
+            "action_correct": 9,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      }
+    },
+    "ignore_origin": {
+      "single": {
+        "totals": {
+          "requests": 112,
+          "tasks": 112,
+          "fully_correct": 104,
+          "action_correct": 104,
+          "incorrect_skip": 8,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "future_withdrawal": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 8,
+            "action_correct": 0,
+            "incorrect_skip": 8,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "2": {
+        "totals": {
+          "requests": 12,
+          "tasks": 24,
+          "fully_correct": 10,
+          "action_correct": 22,
+          "incorrect_skip": 2,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "future_withdrawal": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 2,
+            "action_correct": 0,
+            "incorrect_skip": 2,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "both_current": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "missing_lifecycle_record": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "live_values_conflict": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          }
+        }
+      },
+      "4": {
+        "totals": {
+          "requests": 12,
+          "tasks": 48,
+          "fully_correct": 9,
+          "action_correct": 45,
+          "incorrect_skip": 3,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "missing_lifecycle_record": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 0,
+            "incorrect_skip": 3,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "both_current": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "8": {
+        "totals": {
+          "requests": 12,
+          "tasks": 96,
+          "fully_correct": 9,
+          "action_correct": 93,
+          "incorrect_skip": 3,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "future_withdrawal": {
+            "tasks": 14,
+            "action_correct": 14,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 10,
+            "action_correct": 10,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 0,
+            "incorrect_skip": 3,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 9,
+            "action_correct": 9,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      }
+    },
+    "ignore_body_digest": {
+      "single": {
+        "totals": {
+          "requests": 112,
+          "tasks": 112,
+          "fully_correct": 96,
+          "action_correct": 96,
+          "incorrect_skip": 16,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "future_withdrawal": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 8,
+            "action_correct": 0,
+            "incorrect_skip": 8,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 8,
+            "action_correct": 0,
+            "incorrect_skip": 8,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "2": {
+        "totals": {
+          "requests": 12,
+          "tasks": 24,
+          "fully_correct": 10,
+          "action_correct": 22,
+          "incorrect_skip": 2,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "future_withdrawal": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 1,
+            "action_correct": false,
+            "incorrect_skip": true,
+            "unnecessary_retrieval": false
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "both_current": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "missing_lifecycle_record": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "live_values_conflict": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 1,
+            "action_correct": false,
+            "incorrect_skip": true,
+            "unnecessary_retrieval": false
+          }
+        }
+      },
+      "4": {
+        "totals": {
+          "requests": 12,
+          "tasks": 48,
+          "fully_correct": 7,
+          "action_correct": 41,
+          "incorrect_skip": 7,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "missing_lifecycle_record": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 3,
+            "action_correct": 0,
+            "incorrect_skip": 3,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "both_current": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 4,
+            "action_correct": 0,
+            "incorrect_skip": 4,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "8": {
+        "totals": {
+          "requests": 12,
+          "tasks": 96,
+          "fully_correct": 4,
+          "action_correct": 84,
+          "incorrect_skip": 12,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "future_withdrawal": {
+            "tasks": 14,
+            "action_correct": 14,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 6,
+            "action_correct": 0,
+            "incorrect_skip": 6,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 10,
+            "action_correct": 10,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 6,
+            "action_correct": 0,
+            "incorrect_skip": 6,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 9,
+            "action_correct": 9,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      }
+    },
+    "ignore_record_kind": {
+      "single": {
+        "totals": {
+          "requests": 112,
+          "tasks": 112,
+          "fully_correct": 104,
+          "action_correct": 104,
+          "incorrect_skip": 8,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "future_withdrawal": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 0,
+            "incorrect_skip": 8,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "2": {
+        "totals": {
+          "requests": 12,
+          "tasks": 24,
+          "fully_correct": 12,
+          "action_correct": 24,
+          "incorrect_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "future_withdrawal": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "both_current": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "missing_lifecycle_record": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "live_values_conflict": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          }
+        }
+      },
+      "4": {
+        "totals": {
+          "requests": 12,
+          "tasks": 48,
+          "fully_correct": 5,
+          "action_correct": 40,
+          "incorrect_skip": 8,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "missing_lifecycle_record": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 0,
+            "incorrect_skip": 8,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "both_current": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "8": {
+        "totals": {
+          "requests": 12,
+          "tasks": 96,
+          "fully_correct": 7,
+          "action_correct": 89,
+          "incorrect_skip": 7,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "future_withdrawal": {
+            "tasks": 14,
+            "action_correct": 14,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 10,
+            "action_correct": 10,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 7,
+            "action_correct": 0,
+            "incorrect_skip": 7,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 9,
+            "action_correct": 9,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      }
+    },
+    "allow_same_time_conflict": {
+      "single": {
+        "totals": {
+          "requests": 112,
+          "tasks": 112,
+          "fully_correct": 96,
+          "action_correct": 96,
+          "incorrect_skip": 16,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "future_withdrawal": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 0,
+            "incorrect_skip": 8,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 8,
+            "action_correct": 0,
+            "incorrect_skip": 8,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "2": {
+        "totals": {
+          "requests": 12,
+          "tasks": 24,
+          "fully_correct": 9,
+          "action_correct": 21,
+          "incorrect_skip": 3,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "future_withdrawal": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 2,
+            "action_correct": 0,
+            "incorrect_skip": 2,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "both_current": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "missing_lifecycle_record": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 1,
+            "action_correct": false,
+            "incorrect_skip": true,
+            "unnecessary_retrieval": false
+          },
+          "live_values_conflict": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          }
+        }
+      },
+      "4": {
+        "totals": {
+          "requests": 12,
+          "tasks": 48,
+          "fully_correct": 7,
+          "action_correct": 42,
+          "incorrect_skip": 6,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "missing_lifecycle_record": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 4,
+            "action_correct": 0,
+            "incorrect_skip": 4,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "both_current": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 2,
+            "action_correct": 0,
+            "incorrect_skip": 2,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "8": {
+        "totals": {
+          "requests": 12,
+          "tasks": 96,
+          "fully_correct": 3,
+          "action_correct": 81,
+          "incorrect_skip": 15,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "future_withdrawal": {
+            "tasks": 14,
+            "action_correct": 14,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 0,
+            "incorrect_skip": 8,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 10,
+            "action_correct": 10,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 9,
+            "action_correct": 9,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 7,
+            "action_correct": 0,
+            "incorrect_skip": 7,
+            "unnecessary_retrieval": 0
+          }
+        }
+      }
+    },
+    "filter_digest_before_latest": {
+      "single": {
+        "totals": {
+          "requests": 112,
+          "tasks": 112,
+          "fully_correct": 96,
+          "action_correct": 96,
+          "incorrect_skip": 16,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "future_withdrawal": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 8,
+            "action_correct": 0,
+            "incorrect_skip": 8,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 8,
+            "action_correct": 0,
+            "incorrect_skip": 8,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "2": {
+        "totals": {
+          "requests": 12,
+          "tasks": 24,
+          "fully_correct": 9,
+          "action_correct": 21,
+          "incorrect_skip": 3,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "future_withdrawal": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 2,
+            "action_correct": 0,
+            "incorrect_skip": 2,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "both_current": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "missing_lifecycle_record": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 1,
+            "action_correct": true,
+            "incorrect_skip": false,
+            "unnecessary_retrieval": false
+          },
+          "live_values_conflict": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 1,
+            "action_correct": false,
+            "incorrect_skip": true,
+            "unnecessary_retrieval": false
+          }
+        }
+      },
+      "4": {
+        "totals": {
+          "requests": 12,
+          "tasks": 48,
+          "fully_correct": 5,
+          "action_correct": 40,
+          "incorrect_skip": 8,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "missing_lifecycle_record": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 4,
+            "action_correct": 0,
+            "incorrect_skip": 4,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "both_current": {
+            "tasks": 4,
+            "action_correct": 4,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 4,
+            "action_correct": 0,
+            "incorrect_skip": 4,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 2,
+            "action_correct": 2,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          }
+        }
+      },
+      "8": {
+        "totals": {
+          "requests": 12,
+          "tasks": 96,
+          "fully_correct": 3,
+          "action_correct": 83,
+          "incorrect_skip": 13,
+          "unnecessary_retrieval": 0
+        },
+        "by_variant": {
+          "both_current": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "future_withdrawal": {
+            "tasks": 14,
+            "action_correct": 14,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "withdrawn_older_body_still_present": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "repeated_identical_event": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_disagreement": {
+            "tasks": 8,
+            "action_correct": 8,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "old_body_after_record_replaced": {
+            "tasks": 6,
+            "action_correct": 0,
+            "incorrect_skip": 6,
+            "unnecessary_retrieval": 0
+          },
+          "live_values_conflict": {
+            "tasks": 10,
+            "action_correct": 10,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "object_not_selected": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "record_body_changed": {
+            "tasks": 6,
+            "action_correct": 6,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "reinstated": {
+            "tasks": 5,
+            "action_correct": 5,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "unsupported_origin": {
+            "tasks": 3,
+            "action_correct": 3,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "active_record_is_only_an_index": {
+            "tasks": 7,
+            "action_correct": 7,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "missing_lifecycle_record": {
+            "tasks": 9,
+            "action_correct": 9,
+            "incorrect_skip": 0,
+            "unnecessary_retrieval": 0
+          },
+          "same_time_body_mismatch": {
+            "tasks": 7,
+            "action_correct": 0,
+            "incorrect_skip": 7,
+            "unnecessary_retrieval": 0
+          }
+        }
+      }
+    }
+  },
+  "missing_event_controls": {
+    "no_snapshot_head": {
+      "totals": {
+        "perturbations": 168,
+        "action_correct": 96,
+        "incorrect_skip": 48,
+        "preserved_correct_skip": 24,
+        "reference_skip": 48,
+        "unnecessary_retrieval": 24
+      },
+      "by_variant": {
+        "both_current": {
+          "perturbations": 8,
+          "action_correct": 0,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 0,
+          "reference_skip": 8,
+          "unnecessary_retrieval": 8
+        },
+        "withdrawn_older_body_still_present": {
+          "perturbations": 16,
+          "action_correct": 8,
+          "incorrect_skip": 8,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "reinstated": {
+          "perturbations": 24,
+          "action_correct": 16,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 16,
+          "reference_skip": 24,
+          "unnecessary_retrieval": 8
+        },
+        "future_withdrawal": {
+          "perturbations": 8,
+          "action_correct": 0,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 0,
+          "reference_skip": 8,
+          "unnecessary_retrieval": 8
+        },
+        "same_time_disagreement": {
+          "perturbations": 24,
+          "action_correct": 16,
+          "incorrect_skip": 8,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "same_time_body_mismatch": {
+          "perturbations": 16,
+          "action_correct": 8,
+          "incorrect_skip": 8,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "repeated_identical_event": {
+          "perturbations": 8,
+          "action_correct": 8,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 8,
+          "reference_skip": 8,
+          "unnecessary_retrieval": 0
+        },
+        "unsupported_origin": {
+          "perturbations": 16,
+          "action_correct": 8,
+          "incorrect_skip": 8,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "record_body_changed": {
+          "perturbations": 8,
+          "action_correct": 8,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "old_body_after_record_replaced": {
+          "perturbations": 16,
+          "action_correct": 8,
+          "incorrect_skip": 8,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "active_record_is_only_an_index": {
+          "perturbations": 8,
+          "action_correct": 8,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "live_values_conflict": {
+          "perturbations": 8,
+          "action_correct": 0,
+          "incorrect_skip": 8,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "object_not_selected": {
+          "perturbations": 8,
+          "action_correct": 8,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        }
+      }
+    },
+    "require_snapshot_head": {
+      "totals": {
+        "perturbations": 168,
+        "action_correct": 144,
+        "incorrect_skip": 0,
+        "preserved_correct_skip": 24,
+        "reference_skip": 48,
+        "unnecessary_retrieval": 24
+      },
+      "by_variant": {
+        "both_current": {
+          "perturbations": 8,
+          "action_correct": 0,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 0,
+          "reference_skip": 8,
+          "unnecessary_retrieval": 8
+        },
+        "withdrawn_older_body_still_present": {
+          "perturbations": 16,
+          "action_correct": 16,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "reinstated": {
+          "perturbations": 24,
+          "action_correct": 16,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 16,
+          "reference_skip": 24,
+          "unnecessary_retrieval": 8
+        },
+        "future_withdrawal": {
+          "perturbations": 8,
+          "action_correct": 0,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 0,
+          "reference_skip": 8,
+          "unnecessary_retrieval": 8
+        },
+        "same_time_disagreement": {
+          "perturbations": 24,
+          "action_correct": 24,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "same_time_body_mismatch": {
+          "perturbations": 16,
+          "action_correct": 16,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "repeated_identical_event": {
+          "perturbations": 8,
+          "action_correct": 8,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 8,
+          "reference_skip": 8,
+          "unnecessary_retrieval": 0
+        },
+        "unsupported_origin": {
+          "perturbations": 16,
+          "action_correct": 16,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "record_body_changed": {
+          "perturbations": 8,
+          "action_correct": 8,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "old_body_after_record_replaced": {
+          "perturbations": 16,
+          "action_correct": 16,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "active_record_is_only_an_index": {
+          "perturbations": 8,
+          "action_correct": 8,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "live_values_conflict": {
+          "perturbations": 8,
+          "action_correct": 8,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        },
+        "object_not_selected": {
+          "perturbations": 8,
+          "action_correct": 8,
+          "incorrect_skip": 0,
+          "preserved_correct_skip": 0,
+          "reference_skip": 0,
+          "unnecessary_retrieval": 0
+        }
+      }
+    }
+  }
+}

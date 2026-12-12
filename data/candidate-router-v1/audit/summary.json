@@ -1,0 +1,83 @@
+{
+  "status": "passed",
+  "request_count": 3234,
+  "connected_group_count": 1276,
+  "split_counts": {
+    "train": 2046,
+    "validation": 539,
+    "calibration-fit": 329,
+    "calibration-cert": 320
+  },
+  "source_counts": {
+    "data-v3": 1800,
+    "followbench": 893,
+    "ifeval": 541
+  },
+  "screening": {
+    "scope": "pattern_screening_only_not_privacy_or_secret_absence_guarantee",
+    "public_person_names": "not_classified_as_customer_pii",
+    "finding_count": 6,
+    "review_required": true,
+    "findings": [
+      {
+        "request_id": "followbench:zh:mixed:8:0",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:1",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:2",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:3",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:4",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:5",
+        "category": "email"
+      }
+    ]
+  },
+  "shadow_test": "not_constructed",
+  "outcome_count": 0,
+  "training_ready": false,
+  "provenance_screening": {
+    "scope": "pattern_screening_only_not_privacy_or_secret_absence_guarantee",
+    "public_person_names": "not_classified_as_customer_pii",
+    "finding_count": 6,
+    "review_required": true,
+    "findings": [
+      {
+        "request_id": "followbench:zh:mixed:8:0",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:1",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:2",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:3",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:4",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:5",
+        "category": "email"
+      }
+    ]
+  }
+}

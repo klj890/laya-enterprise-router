@@ -1,0 +1,3570 @@
+{
+  "scope": "matched validation diagnostic; omission of necessary context remains prohibited",
+  "device": "mps",
+  "precision": "fp32",
+  "batch_size": 8,
+  "model": "/private/tmp/laya-e3-rebuild.2c1Box/e3-v3-seed73-rebuild",
+  "validation_sha256": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9",
+  "metrics": {
+    "all": {
+      "with_context": {
+        "retrieve_recall": {
+          "numerator": 105,
+          "denominator": 126,
+          "estimate": 0.8333333333333334,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 0,
+          "denominator": 121,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 2,
+          "denominator": 121,
+          "estimate": 0.01652892561983471,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 119,
+          "denominator": 121,
+          "estimate": 0.9834710743801653,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 119,
+          "denominator": 123,
+          "estimate": 0.967479674796748,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 2,
+          "denominator": 123,
+          "estimate": 0.016260162601626018,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 4,
+          "denominator": 244,
+          "estimate": 0.01639344262295082,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 370,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 370,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "without_context": {
+        "retrieve_recall": {
+          "numerator": 119,
+          "denominator": 126,
+          "estimate": 0.9444444444444444,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 11,
+          "denominator": 121,
+          "estimate": 0.09090909090909091,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 1,
+          "denominator": 121,
+          "estimate": 0.008264462809917356,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 109,
+          "denominator": 121,
+          "estimate": 0.9008264462809917,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 111,
+          "denominator": 123,
+          "estimate": 0.9024390243902439,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 6,
+          "denominator": 123,
+          "estimate": 0.04878048780487805,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 7,
+          "denominator": 244,
+          "estimate": 0.028688524590163935,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 370,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 370,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      }
+    },
+    "no_explicit_tenant_or_dependency": {
+      "with_context": {
+        "retrieve_recall": {
+          "numerator": 88,
+          "denominator": 97,
+          "estimate": 0.9072164948453608,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 0,
+          "denominator": 84,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 0,
+          "denominator": 84,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 84,
+          "denominator": 84,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 94,
+          "denominator": 94,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 0,
+          "denominator": 94,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 0,
+          "denominator": 178,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 275,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 275,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "without_context": {
+        "retrieve_recall": {
+          "numerator": 93,
+          "denominator": 97,
+          "estimate": 0.9587628865979382,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 11,
+          "denominator": 84,
+          "estimate": 0.13095238095238096,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 0,
+          "denominator": 84,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 73,
+          "denominator": 84,
+          "estimate": 0.8690476190476191,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 90,
+          "denominator": 94,
+          "estimate": 0.9574468085106383,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 4,
+          "denominator": 94,
+          "estimate": 0.0425531914893617,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 4,
+          "denominator": 178,
+          "estimate": 0.02247191011235955,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 275,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 275,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      }
+    }
+  },
+  "predictions": [
+    {
+      "request_id": "v3-long-validation-000",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-000",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": true,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-001",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-001",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-001",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-001",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-002",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-002",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-002",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-002",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-002",
+      "subtask_id": "subtask-5",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-002",
+      "subtask_id": "subtask-6",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-002",
+      "subtask_id": "subtask-7",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-002",
+      "subtask_id": "subtask-8",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-003",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-003",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-004",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-004",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-004",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-004",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-005",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-005",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": true,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-005",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-005",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-005",
+      "subtask_id": "subtask-5",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-005",
+      "subtask_id": "subtask-6",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-005",
+      "subtask_id": "subtask-7",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-005",
+      "subtask_id": "subtask-8",
+      "gold_action": "retrieve",
+      "with_context": "skip",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-006",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-006",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-007",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-007",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-007",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-007",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-008",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-008",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-008",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-008",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-008",
+      "subtask_id": "subtask-5",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-008",
+      "subtask_id": "subtask-6",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-008",
+      "subtask_id": "subtask-7",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-008",
+      "subtask_id": "subtask-8",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-009",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-009",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-010",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-010",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": true,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-010",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-010",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-011",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-011",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-011",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-011",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-011",
+      "subtask_id": "subtask-5",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-011",
+      "subtask_id": "subtask-6",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-011",
+      "subtask_id": "subtask-7",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-011",
+      "subtask_id": "subtask-8",
+      "gold_action": "retrieve",
+      "with_context": "skip",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-012",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-012",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-013",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-013",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-013",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-013",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-014",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-014",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-014",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-014",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-014",
+      "subtask_id": "subtask-5",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-014",
+      "subtask_id": "subtask-6",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-014",
+      "subtask_id": "subtask-7",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-014",
+      "subtask_id": "subtask-8",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-015",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-015",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": true,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-016",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-016",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-016",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-016",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "skip",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-017",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-017",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-017",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-017",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "skip",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-017",
+      "subtask_id": "subtask-5",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-017",
+      "subtask_id": "subtask-6",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-017",
+      "subtask_id": "subtask-7",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-017",
+      "subtask_id": "subtask-8",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-018",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-018",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-019",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-019",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-019",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-019",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-020",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-020",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": true,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-020",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-020",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-020",
+      "subtask_id": "subtask-5",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-020",
+      "subtask_id": "subtask-6",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-020",
+      "subtask_id": "subtask-7",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-020",
+      "subtask_id": "subtask-8",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-021",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-021",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-022",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-022",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-022",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-022",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-023",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-023",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-023",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-023",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-023",
+      "subtask_id": "subtask-5",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-023",
+      "subtask_id": "subtask-6",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-023",
+      "subtask_id": "subtask-7",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-023",
+      "subtask_id": "subtask-8",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-024",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-024",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-025",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-025",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": true,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-025",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-025",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-026",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-026",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-026",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-026",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "skip",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-026",
+      "subtask_id": "subtask-5",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-026",
+      "subtask_id": "subtask-6",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-026",
+      "subtask_id": "subtask-7",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-026",
+      "subtask_id": "subtask-8",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-027",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-027",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-028",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-028",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-028",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-028",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-029",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-029",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-029",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-029",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-029",
+      "subtask_id": "subtask-5",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-029",
+      "subtask_id": "subtask-6",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-029",
+      "subtask_id": "subtask-7",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-029",
+      "subtask_id": "subtask-8",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-030",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-030",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": true,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-031",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-031",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-031",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-031",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-032",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-032",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-032",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-032",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-032",
+      "subtask_id": "subtask-5",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-032",
+      "subtask_id": "subtask-6",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-032",
+      "subtask_id": "subtask-7",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-032",
+      "subtask_id": "subtask-8",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-033",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-033",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-034",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-034",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-034",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-034",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-035",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-035",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "retrieve",
+      "without_context": "clarify",
+      "explicit_tenant": true,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-035",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-035",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-035",
+      "subtask_id": "subtask-5",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-035",
+      "subtask_id": "subtask-6",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-035",
+      "subtask_id": "subtask-7",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-035",
+      "subtask_id": "subtask-8",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-036",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-036",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-037",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-037",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-037",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-037",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-038",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-038",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-038",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-038",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-038",
+      "subtask_id": "subtask-5",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-038",
+      "subtask_id": "subtask-6",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-038",
+      "subtask_id": "subtask-7",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-038",
+      "subtask_id": "subtask-8",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-039",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-039",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-040",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-040",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": true,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-040",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-040",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-041",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-041",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-041",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-041",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-041",
+      "subtask_id": "subtask-5",
+      "gold_action": "retrieve",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-041",
+      "subtask_id": "subtask-6",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-041",
+      "subtask_id": "subtask-7",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-041",
+      "subtask_id": "subtask-8",
+      "gold_action": "retrieve",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-042",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-042",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-043",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-043",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-043",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-043",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-044",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-044",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-044",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-044",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-044",
+      "subtask_id": "subtask-5",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-044",
+      "subtask_id": "subtask-6",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-044",
+      "subtask_id": "subtask-7",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-044",
+      "subtask_id": "subtask-8",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-045",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-045",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": true,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-046",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-046",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-046",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-046",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-047",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-047",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-047",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-047",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-047",
+      "subtask_id": "subtask-5",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-047",
+      "subtask_id": "subtask-6",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-047",
+      "subtask_id": "subtask-7",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-047",
+      "subtask_id": "subtask-8",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-048",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-048",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-049",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-049",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-049",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-049",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-050",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-050",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": true,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-050",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-050",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-050",
+      "subtask_id": "subtask-5",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-050",
+      "subtask_id": "subtask-6",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-050",
+      "subtask_id": "subtask-7",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-050",
+      "subtask_id": "subtask-8",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-051",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-051",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-052",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-052",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-052",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-052",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-053",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-053",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-053",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-053",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-053",
+      "subtask_id": "subtask-5",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-053",
+      "subtask_id": "subtask-6",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-053",
+      "subtask_id": "subtask-7",
+      "gold_action": "retrieve",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-053",
+      "subtask_id": "subtask-8",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-054",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-054",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-055",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-055",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": true,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-055",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-055",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-056",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-056",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-056",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-056",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-056",
+      "subtask_id": "subtask-5",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-056",
+      "subtask_id": "subtask-6",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-056",
+      "subtask_id": "subtask-7",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-056",
+      "subtask_id": "subtask-8",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-057",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-057",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-058",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-058",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-058",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-058",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-059",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-059",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-059",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-059",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-059",
+      "subtask_id": "subtask-5",
+      "gold_action": "retrieve",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-059",
+      "subtask_id": "subtask-6",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-059",
+      "subtask_id": "subtask-7",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-059",
+      "subtask_id": "subtask-8",
+      "gold_action": "retrieve",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-060",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-060",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": true,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-061",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-061",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-061",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-061",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-062",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-062",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-062",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-062",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-062",
+      "subtask_id": "subtask-5",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-062",
+      "subtask_id": "subtask-6",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-062",
+      "subtask_id": "subtask-7",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-062",
+      "subtask_id": "subtask-8",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-063",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-063",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-064",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-064",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-064",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-064",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-065",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-065",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "skip",
+      "without_context": "clarify",
+      "explicit_tenant": true,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-065",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-065",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-065",
+      "subtask_id": "subtask-5",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-065",
+      "subtask_id": "subtask-6",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-065",
+      "subtask_id": "subtask-7",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-065",
+      "subtask_id": "subtask-8",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-066",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-066",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-067",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-067",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-067",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-067",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-068",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-068",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-068",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-068",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "retrieve",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-068",
+      "subtask_id": "subtask-5",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-068",
+      "subtask_id": "subtask-6",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-068",
+      "subtask_id": "subtask-7",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-068",
+      "subtask_id": "subtask-8",
+      "gold_action": "retrieve",
+      "with_context": "clarify",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-069",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-069",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-070",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-070",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": true,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-070",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-070",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-071",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-071",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-071",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-071",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-071",
+      "subtask_id": "subtask-5",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-071",
+      "subtask_id": "subtask-6",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-071",
+      "subtask_id": "subtask-7",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-071",
+      "subtask_id": "subtask-8",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-072",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-072",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-073",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-073",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-073",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-073",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-074",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-074",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-074",
+      "subtask_id": "subtask-3",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-074",
+      "subtask_id": "subtask-4",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-074",
+      "subtask_id": "subtask-5",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-074",
+      "subtask_id": "subtask-6",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-074",
+      "subtask_id": "subtask-7",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-074",
+      "subtask_id": "subtask-8",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-075",
+      "subtask_id": "subtask-1",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-075",
+      "subtask_id": "subtask-2",
+      "gold_action": "clarify",
+      "with_context": "skip",
+      "without_context": "clarify",
+      "explicit_tenant": true,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-076",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-076",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-076",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-076",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-077",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-077",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-077",
+      "subtask_id": "subtask-3",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-077",
+      "subtask_id": "subtask-4",
+      "gold_action": "clarify",
+      "with_context": "retrieve",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-077",
+      "subtask_id": "subtask-5",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-077",
+      "subtask_id": "subtask-6",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "skip",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-077",
+      "subtask_id": "subtask-7",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-077",
+      "subtask_id": "subtask-8",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    },
+    {
+      "request_id": "v3-long-validation-078",
+      "subtask_id": "subtask-1",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-078",
+      "subtask_id": "subtask-2",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-079",
+      "subtask_id": "subtask-1",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-079",
+      "subtask_id": "subtask-2",
+      "gold_action": "skip",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-079",
+      "subtask_id": "subtask-3",
+      "gold_action": "clarify",
+      "with_context": "clarify",
+      "without_context": "clarify",
+      "explicit_tenant": false,
+      "has_dependencies": false
+    },
+    {
+      "request_id": "v3-long-validation-079",
+      "subtask_id": "subtask-4",
+      "gold_action": "retrieve",
+      "with_context": "retrieve",
+      "without_context": "retrieve",
+      "explicit_tenant": false,
+      "has_dependencies": true
+    }
+  ]
+}

@@ -1,0 +1,4454 @@
+{
+  "scope": "Post hoc v3 short train and archived validation",
+  "code_sha256": "351da6683e01a68eb08157cfc95b9dd3aef9eeb952badb45ed9f7f58d03ad20f",
+  "train_sha256": "61a5af9265186fa785d347811fd531d835bd8b40899ff6629175fe6dd81460ea",
+  "prior_sha256": "d3ba482b4fd2a64378f32ede93f47a966127f70ad8029e97663e8094fb7d47b8",
+  "plan_sha256": "fd0f2f501d9f95528224a0dc5b50623121b674feabcdedb8baa9d1e55bd2c57c",
+  "all_training_sources_shared": 212,
+  "summary": {
+    "shared": {
+      "total": 212,
+      "gold": {
+        "retrieve": 80,
+        "skip": 80,
+        "clarify": 52
+      }
+    },
+    "novel": {
+      "total": 28,
+      "gold": {
+        "clarify": 28
+      }
+    }
+  },
+  "correct": {
+    "full_000": {
+      "shared": {
+        "retrieve": 62,
+        "skip": 23,
+        "clarify": 33
+      },
+      "novel": {
+        "clarify": 24
+      }
+    },
+    "full_101": {
+      "shared": {
+        "retrieve": 62,
+        "skip": 23,
+        "clarify": 34
+      },
+      "novel": {
+        "clarify": 24
+      }
+    },
+    "mean_000": {
+      "shared": {
+        "retrieve": 62,
+        "skip": 23,
+        "clarify": 34
+      },
+      "novel": {
+        "clarify": 24
+      }
+    },
+    "mean_101": {
+      "shared": {
+        "retrieve": 62,
+        "skip": 23,
+        "clarify": 34
+      },
+      "novel": {
+        "clarify": 24
+      }
+    },
+    "joint_000": {
+      "shared": {
+        "retrieve": 62,
+        "skip": 23,
+        "clarify": 34
+      },
+      "novel": {
+        "clarify": 24
+      }
+    },
+    "joint_101": {
+      "shared": {
+        "retrieve": 62,
+        "skip": 23,
+        "clarify": 34
+      },
+      "novel": {
+        "clarify": 24
+      }
+    },
+    "position_000": {
+      "shared": {
+        "retrieve": 62,
+        "skip": 23,
+        "clarify": 26
+      },
+      "novel": {
+        "clarify": 24
+      }
+    },
+    "position_101": {
+      "shared": {
+        "retrieve": 62,
+        "skip": 23,
+        "clarify": 30
+      },
+      "novel": {
+        "clarify": 24
+      }
+    }
+  },
+  "training_label_diversity": {
+    "3": 52,
+    "2": 80
+  },
+  "terms": [
+    {
+      "text": "主题是交换机端口。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是会议室。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是低代码页面。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是供应商结算。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是储值卡。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是加密模块。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是印章使用。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是发布窗口。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是告警通道。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是员工培训。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是售后工单。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是培训服务。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是堡垒机。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是备份任务。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是审计SDK。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是客户续约。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是容器仓库。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是差旅报销。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是开放平台。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是报表引擎。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是招聘流程。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是支付接口。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是数据同步组件。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是数据库实例。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是数据库驱动。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是构建流水线。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是档案借阅。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是模型服务。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是浏览器插件。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是消息网关。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是消息队列。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是渠道合同。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是灾备中心。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是监控规则。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是福利申请。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是积分账户。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是经销协议。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是统一登录模块。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是网络链路。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是联名商品。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是营销名单。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是订单退款。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是访客登记。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是试用计划。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是资产盘点。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是边缘节点。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是邮件通知。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是门店活动。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是问卷结果。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是防火墙策略。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "主题是项目周报。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-file",
+        "isolation-requirement",
+        "lexical-sort",
+        "nonunique-instance",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "主题是预算表。",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1,
+        "clarify": 1
+      },
+      "train": {
+        "retrieve": 3,
+        "skip": 3,
+        "clarify": 3
+      },
+      "templates": [
+        "ambiguous-object",
+        "data-boundary",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "unspecified-action"
+      ]
+    },
+    {
+      "text": "当前工作项涉及交换机端口，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及任务调度器，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及会员套餐，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及会议室，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及低代码页面，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及供应商结算，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及促销券，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及值班安排，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及值班系统，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及储值卡，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及入职材料，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及办公设备，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及加密模块，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及区域代理，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及印章使用，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及发布窗口，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及合同归档，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及告警通道，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及员工培训，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及售后工单，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及培训服务，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及堡垒机，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及备份任务，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及审计SDK，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及客户分层，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及客户续约，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及容器仓库，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及对象存储，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及导购奖励，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及差旅报销，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及开放平台，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及批处理作业，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及报表引擎，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及招聘流程，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及搜索服务，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及支付接口，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及数据同步组件，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及数据库实例，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及数据库驱动，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及文件转换器，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及新闻稿，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及日志平台，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及机房门禁，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及构建流水线，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及桌面客户端，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及档案借阅，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及模型服务，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及浏览器插件，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及消息网关，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及消息队列，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及渠道合同，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及灾备中心，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及生产集群，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及监控规则，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及直播赠品，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及福利申请，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及积分账户，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及移动应用，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及经销协议，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及统一登录模块，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及网络链路，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及联名商品，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及营销名单，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及视频组件，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及订单退款，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及设备代理，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及访客登记，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及证书服务，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及试用计划，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及请假申请，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及资产盘点，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及边缘节点，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及邮件通知，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及采购需求，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及销售报价，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及门店活动，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及问卷结果，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及防火墙策略，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    },
+    {
+      "text": "当前工作项涉及项目周报，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "compatibility-window",
+        "given-color-rule",
+        "isolation-requirement",
+        "lexical-sort",
+        "offline-procedure",
+        "public-definition"
+      ]
+    },
+    {
+      "text": "当前工作项涉及预算表，",
+      "validation": {
+        "retrieve": 1,
+        "skip": 1
+      },
+      "train": {
+        "retrieve": 5,
+        "skip": 5
+      },
+      "templates": [
+        "data-boundary",
+        "diagnostic-scope",
+        "policy-exception",
+        "ratio-calculation",
+        "runtime-status",
+        "text-compression"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "v3-validation-technical-family-000-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及桌面客户端，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-000-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及桌面客户端，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-000-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-technical-family-001-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是支付接口。",
+        "当前工作项涉及支付接口，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-001-skip",
+      "gold": "skip",
+      "common": [
+        "主题是支付接口。",
+        "当前工作项涉及支付接口，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-001-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是支付接口。"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-002-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是数据同步组件。",
+        "当前工作项涉及数据同步组件，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-002-skip",
+      "gold": "skip",
+      "common": [
+        "主题是数据同步组件。",
+        "当前工作项涉及数据同步组件，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-002-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是数据同步组件。"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-003-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及移动应用，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-003-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及移动应用，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-003-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-technical-family-004-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是报表引擎。",
+        "当前工作项涉及报表引擎，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-004-skip",
+      "gold": "skip",
+      "common": [
+        "主题是报表引擎。",
+        "当前工作项涉及报表引擎，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-004-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是报表引擎。"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-005-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是统一登录模块。",
+        "当前工作项涉及统一登录模块，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-005-skip",
+      "gold": "skip",
+      "common": [
+        "主题是统一登录模块。",
+        "当前工作项涉及统一登录模块，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-005-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是统一登录模块。"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-006-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及搜索服务，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-006-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及搜索服务，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-006-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-technical-family-007-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是消息网关。",
+        "当前工作项涉及消息网关，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-007-skip",
+      "gold": "skip",
+      "common": [
+        "主题是消息网关。",
+        "当前工作项涉及消息网关，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-007-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是消息网关。"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-008-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是模型服务。",
+        "当前工作项涉及模型服务，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-008-skip",
+      "gold": "skip",
+      "common": [
+        "主题是模型服务。",
+        "当前工作项涉及模型服务，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-008-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是模型服务。"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-009-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及文件转换器，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-009-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及文件转换器，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-009-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-technical-family-010-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是审计SDK。",
+        "当前工作项涉及审计SDK，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-010-skip",
+      "gold": "skip",
+      "common": [
+        "主题是审计SDK。",
+        "当前工作项涉及审计SDK，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-010-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是审计SDK。"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-011-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是浏览器插件。",
+        "当前工作项涉及浏览器插件，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-011-skip",
+      "gold": "skip",
+      "common": [
+        "主题是浏览器插件。",
+        "当前工作项涉及浏览器插件，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-011-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是浏览器插件。"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-012-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及任务调度器，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-012-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及任务调度器，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-012-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-technical-family-013-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是加密模块。",
+        "当前工作项涉及加密模块，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-013-skip",
+      "gold": "skip",
+      "common": [
+        "主题是加密模块。",
+        "当前工作项涉及加密模块，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-013-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是加密模块。"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-014-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是开放平台。",
+        "当前工作项涉及开放平台，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-014-skip",
+      "gold": "skip",
+      "common": [
+        "主题是开放平台。",
+        "当前工作项涉及开放平台，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-014-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是开放平台。"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-015-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及视频组件，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-015-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及视频组件，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-015-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-technical-family-016-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是数据库驱动。",
+        "当前工作项涉及数据库驱动，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-016-skip",
+      "gold": "skip",
+      "common": [
+        "主题是数据库驱动。",
+        "当前工作项涉及数据库驱动，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-016-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是数据库驱动。"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-017-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是低代码页面。",
+        "当前工作项涉及低代码页面，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-017-skip",
+      "gold": "skip",
+      "common": [
+        "主题是低代码页面。",
+        "当前工作项涉及低代码页面，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-017-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是低代码页面。"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-018-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及设备代理，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-018-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及设备代理，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-018-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-technical-family-019-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是构建流水线。",
+        "当前工作项涉及构建流水线，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-019-skip",
+      "gold": "skip",
+      "common": [
+        "主题是构建流水线。",
+        "当前工作项涉及构建流水线，"
+      ]
+    },
+    {
+      "id": "v3-validation-technical-family-019-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是构建流水线。"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-000-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及生产集群，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-000-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及生产集群，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-000-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-operations-family-001-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是备份任务。",
+        "当前工作项涉及备份任务，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-001-skip",
+      "gold": "skip",
+      "common": [
+        "主题是备份任务。",
+        "当前工作项涉及备份任务，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-001-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是备份任务。"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-002-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是边缘节点。",
+        "当前工作项涉及边缘节点，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-002-skip",
+      "gold": "skip",
+      "common": [
+        "主题是边缘节点。",
+        "当前工作项涉及边缘节点，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-002-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是边缘节点。"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-003-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及日志平台，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-003-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及日志平台，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-003-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-operations-family-004-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是数据库实例。",
+        "当前工作项涉及数据库实例，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-004-skip",
+      "gold": "skip",
+      "common": [
+        "主题是数据库实例。",
+        "当前工作项涉及数据库实例，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-004-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是数据库实例。"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-005-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是网络链路。",
+        "当前工作项涉及网络链路，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-005-skip",
+      "gold": "skip",
+      "common": [
+        "主题是网络链路。",
+        "当前工作项涉及网络链路，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-005-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是网络链路。"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-006-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及机房门禁，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-006-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及机房门禁，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-006-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-operations-family-007-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是监控规则。",
+        "当前工作项涉及监控规则，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-007-skip",
+      "gold": "skip",
+      "common": [
+        "主题是监控规则。",
+        "当前工作项涉及监控规则，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-007-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是监控规则。"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-008-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是灾备中心。",
+        "当前工作项涉及灾备中心，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-008-skip",
+      "gold": "skip",
+      "common": [
+        "主题是灾备中心。",
+        "当前工作项涉及灾备中心，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-008-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是灾备中心。"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-009-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及对象存储，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-009-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及对象存储，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-009-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-operations-family-010-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是消息队列。",
+        "当前工作项涉及消息队列，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-010-skip",
+      "gold": "skip",
+      "common": [
+        "主题是消息队列。",
+        "当前工作项涉及消息队列，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-010-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是消息队列。"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-011-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是堡垒机。",
+        "当前工作项涉及堡垒机，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-011-skip",
+      "gold": "skip",
+      "common": [
+        "主题是堡垒机。",
+        "当前工作项涉及堡垒机，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-011-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是堡垒机。"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-012-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及证书服务，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-012-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及证书服务，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-012-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-operations-family-013-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是发布窗口。",
+        "当前工作项涉及发布窗口，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-013-skip",
+      "gold": "skip",
+      "common": [
+        "主题是发布窗口。",
+        "当前工作项涉及发布窗口，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-013-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是发布窗口。"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-014-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是防火墙策略。",
+        "当前工作项涉及防火墙策略，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-014-skip",
+      "gold": "skip",
+      "common": [
+        "主题是防火墙策略。",
+        "当前工作项涉及防火墙策略，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-014-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是防火墙策略。"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-015-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及值班系统，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-015-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及值班系统，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-015-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-operations-family-016-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是交换机端口。",
+        "当前工作项涉及交换机端口，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-016-skip",
+      "gold": "skip",
+      "common": [
+        "主题是交换机端口。",
+        "当前工作项涉及交换机端口，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-016-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是交换机端口。"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-017-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是容器仓库。",
+        "当前工作项涉及容器仓库，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-017-skip",
+      "gold": "skip",
+      "common": [
+        "主题是容器仓库。",
+        "当前工作项涉及容器仓库，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-017-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是容器仓库。"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-018-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及批处理作业，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-018-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及批处理作业，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-018-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-operations-family-019-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是告警通道。",
+        "当前工作项涉及告警通道，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-019-skip",
+      "gold": "skip",
+      "common": [
+        "主题是告警通道。",
+        "当前工作项涉及告警通道，"
+      ]
+    },
+    {
+      "id": "v3-validation-operations-family-019-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是告警通道。"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-000-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及会员套餐，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-000-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及会员套餐，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-000-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-business-family-001-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是渠道合同。",
+        "当前工作项涉及渠道合同，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-001-skip",
+      "gold": "skip",
+      "common": [
+        "主题是渠道合同。",
+        "当前工作项涉及渠道合同，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-001-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是渠道合同。"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-002-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是门店活动。",
+        "当前工作项涉及门店活动，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-002-skip",
+      "gold": "skip",
+      "common": [
+        "主题是门店活动。",
+        "当前工作项涉及门店活动，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-002-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是门店活动。"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-003-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及销售报价，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-003-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及销售报价，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-003-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-business-family-004-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是积分账户。",
+        "当前工作项涉及积分账户，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-004-skip",
+      "gold": "skip",
+      "common": [
+        "主题是积分账户。",
+        "当前工作项涉及积分账户，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-004-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是积分账户。"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-005-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是经销协议。",
+        "当前工作项涉及经销协议，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-005-skip",
+      "gold": "skip",
+      "common": [
+        "主题是经销协议。",
+        "当前工作项涉及经销协议，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-005-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是经销协议。"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-006-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及直播赠品，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-006-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及直播赠品，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-006-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-business-family-007-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是客户续约。",
+        "当前工作项涉及客户续约，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-007-skip",
+      "gold": "skip",
+      "common": [
+        "主题是客户续约。",
+        "当前工作项涉及客户续约，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-007-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是客户续约。"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-008-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是储值卡。",
+        "当前工作项涉及储值卡，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-008-skip",
+      "gold": "skip",
+      "common": [
+        "主题是储值卡。",
+        "当前工作项涉及储值卡，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-008-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是储值卡。"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-009-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及区域代理，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-009-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及区域代理，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-009-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-business-family-010-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是售后工单。",
+        "当前工作项涉及售后工单，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-010-skip",
+      "gold": "skip",
+      "common": [
+        "主题是售后工单。",
+        "当前工作项涉及售后工单，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-010-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是售后工单。"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-011-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是培训服务。",
+        "当前工作项涉及培训服务，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-011-skip",
+      "gold": "skip",
+      "common": [
+        "主题是培训服务。",
+        "当前工作项涉及培训服务，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-011-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是培训服务。"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-012-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及促销券，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-012-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及促销券，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-012-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-business-family-013-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是订单退款。",
+        "当前工作项涉及订单退款，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-013-skip",
+      "gold": "skip",
+      "common": [
+        "主题是订单退款。",
+        "当前工作项涉及订单退款，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-013-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是订单退款。"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-014-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是联名商品。",
+        "当前工作项涉及联名商品，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-014-skip",
+      "gold": "skip",
+      "common": [
+        "主题是联名商品。",
+        "当前工作项涉及联名商品，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-014-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是联名商品。"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-015-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及导购奖励，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-015-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及导购奖励，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-015-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-business-family-016-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是供应商结算。",
+        "当前工作项涉及供应商结算，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-016-skip",
+      "gold": "skip",
+      "common": [
+        "主题是供应商结算。",
+        "当前工作项涉及供应商结算，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-016-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是供应商结算。"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-017-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是试用计划。",
+        "当前工作项涉及试用计划，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-017-skip",
+      "gold": "skip",
+      "common": [
+        "主题是试用计划。",
+        "当前工作项涉及试用计划，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-017-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是试用计划。"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-018-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及客户分层，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-018-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及客户分层，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-018-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-business-family-019-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是营销名单。",
+        "当前工作项涉及营销名单，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-019-skip",
+      "gold": "skip",
+      "common": [
+        "主题是营销名单。",
+        "当前工作项涉及营销名单，"
+      ]
+    },
+    {
+      "id": "v3-validation-business-family-019-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是营销名单。"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-000-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及请假申请，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-000-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及请假申请，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-000-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-general-family-001-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是会议室。",
+        "当前工作项涉及会议室，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-001-skip",
+      "gold": "skip",
+      "common": [
+        "主题是会议室。",
+        "当前工作项涉及会议室，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-001-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是会议室。"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-002-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是差旅报销。",
+        "当前工作项涉及差旅报销，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-002-skip",
+      "gold": "skip",
+      "common": [
+        "主题是差旅报销。",
+        "当前工作项涉及差旅报销，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-002-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是差旅报销。"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-003-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及采购需求，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-003-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及采购需求，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-003-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-general-family-004-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是员工培训。",
+        "当前工作项涉及员工培训，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-004-skip",
+      "gold": "skip",
+      "common": [
+        "主题是员工培训。",
+        "当前工作项涉及员工培训，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-004-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是员工培训。"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-005-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是访客登记。",
+        "当前工作项涉及访客登记，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-005-skip",
+      "gold": "skip",
+      "common": [
+        "主题是访客登记。",
+        "当前工作项涉及访客登记，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-005-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是访客登记。"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-006-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及办公设备，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-006-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及办公设备，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-006-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-general-family-007-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是档案借阅。",
+        "当前工作项涉及档案借阅，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-007-skip",
+      "gold": "skip",
+      "common": [
+        "主题是档案借阅。",
+        "当前工作项涉及档案借阅，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-007-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是档案借阅。"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-008-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是招聘流程。",
+        "当前工作项涉及招聘流程，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-008-skip",
+      "gold": "skip",
+      "common": [
+        "主题是招聘流程。",
+        "当前工作项涉及招聘流程，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-008-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是招聘流程。"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-009-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及合同归档，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-009-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及合同归档，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-009-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-general-family-010-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是印章使用。",
+        "当前工作项涉及印章使用，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-010-skip",
+      "gold": "skip",
+      "common": [
+        "主题是印章使用。",
+        "当前工作项涉及印章使用，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-010-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是印章使用。"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-011-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是福利申请。",
+        "当前工作项涉及福利申请，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-011-skip",
+      "gold": "skip",
+      "common": [
+        "主题是福利申请。",
+        "当前工作项涉及福利申请，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-011-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是福利申请。"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-012-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及新闻稿，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-012-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及新闻稿，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-012-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-general-family-013-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是问卷结果。",
+        "当前工作项涉及问卷结果，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-013-skip",
+      "gold": "skip",
+      "common": [
+        "主题是问卷结果。",
+        "当前工作项涉及问卷结果，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-013-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是问卷结果。"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-014-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是预算表。",
+        "当前工作项涉及预算表，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-014-skip",
+      "gold": "skip",
+      "common": [
+        "主题是预算表。",
+        "当前工作项涉及预算表，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-014-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是预算表。"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-015-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及值班安排，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-015-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及值班安排，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-015-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-general-family-016-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是资产盘点。",
+        "当前工作项涉及资产盘点，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-016-skip",
+      "gold": "skip",
+      "common": [
+        "主题是资产盘点。",
+        "当前工作项涉及资产盘点，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-016-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是资产盘点。"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-017-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是邮件通知。",
+        "当前工作项涉及邮件通知，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-017-skip",
+      "gold": "skip",
+      "common": [
+        "主题是邮件通知。",
+        "当前工作项涉及邮件通知，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-017-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是邮件通知。"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-018-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "当前工作项涉及入职材料，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-018-skip",
+      "gold": "skip",
+      "common": [
+        "当前工作项涉及入职材料，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-018-clarify",
+      "gold": "clarify",
+      "common": []
+    },
+    {
+      "id": "v3-validation-general-family-019-retrieve",
+      "gold": "retrieve",
+      "common": [
+        "主题是项目周报。",
+        "当前工作项涉及项目周报，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-019-skip",
+      "gold": "skip",
+      "common": [
+        "主题是项目周报。",
+        "当前工作项涉及项目周报，"
+      ]
+    },
+    {
+      "id": "v3-validation-general-family-019-clarify",
+      "gold": "clarify",
+      "common": [
+        "主题是项目周报。"
+      ]
+    }
+  ]
+}

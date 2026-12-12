@@ -1,0 +1,218 @@
+{
+  "schema_version": "candidate-router-v1",
+  "inputs": [
+    {
+      "source_id": "data-v3",
+      "logical_path": "data-v3/train.jsonl",
+      "sha256": "61a5af9265186fa785d347811fd531d835bd8b40899ff6629175fe6dd81460ea"
+    },
+    {
+      "source_id": "data-v3",
+      "logical_path": "data-v3/validation.jsonl",
+      "sha256": "7bd6d7fc16d1739474350ba4ff25ec9677179611e1fadb2c2f1fa50ae42f1abb"
+    },
+    {
+      "source_id": "data-v3",
+      "logical_path": "data-v3/calibration.jsonl",
+      "sha256": "f6e9f42b62231e0cf713fd79d3a72e4a2ca8e5ad6c927b8415778179dc4c7a2b"
+    },
+    {
+      "source_id": "ifeval",
+      "logical_path": "instruction_following_eval/data/input_data.jsonl",
+      "sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49"
+    },
+    {
+      "source_id": "followbench",
+      "logical_path": "data_zh/content_constraints.json",
+      "sha256": "f0baaee245a24fe3f38e4e7bd18c44700f67557397989c46c58ab4482d46f28f",
+      "excluded_records": [
+        {
+          "record_id": "zh:content:9:0",
+          "reason": "empty_instruction"
+        },
+        {
+          "record_id": "zh:content:10:0",
+          "reason": "empty_instruction"
+        },
+        {
+          "record_id": "zh:content:11:0",
+          "reason": "empty_instruction"
+        },
+        {
+          "record_id": "zh:content:12:0",
+          "reason": "empty_instruction"
+        },
+        {
+          "record_id": "zh:content:13:0",
+          "reason": "empty_instruction"
+        },
+        {
+          "record_id": "zh:content:14:0",
+          "reason": "empty_instruction"
+        },
+        {
+          "record_id": "zh:content:15:0",
+          "reason": "empty_instruction"
+        },
+        {
+          "record_id": "zh:content:16:0",
+          "reason": "empty_instruction"
+        },
+        {
+          "record_id": "zh:content:17:0",
+          "reason": "empty_instruction"
+        },
+        {
+          "record_id": "zh:content:18:0",
+          "reason": "empty_instruction"
+        },
+        {
+          "record_id": "zh:content:19:0",
+          "reason": "empty_instruction"
+        },
+        {
+          "record_id": "zh:content:20:0",
+          "reason": "empty_instruction"
+        },
+        {
+          "record_id": "zh:content:21:0",
+          "reason": "empty_instruction"
+        },
+        {
+          "record_id": "zh:content:22:0",
+          "reason": "empty_instruction"
+        },
+        {
+          "record_id": "zh:content:23:0",
+          "reason": "empty_instruction"
+        }
+      ]
+    },
+    {
+      "source_id": "followbench",
+      "logical_path": "data_zh/example_constraints.json",
+      "sha256": "33a0f6f2b72b530de42907fbdde6947b70c7676ee6e78a9078ecd63bca97c437",
+      "excluded_records": []
+    },
+    {
+      "source_id": "followbench",
+      "logical_path": "data_zh/format_constraints.json",
+      "sha256": "65400edb71326ad8e69474701ab14252c4d3d2e9b8b49643716d897967d6636e",
+      "excluded_records": []
+    },
+    {
+      "source_id": "followbench",
+      "logical_path": "data_zh/mixed_constraints.json",
+      "sha256": "5495223e7f93d0fccc2b63ffd951b07825b1b7c82b4a009d99efae56b312dd53",
+      "excluded_records": []
+    },
+    {
+      "source_id": "followbench",
+      "logical_path": "data_zh/situation_constraints.json",
+      "sha256": "2bb26ae2df58d63ccfd2b512adb0c66c33f1fe5c8a1368c3c0bc9aff5d87689c",
+      "excluded_records": []
+    },
+    {
+      "source_id": "followbench",
+      "logical_path": "data_zh/style_constraints.json",
+      "sha256": "7e9ee17fa2520c8187438fc0a66e63bc6831bf4e51c2ee6429b46b0bfdec6a27",
+      "excluded_records": []
+    }
+  ],
+  "artifacts": {
+    "audit/summary.json": "35d0510c56f0a0eb8a48ceede0c68a7b7f2295497efe98a5a9513ea8ea997149",
+    "provenance/records.jsonl": "8469e96d169a63db3498186109a86038045922891313526e50066886f267bd48",
+    "requests/calibration-cert.jsonl": "a1368a4f4db8047075fe11c92452e41f3f826ddfa98473ee1580f07ed80bdb18",
+    "requests/calibration-fit.jsonl": "d8d81f094d413f8fc73ad0826e740fcef5ebff2dac4d5c9ef71d335347d58be1",
+    "requests/train.jsonl": "453317c177d292e82fd5f6ef69aaef5c2c31f5ddf0c3aab29e960d77087fbcb1",
+    "requests/validation.jsonl": "3474e2e4f330ad1128182112f845f7e5cd5711eae6653739f7faf6f0c858f3d3",
+    "source-registry.json": "73e54f813471fd01b61dacad0b4cd9b116faafbe220d9efe9ecb7c2499af6a5b"
+  },
+  "partition_rule": "connected components; legacy train/validation fixed; sha256(sorted component request_ids); public 60/20/10/10; calibration 50/50",
+  "excluded_inputs": [
+    "data-v3/test.jsonl",
+    "challenge",
+    "FollowBench/data/*.json (English counterpart excluded to prevent cross-language document leakage)"
+  ],
+  "status": "passed",
+  "request_count": 3234,
+  "connected_group_count": 1276,
+  "split_counts": {
+    "train": 2046,
+    "validation": 539,
+    "calibration-fit": 329,
+    "calibration-cert": 320
+  },
+  "source_counts": {
+    "data-v3": 1800,
+    "followbench": 893,
+    "ifeval": 541
+  },
+  "screening": {
+    "scope": "pattern_screening_only_not_privacy_or_secret_absence_guarantee",
+    "public_person_names": "not_classified_as_customer_pii",
+    "finding_count": 6,
+    "review_required": true,
+    "findings": [
+      {
+        "request_id": "followbench:zh:mixed:8:0",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:1",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:2",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:3",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:4",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:5",
+        "category": "email"
+      }
+    ]
+  },
+  "shadow_test": "not_constructed",
+  "outcome_count": 0,
+  "training_ready": false,
+  "provenance_screening": {
+    "scope": "pattern_screening_only_not_privacy_or_secret_absence_guarantee",
+    "public_person_names": "not_classified_as_customer_pii",
+    "finding_count": 6,
+    "review_required": true,
+    "findings": [
+      {
+        "request_id": "followbench:zh:mixed:8:0",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:1",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:2",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:3",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:4",
+        "category": "email"
+      },
+      {
+        "request_id": "followbench:zh:mixed:8:5",
+        "category": "email"
+      }
+    ]
+  }
+}

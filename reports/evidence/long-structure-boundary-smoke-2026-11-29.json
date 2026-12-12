@@ -1,0 +1,104 @@
+{
+  "scope": "real run-3 checkpoint and in-process HTTP client with experimental long path; no routing accuracy or blind measurements",
+  "device": "mps",
+  "precision": "fp32",
+  "prior_parser_git_revision": "e7dd0e750e107249a27f3cbd94952ba1e10360f1",
+  "parser_sha256": "a3fc186b3f8d13a7acd8fec8e8a96b893a71912266399ea8686008240a75805a",
+  "frozen_train_validation_compatibility": {
+    "train": {
+      "identical_plans": 200,
+      "sha256": "5fdef0fb50b4efbf7e391bb879ffa83dfabe2fc33097ce96df2eb6d4c4fbae45"
+    },
+    "validation": {
+      "identical_plans": 80,
+      "sha256": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9"
+    }
+  },
+  "scenarios": {
+    "quoted_single": {
+      "path": "short",
+      "status": "classified",
+      "reason": null,
+      "tasks": 0
+    },
+    "quoted_plus_numbered": {
+      "path": "long",
+      "status": "classified_structural_only",
+      "reason": null,
+      "tasks": 2
+    },
+    "unnumbered_extra": {
+      "path": "long",
+      "status": "unsupported",
+      "reason": "uncovered_possible_task",
+      "tasks": 0
+    },
+    "single_connector": {
+      "path": "short",
+      "status": "classified",
+      "reason": null,
+      "tasks": 0
+    },
+    "unclosed_fence": {
+      "path": "long",
+      "status": "unsupported",
+      "reason": "unclosed_reference_fence",
+      "tasks": 0
+    },
+    "malformed_numbering": {
+      "path": "long",
+      "status": "unsupported",
+      "reason": "no_local_semantic_splitter",
+      "tasks": 0
+    },
+    "chinese_list": {
+      "path": "long",
+      "status": "classified_structural_only",
+      "reason": null,
+      "tasks": 2
+    },
+    "parenthesized_list": {
+      "path": "long",
+      "status": "classified_structural_only",
+      "reason": null,
+      "tasks": 2
+    },
+    "mixed_numbering": {
+      "path": "long",
+      "status": "unsupported",
+      "reason": "mixed_numbering_style",
+      "tasks": 0
+    },
+    "explicit_dependencies": {
+      "path": "long",
+      "status": "classified_structural_only",
+      "reason": null,
+      "tasks": 3
+    },
+    "forward_dependency": {
+      "path": "long",
+      "status": "unsupported",
+      "reason": "invalid_explicit_dependency",
+      "tasks": 0
+    },
+    "headed_bullets": {
+      "path": "long",
+      "status": "classified_structural_only",
+      "reason": null,
+      "tasks": 2
+    },
+    "unscoped_bullets": {
+      "path": "long",
+      "status": "unsupported",
+      "reason": "ambiguous_bullet_list",
+      "tasks": 0
+    },
+    "nested_numbered_list": {
+      "path": "long",
+      "status": "unsupported",
+      "reason": "ambiguous_bullet_list",
+      "tasks": 0
+    }
+  },
+  "checkpoint_sha256": "bcef88d944f676adfe4f53b1d4d570142c36887954466cd3a6bfc94d4bf880d9"
+}

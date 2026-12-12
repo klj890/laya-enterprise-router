@@ -1,0 +1,34 @@
+{
+  "study": "three-way-reopening",
+  "start": "2026-12-12T17:03:40.599+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_three_way_reopening.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/three-way-reopening-2026-12-12-repeat/results.json"
+  ],
+  "cwd": "project root",
+  "environment": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "runner_sha256": "1600e22a05669bdaaf0db75231db4d8c09cbcc2c71d1d3ca9e03aad8bfdcc7f6",
+  "code_sha256": "18ecf892aa84d160e229964878ac6daf07b0254ca6b8899f399315ca9ef92ffa",
+  "plan_sha256": "e5a5037bf616ab9afe15fb1d5d31e91c73b40438094c1287cbb954e0ca377f77",
+  "os": "Darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "python": "3.13.2",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.17.0",
+    "numpy": "2.5.3",
+    "laya": "0.3.21",
+    "tokenizers": "0.23.2"
+  },
+  "mps_available": true
+}

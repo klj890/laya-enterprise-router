@@ -1,0 +1,605 @@
+{
+  "scope": "synthetic offline execution measurement; proposed actions were fixture declarations, not model decisions",
+  "device": "cpu",
+  "precision": null,
+  "cold_tokenizer_load_ms": 1053.72,
+  "cold_first_replay_ms": 0.96,
+  "requests": 90,
+  "subtasks": 420,
+  "panel_sha256": "d3e5a6ed5c25a346718fa9bfb67cc8289e612dc12f1937f0e3270a49a12c97fb",
+  "mixed_status_probe": {
+    "recommendations": {
+      "retrieve_recall": {
+        "numerator": 3,
+        "denominator": 3,
+        "estimate": 1.0,
+        "status": "ok"
+      },
+      "skip_correct": {
+        "numerator": 2,
+        "denominator": 4,
+        "estimate": 0.5,
+        "status": "ok"
+      },
+      "skip_rag_misfire": {
+        "numerator": 2,
+        "denominator": 4,
+        "estimate": 0.5,
+        "status": "ok"
+      },
+      "skip_wrong_clarify": {
+        "numerator": 0,
+        "denominator": 4,
+        "estimate": 0.0,
+        "status": "ok"
+      },
+      "clarify_recall": {
+        "numerator": 1,
+        "denominator": 1,
+        "estimate": 1.0,
+        "status": "ok"
+      },
+      "clarify_rag_misfire": {
+        "numerator": 0,
+        "denominator": 1,
+        "estimate": 0.0,
+        "status": "ok"
+      },
+      "nonrag_rag_misfire": {
+        "numerator": 2,
+        "denominator": 5,
+        "estimate": 0.4,
+        "status": "ok"
+      },
+      "fallback_rate": {
+        "numerator": 0,
+        "denominator": 8,
+        "estimate": 0.0,
+        "status": "ok"
+      },
+      "unfinished_rate": {
+        "numerator": 0,
+        "denominator": 8,
+        "estimate": 0.0,
+        "status": "ok"
+      }
+    },
+    "executions": {
+      "required_retrieval_attempted": {
+        "numerator": 2,
+        "denominator": 3,
+        "estimate": 0.6666666666666666
+      },
+      "required_retrieval_prepared": {
+        "numerator": 0,
+        "denominator": 3,
+        "estimate": 0.0
+      },
+      "required_retrieval_verified_correct": {
+        "numerator": 0,
+        "denominator": 3,
+        "estimate": 0.0
+      },
+      "nonrag_retrieval_attempted": {
+        "numerator": 1,
+        "denominator": 5,
+        "estimate": 0.2
+      },
+      "skip_retrieval_attempted": {
+        "numerator": 1,
+        "denominator": 4,
+        "estimate": 0.25
+      },
+      "clarify_retrieval_attempted": {
+        "numerator": 0,
+        "denominator": 1,
+        "estimate": 0.0
+      },
+      "skip_observed_wrong_clarify": {
+        "numerator": 0,
+        "denominator": 4,
+        "estimate": 0.0
+      },
+      "skip_correct": {
+        "numerator": 1,
+        "denominator": 4,
+        "estimate": 0.25
+      },
+      "clarify_correct": {
+        "numerator": 1,
+        "denominator": 1,
+        "estimate": 1.0
+      },
+      "fallback_requests": {
+        "numerator": 0,
+        "denominator": 1,
+        "estimate": 0.0
+      },
+      "unfinished_subtasks": {
+        "numerator": 5,
+        "denominator": 8,
+        "estimate": 0.625
+      },
+      "unfinished_requests": {
+        "numerator": 1,
+        "denominator": 1,
+        "estimate": 1.0
+      },
+      "checked_completed_outputs": 2,
+      "incorrect_checked_outputs": 0,
+      "unknown_completed_outputs": 1,
+      "unique_retrieval_calls": 2,
+      "subtasks_using_retrieval_calls": 3,
+      "unique_tool_calls": 1,
+      "extra_executed_tasks": 0,
+      "unmatched_reference_tasks": 0
+    },
+    "exact_request_outcomes": {
+      "numerator": 0,
+      "denominator": 1,
+      "estimate": 0.0
+    },
+    "exact_request_outcomes_by_size": {
+      "8": {
+        "numerator": 0,
+        "denominator": 1,
+        "estimate": 0.0
+      }
+    }
+  },
+  "results": {
+    "complete_scoped": {
+      "recommendations": {
+        "retrieve_recall": {
+          "numerator": 270,
+          "denominator": 270,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 150,
+          "denominator": 150,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "estimate": null,
+          "status": "not_evaluable"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 0,
+          "denominator": 0,
+          "estimate": null,
+          "status": "not_evaluable"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 420,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 420,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "executions": {
+        "required_retrieval_attempted": {
+          "numerator": 261,
+          "denominator": 270,
+          "estimate": 0.9666666666666667
+        },
+        "required_retrieval_prepared": {
+          "numerator": 261,
+          "denominator": 270,
+          "estimate": 0.9666666666666667
+        },
+        "required_retrieval_verified_correct": {
+          "numerator": 162,
+          "denominator": 270,
+          "estimate": 0.6
+        },
+        "nonrag_retrieval_attempted": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0
+        },
+        "skip_retrieval_attempted": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0
+        },
+        "clarify_retrieval_attempted": {
+          "numerator": 0,
+          "denominator": 0,
+          "estimate": null
+        },
+        "skip_observed_wrong_clarify": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0
+        },
+        "skip_correct": {
+          "numerator": 69,
+          "denominator": 150,
+          "estimate": 0.46
+        },
+        "clarify_correct": {
+          "numerator": 0,
+          "denominator": 0,
+          "estimate": null
+        },
+        "fallback_requests": {
+          "numerator": 0,
+          "denominator": 90,
+          "estimate": 0.0
+        },
+        "unfinished_subtasks": {
+          "numerator": 189,
+          "denominator": 420,
+          "estimate": 0.45
+        },
+        "unfinished_requests": {
+          "numerator": 84,
+          "denominator": 90,
+          "estimate": 0.9333333333333333
+        },
+        "checked_completed_outputs": 231,
+        "incorrect_checked_outputs": 0,
+        "unknown_completed_outputs": 0,
+        "unique_retrieval_calls": 201,
+        "subtasks_using_retrieval_calls": 261,
+        "unique_tool_calls": 39,
+        "extra_executed_tasks": 0,
+        "unmatched_reference_tasks": 0
+      },
+      "exact_request_outcomes": {
+        "numerator": 6,
+        "denominator": 90,
+        "estimate": 0.06666666666666667
+      },
+      "exact_request_outcomes_by_size": {
+        "2": {
+          "numerator": 3,
+          "denominator": 30,
+          "estimate": 0.1
+        },
+        "4": {
+          "numerator": 3,
+          "denominator": 30,
+          "estimate": 0.1
+        },
+        "8": {
+          "numerator": 0,
+          "denominator": 30,
+          "estimate": 0.0
+        }
+      },
+      "warm_batch_total_ms": 38.88
+    },
+    "scoped_top2": {
+      "recommendations": {
+        "retrieve_recall": {
+          "numerator": 270,
+          "denominator": 270,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 150,
+          "denominator": 150,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "estimate": null,
+          "status": "not_evaluable"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 0,
+          "denominator": 0,
+          "estimate": null,
+          "status": "not_evaluable"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 420,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 420,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "executions": {
+        "required_retrieval_attempted": {
+          "numerator": 261,
+          "denominator": 270,
+          "estimate": 0.9666666666666667
+        },
+        "required_retrieval_prepared": {
+          "numerator": 261,
+          "denominator": 270,
+          "estimate": 0.9666666666666667
+        },
+        "required_retrieval_verified_correct": {
+          "numerator": 162,
+          "denominator": 270,
+          "estimate": 0.6
+        },
+        "nonrag_retrieval_attempted": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0
+        },
+        "skip_retrieval_attempted": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0
+        },
+        "clarify_retrieval_attempted": {
+          "numerator": 0,
+          "denominator": 0,
+          "estimate": null
+        },
+        "skip_observed_wrong_clarify": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0
+        },
+        "skip_correct": {
+          "numerator": 69,
+          "denominator": 150,
+          "estimate": 0.46
+        },
+        "clarify_correct": {
+          "numerator": 0,
+          "denominator": 0,
+          "estimate": null
+        },
+        "fallback_requests": {
+          "numerator": 0,
+          "denominator": 90,
+          "estimate": 0.0
+        },
+        "unfinished_subtasks": {
+          "numerator": 129,
+          "denominator": 420,
+          "estimate": 0.30714285714285716
+        },
+        "unfinished_requests": {
+          "numerator": 63,
+          "denominator": 90,
+          "estimate": 0.7
+        },
+        "checked_completed_outputs": 291,
+        "incorrect_checked_outputs": 60,
+        "unknown_completed_outputs": 0,
+        "unique_retrieval_calls": 201,
+        "subtasks_using_retrieval_calls": 261,
+        "unique_tool_calls": 57,
+        "extra_executed_tasks": 0,
+        "unmatched_reference_tasks": 0
+      },
+      "exact_request_outcomes": {
+        "numerator": 6,
+        "denominator": 90,
+        "estimate": 0.06666666666666667
+      },
+      "exact_request_outcomes_by_size": {
+        "2": {
+          "numerator": 3,
+          "denominator": 30,
+          "estimate": 0.1
+        },
+        "4": {
+          "numerator": 3,
+          "denominator": 30,
+          "estimate": 0.1
+        },
+        "8": {
+          "numerator": 0,
+          "denominator": 30,
+          "estimate": 0.0
+        }
+      },
+      "warm_batch_total_ms": 37.73
+    },
+    "citation_only": {
+      "recommendations": {
+        "retrieve_recall": {
+          "numerator": 270,
+          "denominator": 270,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 150,
+          "denominator": 150,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "estimate": null,
+          "status": "not_evaluable"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 0,
+          "denominator": 0,
+          "estimate": null,
+          "status": "not_evaluable"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 420,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 420,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "executions": {
+        "required_retrieval_attempted": {
+          "numerator": 261,
+          "denominator": 270,
+          "estimate": 0.9666666666666667
+        },
+        "required_retrieval_prepared": {
+          "numerator": 261,
+          "denominator": 270,
+          "estimate": 0.9666666666666667
+        },
+        "required_retrieval_verified_correct": {
+          "numerator": 162,
+          "denominator": 270,
+          "estimate": 0.6
+        },
+        "nonrag_retrieval_attempted": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0
+        },
+        "skip_retrieval_attempted": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0
+        },
+        "clarify_retrieval_attempted": {
+          "numerator": 0,
+          "denominator": 0,
+          "estimate": null
+        },
+        "skip_observed_wrong_clarify": {
+          "numerator": 0,
+          "denominator": 150,
+          "estimate": 0.0
+        },
+        "skip_correct": {
+          "numerator": 69,
+          "denominator": 150,
+          "estimate": 0.46
+        },
+        "clarify_correct": {
+          "numerator": 0,
+          "denominator": 0,
+          "estimate": null
+        },
+        "fallback_requests": {
+          "numerator": 0,
+          "denominator": 90,
+          "estimate": 0.0
+        },
+        "unfinished_subtasks": {
+          "numerator": 171,
+          "denominator": 420,
+          "estimate": 0.40714285714285714
+        },
+        "unfinished_requests": {
+          "numerator": 78,
+          "denominator": 90,
+          "estimate": 0.8666666666666667
+        },
+        "checked_completed_outputs": 249,
+        "incorrect_checked_outputs": 18,
+        "unknown_completed_outputs": 0,
+        "unique_retrieval_calls": 201,
+        "subtasks_using_retrieval_calls": 261,
+        "unique_tool_calls": 48,
+        "extra_executed_tasks": 0,
+        "unmatched_reference_tasks": 0
+      },
+      "exact_request_outcomes": {
+        "numerator": 6,
+        "denominator": 90,
+        "estimate": 0.06666666666666667
+      },
+      "exact_request_outcomes_by_size": {
+        "2": {
+          "numerator": 3,
+          "denominator": 30,
+          "estimate": 0.1
+        },
+        "4": {
+          "numerator": 3,
+          "denominator": 30,
+          "estimate": 0.1
+        },
+        "8": {
+          "numerator": 0,
+          "denominator": 30,
+          "estimate": 0.0
+        }
+      },
+      "warm_batch_total_ms": 37.35
+    }
+  }
+}

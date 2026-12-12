@@ -1,0 +1,101 @@
+{
+  "scope": "synthetic reserve; R1 raw scores and fixed fit-only cutoff; no final candidate certification",
+  "device": "mps:0",
+  "encoder_precision": "fp32",
+  "fit_device": "cpu",
+  "fit_precision": "fp64",
+  "score_sources": {
+    "m0_mode": "R1_metadata",
+    "encoder_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+    "train_sha256": "f494a14c9a7e2eebcbdf961c5762db8450ee60f047d509e9be309e507bd79c26",
+    "train_outcomes_sha256": "4821623d6ec3ae87e0bc841d99a03585f65ef8ad007d9cb2275ee30400f93e94",
+    "catalog_sha256": "91cd03bc2fec8e17932d0efdcdcafae4fe1db29268efc661051cd8bb7f65b403",
+    "fit_score_packet_sha256": "b5059e701dca82ecfe3fed85b12ca7186f40f3ff5aab7c1bc89bda1b2c575e63",
+    "reserve_score_packet_sha256": "a0dc521393e163baccad9f583afacf2a1737bd3b69b6d30b921669f42cd134d8"
+  },
+  "score_snapshot_sha256": "e59eaeec91c2ab4e5016093c7f12c6a1ea4969d1e732966aef683bac1d596b6a",
+  "training": {
+    "scored": 938,
+    "unscored_or_missing": 22,
+    "connected_groups": 80,
+    "profile_training": "subtract entire own connected group"
+  },
+  "reserve_request_sha256": "851d9caaf16a282ecafa13d04c5adb235631f795899a85908758d1873b473ada",
+  "reserve_group_overlap_with_previous_cert": 0,
+  "fit_outcomes": {
+    "requests": 360,
+    "records": 1440,
+    "verified_records": 1408,
+    "selected_candidates": {
+      "wide": 360
+    },
+    "selected_known_passes": 332,
+    "selected_known_failures": 20,
+    "selected_missing": 8,
+    "selected_score_span": [
+      0.4267528227020491,
+      1.29271303565158
+    ]
+  },
+  "reserve_outcomes": {
+    "requests": 360,
+    "records": 1440,
+    "verified_records": 1401,
+    "selected_candidates": {
+      "wide": 360
+    },
+    "selected_known_passes": 326,
+    "selected_known_failures": 26,
+    "selected_missing": 8,
+    "selected_score_span": [
+      0.4803330942043288,
+      1.2586528112380198
+    ]
+  },
+  "fitted_policy": {
+    "policy_version": 1,
+    "deployment_ready": false,
+    "protocol": {
+      "risk_max": 0.08,
+      "coverage_min": 0.55,
+      "familywise_alpha": 0.05,
+      "model_sha256": "e59eaeec91c2ab4e5016093c7f12c6a1ea4969d1e732966aef683bac1d596b6a"
+    },
+    "calibrator": null,
+    "score_mode": "raw_rank",
+    "threshold": 0.9464243508963718,
+    "fit_sha256": "67c6ca06630c132297b4b315bb4c98af50ec3a06b4585842b31f705e97abf38a",
+    "fit_requests": 360,
+    "thresholds_checked": 360,
+    "selected_fit_point": {
+      "groups": 120,
+      "covered_groups": 77,
+      "groups_with_failure": 3,
+      "groups_with_unknown_outcome": 3,
+      "accepted_requests": 103,
+      "known_accepted_failures": 3,
+      "groups_with_failure_or_unknown": 6
+    }
+  },
+  "policy_sha256": "79950d45ffa186aaef3242dcef4ee2894d9e541bb283e75ac4ef99ff9ef6907c",
+  "certification": {
+    "status": "insufficient_evidence",
+    "policy_sha256": "79950d45ffa186aaef3242dcef4ee2894d9e541bb283e75ac4ef99ff9ef6907c",
+    "cert_sha256": "c96b276694a9b30e673f09300029baa5a2065e5407648a1ff299220556dce568",
+    "threshold": 0.9464243508963718,
+    "groups": 120,
+    "covered_groups": 69,
+    "groups_with_failure": 8,
+    "groups_with_unknown_outcome": 1,
+    "accepted_requests": 86,
+    "known_accepted_failures": 9,
+    "groups_with_failure_or_unknown": 9,
+    "requests": 360,
+    "request_coverage": 0.2388888888888889,
+    "covered_group_risk_upper": null,
+    "group_coverage_lower": 0.4814650063871623,
+    "one_sided_alpha_per_bound": 0.025,
+    "risk_upper_if_all_missing_succeeded": 0.21573252254819308,
+    "risk_upper_if_all_missing_failed": 0.23321895979486096
+  }
+}

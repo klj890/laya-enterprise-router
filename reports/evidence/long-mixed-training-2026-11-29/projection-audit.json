@@ -1,0 +1,36 @@
+{
+  "scope": "frozen train and validation only; projected conversations preserve source IDs",
+  "inputs_sha256": {
+    "data-v3/train.jsonl": "61a5af9265186fa785d347811fd531d835bd8b40899ff6629175fe6dd81460ea",
+    "data-v3-long/train.jsonl": "5fdef0fb50b4efbf7e391bb879ffa83dfabe2fc33097ce96df2eb6d4c4fbae45",
+    "data-v3/validation.jsonl": "7bd6d7fc16d1739474350ba4ff25ec9677179611e1fadb2c2f1fa50ae42f1abb",
+    "data-v3-long/validation.jsonl": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9"
+  },
+  "counts": {
+    "train": {
+      "short_requests": 1200,
+      "long_requests": 200,
+      "projected_rows": 930,
+      "all_requests": 1400,
+      "projected_actions": {
+        "skip": 306,
+        "retrieve": 312,
+        "clarify": 312
+      }
+    },
+    "validation": {
+      "short_requests": 240,
+      "long_requests": 80,
+      "projected_rows": 370,
+      "all_requests": 320,
+      "projected_actions": {
+        "skip": 121,
+        "retrieve": 126,
+        "clarify": 123
+      }
+    }
+  },
+  "exact_normalized_cross_split_overlap": [],
+  "structural_projection_audit_passed": true,
+  "staged_rows": true
+}

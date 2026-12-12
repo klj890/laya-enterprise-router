@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "candidate-router-v1/outcome",
+  "title": "Observed request-candidate outcome",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "request_id",
+    "request_sha256",
+    "candidate_config_id",
+    "repeat_id",
+    "status",
+    "output",
+    "rubric_version",
+    "quality_score",
+    "quality_pass",
+    "usage",
+    "timing",
+    "price_version",
+    "cost"
+  ],
+  "properties": {
+    "request_id": {"type": "string", "minLength": 1},
+    "request_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "candidate_config_id": {"type": "string", "minLength": 1},
+    "repeat_id": {"type": "integer", "minimum": 0},
+    "status": {
+      "enum": [
+        "not_run",
+        "succeeded",
+        "execution_error",
+        "unsupported",
+        "timeout",
+        "rate_limited",
+        "transport_error",
+        "evaluation_pending"
+      ]
+    },
+    "output": {"type": ["string", "null"]},
+    "finish_reason": {"type": ["string", "null"], "minLength": 1},
+    "truncated": {"type": "boolean"},
+    "rubric_version": {"type": ["string", "null"]},
+    "quality_score": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "quality_pass": {"type": ["boolean", "null"]},
+    "usage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["input_tokens", "output_tokens"],
+      "properties": {
+        "input_tokens": {"type": ["integer", "null"], "minimum": 0},
+        "output_tokens": {"type": ["integer", "null"], "minimum": 0}
+      }
+    },
+    "timing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cold_start", "time_to_first_token_ms", "end_to_end_ms"],
+      "properties": {
+        "cold_start": {"type": "boolean"},
+        "time_to_first_token_ms": {"type": ["number", "null"], "minimum": 0},
+        "end_to_end_ms": {"type": ["number", "null"], "minimum": 0}
+      }
+    },
+    "price_version": {"type": ["string", "null"]},
+    "cost": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["currency", "amount"],
+      "properties": {
+        "currency": {"type": ["string", "null"]},
+        "amount": {"type": ["number", "null"], "minimum": 0}
+      }
+    }
+  }
+}

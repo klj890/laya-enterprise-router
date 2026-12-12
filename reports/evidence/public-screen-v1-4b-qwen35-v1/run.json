@@ -1,0 +1,97 @@
+{
+  "9b_expansion_feasibility": false,
+  "attempted": 1,
+  "completed": 0,
+  "ended_unix": 1790687440.839078,
+  "failure_counts": {
+    "timeout": 1
+  },
+  "manifest_sha256": "a46b4d9449029eb12ac153b0e2a4b159949160eb4561600b3716135391fc723b",
+  "model_identity": {
+    "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+    "config.json": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+    "model.safetensors.index.json": "cf3f798ee02ba45f9622aa8892a47369ab667d0afbf154ee7c2212de42e6302d",
+    "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8"
+  },
+  "outcomes_sha256": "a9442bccb86e88088e30b4be4887524bf009111724505008ff27351237698d61",
+  "paid_api_calls": 0,
+  "pass_count": 0,
+  "plan": {
+    "budget": {
+      "model_seconds": 900,
+      "request_seconds": 30,
+      "retry_count": 0,
+      "total_seconds": 1800
+    },
+    "candidate": "4b",
+    "code_hashes": {
+      "scripts/run_public_screen_4b.py": "0f65f2c2a54d1049d33d978b784cca83778ad53b39cb193c437fd45cf22e52aa",
+      "scripts/run_public_screen_9b.py": "908ad10da697f520109b60025de37248034b737282ffcd5ae5925bf1761a79c7",
+      "src/enterprise_router/public_screen_runner.py": "59aa8e49e5f73c786e4eaec2941ffad681905c97760200236284a4226338e9ee"
+    },
+    "economic_gate": {
+      "4b_pass_min": 36,
+      "9b_pass_min": 96,
+      "9b_unique_min": 12,
+      "downgrade_sources_min": 2,
+      "resident_savings_min": 0.1
+    },
+    "expansion_gate": {
+      "failure_min": 6,
+      "failure_sources_min": 2,
+      "pass_max": 114,
+      "pass_min": 36
+    },
+    "generation": {
+      "do_sample": false,
+      "enable_thinking": false,
+      "max_input_tokens": 4096,
+      "max_new_tokens_by_source": {
+        "bbh": 256,
+        "gsm8k": 256,
+        "ifeval": 1024
+      },
+      "seed": 20260929
+    },
+    "manifest_sha256": "a46b4d9449029eb12ac153b0e2a4b159949160eb4561600b3716135391fc723b",
+    "model_id": "Qwen/Qwen3.5-4B",
+    "model_identity": {
+      "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "config.json": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+      "model.safetensors.index.json": "cf3f798ee02ba45f9622aa8892a47369ab667d0afbf154ee7c2212de42e6302d",
+      "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8"
+    },
+    "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "paid_api_calls": 0,
+    "precision": "bfloat16",
+    "quality_gate": {
+      "oracle_gain_min": 12,
+      "oracle_min": 96,
+      "sources_min": 2,
+      "unique_each_min": 6
+    },
+    "request_count": 120,
+    "split": "screening_dev",
+    "version": "public-screen-execution-v1"
+  },
+  "plan_file_sha256": "8cf26502ea463226245d2f1fe3d8acdf968befbfea6456ff6b07b4d9e4a05b5d",
+  "plan_sha256": "00d4065d364903dd2e00e1378d6a7839e3507f071f9a8b57a3de7b84c90b3164",
+  "prerequisite_4b_hashes": null,
+  "runtime": {
+    "cuda": "12.4",
+    "device": "NVIDIA A100-PCIE-40GB",
+    "load_seconds": 4.21148039214313,
+    "max_memory_allocated_bytes": 8411676672,
+    "max_memory_reserved_bytes": 8422162432,
+    "model_load_seconds": 3.404772851616144,
+    "precision": "bfloat16",
+    "python": "3.12.4",
+    "tokenizer_preflight_seconds": 0.8067075125873089,
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0"
+  },
+  "started_unix": 1790687401.3357656,
+  "status": "stopped_timeout",
+  "version": "public-screen-run-v1",
+  "wall_seconds": 39.50089640915394
+}

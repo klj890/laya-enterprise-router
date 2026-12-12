@@ -1,0 +1,32 @@
+{
+  "schema_version": "candidate-router-v1",
+  "sources": [
+    {
+      "source_id": "data-v3",
+      "kind": "AI_authored_synthetic",
+      "license_id": "project_local",
+      "license_scope": "local_synthetic_scenarios_not_customer_records",
+      "customer_data": false
+    },
+    {
+      "source_id": "ifeval",
+      "kind": "public_benchmark",
+      "source_uri": "https://github.com/google-research/google-research/tree/master/instruction_following_eval",
+      "source_version": "d36068b845da4c2b24927fee2cea1e6ef98dadda",
+      "source_version_evidence": "local_git_head_or_null; file_sha256_is_authoritative",
+      "license_id": "Apache-2.0",
+      "license_scope": "upstream_repository_notice_not_independent_legal_review",
+      "pii_review_status": "pattern_screening_only"
+    },
+    {
+      "source_id": "followbench",
+      "kind": "public_benchmark",
+      "source_uri": "https://github.com/YJiangcm/FollowBench",
+      "source_version": "6278f4c1377b4eafab737267b8b21acd52ea0e52",
+      "source_version_evidence": "local_git_head_or_null; file_sha256_is_authoritative",
+      "license_id": "Apache-2.0",
+      "license_scope": "upstream_repository_notice_underlying_task_sources_not_individually_reviewed",
+      "pii_review_status": "pattern_screening_only"
+    }
+  ]
+}

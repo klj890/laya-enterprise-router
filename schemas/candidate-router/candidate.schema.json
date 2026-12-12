@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "candidate-router-v1/candidate",
+  "title": "Frozen candidate model configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "candidate_config_id",
+    "provider",
+    "model_id",
+    "model_version",
+    "access_type",
+    "reasoning_effort",
+    "deployment",
+    "capabilities",
+    "pricing_version"
+  ],
+  "properties": {
+    "candidate_config_id": {"type": "string", "minLength": 1},
+    "provider": {"type": "string", "minLength": 1},
+    "model_id": {"type": "string", "minLength": 1},
+    "model_version": {"type": ["string", "null"]},
+    "access_type": {"enum": ["local_open_weight", "remote_api"]},
+    "reasoning_effort": {"type": ["string", "null"]},
+    "deployment": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["runtime", "precision", "quantization"],
+      "properties": {
+        "runtime": {"type": "string", "minLength": 1},
+        "precision": {"type": ["string", "null"]},
+        "quantization": {"type": ["string", "null"]}
+      }
+    },
+    "capabilities": {"type": "object", "additionalProperties": true},
+    "pricing_version": {"type": ["string", "null"]},
+    "input_price_per_million": {"type": ["number", "null"], "minimum": 0},
+    "output_price_per_million": {"type": ["number", "null"], "minimum": 0}
+  }
+}

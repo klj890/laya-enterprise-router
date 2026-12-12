@@ -3,13 +3,103 @@
   "plan": "docs/plans/2026-09-28-rag-routing-precision.md",
   "execution_started": true,
   "features": [
-    {"id":"rag-v3-evaluation-protocol","description":"固定指标、预算、数据与对照","status":"complete"},
-    {"id":"rag-v3-data","description":"修订标注并建设隔离的data-v3","status":"complete","blockedBy":"rag-v3-evaluation-protocol"},
-    {"id":"rag-v3-routing-policy","description":"拆分澄清、知识需求与灰区决策","status":"complete","blockedBy":"rag-v3-data"},
-    {"id":"rag-v3-long-task-design","description":"冻结长文本支持范围、拆分与上下文覆盖契约并完成性能预实验","status":"complete","blockedBy":"rag-v3-routing-policy"},
-    {"id":"rag-v3-local-training","description":"最多4组配置、7次运行的本机训练对照","status":"complete","blockedBy":"rag-v3-long-task-design"},
-    {"id":"rag-v3-long-task-integration","description":"用选定模型完成长路径集成与功能验收","status":"pending","blockedBy":"rag-v3-local-training"},
-    {"id":"rag-v3-calibration","description":"按最终动作门槛执行独立概率与策略校准","status":"pending","blockedBy":"rag-v3-long-task-integration"},
-    {"id":"rag-v3-acceptance","description":"短/长新测试独立验收、2/4/8子任务与并发性能对照及开发交付","status":"pending","blockedBy":"rag-v3-calibration"}
-  ]
+    {
+      "id": "rag-v3-evaluation-protocol",
+      "description": "固定指标、预算、数据与对照",
+      "status": "complete"
+    },
+    {
+      "id": "rag-v3-data",
+      "description": "修订标注并建设隔离的data-v3",
+      "status": "complete",
+      "blockedBy": "rag-v3-evaluation-protocol"
+    },
+    {
+      "id": "rag-v3-routing-policy",
+      "description": "拆分澄清、知识需求与灰区决策",
+      "status": "complete",
+      "blockedBy": "rag-v3-data"
+    },
+    {
+      "id": "rag-v3-long-task-design",
+      "description": "冻结长文本支持范围、拆分与上下文覆盖契约并完成性能预实验",
+      "status": "complete",
+      "blockedBy": "rag-v3-routing-policy"
+    },
+    {
+      "id": "rag-v3-local-training",
+      "description": "最多4组配置、7次运行的本机训练对照",
+      "status": "complete",
+      "blockedBy": "rag-v3-long-task-design"
+    },
+    {
+      "id": "rag-v3-long-task-integration",
+      "description": "用选定模型完成长路径集成与功能验收",
+      "status": "quality_not_met",
+      "blockedBy": "rag-v3-local-training",
+      "integration": "local_experimental",
+      "evidence": "reports/validation-implementation-2026-11-29.md",
+      "completed_requests": 19,
+      "validation_requests": 80
+    },
+    {
+      "id": "rag-v3-calibration",
+      "description": "按最终动作门槛执行独立概率与策略校准",
+      "status": "blocked",
+      "blockedBy": "rag-v3-long-task-integration",
+      "reason": "No candidate passed development action gates. Only exploratory calibration was performed."
+    },
+    {
+      "id": "rag-v3-acceptance",
+      "description": "短/长新测试独立验收、2/4/8子任务与并发性能对照及开发交付",
+      "status": "blocked",
+      "blockedBy": "rag-v3-calibration",
+      "reason": "Formal calibration pending. Independent long blind set needed. Local performance results are separate."
+    }
+  ],
+  "research_report": "reports/research-report-2026-12-12.md",
+  "research_log": "reports/experiment-log.md",
+  "updated": "2026-12-12",
+  "research_outcome": "local_synthetic_results_reported",
+  "research_status": "local_synthetic_study_complete",
+  "latest_development_report": "reports/context-sources-2026-12-12.md",
+  "mathematical_methods": "reports/mathematical-methods.md",
+  "equation_source": "reports/mathematical-methods-r23.tex",
+  "equation_supplements": [
+    "docs/plans/2026-12-12-clarification-contrasts.md",
+    "docs/plans/2026-12-12-clarification-ranking.md",
+    "docs/plans/2026-12-12-template-attribution.md",
+    "docs/plans/2026-12-12-class-balance.md",
+    "docs/plans/2026-12-12-clause-evidence.md",
+    "docs/plans/2026-12-12-clarification-ceiling.md",
+    "docs/plans/2026-12-12-three-way-reopening.md",
+    "docs/plans/2026-12-12-visible-information.md",
+    "docs/plans/2026-12-12-historical-budget.md",
+    "docs/plans/2026-12-12-record-alignment.md",
+    "docs/plans/2026-12-12-record-counterfactual.md",
+    "docs/plans/2026-12-12-independent-records.md",
+    "docs/plans/2026-12-12-context-residual.md",
+    "docs/plans/2026-12-12-sibling-relevance.md",
+    "docs/plans/2026-12-12-context-sources.md"
+  ],
+  "research_notebook": "reports/experiment-log.md",
+  "latest_replay": "reports/evidence/context-sources-2026-12-12-repeat/results.json",
+  "latest_development_checks": "reports/evidence/context-sources-checks-2026-12-12.json",
+  "clarification_only_ceiling": "reports/evidence/clarification-ceiling-2026-12-12.json",
+  "next_research_step": "Any further external validation needs independent, authorized evidence and review. Keep failed contrasts and rewrites out of training. No calibration, blind evaluation or release for these candidates.",
+  "deployment_ready": false,
+  "default_checkpoint": "checkpoints/run-3",
+  "candidate_router": {
+    "status": "screening_stopped",
+    "public_oracle": 81,
+    "required": 96,
+    "requests": 120,
+    "human_review_pending": 39,
+    "new_outcome_slots": 1200,
+    "observed": 0,
+    "training_ready": false
+  },
+  "paper_evidence": "reports/paper-evidence-2026-12-12.md",
+  "latest_development_tables": "reports/context-sources-tables-2026-12-12.md",
+  "research_closeout": "reports/research-closeout-2026-12-12.md"
 }

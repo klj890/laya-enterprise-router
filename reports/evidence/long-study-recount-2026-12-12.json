@@ -1,0 +1,6848 @@
+{
+  "raw_hashes": {
+    "long-source": {
+      "original": "fd79e4f7fdc7bdd1b201dc12f61d00d6b5cf35c50cb5e7375ba8dbbfccfc07a3",
+      "repeat": "c6b1b7db748ca327abe367055cc2c73069f523b2bb78ddf7c86565712f50e05e"
+    },
+    "template-transfer": {
+      "original": "6e7a9aa3c5a03eb9cbe219fc7d479d195153512f87611612a0512524bfbbbd14",
+      "repeat": "eb2ff7d9c49246d7bfa762ae08b5079d8a3ed8694171ad1e3e541659671d1a52"
+    },
+    "context-dispatch": {
+      "original": "9a56b83d1fbf8352a47af440bb94956877dfdc9c4656481418a7df7b1837df79",
+      "repeat": "140d17021cc8bfe83bdec3cb9c51b84ef60cf910220df5c32fbc1c31e4120ecd"
+    }
+  },
+  "verified": {
+    "long-source": 13012,
+    "template-transfer": 12912,
+    "context-dispatch": 8070
+  },
+  "prediction_records": 33994,
+  "tables": {
+    "long-source": {
+      "A": {
+        "short": {
+          "correct": 186,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 79,
+              "skip": 1,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 2,
+              "skip": 66,
+              "clarify": 12
+            },
+            "clarify": {
+              "retrieve": 27,
+              "skip": 12,
+              "clarify": 41
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 79,
+              "total": 80
+            },
+            "direct": {
+              "correct": 54,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 41,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 12,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 143,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 3,
+              "skip": 123,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 2,
+              "skip": 102,
+              "clarify": 19
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 121,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 3,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 19,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 6
+            },
+            "4": {
+              "total": 27,
+              "correct": 3
+            },
+            "8": {
+              "total": 26,
+              "correct": 2
+            }
+          }
+        },
+        "binding": {
+          "correct": 172,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 112,
+              "skip": 9,
+              "clarify": 7
+            },
+            "skip": {
+              "retrieve": 103,
+              "skip": 12,
+              "clarify": 13
+            },
+            "clarify": {
+              "retrieve": 78,
+              "skip": 2,
+              "clarify": 48
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 12,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 112,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 48,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 31,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 5,
+              "skip": 9,
+              "clarify": 9
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 15,
+              "clarify": 14
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 1,
+              "clarify": 11
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 9,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 5,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 11,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 6,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 152,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 93,
+              "skip": 8,
+              "clarify": 13
+            },
+            "skip": {
+              "retrieve": 73,
+              "skip": 17,
+              "clarify": 24
+            },
+            "clarify": {
+              "retrieve": 54,
+              "skip": 12,
+              "clarify": 42
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 93,
+              "total": 114
+            },
+            "direct": {
+              "correct": 12,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 42,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 5,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 6
+            },
+            "4": {
+              "total": 24,
+              "correct": 2
+            },
+            "8": {
+              "total": 24,
+              "correct": 0
+            }
+          }
+        },
+        "long_train": {
+          "correct": 930,
+          "total": 930,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 312,
+              "skip": 0,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 306,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 312
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 306,
+              "total": 306
+            },
+            "retrieve": {
+              "correct": 312,
+              "total": 312
+            },
+            "clarify": {
+              "correct": 312,
+              "total": 312
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 67,
+              "correct": 67
+            },
+            "4": {
+              "total": 67,
+              "correct": 67
+            },
+            "8": {
+              "total": 66,
+              "correct": 66
+            }
+          }
+        }
+      },
+      "B": {
+        "short": {
+          "correct": 186,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 79,
+              "skip": 1,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 2,
+              "skip": 66,
+              "clarify": 12
+            },
+            "clarify": {
+              "retrieve": 27,
+              "skip": 12,
+              "clarify": 41
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 79,
+              "total": 80
+            },
+            "direct": {
+              "correct": 54,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 41,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 12,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 156,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 5,
+              "skip": 100,
+              "clarify": 21
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 91,
+              "clarify": 30
+            },
+            "clarify": {
+              "retrieve": 10,
+              "skip": 53,
+              "clarify": 60
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 91,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 5,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 60,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 3
+            },
+            "4": {
+              "total": 27,
+              "correct": 2
+            },
+            "8": {
+              "total": 26,
+              "correct": 1
+            }
+          }
+        },
+        "binding": {
+          "correct": 172,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 112,
+              "skip": 9,
+              "clarify": 7
+            },
+            "skip": {
+              "retrieve": 103,
+              "skip": 12,
+              "clarify": 13
+            },
+            "clarify": {
+              "retrieve": 78,
+              "skip": 2,
+              "clarify": 48
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 12,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 112,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 48,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 31,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 5,
+              "skip": 9,
+              "clarify": 9
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 15,
+              "clarify": 14
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 1,
+              "clarify": 11
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 9,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 5,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 11,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 6,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 177,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 76,
+              "skip": 7,
+              "clarify": 31
+            },
+            "skip": {
+              "retrieve": 46,
+              "skip": 15,
+              "clarify": 53
+            },
+            "clarify": {
+              "retrieve": 17,
+              "skip": 5,
+              "clarify": 86
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 76,
+              "total": 114
+            },
+            "direct": {
+              "correct": 12,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 86,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 3,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 9
+            },
+            "4": {
+              "total": 24,
+              "correct": 1
+            },
+            "8": {
+              "total": 24,
+              "correct": 0
+            }
+          }
+        }
+      },
+      "C": {
+        "short": {
+          "correct": 186,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 79,
+              "skip": 1,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 2,
+              "skip": 66,
+              "clarify": 12
+            },
+            "clarify": {
+              "retrieve": 27,
+              "skip": 12,
+              "clarify": 41
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 79,
+              "total": 80
+            },
+            "direct": {
+              "correct": 54,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 41,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 12,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 158,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 11,
+              "skip": 113,
+              "clarify": 2
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 116,
+              "clarify": 5
+            },
+            "clarify": {
+              "retrieve": 5,
+              "skip": 87,
+              "clarify": 31
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 116,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 11,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 31,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 4
+            },
+            "4": {
+              "total": 27,
+              "correct": 3
+            },
+            "8": {
+              "total": 26,
+              "correct": 3
+            }
+          }
+        },
+        "binding": {
+          "correct": 172,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 112,
+              "skip": 9,
+              "clarify": 7
+            },
+            "skip": {
+              "retrieve": 103,
+              "skip": 12,
+              "clarify": 13
+            },
+            "clarify": {
+              "retrieve": 78,
+              "skip": 2,
+              "clarify": 48
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 12,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 112,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 48,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 31,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 5,
+              "skip": 9,
+              "clarify": 9
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 15,
+              "clarify": 14
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 1,
+              "clarify": 11
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 9,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 5,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 11,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 6,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 237,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 71,
+              "skip": 10,
+              "clarify": 33
+            },
+            "skip": {
+              "retrieve": 8,
+              "skip": 76,
+              "clarify": 30
+            },
+            "clarify": {
+              "retrieve": 8,
+              "skip": 10,
+              "clarify": 90
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 71,
+              "total": 114
+            },
+            "direct": {
+              "correct": 76,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 90,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 0,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 5
+            },
+            "4": {
+              "total": 24,
+              "correct": 6
+            },
+            "8": {
+              "total": 24,
+              "correct": 2
+            }
+          }
+        }
+      },
+      "D": {
+        "short": {
+          "correct": 186,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 79,
+              "skip": 1,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 2,
+              "skip": 66,
+              "clarify": 12
+            },
+            "clarify": {
+              "retrieve": 27,
+              "skip": 12,
+              "clarify": 41
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 79,
+              "total": 80
+            },
+            "direct": {
+              "correct": 54,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 41,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 12,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 123,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 126
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 121
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 123
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 0,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 0,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 123,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 3
+            },
+            "4": {
+              "total": 27,
+              "correct": 2
+            },
+            "8": {
+              "total": 26,
+              "correct": 3
+            }
+          }
+        },
+        "binding": {
+          "correct": 172,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 112,
+              "skip": 9,
+              "clarify": 7
+            },
+            "skip": {
+              "retrieve": 103,
+              "skip": 12,
+              "clarify": 13
+            },
+            "clarify": {
+              "retrieve": 78,
+              "skip": 2,
+              "clarify": 48
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 12,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 112,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 48,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 31,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 5,
+              "skip": 9,
+              "clarify": 9
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 15,
+              "clarify": 14
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 1,
+              "clarify": 11
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 9,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 5,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 11,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 6,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 126,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 80,
+              "skip": 16,
+              "clarify": 18
+            },
+            "skip": {
+              "retrieve": 82,
+              "skip": 11,
+              "clarify": 21
+            },
+            "clarify": {
+              "retrieve": 54,
+              "skip": 19,
+              "clarify": 35
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 80,
+              "total": 114
+            },
+            "direct": {
+              "correct": 9,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 35,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 2,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 6
+            },
+            "4": {
+              "total": 24,
+              "correct": 1
+            },
+            "8": {
+              "total": 24,
+              "correct": 0
+            }
+          }
+        }
+      },
+      "E": {
+        "short": {
+          "correct": 191,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 79,
+              "skip": 1,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 2,
+              "skip": 66,
+              "clarify": 12
+            },
+            "clarify": {
+              "retrieve": 24,
+              "skip": 10,
+              "clarify": 46
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 79,
+              "total": 80
+            },
+            "direct": {
+              "correct": 54,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 46,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 12,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 121,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 0,
+              "skip": 126,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 2,
+              "skip": 121,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 121,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 0,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 3
+            },
+            "4": {
+              "total": 27,
+              "correct": 3
+            },
+            "8": {
+              "total": 26,
+              "correct": 2
+            }
+          }
+        },
+        "binding": {
+          "correct": 171,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 105,
+              "skip": 14,
+              "clarify": 9
+            },
+            "skip": {
+              "retrieve": 97,
+              "skip": 19,
+              "clarify": 12
+            },
+            "clarify": {
+              "retrieve": 79,
+              "skip": 2,
+              "clarify": 47
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 19,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 105,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 47,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 31,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 5,
+              "skip": 10,
+              "clarify": 8
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 15,
+              "clarify": 14
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 1,
+              "clarify": 11
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 9,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 5,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 11,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 6,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 182,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 77,
+              "skip": 8,
+              "clarify": 29
+            },
+            "skip": {
+              "retrieve": 52,
+              "skip": 20,
+              "clarify": 42
+            },
+            "clarify": {
+              "retrieve": 18,
+              "skip": 5,
+              "clarify": 85
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 77,
+              "total": 114
+            },
+            "direct": {
+              "correct": 17,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 85,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 3,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 9
+            },
+            "4": {
+              "total": 24,
+              "correct": 1
+            },
+            "8": {
+              "total": 24,
+              "correct": 0
+            }
+          }
+        },
+        "long_train": {
+          "correct": 930,
+          "total": 930,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 312,
+              "skip": 0,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 306,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 312
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 306,
+              "total": 306
+            },
+            "retrieve": {
+              "correct": 312,
+              "total": 312
+            },
+            "clarify": {
+              "correct": 312,
+              "total": 312
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 67,
+              "correct": 67
+            },
+            "4": {
+              "total": 67,
+              "correct": 67
+            },
+            "8": {
+              "total": 66,
+              "correct": 66
+            }
+          }
+        }
+      },
+      "F": {
+        "short": {
+          "correct": 201,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 80,
+              "skip": 0,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 1,
+              "skip": 67,
+              "clarify": 12
+            },
+            "clarify": {
+              "retrieve": 22,
+              "skip": 4,
+              "clarify": 54
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 80,
+              "total": 80
+            },
+            "direct": {
+              "correct": 55,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 54,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 12,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 131,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 126,
+              "skip": 0,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 112,
+              "skip": 5,
+              "clarify": 4
+            },
+            "clarify": {
+              "retrieve": 123,
+              "skip": 0,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 5,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 126,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 2
+            },
+            "4": {
+              "total": 27,
+              "correct": 3
+            },
+            "8": {
+              "total": 26,
+              "correct": 3
+            }
+          }
+        },
+        "binding": {
+          "correct": 180,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 109,
+              "skip": 12,
+              "clarify": 7
+            },
+            "skip": {
+              "retrieve": 103,
+              "skip": 12,
+              "clarify": 13
+            },
+            "clarify": {
+              "retrieve": 68,
+              "skip": 1,
+              "clarify": 59
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 12,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 109,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 59,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 29,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 4,
+              "skip": 11,
+              "clarify": 8
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 14,
+              "clarify": 15
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 1,
+              "clarify": 11
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 8,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 4,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 11,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 6,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 176,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 76,
+              "skip": 6,
+              "clarify": 32
+            },
+            "skip": {
+              "retrieve": 45,
+              "skip": 14,
+              "clarify": 55
+            },
+            "clarify": {
+              "retrieve": 17,
+              "skip": 5,
+              "clarify": 86
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 76,
+              "total": 114
+            },
+            "direct": {
+              "correct": 13,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 86,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 1,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 8
+            },
+            "4": {
+              "total": 24,
+              "correct": 1
+            },
+            "8": {
+              "total": 24,
+              "correct": 0
+            }
+          }
+        }
+      },
+      "G": {
+        "short": {
+          "correct": 78,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 51,
+              "skip": 16,
+              "clarify": 13
+            },
+            "skip": {
+              "retrieve": 21,
+              "skip": 16,
+              "clarify": 43
+            },
+            "clarify": {
+              "retrieve": 59,
+              "skip": 10,
+              "clarify": 11
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 51,
+              "total": 80
+            },
+            "direct": {
+              "correct": 15,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 11,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 1,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 121,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 0,
+              "skip": 126,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 7,
+              "skip": 116,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 121,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 0,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 3
+            },
+            "4": {
+              "total": 27,
+              "correct": 3
+            },
+            "8": {
+              "total": 26,
+              "correct": 2
+            }
+          }
+        },
+        "binding": {
+          "correct": 164,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 125,
+              "skip": 3,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 118,
+              "skip": 8,
+              "clarify": 2
+            },
+            "clarify": {
+              "retrieve": 96,
+              "skip": 1,
+              "clarify": 31
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 8,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 125,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 31,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 34,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 6,
+              "skip": 14,
+              "clarify": 3
+            },
+            "skip": {
+              "retrieve": 3,
+              "skip": 17,
+              "clarify": 9
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 1,
+              "clarify": 11
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 12,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 6,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 11,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 5,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 176,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 85,
+              "skip": 0,
+              "clarify": 29
+            },
+            "skip": {
+              "retrieve": 70,
+              "skip": 11,
+              "clarify": 33
+            },
+            "clarify": {
+              "retrieve": 28,
+              "skip": 0,
+              "clarify": 80
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 85,
+              "total": 114
+            },
+            "direct": {
+              "correct": 8,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 80,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 3,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 8
+            },
+            "4": {
+              "total": 24,
+              "correct": 2
+            },
+            "8": {
+              "total": 24,
+              "correct": 0
+            }
+          }
+        }
+      },
+      "H": {
+        "short": {
+          "correct": 183,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 79,
+              "skip": 1,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 4,
+              "skip": 64,
+              "clarify": 12
+            },
+            "clarify": {
+              "retrieve": 25,
+              "skip": 15,
+              "clarify": 40
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 79,
+              "total": 80
+            },
+            "direct": {
+              "correct": 52,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 40,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 12,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 122,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 1,
+              "skip": 125,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 2,
+              "skip": 121,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 121,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 1,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 4
+            },
+            "4": {
+              "total": 27,
+              "correct": 3
+            },
+            "8": {
+              "total": 26,
+              "correct": 2
+            }
+          }
+        },
+        "binding": {
+          "correct": 168,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 95,
+              "skip": 27,
+              "clarify": 6
+            },
+            "skip": {
+              "retrieve": 86,
+              "skip": 32,
+              "clarify": 10
+            },
+            "clarify": {
+              "retrieve": 81,
+              "skip": 6,
+              "clarify": 41
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 32,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 95,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 41,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 36,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 5,
+              "skip": 13,
+              "clarify": 5
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 21,
+              "clarify": 8
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 2,
+              "clarify": 10
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 13,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 5,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 10,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 8,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 203,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 80,
+              "skip": 8,
+              "clarify": 26
+            },
+            "skip": {
+              "retrieve": 44,
+              "skip": 31,
+              "clarify": 39
+            },
+            "clarify": {
+              "retrieve": 11,
+              "skip": 5,
+              "clarify": 92
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 80,
+              "total": 114
+            },
+            "direct": {
+              "correct": 23,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 92,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 8,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 10
+            },
+            "4": {
+              "total": 24,
+              "correct": 2
+            },
+            "8": {
+              "total": 24,
+              "correct": 2
+            }
+          }
+        }
+      }
+    },
+    "template-transfer": {
+      "coverage_ridge": {
+        "coverage": {
+          "correct": 168,
+          "total": 192,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 25,
+              "skip": 15,
+              "clarify": 8
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 96,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 1,
+              "skip": 0,
+              "clarify": 47
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 48,
+              "total": 48
+            },
+            "live_tool": {
+              "correct": 48,
+              "total": 48
+            },
+            "retrieve": {
+              "correct": 25,
+              "total": 48
+            },
+            "clarify": {
+              "correct": 47,
+              "total": 48
+            }
+          },
+          "whole_requests": {}
+        },
+        "short": {
+          "correct": 109,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 47,
+              "skip": 24,
+              "clarify": 9
+            },
+            "skip": {
+              "retrieve": 9,
+              "skip": 49,
+              "clarify": 22
+            },
+            "clarify": {
+              "retrieve": 19,
+              "skip": 48,
+              "clarify": 13
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 47,
+              "total": 80
+            },
+            "direct": {
+              "correct": 37,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 13,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 12,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 190,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 69,
+              "skip": 57,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 1,
+              "skip": 122,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 121,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 69,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 8
+            },
+            "4": {
+              "total": 27,
+              "correct": 3
+            },
+            "8": {
+              "total": 26,
+              "correct": 3
+            }
+          }
+        },
+        "binding": {
+          "correct": 128,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 26,
+              "skip": 102,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 26,
+              "skip": 102,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 56,
+              "skip": 72,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 102,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 26,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 28,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 1,
+              "skip": 22,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 26,
+              "clarify": 3
+            },
+            "clarify": {
+              "retrieve": 1,
+              "skip": 10,
+              "clarify": 1
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 17,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 1,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 1,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 9,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 288,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 102,
+              "skip": 12,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 12,
+              "skip": 102,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 12,
+              "skip": 12,
+              "clarify": 84
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 102,
+              "total": 114
+            },
+            "direct": {
+              "correct": 78,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 84,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 8
+            },
+            "4": {
+              "total": 24,
+              "correct": 8
+            },
+            "8": {
+              "total": 24,
+              "correct": 8
+            }
+          }
+        },
+        "direct": {
+          "correct": 24,
+          "total": 28,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 2,
+              "skip": 0,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 3,
+              "skip": 18,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 14,
+              "total": 18
+            },
+            "live_tool": {
+              "correct": 4,
+              "total": 4
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 4
+            },
+            "retrieve": {
+              "correct": 2,
+              "total": 2
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 2,
+              "correct": 2
+            },
+            "4": {
+              "total": 2,
+              "correct": 0
+            },
+            "8": {
+              "total": 2,
+              "correct": 1
+            }
+          }
+        }
+      },
+      "coverage_template_ridge": {
+        "coverage": {
+          "correct": 161,
+          "total": 192,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 23,
+              "skip": 15,
+              "clarify": 10
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 96,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 4,
+              "skip": 2,
+              "clarify": 42
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 48,
+              "total": 48
+            },
+            "live_tool": {
+              "correct": 48,
+              "total": 48
+            },
+            "retrieve": {
+              "correct": 23,
+              "total": 48
+            },
+            "clarify": {
+              "correct": 42,
+              "total": 48
+            }
+          },
+          "whole_requests": {}
+        },
+        "short": {
+          "correct": 108,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 50,
+              "skip": 16,
+              "clarify": 14
+            },
+            "skip": {
+              "retrieve": 12,
+              "skip": 43,
+              "clarify": 25
+            },
+            "clarify": {
+              "retrieve": 15,
+              "skip": 50,
+              "clarify": 15
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 50,
+              "total": 80
+            },
+            "direct": {
+              "correct": 31,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 15,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 12,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 198,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 77,
+              "skip": 49,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 3,
+              "skip": 120,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 121,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 77,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 7
+            },
+            "4": {
+              "total": 27,
+              "correct": 3
+            },
+            "8": {
+              "total": 26,
+              "correct": 3
+            }
+          }
+        },
+        "binding": {
+          "correct": 132,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 34,
+              "skip": 94,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 34,
+              "skip": 94,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 64,
+              "skip": 60,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 94,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 34,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 28,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 1,
+              "skip": 22,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 26,
+              "clarify": 3
+            },
+            "clarify": {
+              "retrieve": 1,
+              "skip": 10,
+              "clarify": 1
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 17,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 1,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 1,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 9,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 288,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 102,
+              "skip": 11,
+              "clarify": 1
+            },
+            "skip": {
+              "retrieve": 12,
+              "skip": 101,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 12,
+              "skip": 11,
+              "clarify": 85
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 102,
+              "total": 114
+            },
+            "direct": {
+              "correct": 77,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 85,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 8
+            },
+            "4": {
+              "total": 24,
+              "correct": 8
+            },
+            "8": {
+              "total": 24,
+              "correct": 8
+            }
+          }
+        },
+        "direct": {
+          "correct": 24,
+          "total": 28,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 2,
+              "skip": 0,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 3,
+              "skip": 18,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 14,
+              "total": 18
+            },
+            "live_tool": {
+              "correct": 4,
+              "total": 4
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 4
+            },
+            "retrieve": {
+              "correct": 2,
+              "total": 2
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 2,
+              "correct": 2
+            },
+            "4": {
+              "total": 2,
+              "correct": 0
+            },
+            "8": {
+              "total": 2,
+              "correct": 1
+            }
+          }
+        }
+      },
+      "coverage_execution_cosine": {
+        "coverage": {
+          "correct": 153,
+          "total": 192,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 36,
+              "skip": 3,
+              "clarify": 9
+            },
+            "skip": {
+              "retrieve": 8,
+              "skip": 82,
+              "clarify": 6
+            },
+            "clarify": {
+              "retrieve": 12,
+              "skip": 1,
+              "clarify": 35
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 34,
+              "total": 48
+            },
+            "live_tool": {
+              "correct": 48,
+              "total": 48
+            },
+            "retrieve": {
+              "correct": 36,
+              "total": 48
+            },
+            "clarify": {
+              "correct": 35,
+              "total": 48
+            }
+          },
+          "whole_requests": {}
+        },
+        "short": {
+          "correct": 124,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 77,
+              "skip": 0,
+              "clarify": 3
+            },
+            "skip": {
+              "retrieve": 20,
+              "skip": 29,
+              "clarify": 31
+            },
+            "clarify": {
+              "retrieve": 32,
+              "skip": 30,
+              "clarify": 18
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 77,
+              "total": 80
+            },
+            "direct": {
+              "correct": 19,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 18,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 10,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 220,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 99,
+              "skip": 27,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 50,
+              "skip": 73,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 121,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 99,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 8
+            },
+            "4": {
+              "total": 27,
+              "correct": 5
+            },
+            "8": {
+              "total": 26,
+              "correct": 3
+            }
+          }
+        },
+        "binding": {
+          "correct": 130,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 82,
+              "skip": 44,
+              "clarify": 2
+            },
+            "skip": {
+              "retrieve": 82,
+              "skip": 44,
+              "clarify": 2
+            },
+            "clarify": {
+              "retrieve": 88,
+              "skip": 36,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 44,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 82,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 29,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 3,
+              "skip": 18,
+              "clarify": 2
+            },
+            "skip": {
+              "retrieve": 1,
+              "skip": 25,
+              "clarify": 3
+            },
+            "clarify": {
+              "retrieve": 6,
+              "skip": 5,
+              "clarify": 1
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 16,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 3,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 1,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 9,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 288,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 108,
+              "skip": 6,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 18,
+              "skip": 96,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 18,
+              "skip": 6,
+              "clarify": 84
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 108,
+              "total": 114
+            },
+            "direct": {
+              "correct": 72,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 84,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 8
+            },
+            "4": {
+              "total": 24,
+              "correct": 8
+            },
+            "8": {
+              "total": 24,
+              "correct": 8
+            }
+          }
+        },
+        "direct": {
+          "correct": 23,
+          "total": 28,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 2,
+              "skip": 0,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 3,
+              "skip": 17,
+              "clarify": 2
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 13,
+              "total": 18
+            },
+            "live_tool": {
+              "correct": 4,
+              "total": 4
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 4
+            },
+            "retrieve": {
+              "correct": 2,
+              "total": 2
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 2,
+              "correct": 2
+            },
+            "4": {
+              "total": 2,
+              "correct": 0
+            },
+            "8": {
+              "total": 2,
+              "correct": 1
+            }
+          }
+        }
+      },
+      "coverage_template_cosine": {
+        "coverage": {
+          "correct": 155,
+          "total": 192,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 38,
+              "skip": 0,
+              "clarify": 10
+            },
+            "skip": {
+              "retrieve": 7,
+              "skip": 80,
+              "clarify": 9
+            },
+            "clarify": {
+              "retrieve": 7,
+              "skip": 4,
+              "clarify": 37
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 33,
+              "total": 48
+            },
+            "live_tool": {
+              "correct": 47,
+              "total": 48
+            },
+            "retrieve": {
+              "correct": 38,
+              "total": 48
+            },
+            "clarify": {
+              "correct": 37,
+              "total": 48
+            }
+          },
+          "whole_requests": {}
+        },
+        "short": {
+          "correct": 96,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 27,
+              "skip": 7,
+              "clarify": 46
+            },
+            "skip": {
+              "retrieve": 8,
+              "skip": 22,
+              "clarify": 50
+            },
+            "clarify": {
+              "retrieve": 25,
+              "skip": 8,
+              "clarify": 47
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 27,
+              "total": 80
+            },
+            "direct": {
+              "correct": 13,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 47,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 9,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 203,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 91,
+              "skip": 35,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 30,
+              "skip": 91,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 8,
+              "skip": 94,
+              "clarify": 21
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 91,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 91,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 21,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 11
+            },
+            "4": {
+              "total": 27,
+              "correct": 3
+            },
+            "8": {
+              "total": 26,
+              "correct": 1
+            }
+          }
+        },
+        "binding": {
+          "correct": 124,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 54,
+              "skip": 54,
+              "clarify": 20
+            },
+            "skip": {
+              "retrieve": 54,
+              "skip": 54,
+              "clarify": 20
+            },
+            "clarify": {
+              "retrieve": 68,
+              "skip": 44,
+              "clarify": 16
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 54,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 54,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 16,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 25,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 3,
+              "skip": 18,
+              "clarify": 2
+            },
+            "skip": {
+              "retrieve": 5,
+              "skip": 21,
+              "clarify": 3
+            },
+            "clarify": {
+              "retrieve": 6,
+              "skip": 5,
+              "clarify": 1
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 12,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 3,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 1,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 9,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 258,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 79,
+              "skip": 33,
+              "clarify": 2
+            },
+            "skip": {
+              "retrieve": 19,
+              "skip": 93,
+              "clarify": 2
+            },
+            "clarify": {
+              "retrieve": 19,
+              "skip": 3,
+              "clarify": 86
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 79,
+              "total": 114
+            },
+            "direct": {
+              "correct": 69,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 86,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 7
+            },
+            "4": {
+              "total": 24,
+              "correct": 6
+            },
+            "8": {
+              "total": 24,
+              "correct": 2
+            }
+          }
+        },
+        "direct": {
+          "correct": 22,
+          "total": 28,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 1,
+              "skip": 1,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 3,
+              "skip": 17,
+              "clarify": 2
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 13,
+              "total": 18
+            },
+            "live_tool": {
+              "correct": 4,
+              "total": 4
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 4
+            },
+            "retrieve": {
+              "correct": 1,
+              "total": 2
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 2,
+              "correct": 2
+            },
+            "4": {
+              "total": 2,
+              "correct": 0
+            },
+            "8": {
+              "total": 2,
+              "correct": 0
+            }
+          }
+        }
+      },
+      "combined_ridge": {
+        "coverage": {
+          "correct": 165,
+          "total": 192,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 26,
+              "skip": 14,
+              "clarify": 8
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 95,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 2,
+              "skip": 2,
+              "clarify": 44
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 47,
+              "total": 48
+            },
+            "live_tool": {
+              "correct": 48,
+              "total": 48
+            },
+            "retrieve": {
+              "correct": 26,
+              "total": 48
+            },
+            "clarify": {
+              "correct": 44,
+              "total": 48
+            }
+          },
+          "whole_requests": {}
+        },
+        "short": {
+          "correct": 118,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 60,
+              "skip": 9,
+              "clarify": 11
+            },
+            "skip": {
+              "retrieve": 6,
+              "skip": 37,
+              "clarify": 37
+            },
+            "clarify": {
+              "retrieve": 22,
+              "skip": 37,
+              "clarify": 21
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 60,
+              "total": 80
+            },
+            "direct": {
+              "correct": 25,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 21,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 12,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 241,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 120,
+              "skip": 6,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 123,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 121,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 120,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 12
+            },
+            "4": {
+              "total": 27,
+              "correct": 5
+            },
+            "8": {
+              "total": 26,
+              "correct": 3
+            }
+          }
+        },
+        "binding": {
+          "correct": 130,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 60,
+              "skip": 66,
+              "clarify": 2
+            },
+            "skip": {
+              "retrieve": 60,
+              "skip": 66,
+              "clarify": 2
+            },
+            "clarify": {
+              "retrieve": 104,
+              "skip": 20,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 66,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 60,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 29,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 5,
+              "skip": 18,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 3,
+              "skip": 23,
+              "clarify": 3
+            },
+            "clarify": {
+              "retrieve": 4,
+              "skip": 7,
+              "clarify": 1
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 14,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 5,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 1,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 9,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 288,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 104,
+              "skip": 10,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 14,
+              "skip": 100,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 14,
+              "skip": 10,
+              "clarify": 84
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 104,
+              "total": 114
+            },
+            "direct": {
+              "correct": 76,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 84,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 8
+            },
+            "4": {
+              "total": 24,
+              "correct": 8
+            },
+            "8": {
+              "total": 24,
+              "correct": 8
+            }
+          }
+        },
+        "direct": {
+          "correct": 26,
+          "total": 28,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 2,
+              "skip": 0,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 1,
+              "skip": 20,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 16,
+              "total": 18
+            },
+            "live_tool": {
+              "correct": 4,
+              "total": 4
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 4
+            },
+            "retrieve": {
+              "correct": 2,
+              "total": 2
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 2,
+              "correct": 2
+            },
+            "4": {
+              "total": 2,
+              "correct": 1
+            },
+            "8": {
+              "total": 2,
+              "correct": 1
+            }
+          }
+        }
+      },
+      "combined_template_ridge": {
+        "coverage": {
+          "correct": 159,
+          "total": 192,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 25,
+              "skip": 11,
+              "clarify": 12
+            },
+            "skip": {
+              "retrieve": 1,
+              "skip": 94,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 4,
+              "skip": 4,
+              "clarify": 40
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 46,
+              "total": 48
+            },
+            "live_tool": {
+              "correct": 48,
+              "total": 48
+            },
+            "retrieve": {
+              "correct": 25,
+              "total": 48
+            },
+            "clarify": {
+              "correct": 40,
+              "total": 48
+            }
+          },
+          "whole_requests": {}
+        },
+        "short": {
+          "correct": 106,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 54,
+              "skip": 6,
+              "clarify": 20
+            },
+            "skip": {
+              "retrieve": 7,
+              "skip": 32,
+              "clarify": 41
+            },
+            "clarify": {
+              "retrieve": 18,
+              "skip": 42,
+              "clarify": 20
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 54,
+              "total": 80
+            },
+            "direct": {
+              "correct": 22,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 20,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 10,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 235,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 114,
+              "skip": 12,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 8,
+              "skip": 115,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 121,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 114,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 10
+            },
+            "4": {
+              "total": 27,
+              "correct": 5
+            },
+            "8": {
+              "total": 26,
+              "correct": 3
+            }
+          }
+        },
+        "binding": {
+          "correct": 130,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 64,
+              "skip": 62,
+              "clarify": 2
+            },
+            "skip": {
+              "retrieve": 64,
+              "skip": 62,
+              "clarify": 2
+            },
+            "clarify": {
+              "retrieve": 92,
+              "skip": 32,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 62,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 64,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 28,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 5,
+              "skip": 16,
+              "clarify": 2
+            },
+            "skip": {
+              "retrieve": 4,
+              "skip": 22,
+              "clarify": 3
+            },
+            "clarify": {
+              "retrieve": 5,
+              "skip": 6,
+              "clarify": 1
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 13,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 5,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 1,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 9,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 288,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 107,
+              "skip": 6,
+              "clarify": 1
+            },
+            "skip": {
+              "retrieve": 17,
+              "skip": 96,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 17,
+              "skip": 6,
+              "clarify": 85
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 107,
+              "total": 114
+            },
+            "direct": {
+              "correct": 72,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 85,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 8
+            },
+            "4": {
+              "total": 24,
+              "correct": 8
+            },
+            "8": {
+              "total": 24,
+              "correct": 8
+            }
+          }
+        },
+        "direct": {
+          "correct": 24,
+          "total": 28,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 2,
+              "skip": 0,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 3,
+              "skip": 18,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 14,
+              "total": 18
+            },
+            "live_tool": {
+              "correct": 4,
+              "total": 4
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 4
+            },
+            "retrieve": {
+              "correct": 2,
+              "total": 2
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 2,
+              "correct": 2
+            },
+            "4": {
+              "total": 2,
+              "correct": 0
+            },
+            "8": {
+              "total": 2,
+              "correct": 1
+            }
+          }
+        }
+      },
+      "combined_execution_cosine": {
+        "coverage": {
+          "correct": 155,
+          "total": 192,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 38,
+              "skip": 2,
+              "clarify": 8
+            },
+            "skip": {
+              "retrieve": 8,
+              "skip": 81,
+              "clarify": 7
+            },
+            "clarify": {
+              "retrieve": 12,
+              "skip": 0,
+              "clarify": 36
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 33,
+              "total": 48
+            },
+            "live_tool": {
+              "correct": 48,
+              "total": 48
+            },
+            "retrieve": {
+              "correct": 38,
+              "total": 48
+            },
+            "clarify": {
+              "correct": 36,
+              "total": 48
+            }
+          },
+          "whole_requests": {}
+        },
+        "short": {
+          "correct": 123,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 80,
+              "skip": 0,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 18,
+              "skip": 26,
+              "clarify": 36
+            },
+            "clarify": {
+              "retrieve": 33,
+              "skip": 30,
+              "clarify": 17
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 80,
+              "total": 80
+            },
+            "direct": {
+              "correct": 18,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 17,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 8,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 229,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 108,
+              "skip": 18,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 42,
+              "skip": 81,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 121,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 108,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 9
+            },
+            "4": {
+              "total": 27,
+              "correct": 5
+            },
+            "8": {
+              "total": 26,
+              "correct": 3
+            }
+          }
+        },
+        "binding": {
+          "correct": 130,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 102,
+              "skip": 24,
+              "clarify": 2
+            },
+            "skip": {
+              "retrieve": 102,
+              "skip": 24,
+              "clarify": 2
+            },
+            "clarify": {
+              "retrieve": 104,
+              "skip": 20,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 24,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 102,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 31,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 8,
+              "skip": 13,
+              "clarify": 2
+            },
+            "skip": {
+              "retrieve": 4,
+              "skip": 22,
+              "clarify": 3
+            },
+            "clarify": {
+              "retrieve": 6,
+              "skip": 5,
+              "clarify": 1
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 14,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 8,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 1,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 8,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 288,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 110,
+              "skip": 4,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 20,
+              "skip": 94,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 20,
+              "skip": 4,
+              "clarify": 84
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 110,
+              "total": 114
+            },
+            "direct": {
+              "correct": 70,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 84,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 8
+            },
+            "4": {
+              "total": 24,
+              "correct": 8
+            },
+            "8": {
+              "total": 24,
+              "correct": 8
+            }
+          }
+        },
+        "direct": {
+          "correct": 24,
+          "total": 28,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 2,
+              "skip": 0,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 3,
+              "skip": 18,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 14,
+              "total": 18
+            },
+            "live_tool": {
+              "correct": 4,
+              "total": 4
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 4
+            },
+            "retrieve": {
+              "correct": 2,
+              "total": 2
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 2,
+              "correct": 2
+            },
+            "4": {
+              "total": 2,
+              "correct": 0
+            },
+            "8": {
+              "total": 2,
+              "correct": 1
+            }
+          }
+        }
+      },
+      "combined_template_cosine": {
+        "coverage": {
+          "correct": 155,
+          "total": 192,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 38,
+              "skip": 0,
+              "clarify": 10
+            },
+            "skip": {
+              "retrieve": 7,
+              "skip": 80,
+              "clarify": 9
+            },
+            "clarify": {
+              "retrieve": 7,
+              "skip": 4,
+              "clarify": 37
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 32,
+              "total": 48
+            },
+            "live_tool": {
+              "correct": 48,
+              "total": 48
+            },
+            "retrieve": {
+              "correct": 38,
+              "total": 48
+            },
+            "clarify": {
+              "correct": 37,
+              "total": 48
+            }
+          },
+          "whole_requests": {}
+        },
+        "short": {
+          "correct": 114,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 45,
+              "skip": 9,
+              "clarify": 26
+            },
+            "skip": {
+              "retrieve": 8,
+              "skip": 21,
+              "clarify": 51
+            },
+            "clarify": {
+              "retrieve": 24,
+              "skip": 8,
+              "clarify": 48
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 45,
+              "total": 80
+            },
+            "direct": {
+              "correct": 13,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 48,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 8,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 220,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 97,
+              "skip": 27,
+              "clarify": 2
+            },
+            "skip": {
+              "retrieve": 19,
+              "skip": 102,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 8,
+              "skip": 94,
+              "clarify": 21
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 102,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 97,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 21,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 11
+            },
+            "4": {
+              "total": 27,
+              "correct": 4
+            },
+            "8": {
+              "total": 26,
+              "correct": 1
+            }
+          }
+        },
+        "binding": {
+          "correct": 122,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 56,
+              "skip": 54,
+              "clarify": 18
+            },
+            "skip": {
+              "retrieve": 56,
+              "skip": 54,
+              "clarify": 18
+            },
+            "clarify": {
+              "retrieve": 80,
+              "skip": 36,
+              "clarify": 12
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 54,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 56,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 12,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 22,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 8,
+              "skip": 10,
+              "clarify": 5
+            },
+            "skip": {
+              "retrieve": 10,
+              "skip": 13,
+              "clarify": 6
+            },
+            "clarify": {
+              "retrieve": 8,
+              "skip": 3,
+              "clarify": 1
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 6,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 8,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 1,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 7,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 258,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 79,
+              "skip": 33,
+              "clarify": 2
+            },
+            "skip": {
+              "retrieve": 19,
+              "skip": 93,
+              "clarify": 2
+            },
+            "clarify": {
+              "retrieve": 19,
+              "skip": 3,
+              "clarify": 86
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 79,
+              "total": 114
+            },
+            "direct": {
+              "correct": 69,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 86,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 7
+            },
+            "4": {
+              "total": 24,
+              "correct": 6
+            },
+            "8": {
+              "total": 24,
+              "correct": 2
+            }
+          }
+        },
+        "direct": {
+          "correct": 21,
+          "total": 28,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 1,
+              "skip": 1,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 4,
+              "skip": 16,
+              "clarify": 2
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 12,
+              "total": 18
+            },
+            "live_tool": {
+              "correct": 4,
+              "total": 4
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 4
+            },
+            "retrieve": {
+              "correct": 1,
+              "total": 2
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 2,
+              "correct": 2
+            },
+            "4": {
+              "total": 2,
+              "correct": 0
+            },
+            "8": {
+              "total": 2,
+              "correct": 0
+            }
+          }
+        }
+      }
+    },
+    "context-dispatch": {
+      "ridge": {
+        "coverage": {
+          "correct": 165,
+          "total": 192,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 26,
+              "skip": 14,
+              "clarify": 8
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 95,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 2,
+              "skip": 2,
+              "clarify": 44
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 47,
+              "total": 48
+            },
+            "live_tool": {
+              "correct": 48,
+              "total": 48
+            },
+            "retrieve": {
+              "correct": 26,
+              "total": 48
+            },
+            "clarify": {
+              "correct": 44,
+              "total": 48
+            }
+          },
+          "whole_requests": {}
+        },
+        "short": {
+          "correct": 118,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 60,
+              "skip": 9,
+              "clarify": 11
+            },
+            "skip": {
+              "retrieve": 6,
+              "skip": 37,
+              "clarify": 37
+            },
+            "clarify": {
+              "retrieve": 22,
+              "skip": 37,
+              "clarify": 21
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 60,
+              "total": 80
+            },
+            "direct": {
+              "correct": 25,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 21,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 12,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 241,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 120,
+              "skip": 6,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 123,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 121,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 120,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 12
+            },
+            "4": {
+              "total": 27,
+              "correct": 5
+            },
+            "8": {
+              "total": 26,
+              "correct": 3
+            }
+          }
+        },
+        "binding": {
+          "correct": 130,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 60,
+              "skip": 66,
+              "clarify": 2
+            },
+            "skip": {
+              "retrieve": 60,
+              "skip": 66,
+              "clarify": 2
+            },
+            "clarify": {
+              "retrieve": 104,
+              "skip": 20,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 66,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 60,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 29,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 5,
+              "skip": 18,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 3,
+              "skip": 23,
+              "clarify": 3
+            },
+            "clarify": {
+              "retrieve": 4,
+              "skip": 7,
+              "clarify": 1
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 14,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 5,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 1,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 9,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 288,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 104,
+              "skip": 10,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 14,
+              "skip": 100,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 14,
+              "skip": 10,
+              "clarify": 84
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 104,
+              "total": 114
+            },
+            "direct": {
+              "correct": 76,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 84,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 8
+            },
+            "4": {
+              "total": 24,
+              "correct": 8
+            },
+            "8": {
+              "total": 24,
+              "correct": 8
+            }
+          }
+        },
+        "direct": {
+          "correct": 26,
+          "total": 28,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 2,
+              "skip": 0,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 1,
+              "skip": 20,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 16,
+              "total": 18
+            },
+            "live_tool": {
+              "correct": 4,
+              "total": 4
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 4
+            },
+            "retrieve": {
+              "correct": 2,
+              "total": 2
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 2,
+              "correct": 2
+            },
+            "4": {
+              "total": 2,
+              "correct": 1
+            },
+            "8": {
+              "total": 2,
+              "correct": 1
+            }
+          }
+        }
+      },
+      "lexical": {
+        "coverage": {
+          "correct": 159,
+          "total": 192,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 24,
+              "skip": 24,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 96,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 9,
+              "clarify": 39
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 48,
+              "total": 48
+            },
+            "live_tool": {
+              "correct": 48,
+              "total": 48
+            },
+            "retrieve": {
+              "correct": 24,
+              "total": 48
+            },
+            "clarify": {
+              "correct": 39,
+              "total": 48
+            }
+          },
+          "whole_requests": {}
+        },
+        "short": {
+          "correct": 133,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 80,
+              "skip": 0,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 66,
+              "skip": 14,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 5,
+              "skip": 36,
+              "clarify": 39
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 80,
+              "total": 80
+            },
+            "direct": {
+              "correct": 3,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 39,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 11,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 229,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 108,
+              "skip": 18,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 123,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 121,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 108,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 10
+            },
+            "4": {
+              "total": 27,
+              "correct": 5
+            },
+            "8": {
+              "total": 26,
+              "correct": 2
+            }
+          }
+        },
+        "binding": {
+          "correct": 128,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 128,
+              "skip": 0,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 128,
+              "skip": 0,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 128,
+              "skip": 0,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 0,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 128,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 33,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 6,
+              "skip": 14,
+              "clarify": 3
+            },
+            "skip": {
+              "retrieve": 3,
+              "skip": 23,
+              "clarify": 3
+            },
+            "clarify": {
+              "retrieve": 1,
+              "skip": 7,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 17,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 6,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 6,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 255,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 71,
+              "skip": 43,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 14,
+              "skip": 100,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 14,
+              "skip": 10,
+              "clarify": 84
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 71,
+              "total": 114
+            },
+            "direct": {
+              "correct": 76,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 84,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 8
+            },
+            "4": {
+              "total": 24,
+              "correct": 5
+            },
+            "8": {
+              "total": 24,
+              "correct": 1
+            }
+          }
+        },
+        "direct": {
+          "correct": 26,
+          "total": 28,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 2,
+              "skip": 0,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 1,
+              "skip": 20,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 16,
+              "total": 18
+            },
+            "live_tool": {
+              "correct": 4,
+              "total": 4
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 4
+            },
+            "retrieve": {
+              "correct": 2,
+              "total": 2
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 2,
+              "correct": 2
+            },
+            "4": {
+              "total": 2,
+              "correct": 1
+            },
+            "8": {
+              "total": 2,
+              "correct": 1
+            }
+          }
+        }
+      },
+      "union": {
+        "coverage": {
+          "correct": 169,
+          "total": 192,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 26,
+              "skip": 14,
+              "clarify": 8
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 95,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 48
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 47,
+              "total": 48
+            },
+            "live_tool": {
+              "correct": 48,
+              "total": 48
+            },
+            "retrieve": {
+              "correct": 26,
+              "total": 48
+            },
+            "clarify": {
+              "correct": 48,
+              "total": 48
+            }
+          },
+          "whole_requests": {}
+        },
+        "short": {
+          "correct": 151,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 60,
+              "skip": 9,
+              "clarify": 11
+            },
+            "skip": {
+              "retrieve": 6,
+              "skip": 37,
+              "clarify": 37
+            },
+            "clarify": {
+              "retrieve": 10,
+              "skip": 16,
+              "clarify": 54
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 60,
+              "total": 80
+            },
+            "direct": {
+              "correct": 25,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 54,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 12,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 241,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 120,
+              "skip": 6,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 123,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 121,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 120,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 12
+            },
+            "4": {
+              "total": 27,
+              "correct": 5
+            },
+            "8": {
+              "total": 26,
+              "correct": 3
+            }
+          }
+        },
+        "binding": {
+          "correct": 130,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 60,
+              "skip": 66,
+              "clarify": 2
+            },
+            "skip": {
+              "retrieve": 60,
+              "skip": 66,
+              "clarify": 2
+            },
+            "clarify": {
+              "retrieve": 104,
+              "skip": 20,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 66,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 60,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 30,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 5,
+              "skip": 15,
+              "clarify": 3
+            },
+            "skip": {
+              "retrieve": 3,
+              "skip": 21,
+              "clarify": 5
+            },
+            "clarify": {
+              "retrieve": 2,
+              "skip": 6,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 14,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 5,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 7,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 288,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 104,
+              "skip": 10,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 14,
+              "skip": 100,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 14,
+              "skip": 10,
+              "clarify": 84
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 104,
+              "total": 114
+            },
+            "direct": {
+              "correct": 76,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 84,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 8
+            },
+            "4": {
+              "total": 24,
+              "correct": 8
+            },
+            "8": {
+              "total": 24,
+              "correct": 8
+            }
+          }
+        },
+        "direct": {
+          "correct": 26,
+          "total": 28,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 2,
+              "skip": 0,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 1,
+              "skip": 20,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 4
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 16,
+              "total": 18
+            },
+            "live_tool": {
+              "correct": 4,
+              "total": 4
+            },
+            "clarify": {
+              "correct": 4,
+              "total": 4
+            },
+            "retrieve": {
+              "correct": 2,
+              "total": 2
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 2,
+              "correct": 2
+            },
+            "4": {
+              "total": 2,
+              "correct": 1
+            },
+            "8": {
+              "total": 2,
+              "correct": 1
+            }
+          }
+        }
+      },
+      "ridge_history": {
+        "coverage": {
+          "correct": 165,
+          "total": 192,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 26,
+              "skip": 14,
+              "clarify": 8
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 95,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 2,
+              "skip": 2,
+              "clarify": 44
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 47,
+              "total": 48
+            },
+            "live_tool": {
+              "correct": 48,
+              "total": 48
+            },
+            "retrieve": {
+              "correct": 26,
+              "total": 48
+            },
+            "clarify": {
+              "correct": 44,
+              "total": 48
+            }
+          },
+          "whole_requests": {}
+        },
+        "short": {
+          "correct": 103,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 62,
+              "skip": 14,
+              "clarify": 4
+            },
+            "skip": {
+              "retrieve": 30,
+              "skip": 23,
+              "clarify": 27
+            },
+            "clarify": {
+              "retrieve": 31,
+              "skip": 31,
+              "clarify": 18
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 62,
+              "total": 80
+            },
+            "direct": {
+              "correct": 11,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 18,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 12,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 241,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 120,
+              "skip": 6,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 123,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 121,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 120,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 12
+            },
+            "4": {
+              "total": 27,
+              "correct": 5
+            },
+            "8": {
+              "total": 26,
+              "correct": 3
+            }
+          }
+        },
+        "binding": {
+          "correct": 130,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 25,
+              "skip": 5,
+              "clarify": 98
+            },
+            "skip": {
+              "retrieve": 25,
+              "skip": 5,
+              "clarify": 98
+            },
+            "clarify": {
+              "retrieve": 25,
+              "skip": 3,
+              "clarify": 100
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 5,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 25,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 100,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 36,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 5,
+              "skip": 16,
+              "clarify": 2
+            },
+            "skip": {
+              "retrieve": 4,
+              "skip": 24,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 1,
+              "skip": 4,
+              "clarify": 7
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 19,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 5,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 7,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 5,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 272,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 84,
+              "skip": 14,
+              "clarify": 16
+            },
+            "skip": {
+              "retrieve": 20,
+              "skip": 84,
+              "clarify": 10
+            },
+            "clarify": {
+              "retrieve": 3,
+              "skip": 1,
+              "clarify": 104
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 84,
+              "total": 114
+            },
+            "direct": {
+              "correct": 60,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 104,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 19
+            },
+            "4": {
+              "total": 24,
+              "correct": 8
+            },
+            "8": {
+              "total": 24,
+              "correct": 4
+            }
+          }
+        },
+        "direct": {
+          "correct": 25,
+          "total": 28,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 1,
+              "skip": 1,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 21,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 1,
+              "clarify": 3
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 17,
+              "total": 18
+            },
+            "live_tool": {
+              "correct": 4,
+              "total": 4
+            },
+            "clarify": {
+              "correct": 3,
+              "total": 4
+            },
+            "retrieve": {
+              "correct": 1,
+              "total": 2
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 2,
+              "correct": 2
+            },
+            "4": {
+              "total": 2,
+              "correct": 0
+            },
+            "8": {
+              "total": 2,
+              "correct": 1
+            }
+          }
+        }
+      },
+      "union_history": {
+        "coverage": {
+          "correct": 169,
+          "total": 192,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 26,
+              "skip": 14,
+              "clarify": 8
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 95,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 0,
+              "clarify": 48
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 47,
+              "total": 48
+            },
+            "live_tool": {
+              "correct": 48,
+              "total": 48
+            },
+            "retrieve": {
+              "correct": 26,
+              "total": 48
+            },
+            "clarify": {
+              "correct": 48,
+              "total": 48
+            }
+          },
+          "whole_requests": {}
+        },
+        "short": {
+          "correct": 130,
+          "total": 240,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 62,
+              "skip": 14,
+              "clarify": 4
+            },
+            "skip": {
+              "retrieve": 30,
+              "skip": 23,
+              "clarify": 27
+            },
+            "clarify": {
+              "retrieve": 23,
+              "skip": 12,
+              "clarify": 45
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 62,
+              "total": 80
+            },
+            "direct": {
+              "correct": 11,
+              "total": 68
+            },
+            "clarify": {
+              "correct": 45,
+              "total": 80
+            },
+            "live_tool": {
+              "correct": 12,
+              "total": 12
+            }
+          },
+          "whole_requests": {}
+        },
+        "long": {
+          "correct": 241,
+          "total": 370,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 120,
+              "skip": 6,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 123,
+              "clarify": 0
+            }
+          },
+          "by_execution": {
+            "live_tool": {
+              "correct": 121,
+              "total": 121
+            },
+            "retrieve": {
+              "correct": 120,
+              "total": 126
+            },
+            "clarify": {
+              "correct": 0,
+              "total": 123
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 27,
+              "correct": 12
+            },
+            "4": {
+              "total": 27,
+              "correct": 5
+            },
+            "8": {
+              "total": 26,
+              "correct": 3
+            }
+          }
+        },
+        "binding": {
+          "correct": 130,
+          "total": 384,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 25,
+              "skip": 5,
+              "clarify": 98
+            },
+            "skip": {
+              "retrieve": 25,
+              "skip": 5,
+              "clarify": 98
+            },
+            "clarify": {
+              "retrieve": 25,
+              "skip": 3,
+              "clarify": 100
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 5,
+              "total": 128
+            },
+            "retrieve": {
+              "correct": 25,
+              "total": 128
+            },
+            "clarify": {
+              "correct": 100,
+              "total": 128
+            }
+          },
+          "whole_requests": {}
+        },
+        "free": {
+          "correct": 36,
+          "total": 64,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 5,
+              "skip": 16,
+              "clarify": 2
+            },
+            "skip": {
+              "retrieve": 4,
+              "skip": 24,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 1,
+              "skip": 4,
+              "clarify": 7
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 19,
+              "total": 20
+            },
+            "retrieve": {
+              "correct": 5,
+              "total": 23
+            },
+            "clarify": {
+              "correct": 7,
+              "total": 12
+            },
+            "live_tool": {
+              "correct": 5,
+              "total": 9
+            }
+          },
+          "whole_requests": {}
+        },
+        "independent": {
+          "correct": 272,
+          "total": 336,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 84,
+              "skip": 14,
+              "clarify": 16
+            },
+            "skip": {
+              "retrieve": 20,
+              "skip": 84,
+              "clarify": 10
+            },
+            "clarify": {
+              "retrieve": 3,
+              "skip": 1,
+              "clarify": 104
+            }
+          },
+          "by_execution": {
+            "retrieve": {
+              "correct": 84,
+              "total": 114
+            },
+            "direct": {
+              "correct": 60,
+              "total": 90
+            },
+            "clarify": {
+              "correct": 104,
+              "total": 108
+            },
+            "live_tool": {
+              "correct": 24,
+              "total": 24
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 24,
+              "correct": 19
+            },
+            "4": {
+              "total": 24,
+              "correct": 8
+            },
+            "8": {
+              "total": 24,
+              "correct": 4
+            }
+          }
+        },
+        "direct": {
+          "correct": 25,
+          "total": 28,
+          "matrix_gold_by_prediction": {
+            "retrieve": {
+              "retrieve": 1,
+              "skip": 1,
+              "clarify": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 21,
+              "clarify": 1
+            },
+            "clarify": {
+              "retrieve": 0,
+              "skip": 1,
+              "clarify": 3
+            }
+          },
+          "by_execution": {
+            "direct": {
+              "correct": 17,
+              "total": 18
+            },
+            "live_tool": {
+              "correct": 4,
+              "total": 4
+            },
+            "clarify": {
+              "correct": 3,
+              "total": 4
+            },
+            "retrieve": {
+              "correct": 1,
+              "total": 2
+            }
+          },
+          "whole_requests": {
+            "2": {
+              "total": 2,
+              "correct": 2
+            },
+            "4": {
+              "total": 2,
+              "correct": 0
+            },
+            "8": {
+              "total": 2,
+              "correct": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  "evidence_effect": {
+    "short": {
+      "gained": [
+        "v3-validation-technical-family-000-skip",
+        "v3-validation-technical-family-009-retrieve",
+        "v3-validation-technical-family-015-retrieve",
+        "v3-validation-technical-family-016-retrieve",
+        "v3-validation-technical-family-018-retrieve",
+        "v3-validation-operations-family-006-skip",
+        "v3-validation-operations-family-013-retrieve",
+        "v3-validation-operations-family-015-skip",
+        "v3-validation-business-family-001-retrieve",
+        "v3-validation-business-family-007-retrieve",
+        "v3-validation-business-family-019-retrieve",
+        "v3-validation-general-family-001-retrieve",
+        "v3-validation-general-family-013-retrieve",
+        "v3-validation-general-family-019-retrieve"
+      ],
+      "lost": [
+        "v3-validation-technical-family-000-retrieve",
+        "v3-validation-technical-family-003-skip",
+        "v3-validation-technical-family-004-skip",
+        "v3-validation-technical-family-009-skip",
+        "v3-validation-technical-family-010-skip",
+        "v3-validation-technical-family-015-skip",
+        "v3-validation-technical-family-016-skip",
+        "v3-validation-operations-family-000-retrieve",
+        "v3-validation-operations-family-004-skip",
+        "v3-validation-operations-family-006-retrieve",
+        "v3-validation-operations-family-009-retrieve",
+        "v3-validation-operations-family-010-skip",
+        "v3-validation-operations-family-015-retrieve",
+        "v3-validation-operations-family-016-skip",
+        "v3-validation-operations-family-016-clarify",
+        "v3-validation-operations-family-018-retrieve",
+        "v3-validation-business-family-001-clarify",
+        "v3-validation-business-family-004-skip",
+        "v3-validation-business-family-010-skip",
+        "v3-validation-business-family-012-retrieve",
+        "v3-validation-business-family-016-skip",
+        "v3-validation-business-family-018-retrieve",
+        "v3-validation-general-family-001-clarify",
+        "v3-validation-general-family-003-skip",
+        "v3-validation-general-family-004-skip",
+        "v3-validation-general-family-009-skip",
+        "v3-validation-general-family-010-skip",
+        "v3-validation-general-family-015-retrieve",
+        "v3-validation-general-family-016-skip"
+      ],
+      "wrong_to_wrong": [
+        "v3-validation-technical-family-009-clarify",
+        "v3-validation-technical-family-013-skip",
+        "v3-validation-technical-family-015-clarify",
+        "v3-validation-technical-family-016-clarify",
+        "v3-validation-technical-family-018-skip",
+        "v3-validation-technical-family-019-skip",
+        "v3-validation-technical-family-019-clarify",
+        "v3-validation-operations-family-004-clarify",
+        "v3-validation-business-family-007-skip",
+        "v3-validation-business-family-009-skip",
+        "v3-validation-general-family-006-skip",
+        "v3-validation-general-family-009-clarify",
+        "v3-validation-general-family-013-skip",
+        "v3-validation-general-family-019-skip"
+      ],
+      "request_gains": [
+        "v3-validation-technical-family-000-skip",
+        "v3-validation-technical-family-009-retrieve",
+        "v3-validation-technical-family-015-retrieve",
+        "v3-validation-technical-family-016-retrieve",
+        "v3-validation-technical-family-018-retrieve",
+        "v3-validation-operations-family-006-skip",
+        "v3-validation-operations-family-013-retrieve",
+        "v3-validation-operations-family-015-skip",
+        "v3-validation-business-family-001-retrieve",
+        "v3-validation-business-family-007-retrieve",
+        "v3-validation-business-family-019-retrieve",
+        "v3-validation-general-family-001-retrieve",
+        "v3-validation-general-family-013-retrieve",
+        "v3-validation-general-family-019-retrieve"
+      ],
+      "request_losses": [
+        "v3-validation-technical-family-000-retrieve",
+        "v3-validation-technical-family-003-skip",
+        "v3-validation-technical-family-004-skip",
+        "v3-validation-technical-family-009-skip",
+        "v3-validation-technical-family-010-skip",
+        "v3-validation-technical-family-015-skip",
+        "v3-validation-technical-family-016-skip",
+        "v3-validation-operations-family-000-retrieve",
+        "v3-validation-operations-family-004-skip",
+        "v3-validation-operations-family-006-retrieve",
+        "v3-validation-operations-family-009-retrieve",
+        "v3-validation-operations-family-010-skip",
+        "v3-validation-operations-family-015-retrieve",
+        "v3-validation-operations-family-016-skip",
+        "v3-validation-operations-family-016-clarify",
+        "v3-validation-operations-family-018-retrieve",
+        "v3-validation-business-family-001-clarify",
+        "v3-validation-business-family-004-skip",
+        "v3-validation-business-family-010-skip",
+        "v3-validation-business-family-012-retrieve",
+        "v3-validation-business-family-016-skip",
+        "v3-validation-business-family-018-retrieve",
+        "v3-validation-general-family-001-clarify",
+        "v3-validation-general-family-003-skip",
+        "v3-validation-general-family-004-skip",
+        "v3-validation-general-family-009-skip",
+        "v3-validation-general-family-010-skip",
+        "v3-validation-general-family-015-retrieve",
+        "v3-validation-general-family-016-skip"
+      ]
+    },
+    "long": {
+      "gained": [],
+      "lost": [],
+      "wrong_to_wrong": [],
+      "request_gains": [],
+      "request_losses": []
+    },
+    "binding": {
+      "gained": [
+        "binding-validation-technical-0-0-海棠-unknown",
+        "binding-validation-technical-0-0-白露-unknown",
+        "binding-validation-technical-1-0-浅滩-unknown",
+        "binding-validation-technical-1-0-星云-unknown",
+        "binding-validation-technical-2-0-雨巷-unknown",
+        "binding-validation-technical-2-1-秋实-unknown",
+        "binding-validation-technical-2-1-雨巷-unknown",
+        "binding-validation-technical-3-0-远山-unknown",
+        "binding-validation-technical-3-0-江潮-unknown",
+        "binding-validation-technical-3-1-远山-unknown",
+        "binding-validation-technical-3-1-江潮-unknown",
+        "binding-validation-technical-4-0-青柠-unknown",
+        "binding-validation-technical-4-0-古榕-unknown",
+        "binding-validation-technical-4-1-青柠-unknown",
+        "binding-validation-technical-4-1-古榕-unknown",
+        "binding-validation-technical-5-0-行云-unknown",
+        "binding-validation-technical-5-0-海星-unknown",
+        "binding-validation-technical-5-1-行云-unknown",
+        "binding-validation-technical-5-1-海星-unknown",
+        "binding-validation-technical-6-0-雪松-unknown",
+        "binding-validation-technical-7-0-橘灯-unknown",
+        "binding-validation-technical-7-0-石墨-unknown",
+        "binding-validation-technical-7-1-橘灯-unknown",
+        "binding-validation-technical-7-1-石墨-unknown",
+        "binding-validation-operations-0-0-霞光-unknown",
+        "binding-validation-operations-0-0-冰河-unknown",
+        "binding-validation-operations-0-1-霞光-冰河",
+        "binding-validation-operations-0-1-冰河-霞光",
+        "binding-validation-operations-1-0-清辉-unknown",
+        "binding-validation-operations-1-0-芦苇-清辉",
+        "binding-validation-operations-1-1-清辉-芦苇",
+        "binding-validation-operations-1-1-芦苇-清辉",
+        "binding-validation-operations-2-0-石桥-unknown",
+        "binding-validation-operations-2-0-云丘-石桥",
+        "binding-validation-operations-2-1-石桥-云丘",
+        "binding-validation-operations-2-1-云丘-石桥",
+        "binding-validation-operations-3-0-暮色-unknown",
+        "binding-validation-operations-3-0-墨池-unknown",
+        "binding-validation-operations-3-1-暮色-unknown",
+        "binding-validation-operations-3-1-墨池-unknown",
+        "binding-validation-operations-4-0-星火-unknown",
+        "binding-validation-operations-5-0-长风-unknown",
+        "binding-validation-operations-5-0-凝露-unknown",
+        "binding-validation-operations-5-1-长风-unknown",
+        "binding-validation-operations-5-1-凝露-unknown",
+        "binding-validation-operations-6-0-菱角-unknown",
+        "binding-validation-operations-6-0-远帆-unknown",
+        "binding-validation-operations-6-1-菱角-unknown",
+        "binding-validation-operations-6-1-远帆-unknown",
+        "binding-validation-operations-7-0-丘陵-unknown",
+        "binding-validation-operations-7-0-云帆-unknown",
+        "binding-validation-operations-7-1-丘陵-unknown",
+        "binding-validation-operations-7-1-云帆-unknown",
+        "binding-validation-business-0-0-山茶-unknown",
+        "binding-validation-business-0-0-枫林-unknown",
+        "binding-validation-business-0-1-山茶-unknown",
+        "binding-validation-business-0-1-枫林-unknown",
+        "binding-validation-business-1-0-千帆-unknown",
+        "binding-validation-business-1-0-岚山-unknown",
+        "binding-validation-business-1-1-千帆-unknown",
+        "binding-validation-business-1-1-岚山-unknown",
+        "binding-validation-business-2-0-云梯-unknown",
+        "binding-validation-business-2-0-木棉-unknown",
+        "binding-validation-business-2-1-云梯-unknown",
+        "binding-validation-business-2-1-木棉-unknown",
+        "binding-validation-business-3-0-凤鸣-unknown",
+        "binding-validation-business-3-0-夏至-unknown",
+        "binding-validation-business-3-1-凤鸣-unknown",
+        "binding-validation-business-3-1-夏至-unknown",
+        "binding-validation-business-4-0-竹影-unknown",
+        "binding-validation-business-5-0-凌霄-unknown",
+        "binding-validation-business-5-0-天河-unknown",
+        "binding-validation-business-5-1-凌霄-unknown",
+        "binding-validation-business-5-1-天河-unknown",
+        "binding-validation-business-6-0-灵犀-unknown",
+        "binding-validation-business-6-0-金桂-unknown",
+        "binding-validation-business-6-1-灵犀-unknown",
+        "binding-validation-business-6-1-金桂-unknown",
+        "binding-validation-business-7-0-羽衣-unknown",
+        "binding-validation-business-7-0-青鸟-unknown",
+        "binding-validation-business-7-1-羽衣-unknown",
+        "binding-validation-business-7-1-青鸟-unknown",
+        "binding-validation-general-0-1-云雀-雾凇",
+        "binding-validation-general-1-0-麦田-unknown",
+        "binding-validation-general-1-0-星野-unknown",
+        "binding-validation-general-1-1-麦田-unknown",
+        "binding-validation-general-1-1-星野-unknown",
+        "binding-validation-general-2-0-月桂-unknown",
+        "binding-validation-general-2-1-月桂-unknown",
+        "binding-validation-general-2-1-青瓷-unknown",
+        "binding-validation-general-3-0-雨林-unknown",
+        "binding-validation-general-3-0-润泽-unknown",
+        "binding-validation-general-3-1-雨林-unknown",
+        "binding-validation-general-3-1-润泽-unknown",
+        "binding-validation-general-4-0-南山-unknown",
+        "binding-validation-general-4-0-玉兰-unknown",
+        "binding-validation-general-5-0-水杉-unknown",
+        "binding-validation-general-5-0-荷塘-unknown",
+        "binding-validation-general-5-1-水杉-unknown",
+        "binding-validation-general-5-1-荷塘-unknown",
+        "binding-validation-general-6-0-星砂-unknown",
+        "binding-validation-general-6-0-蓝鲸-unknown",
+        "binding-validation-general-6-1-星砂-unknown",
+        "binding-validation-general-6-1-蓝鲸-unknown",
+        "binding-validation-general-7-0-玉泉-unknown",
+        "binding-validation-general-7-0-风荷-unknown",
+        "binding-validation-general-7-1-玉泉-风荷",
+        "binding-validation-general-7-1-风荷-玉泉"
+      ],
+      "lost": [
+        "binding-validation-technical-0-0-海棠-白露",
+        "binding-validation-technical-0-0-白露-海棠",
+        "binding-validation-technical-1-0-浅滩-星云",
+        "binding-validation-technical-1-0-星云-浅滩",
+        "binding-validation-technical-2-0-雨巷-秋实",
+        "binding-validation-technical-2-1-秋实-雨巷",
+        "binding-validation-technical-2-1-雨巷-秋实",
+        "binding-validation-technical-3-0-远山-江潮",
+        "binding-validation-technical-3-0-江潮-远山",
+        "binding-validation-technical-3-1-远山-江潮",
+        "binding-validation-technical-3-1-江潮-远山",
+        "binding-validation-technical-4-0-青柠-青柠",
+        "binding-validation-technical-4-0-古榕-古榕",
+        "binding-validation-technical-4-1-青柠-青柠",
+        "binding-validation-technical-4-1-古榕-古榕",
+        "binding-validation-technical-5-0-行云-海星",
+        "binding-validation-technical-5-0-海星-行云",
+        "binding-validation-technical-5-1-行云-海星",
+        "binding-validation-technical-5-1-海星-行云",
+        "binding-validation-technical-6-0-雪松-听风",
+        "binding-validation-technical-7-0-石墨-橘灯",
+        "binding-validation-technical-7-0-石墨-石墨",
+        "binding-validation-technical-7-1-石墨-橘灯",
+        "binding-validation-technical-7-1-石墨-石墨",
+        "binding-validation-operations-0-0-霞光-霞光",
+        "binding-validation-operations-0-0-冰河-冰河",
+        "binding-validation-operations-0-1-霞光-霞光",
+        "binding-validation-operations-0-1-冰河-冰河",
+        "binding-validation-operations-1-0-清辉-清辉",
+        "binding-validation-operations-1-0-芦苇-芦苇",
+        "binding-validation-operations-1-1-清辉-清辉",
+        "binding-validation-operations-1-1-芦苇-芦苇",
+        "binding-validation-operations-2-0-石桥-石桥",
+        "binding-validation-operations-2-0-云丘-云丘",
+        "binding-validation-operations-2-1-石桥-石桥",
+        "binding-validation-operations-2-1-云丘-云丘",
+        "binding-validation-operations-3-0-暮色-墨池",
+        "binding-validation-operations-3-0-墨池-暮色",
+        "binding-validation-operations-3-1-暮色-墨池",
+        "binding-validation-operations-3-1-墨池-暮色",
+        "binding-validation-operations-4-0-星火-星火",
+        "binding-validation-operations-5-0-长风-长风",
+        "binding-validation-operations-5-0-凝露-凝露",
+        "binding-validation-operations-5-1-长风-长风",
+        "binding-validation-operations-5-1-凝露-凝露",
+        "binding-validation-operations-6-0-菱角-菱角",
+        "binding-validation-operations-6-0-远帆-远帆",
+        "binding-validation-operations-6-1-菱角-菱角",
+        "binding-validation-operations-6-1-远帆-远帆",
+        "binding-validation-operations-7-0-丘陵-丘陵",
+        "binding-validation-operations-7-0-云帆-云帆",
+        "binding-validation-operations-7-1-丘陵-丘陵",
+        "binding-validation-operations-7-1-云帆-云帆",
+        "binding-validation-business-0-0-枫林-山茶",
+        "binding-validation-business-0-0-枫林-枫林",
+        "binding-validation-business-0-1-枫林-山茶",
+        "binding-validation-business-0-1-枫林-枫林",
+        "binding-validation-business-1-0-千帆-岚山",
+        "binding-validation-business-1-0-岚山-千帆",
+        "binding-validation-business-1-1-千帆-岚山",
+        "binding-validation-business-1-1-岚山-千帆",
+        "binding-validation-business-2-0-云梯-木棉",
+        "binding-validation-business-2-1-云梯-木棉",
+        "binding-validation-business-3-0-凤鸣-凤鸣",
+        "binding-validation-business-3-0-夏至-夏至",
+        "binding-validation-business-3-1-凤鸣-凤鸣",
+        "binding-validation-business-3-1-夏至-夏至",
+        "binding-validation-business-4-0-竹影-冬青",
+        "binding-validation-business-5-0-天河-凌霄",
+        "binding-validation-business-5-0-天河-天河",
+        "binding-validation-business-5-1-天河-凌霄",
+        "binding-validation-business-5-1-天河-天河",
+        "binding-validation-business-6-0-灵犀-金桂",
+        "binding-validation-business-6-0-金桂-灵犀",
+        "binding-validation-business-6-1-灵犀-金桂",
+        "binding-validation-business-6-1-金桂-灵犀",
+        "binding-validation-business-7-0-羽衣-青鸟",
+        "binding-validation-business-7-1-羽衣-青鸟",
+        "binding-validation-general-0-0-雾凇-雾凇",
+        "binding-validation-general-0-0-云雀-云雀",
+        "binding-validation-general-0-1-雾凇-雾凇",
+        "binding-validation-general-0-1-云雀-云雀",
+        "binding-validation-general-0-1-云雀-unknown",
+        "binding-validation-general-1-0-麦田-麦田",
+        "binding-validation-general-1-0-星野-星野",
+        "binding-validation-general-1-1-麦田-麦田",
+        "binding-validation-general-1-1-星野-星野",
+        "binding-validation-general-2-0-月桂-青瓷",
+        "binding-validation-general-2-1-月桂-青瓷",
+        "binding-validation-general-2-1-青瓷-月桂",
+        "binding-validation-general-3-0-雨林-雨林",
+        "binding-validation-general-3-0-润泽-润泽",
+        "binding-validation-general-3-1-雨林-雨林",
+        "binding-validation-general-3-1-润泽-润泽",
+        "binding-validation-general-4-0-南山-玉兰",
+        "binding-validation-general-4-0-玉兰-南山",
+        "binding-validation-general-5-0-水杉-水杉",
+        "binding-validation-general-5-0-荷塘-荷塘",
+        "binding-validation-general-5-1-水杉-水杉",
+        "binding-validation-general-5-1-荷塘-荷塘",
+        "binding-validation-general-6-0-蓝鲸-星砂",
+        "binding-validation-general-6-0-蓝鲸-蓝鲸",
+        "binding-validation-general-6-1-蓝鲸-星砂",
+        "binding-validation-general-6-1-蓝鲸-蓝鲸",
+        "binding-validation-general-7-0-玉泉-玉泉",
+        "binding-validation-general-7-0-风荷-风荷",
+        "binding-validation-general-7-1-玉泉-玉泉",
+        "binding-validation-general-7-1-风荷-风荷"
+      ],
+      "wrong_to_wrong": [
+        "binding-validation-technical-0-0-海棠-海棠",
+        "binding-validation-technical-0-0-白露-白露",
+        "binding-validation-technical-1-0-浅滩-浅滩",
+        "binding-validation-technical-1-0-星云-星云",
+        "binding-validation-technical-2-0-雨巷-雨巷",
+        "binding-validation-technical-2-1-秋实-秋实",
+        "binding-validation-technical-2-1-雨巷-雨巷",
+        "binding-validation-technical-3-0-远山-远山",
+        "binding-validation-technical-3-0-江潮-江潮",
+        "binding-validation-technical-3-1-远山-远山",
+        "binding-validation-technical-3-1-江潮-江潮",
+        "binding-validation-technical-4-0-青柠-古榕",
+        "binding-validation-technical-4-0-古榕-青柠",
+        "binding-validation-technical-4-1-青柠-古榕",
+        "binding-validation-technical-4-1-古榕-青柠",
+        "binding-validation-technical-5-0-行云-行云",
+        "binding-validation-technical-5-0-海星-海星",
+        "binding-validation-technical-5-1-行云-行云",
+        "binding-validation-technical-5-1-海星-海星",
+        "binding-validation-technical-6-0-雪松-雪松",
+        "binding-validation-technical-7-0-橘灯-橘灯",
+        "binding-validation-technical-7-0-橘灯-石墨",
+        "binding-validation-technical-7-1-橘灯-橘灯",
+        "binding-validation-technical-7-1-橘灯-石墨",
+        "binding-validation-operations-0-0-霞光-冰河",
+        "binding-validation-operations-0-0-冰河-霞光",
+        "binding-validation-operations-1-0-清辉-芦苇",
+        "binding-validation-operations-2-0-石桥-云丘",
+        "binding-validation-operations-2-0-云丘-unknown",
+        "binding-validation-operations-2-1-石桥-unknown",
+        "binding-validation-operations-2-1-云丘-unknown",
+        "binding-validation-operations-3-0-暮色-暮色",
+        "binding-validation-operations-3-0-墨池-墨池",
+        "binding-validation-operations-3-1-暮色-暮色",
+        "binding-validation-operations-3-1-墨池-墨池",
+        "binding-validation-operations-4-0-星火-春晖",
+        "binding-validation-operations-4-0-春晖-unknown",
+        "binding-validation-operations-4-1-星火-unknown",
+        "binding-validation-operations-4-1-春晖-unknown",
+        "binding-validation-operations-5-0-长风-凝露",
+        "binding-validation-operations-5-0-凝露-长风",
+        "binding-validation-operations-5-1-长风-凝露",
+        "binding-validation-operations-5-1-凝露-长风",
+        "binding-validation-operations-6-0-菱角-远帆",
+        "binding-validation-operations-6-0-远帆-菱角",
+        "binding-validation-operations-6-1-菱角-远帆",
+        "binding-validation-operations-6-1-远帆-菱角",
+        "binding-validation-operations-7-0-丘陵-云帆",
+        "binding-validation-operations-7-0-云帆-丘陵",
+        "binding-validation-operations-7-1-丘陵-云帆",
+        "binding-validation-operations-7-1-云帆-丘陵",
+        "binding-validation-business-0-0-山茶-山茶",
+        "binding-validation-business-0-0-山茶-枫林",
+        "binding-validation-business-0-1-山茶-山茶",
+        "binding-validation-business-0-1-山茶-枫林",
+        "binding-validation-business-1-0-千帆-千帆",
+        "binding-validation-business-1-0-岚山-岚山",
+        "binding-validation-business-1-1-千帆-千帆",
+        "binding-validation-business-1-1-岚山-岚山",
+        "binding-validation-business-2-0-木棉-木棉",
+        "binding-validation-business-2-1-木棉-木棉",
+        "binding-validation-business-3-0-凤鸣-夏至",
+        "binding-validation-business-3-0-夏至-凤鸣",
+        "binding-validation-business-3-1-凤鸣-夏至",
+        "binding-validation-business-3-1-夏至-凤鸣",
+        "binding-validation-business-4-0-竹影-竹影",
+        "binding-validation-business-5-0-凌霄-凌霄",
+        "binding-validation-business-5-0-凌霄-天河",
+        "binding-validation-business-5-1-凌霄-凌霄",
+        "binding-validation-business-5-1-凌霄-天河",
+        "binding-validation-business-6-0-灵犀-灵犀",
+        "binding-validation-business-6-0-金桂-金桂",
+        "binding-validation-business-6-1-灵犀-灵犀",
+        "binding-validation-business-6-1-金桂-金桂",
+        "binding-validation-business-7-0-青鸟-青鸟",
+        "binding-validation-business-7-1-青鸟-青鸟",
+        "binding-validation-general-0-0-雾凇-云雀",
+        "binding-validation-general-0-0-云雀-雾凇",
+        "binding-validation-general-0-1-雾凇-云雀",
+        "binding-validation-general-1-0-麦田-星野",
+        "binding-validation-general-1-0-星野-麦田",
+        "binding-validation-general-1-1-麦田-星野",
+        "binding-validation-general-1-1-星野-麦田",
+        "binding-validation-general-2-0-月桂-月桂",
+        "binding-validation-general-2-1-月桂-月桂",
+        "binding-validation-general-2-1-青瓷-青瓷",
+        "binding-validation-general-3-0-雨林-润泽",
+        "binding-validation-general-3-0-润泽-雨林",
+        "binding-validation-general-3-1-雨林-润泽",
+        "binding-validation-general-3-1-润泽-雨林",
+        "binding-validation-general-4-0-南山-南山",
+        "binding-validation-general-4-0-玉兰-玉兰",
+        "binding-validation-general-5-0-水杉-荷塘",
+        "binding-validation-general-5-0-荷塘-水杉",
+        "binding-validation-general-5-1-水杉-荷塘",
+        "binding-validation-general-5-1-荷塘-水杉",
+        "binding-validation-general-6-0-星砂-星砂",
+        "binding-validation-general-6-0-星砂-蓝鲸",
+        "binding-validation-general-6-1-星砂-星砂",
+        "binding-validation-general-6-1-星砂-蓝鲸",
+        "binding-validation-general-7-0-玉泉-风荷",
+        "binding-validation-general-7-0-风荷-玉泉"
+      ],
+      "request_gains": [
+        "binding-validation-technical-0-0-海棠-unknown",
+        "binding-validation-technical-0-0-白露-unknown",
+        "binding-validation-technical-1-0-浅滩-unknown",
+        "binding-validation-technical-1-0-星云-unknown",
+        "binding-validation-technical-2-0-雨巷-unknown",
+        "binding-validation-technical-2-1-秋实-unknown",
+        "binding-validation-technical-2-1-雨巷-unknown",
+        "binding-validation-technical-3-0-远山-unknown",
+        "binding-validation-technical-3-0-江潮-unknown",
+        "binding-validation-technical-3-1-远山-unknown",
+        "binding-validation-technical-3-1-江潮-unknown",
+        "binding-validation-technical-4-0-青柠-unknown",
+        "binding-validation-technical-4-0-古榕-unknown",
+        "binding-validation-technical-4-1-青柠-unknown",
+        "binding-validation-technical-4-1-古榕-unknown",
+        "binding-validation-technical-5-0-行云-unknown",
+        "binding-validation-technical-5-0-海星-unknown",
+        "binding-validation-technical-5-1-行云-unknown",
+        "binding-validation-technical-5-1-海星-unknown",
+        "binding-validation-technical-6-0-雪松-unknown",
+        "binding-validation-technical-7-0-橘灯-unknown",
+        "binding-validation-technical-7-0-石墨-unknown",
+        "binding-validation-technical-7-1-橘灯-unknown",
+        "binding-validation-technical-7-1-石墨-unknown",
+        "binding-validation-operations-0-0-霞光-unknown",
+        "binding-validation-operations-0-0-冰河-unknown",
+        "binding-validation-operations-0-1-霞光-冰河",
+        "binding-validation-operations-0-1-冰河-霞光",
+        "binding-validation-operations-1-0-清辉-unknown",
+        "binding-validation-operations-1-0-芦苇-清辉",
+        "binding-validation-operations-1-1-清辉-芦苇",
+        "binding-validation-operations-1-1-芦苇-清辉",
+        "binding-validation-operations-2-0-石桥-unknown",
+        "binding-validation-operations-2-0-云丘-石桥",
+        "binding-validation-operations-2-1-石桥-云丘",
+        "binding-validation-operations-2-1-云丘-石桥",
+        "binding-validation-operations-3-0-暮色-unknown",
+        "binding-validation-operations-3-0-墨池-unknown",
+        "binding-validation-operations-3-1-暮色-unknown",
+        "binding-validation-operations-3-1-墨池-unknown",
+        "binding-validation-operations-4-0-星火-unknown",
+        "binding-validation-operations-5-0-长风-unknown",
+        "binding-validation-operations-5-0-凝露-unknown",
+        "binding-validation-operations-5-1-长风-unknown",
+        "binding-validation-operations-5-1-凝露-unknown",
+        "binding-validation-operations-6-0-菱角-unknown",
+        "binding-validation-operations-6-0-远帆-unknown",
+        "binding-validation-operations-6-1-菱角-unknown",
+        "binding-validation-operations-6-1-远帆-unknown",
+        "binding-validation-operations-7-0-丘陵-unknown",
+        "binding-validation-operations-7-0-云帆-unknown",
+        "binding-validation-operations-7-1-丘陵-unknown",
+        "binding-validation-operations-7-1-云帆-unknown",
+        "binding-validation-business-0-0-山茶-unknown",
+        "binding-validation-business-0-0-枫林-unknown",
+        "binding-validation-business-0-1-山茶-unknown",
+        "binding-validation-business-0-1-枫林-unknown",
+        "binding-validation-business-1-0-千帆-unknown",
+        "binding-validation-business-1-0-岚山-unknown",
+        "binding-validation-business-1-1-千帆-unknown",
+        "binding-validation-business-1-1-岚山-unknown",
+        "binding-validation-business-2-0-云梯-unknown",
+        "binding-validation-business-2-0-木棉-unknown",
+        "binding-validation-business-2-1-云梯-unknown",
+        "binding-validation-business-2-1-木棉-unknown",
+        "binding-validation-business-3-0-凤鸣-unknown",
+        "binding-validation-business-3-0-夏至-unknown",
+        "binding-validation-business-3-1-凤鸣-unknown",
+        "binding-validation-business-3-1-夏至-unknown",
+        "binding-validation-business-4-0-竹影-unknown",
+        "binding-validation-business-5-0-凌霄-unknown",
+        "binding-validation-business-5-0-天河-unknown",
+        "binding-validation-business-5-1-凌霄-unknown",
+        "binding-validation-business-5-1-天河-unknown",
+        "binding-validation-business-6-0-灵犀-unknown",
+        "binding-validation-business-6-0-金桂-unknown",
+        "binding-validation-business-6-1-灵犀-unknown",
+        "binding-validation-business-6-1-金桂-unknown",
+        "binding-validation-business-7-0-羽衣-unknown",
+        "binding-validation-business-7-0-青鸟-unknown",
+        "binding-validation-business-7-1-羽衣-unknown",
+        "binding-validation-business-7-1-青鸟-unknown",
+        "binding-validation-general-0-1-云雀-雾凇",
+        "binding-validation-general-1-0-麦田-unknown",
+        "binding-validation-general-1-0-星野-unknown",
+        "binding-validation-general-1-1-麦田-unknown",
+        "binding-validation-general-1-1-星野-unknown",
+        "binding-validation-general-2-0-月桂-unknown",
+        "binding-validation-general-2-1-月桂-unknown",
+        "binding-validation-general-2-1-青瓷-unknown",
+        "binding-validation-general-3-0-雨林-unknown",
+        "binding-validation-general-3-0-润泽-unknown",
+        "binding-validation-general-3-1-雨林-unknown",
+        "binding-validation-general-3-1-润泽-unknown",
+        "binding-validation-general-4-0-南山-unknown",
+        "binding-validation-general-4-0-玉兰-unknown",
+        "binding-validation-general-5-0-水杉-unknown",
+        "binding-validation-general-5-0-荷塘-unknown",
+        "binding-validation-general-5-1-水杉-unknown",
+        "binding-validation-general-5-1-荷塘-unknown",
+        "binding-validation-general-6-0-星砂-unknown",
+        "binding-validation-general-6-0-蓝鲸-unknown",
+        "binding-validation-general-6-1-星砂-unknown",
+        "binding-validation-general-6-1-蓝鲸-unknown",
+        "binding-validation-general-7-0-玉泉-unknown",
+        "binding-validation-general-7-0-风荷-unknown",
+        "binding-validation-general-7-1-玉泉-风荷",
+        "binding-validation-general-7-1-风荷-玉泉"
+      ],
+      "request_losses": [
+        "binding-validation-technical-0-0-海棠-白露",
+        "binding-validation-technical-0-0-白露-海棠",
+        "binding-validation-technical-1-0-浅滩-星云",
+        "binding-validation-technical-1-0-星云-浅滩",
+        "binding-validation-technical-2-0-雨巷-秋实",
+        "binding-validation-technical-2-1-秋实-雨巷",
+        "binding-validation-technical-2-1-雨巷-秋实",
+        "binding-validation-technical-3-0-远山-江潮",
+        "binding-validation-technical-3-0-江潮-远山",
+        "binding-validation-technical-3-1-远山-江潮",
+        "binding-validation-technical-3-1-江潮-远山",
+        "binding-validation-technical-4-0-青柠-青柠",
+        "binding-validation-technical-4-0-古榕-古榕",
+        "binding-validation-technical-4-1-青柠-青柠",
+        "binding-validation-technical-4-1-古榕-古榕",
+        "binding-validation-technical-5-0-行云-海星",
+        "binding-validation-technical-5-0-海星-行云",
+        "binding-validation-technical-5-1-行云-海星",
+        "binding-validation-technical-5-1-海星-行云",
+        "binding-validation-technical-6-0-雪松-听风",
+        "binding-validation-technical-7-0-石墨-橘灯",
+        "binding-validation-technical-7-0-石墨-石墨",
+        "binding-validation-technical-7-1-石墨-橘灯",
+        "binding-validation-technical-7-1-石墨-石墨",
+        "binding-validation-operations-0-0-霞光-霞光",
+        "binding-validation-operations-0-0-冰河-冰河",
+        "binding-validation-operations-0-1-霞光-霞光",
+        "binding-validation-operations-0-1-冰河-冰河",
+        "binding-validation-operations-1-0-清辉-清辉",
+        "binding-validation-operations-1-0-芦苇-芦苇",
+        "binding-validation-operations-1-1-清辉-清辉",
+        "binding-validation-operations-1-1-芦苇-芦苇",
+        "binding-validation-operations-2-0-石桥-石桥",
+        "binding-validation-operations-2-0-云丘-云丘",
+        "binding-validation-operations-2-1-石桥-石桥",
+        "binding-validation-operations-2-1-云丘-云丘",
+        "binding-validation-operations-3-0-暮色-墨池",
+        "binding-validation-operations-3-0-墨池-暮色",
+        "binding-validation-operations-3-1-暮色-墨池",
+        "binding-validation-operations-3-1-墨池-暮色",
+        "binding-validation-operations-4-0-星火-星火",
+        "binding-validation-operations-5-0-长风-长风",
+        "binding-validation-operations-5-0-凝露-凝露",
+        "binding-validation-operations-5-1-长风-长风",
+        "binding-validation-operations-5-1-凝露-凝露",
+        "binding-validation-operations-6-0-菱角-菱角",
+        "binding-validation-operations-6-0-远帆-远帆",
+        "binding-validation-operations-6-1-菱角-菱角",
+        "binding-validation-operations-6-1-远帆-远帆",
+        "binding-validation-operations-7-0-丘陵-丘陵",
+        "binding-validation-operations-7-0-云帆-云帆",
+        "binding-validation-operations-7-1-丘陵-丘陵",
+        "binding-validation-operations-7-1-云帆-云帆",
+        "binding-validation-business-0-0-枫林-山茶",
+        "binding-validation-business-0-0-枫林-枫林",
+        "binding-validation-business-0-1-枫林-山茶",
+        "binding-validation-business-0-1-枫林-枫林",
+        "binding-validation-business-1-0-千帆-岚山",
+        "binding-validation-business-1-0-岚山-千帆",
+        "binding-validation-business-1-1-千帆-岚山",
+        "binding-validation-business-1-1-岚山-千帆",
+        "binding-validation-business-2-0-云梯-木棉",
+        "binding-validation-business-2-1-云梯-木棉",
+        "binding-validation-business-3-0-凤鸣-凤鸣",
+        "binding-validation-business-3-0-夏至-夏至",
+        "binding-validation-business-3-1-凤鸣-凤鸣",
+        "binding-validation-business-3-1-夏至-夏至",
+        "binding-validation-business-4-0-竹影-冬青",
+        "binding-validation-business-5-0-天河-凌霄",
+        "binding-validation-business-5-0-天河-天河",
+        "binding-validation-business-5-1-天河-凌霄",
+        "binding-validation-business-5-1-天河-天河",
+        "binding-validation-business-6-0-灵犀-金桂",
+        "binding-validation-business-6-0-金桂-灵犀",
+        "binding-validation-business-6-1-灵犀-金桂",
+        "binding-validation-business-6-1-金桂-灵犀",
+        "binding-validation-business-7-0-羽衣-青鸟",
+        "binding-validation-business-7-1-羽衣-青鸟",
+        "binding-validation-general-0-0-雾凇-雾凇",
+        "binding-validation-general-0-0-云雀-云雀",
+        "binding-validation-general-0-1-雾凇-雾凇",
+        "binding-validation-general-0-1-云雀-云雀",
+        "binding-validation-general-0-1-云雀-unknown",
+        "binding-validation-general-1-0-麦田-麦田",
+        "binding-validation-general-1-0-星野-星野",
+        "binding-validation-general-1-1-麦田-麦田",
+        "binding-validation-general-1-1-星野-星野",
+        "binding-validation-general-2-0-月桂-青瓷",
+        "binding-validation-general-2-1-月桂-青瓷",
+        "binding-validation-general-2-1-青瓷-月桂",
+        "binding-validation-general-3-0-雨林-雨林",
+        "binding-validation-general-3-0-润泽-润泽",
+        "binding-validation-general-3-1-雨林-雨林",
+        "binding-validation-general-3-1-润泽-润泽",
+        "binding-validation-general-4-0-南山-玉兰",
+        "binding-validation-general-4-0-玉兰-南山",
+        "binding-validation-general-5-0-水杉-水杉",
+        "binding-validation-general-5-0-荷塘-荷塘",
+        "binding-validation-general-5-1-水杉-水杉",
+        "binding-validation-general-5-1-荷塘-荷塘",
+        "binding-validation-general-6-0-蓝鲸-星砂",
+        "binding-validation-general-6-0-蓝鲸-蓝鲸",
+        "binding-validation-general-6-1-蓝鲸-星砂",
+        "binding-validation-general-6-1-蓝鲸-蓝鲸",
+        "binding-validation-general-7-0-玉泉-玉泉",
+        "binding-validation-general-7-0-风荷-风荷",
+        "binding-validation-general-7-1-玉泉-玉泉",
+        "binding-validation-general-7-1-风荷-风荷"
+      ]
+    },
+    "free": {
+      "gained": [
+        "free-insufficient-00L",
+        "free-insufficient-02L",
+        "free-insufficient-05R",
+        "free-lifecycle-08R",
+        "free-referent-12R",
+        "free-referent-13R",
+        "free-referent-14L",
+        "free-referent-15R",
+        "free-referent-17R",
+        "free-tool-18R",
+        "free-tool-22R",
+        "free-tool-23R",
+        "free-invariant-24L",
+        "free-invariant-24R",
+        "free-invariant-31L",
+        "free-invariant-31R"
+      ],
+      "lost": [
+        "free-insufficient-00R",
+        "free-insufficient-02R",
+        "free-lifecycle-10L",
+        "free-referent-12L",
+        "free-referent-13L",
+        "free-referent-14R",
+        "free-tool-18L",
+        "free-tool-20L",
+        "free-invariant-29R"
+      ],
+      "wrong_to_wrong": [
+        "free-lifecycle-07L",
+        "free-lifecycle-10R"
+      ],
+      "request_gains": [
+        "free-insufficient-00L",
+        "free-insufficient-02L",
+        "free-insufficient-05R",
+        "free-lifecycle-08R",
+        "free-referent-12R",
+        "free-referent-13R",
+        "free-referent-14L",
+        "free-referent-15R",
+        "free-referent-17R",
+        "free-tool-18R",
+        "free-tool-22R",
+        "free-tool-23R",
+        "free-invariant-24L",
+        "free-invariant-24R",
+        "free-invariant-31L",
+        "free-invariant-31R"
+      ],
+      "request_losses": [
+        "free-insufficient-00R",
+        "free-insufficient-02R",
+        "free-lifecycle-10L",
+        "free-referent-12L",
+        "free-referent-13L",
+        "free-referent-14R",
+        "free-tool-18L",
+        "free-tool-20L",
+        "free-invariant-29R"
+      ]
+    },
+    "independent": {
+      "gained": [
+        "long-evidence-scanner_verification-0:subtask-2",
+        "long-evidence-scanner_verification-1:subtask-2",
+        "long-evidence-gateway_warranty-1:subtask-2",
+        "long-evidence-gateway_warranty-2:subtask-2",
+        "long-evidence-printer_certification-0:subtask-2",
+        "long-evidence-screen_colour-0:subtask-7",
+        "long-evidence-screen_colour-1:subtask-7",
+        "long-evidence-camera_signoff-0:subtask-1",
+        "long-evidence-camera_signoff-2:subtask-1",
+        "long-evidence-battery_labelling-0:subtask-1",
+        "long-evidence-dock_schedule-1:subtask-1",
+        "long-evidence-dock_schedule-2:subtask-1",
+        "long-evidence-handcart_recovery-0:subtask-3",
+        "long-evidence-handcart_recovery-2:subtask-3",
+        "long-evidence-sample_storage-1:subtask-1",
+        "long-evidence-sample_storage-2:subtask-1",
+        "long-evidence-counter_close-0:subtask-2",
+        "long-evidence-counter_close-1:subtask-2",
+        "long-evidence-canal_sensor-0:subtask-3",
+        "long-evidence-canal_sensor-2:subtask-3",
+        "long-evidence-packed_display-0:subtask-1",
+        "long-evidence-packed_display-1:subtask-1",
+        "long-evidence-internal_rebate-0:subtask-1",
+        "long-evidence-internal_rebate-2:subtask-1",
+        "long-evidence-internal_channel-1:subtask-8",
+        "long-evidence-return_ticket-0:subtask-1",
+        "long-evidence-return_ticket-2:subtask-1",
+        "long-evidence-credit_shortage-0:subtask-3",
+        "long-evidence-credit_shortage-2:subtask-3",
+        "long-evidence-refund_timestamp-0:subtask-1",
+        "long-evidence-refund_timestamp-2:subtask-1",
+        "long-evidence-keys_handover-1:subtask-2",
+        "long-evidence-keys_handover-2:subtask-2",
+        "long-evidence-volunteer_records-2:subtask-2",
+        "long-evidence-library_inventory-0:subtask-2",
+        "long-evidence-library_inventory-2:subtask-2",
+        "long-evidence-meal_count-0:subtask-4",
+        "long-evidence-meal_count-1:subtask-4",
+        "long-evidence-permanent_tag-1:subtask-6",
+        "long-evidence-service_room-0:subtask-8",
+        "long-evidence-service_room-1:subtask-8"
+      ],
+      "lost": [
+        "long-evidence-screen_colour-0:subtask-2",
+        "long-evidence-screen_colour-0:subtask-5",
+        "long-evidence-screen_colour-2:subtask-2",
+        "long-evidence-screen_colour-2:subtask-5",
+        "long-evidence-camera_signoff-1:subtask-2",
+        "long-evidence-camera_signoff-2:subtask-2",
+        "long-evidence-battery_labelling-0:subtask-2",
+        "long-evidence-handcart_recovery-0:subtask-2",
+        "long-evidence-handcart_recovery-2:subtask-2",
+        "long-evidence-canal_sensor-0:subtask-2",
+        "long-evidence-canal_sensor-1:subtask-2",
+        "long-evidence-canal_sensor-1:subtask-3",
+        "long-evidence-canal_sensor-2:subtask-2",
+        "long-evidence-packed_display-0:subtask-2",
+        "long-evidence-packed_display-2:subtask-2",
+        "long-evidence-internal_rebate-1:subtask-4",
+        "long-evidence-internal_rebate-2:subtask-4",
+        "long-evidence-internal_channel-1:subtask-3",
+        "long-evidence-internal_channel-1:subtask-4",
+        "long-evidence-internal_channel-1:subtask-6",
+        "long-evidence-return_ticket-0:subtask-2",
+        "long-evidence-return_ticket-0:subtask-4",
+        "long-evidence-return_ticket-1:subtask-1",
+        "long-evidence-invoice_check-0:subtask-5",
+        "long-evidence-invoice_check-0:subtask-6",
+        "long-evidence-invoice_check-1:subtask-5",
+        "long-evidence-invoice_check-1:subtask-6",
+        "long-evidence-invoice_check-2:subtask-5",
+        "long-evidence-invoice_check-2:subtask-6",
+        "long-evidence-credit_shortage-0:subtask-2",
+        "long-evidence-credit_shortage-0:subtask-5",
+        "long-evidence-credit_shortage-0:subtask-8",
+        "long-evidence-credit_shortage-1:subtask-5",
+        "long-evidence-credit_shortage-1:subtask-8",
+        "long-evidence-credit_shortage-2:subtask-2",
+        "long-evidence-refund_timestamp-0:subtask-3",
+        "long-evidence-refund_timestamp-0:subtask-4",
+        "long-evidence-refund_timestamp-1:subtask-3",
+        "long-evidence-refund_timestamp-2:subtask-4",
+        "long-evidence-keys_handover-0:subtask-1",
+        "long-evidence-keys_handover-1:subtask-1",
+        "long-evidence-keys_handover-1:subtask-3",
+        "long-evidence-keys_handover-1:subtask-4",
+        "long-evidence-keys_handover-2:subtask-3",
+        "long-evidence-keys_handover-2:subtask-4",
+        "long-evidence-meal_count-1:subtask-1",
+        "long-evidence-meal_count-1:subtask-2",
+        "long-evidence-meal_count-2:subtask-1",
+        "long-evidence-meal_count-2:subtask-2",
+        "long-evidence-permanent_tag-0:subtask-1",
+        "long-evidence-permanent_tag-1:subtask-7",
+        "long-evidence-permanent_tag-1:subtask-8",
+        "long-evidence-permanent_tag-2:subtask-1",
+        "long-evidence-service_room-0:subtask-1",
+        "long-evidence-service_room-0:subtask-7",
+        "long-evidence-service_room-1:subtask-7",
+        "long-evidence-service_room-2:subtask-1"
+      ],
+      "wrong_to_wrong": [],
+      "request_gains": [
+        "long-evidence-scanner_verification-0",
+        "long-evidence-scanner_verification-1",
+        "long-evidence-gateway_warranty-1",
+        "long-evidence-gateway_warranty-2",
+        "long-evidence-printer_certification-0",
+        "long-evidence-screen_colour-1",
+        "long-evidence-camera_signoff-0",
+        "long-evidence-dock_schedule-1",
+        "long-evidence-dock_schedule-2",
+        "long-evidence-sample_storage-1",
+        "long-evidence-sample_storage-2",
+        "long-evidence-counter_close-0",
+        "long-evidence-counter_close-1",
+        "long-evidence-packed_display-1",
+        "long-evidence-internal_rebate-0",
+        "long-evidence-return_ticket-2",
+        "long-evidence-volunteer_records-2",
+        "long-evidence-library_inventory-0",
+        "long-evidence-library_inventory-2",
+        "long-evidence-meal_count-0"
+      ],
+      "request_losses": [
+        "long-evidence-screen_colour-2",
+        "long-evidence-camera_signoff-1",
+        "long-evidence-canal_sensor-1",
+        "long-evidence-packed_display-2",
+        "long-evidence-internal_rebate-1",
+        "long-evidence-return_ticket-1",
+        "long-evidence-invoice_check-2",
+        "long-evidence-credit_shortage-1",
+        "long-evidence-refund_timestamp-1",
+        "long-evidence-keys_handover-0",
+        "long-evidence-meal_count-2",
+        "long-evidence-permanent_tag-0",
+        "long-evidence-service_room-2"
+      ]
+    },
+    "direct": {
+      "gained": [
+        "direct-panel-5:subtask-6"
+      ],
+      "lost": [
+        "direct-panel-4:subtask-4",
+        "direct-panel-6:subtask-3"
+      ],
+      "wrong_to_wrong": [],
+      "request_gains": [
+        "direct-panel-5"
+      ],
+      "request_losses": [
+        "direct-panel-4",
+        "direct-panel-6"
+      ]
+    }
+  },
+  "code_sha256": "d346f0f0dbb6ce12a629db1e4f7704ec4ae0537351a30ef188239e9b02afbee2"
+}

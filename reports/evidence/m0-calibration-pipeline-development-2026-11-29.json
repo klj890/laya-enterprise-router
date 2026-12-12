@@ -1,0 +1,341 @@
+{
+  "scope": "fitted M0 scores with synthetic candidate outcomes; offline fit and cert, no real calibration",
+  "split_counts": {
+    "train": 240,
+    "validation": 0,
+    "calibration-fit": 360,
+    "calibration-cert": 360
+  },
+  "connected_groups": 320,
+  "scorer_snapshot_sha256": "ae2f83fa827eb5e598a07a913790812abca5b3fdddaf6f162d97dbc5db9cdff5",
+  "score_source": {
+    "mode": "R1_metadata",
+    "encoder_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+    "encoder_device": "mps:0",
+    "encoder_precision": "fp32",
+    "readout_device": "cpu",
+    "readout_precision": "fp64",
+    "candidate_catalog_sha256": "91cd03bc2fec8e17932d0efdcdcafae4fe1db29268efc661051cd8bb7f65b403",
+    "selected_score_packet_hashes": {
+      "calibration-fit": "b5059e701dca82ecfe3fed85b12ca7186f40f3ff5aab7c1bc89bda1b2c575e63",
+      "calibration-cert": "bcef189bd51f33cef885d8c52bb7b50592b35ccc76b0aa86750250547c86db6d"
+    },
+    "training_sha256": "f494a14c9a7e2eebcbdf961c5762db8450ee60f047d509e9be309e507bd79c26",
+    "training_outcomes_sha256": "4821623d6ec3ae87e0bc841d99a03585f65ef8ad007d9cb2275ee30400f93e94",
+    "m0_script_sha256": "dd0d656d2ab34d6cf327a874b9db317c05147899621f38cc50c60db0b8ade529"
+  },
+  "training": {
+    "scored": 938,
+    "unscored_or_missing": 22,
+    "connected_groups": 80,
+    "profile_training": "subtract entire own connected group"
+  },
+  "fit_score_evidence": {
+    "requests": 360,
+    "records": 1440,
+    "verified_records": 1408,
+    "selected_candidates": {
+      "wide": 360
+    },
+    "selected_known_passes": 332,
+    "selected_known_failures": 20,
+    "selected_missing": 8,
+    "selected_score_span": [
+      0.4267528227020491,
+      1.29271303565158
+    ]
+  },
+  "cert_score_evidence": {
+    "requests": 360,
+    "records": 1440,
+    "verified_records": 1415,
+    "selected_candidates": {
+      "wide": 360
+    },
+    "selected_known_passes": 334,
+    "selected_known_failures": 20,
+    "selected_missing": 6,
+    "selected_score_span": [
+      0.4329494059935459,
+      1.2729293366345629
+    ]
+  },
+  "fitted_policy": {
+    "policy_version": 1,
+    "deployment_ready": false,
+    "protocol": {
+      "risk_max": 0.08,
+      "coverage_min": 0.55,
+      "familywise_alpha": 0.05,
+      "model_sha256": "ae2f83fa827eb5e598a07a913790812abca5b3fdddaf6f162d97dbc5db9cdff5"
+    },
+    "calibrator": {
+      "mean": 0.8345545678067847,
+      "scale": 0.1724701677072315,
+      "slope": 0.0,
+      "intercept": 2.8094026953624507
+    },
+    "threshold": null,
+    "fit_sha256": "17b464a8156b0ad01c1482bf6b73af5f01f723a431e24aa3a173615805eb3023",
+    "fit_requests": 360,
+    "fit_metrics": {
+      "raw_sigmoid": {
+        "scored": 352,
+        "nll": 0.4116512709668669,
+        "brier": 0.11626668186178728,
+        "ece_10": 0.2470907609378309
+      },
+      "calibrated": {
+        "scored": 352,
+        "nll": 0.218121359827205,
+        "brier": 0.05358987603305785,
+        "ece_10": 2.3920259712378374e-15
+      }
+    },
+    "fit_curve": [
+      {
+        "threshold": 0.0,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.05,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.1,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.15,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.2,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.25,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.3,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.35,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.4,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.45,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.5,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.55,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.6,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.65,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.7,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.75,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.8,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.85,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.9,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 20,
+        "groups_with_unknown_outcome": 8,
+        "accepted_requests": 360,
+        "known_accepted_failures": 20
+      },
+      {
+        "threshold": 0.95,
+        "groups": 120,
+        "covered_groups": 0,
+        "groups_with_failure": 0,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 0,
+        "known_accepted_failures": 0
+      },
+      {
+        "threshold": 1.0,
+        "groups": 120,
+        "covered_groups": 0,
+        "groups_with_failure": 0,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 0,
+        "known_accepted_failures": 0
+      }
+    ]
+  },
+  "minimum_known_fit_risk_at_coverage_floor": {
+    "threshold": 0.0,
+    "groups": 120,
+    "covered_groups": 120,
+    "groups_with_failure": 20,
+    "groups_with_unknown_outcome": 8,
+    "accepted_requests": 360,
+    "known_accepted_failures": 20,
+    "known_failure_fraction_among_covered_groups": 0.16666666666666666
+  },
+  "raw_fit_only_threshold_diagnostic": {
+    "thresholds_checked": 360,
+    "best_at_coverage_floor": {
+      "threshold": 0.9464243508963718,
+      "groups": 120,
+      "covered_groups": 77,
+      "groups_with_failure": 3,
+      "groups_with_unknown_outcome": 3,
+      "accepted_requests": 103,
+      "known_failure_fraction_among_covered_groups": 0.03896103896103896
+    }
+  },
+  "frozen_policy_sha256": "435202b0820e61d504e7829aceef6df9daba200ec24865ec1b701dfab7af345d",
+  "certification": {
+    "status": "insufficient_evidence",
+    "policy_sha256": "435202b0820e61d504e7829aceef6df9daba200ec24865ec1b701dfab7af345d",
+    "cert_sha256": "cc8be5932f8567f79026c100f88e90df2635dc3ae216ff6bf3f66361bc0bbed7",
+    "threshold": null,
+    "groups": 120,
+    "covered_groups": 0,
+    "groups_with_failure": 0,
+    "groups_with_unknown_outcome": 0,
+    "accepted_requests": 0,
+    "known_accepted_failures": 0,
+    "requests": 360,
+    "request_coverage": 0.0,
+    "covered_group_risk_upper": null,
+    "group_coverage_lower": 0.0,
+    "one_sided_alpha_per_bound": 0.025,
+    "cert_metrics": {
+      "raw_sigmoid": {
+        "scored": 354,
+        "nll": 0.4166028028566323,
+        "brier": 0.1183255960566286,
+        "ece_10": 0.2514148109700232
+      },
+      "calibrated": {
+        "scored": 354,
+        "nll": 0.21721952280378357,
+        "brier": 0.053305347387589304,
+        "ece_10": 0.00032100667694127233
+      }
+    }
+  }
+}

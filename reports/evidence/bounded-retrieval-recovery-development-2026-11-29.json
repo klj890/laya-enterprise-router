@@ -1,0 +1,1290 @@
+{
+  "scope": "synthetic offline retrieval retries on the same authorized snapshot and verifiers; no provider calls",
+  "device": "cpu",
+  "precision": null,
+  "cold_tokenizer_load_ms": 1053.05,
+  "cold_first_replay_ms": 0.97,
+  "source_panel_sha256": "d3e5a6ed5c25a346718fa9bfb67cc8289e612dc12f1937f0e3270a49a12c97fb",
+  "recovery_panel_sha256": "744ba13eb1067c3b40dacafb35c04a56b8594a37e9ea946984b2e19d654b1585",
+  "requests": 117,
+  "subtasks": 546,
+  "request_cap": 11,
+  "cap_policy": "at most floor(n/10) requests retry in precomputed hash order; synthetic transport cap",
+  "results": {
+    "no_retry": {
+      "overall": {
+        "recommendations": {
+          "retrieve_recall": {
+            "numerator": 351,
+            "denominator": 351,
+            "estimate": 1.0,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 195,
+            "denominator": 195,
+            "estimate": 1.0,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "estimate": null,
+            "status": "not_evaluable"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 0,
+            "estimate": null,
+            "status": "not_evaluable"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 546,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 546,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "executions": {
+          "required_retrieval_attempted": {
+            "numerator": 342,
+            "denominator": 351,
+            "estimate": 0.9743589743589743
+          },
+          "required_retrieval_prepared": {
+            "numerator": 306,
+            "denominator": 351,
+            "estimate": 0.8717948717948718
+          },
+          "required_retrieval_verified_correct": {
+            "numerator": 216,
+            "denominator": 351,
+            "estimate": 0.6153846153846154
+          },
+          "nonrag_retrieval_attempted": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0
+          },
+          "skip_retrieval_attempted": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0
+          },
+          "clarify_retrieval_attempted": {
+            "numerator": 0,
+            "denominator": 0,
+            "estimate": null
+          },
+          "skip_observed_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0
+          },
+          "skip_correct": {
+            "numerator": 87,
+            "denominator": 195,
+            "estimate": 0.4461538461538462
+          },
+          "clarify_correct": {
+            "numerator": 0,
+            "denominator": 0,
+            "estimate": null
+          },
+          "fallback_requests": {
+            "numerator": 0,
+            "denominator": 117,
+            "estimate": 0.0
+          },
+          "unfinished_subtasks": {
+            "numerator": 243,
+            "denominator": 546,
+            "estimate": 0.44505494505494503
+          },
+          "unfinished_requests": {
+            "numerator": 111,
+            "denominator": 117,
+            "estimate": 0.9487179487179487
+          },
+          "checked_completed_outputs": 303,
+          "incorrect_checked_outputs": 0,
+          "unknown_completed_outputs": 0,
+          "unique_retrieval_calls": 264,
+          "retrieval_attempts": 264,
+          "retrieval_retries": 0,
+          "requests_with_retrieval_retry": {
+            "numerator": 0,
+            "denominator": 117,
+            "estimate": 0.0
+          },
+          "subtasks_using_retrieval_calls": 342,
+          "unique_tool_calls": 48,
+          "extra_executed_tasks": 0,
+          "unmatched_reference_tasks": 0
+        },
+        "exact_request_outcomes": {
+          "numerator": 6,
+          "denominator": 117,
+          "estimate": 0.05128205128205128
+        },
+        "exact_request_outcomes_by_size": {
+          "2": {
+            "numerator": 3,
+            "denominator": 39,
+            "estimate": 0.07692307692307693
+          },
+          "4": {
+            "numerator": 3,
+            "denominator": 39,
+            "estimate": 0.07692307692307693
+          },
+          "8": {
+            "numerator": 0,
+            "denominator": 39,
+            "estimate": 0.0
+          }
+        },
+        "warm_batch_total_ms": 55.33
+      },
+      "by_variant": {
+        "missing_field": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "timeout_once": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 18,
+              "denominator": 27,
+              "estimate": 0.6666666666666666
+            },
+            "unfinished_subtasks": {
+              "numerator": 18,
+              "denominator": 42,
+              "estimate": 0.42857142857142855
+            }
+          }
+        },
+        "persistent_timeout": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 18,
+              "denominator": 27,
+              "estimate": 0.6666666666666666
+            },
+            "unfinished_subtasks": {
+              "numerator": 18,
+              "denominator": 42,
+              "estimate": 0.42857142857142855
+            }
+          }
+        },
+        "conflict_beyond_top2": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "index_only_field": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "other_tenant_only": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "partial_once": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 18,
+              "denominator": 27,
+              "estimate": 0.6666666666666666
+            },
+            "unfinished_subtasks": {
+              "numerator": 18,
+              "denominator": 42,
+              "estimate": 0.42857142857142855
+            }
+          }
+        },
+        "missing_trusted_lookup": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "old_revision_only": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 18,
+              "denominator": 27,
+              "estimate": 0.6666666666666666
+            },
+            "unfinished_subtasks": {
+              "numerator": 18,
+              "denominator": 42,
+              "estimate": 0.42857142857142855
+            }
+          }
+        },
+        "body_drift": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "lost_conflicting_result": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "complete": {
+          "exact_request_outcomes": {
+            "numerator": 6,
+            "denominator": 9,
+            "estimate": 0.6666666666666666
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 24,
+              "denominator": 27,
+              "estimate": 0.8888888888888888
+            },
+            "unfinished_subtasks": {
+              "numerator": 3,
+              "denominator": 42,
+              "estimate": 0.07142857142857142
+            }
+          }
+        },
+        "generation_value_drift": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        }
+      }
+    },
+    "one_retry_diagnostic": {
+      "overall": {
+        "recommendations": {
+          "retrieve_recall": {
+            "numerator": 351,
+            "denominator": 351,
+            "estimate": 1.0,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 195,
+            "denominator": 195,
+            "estimate": 1.0,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "estimate": null,
+            "status": "not_evaluable"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 0,
+            "estimate": null,
+            "status": "not_evaluable"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 546,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 546,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "executions": {
+          "required_retrieval_attempted": {
+            "numerator": 342,
+            "denominator": 351,
+            "estimate": 0.9743589743589743
+          },
+          "required_retrieval_prepared": {
+            "numerator": 333,
+            "denominator": 351,
+            "estimate": 0.9487179487179487
+          },
+          "required_retrieval_verified_correct": {
+            "numerator": 234,
+            "denominator": 351,
+            "estimate": 0.6666666666666666
+          },
+          "nonrag_retrieval_attempted": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0
+          },
+          "skip_retrieval_attempted": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0
+          },
+          "clarify_retrieval_attempted": {
+            "numerator": 0,
+            "denominator": 0,
+            "estimate": null
+          },
+          "skip_observed_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0
+          },
+          "skip_correct": {
+            "numerator": 105,
+            "denominator": 195,
+            "estimate": 0.5384615384615384
+          },
+          "clarify_correct": {
+            "numerator": 0,
+            "denominator": 0,
+            "estimate": null
+          },
+          "fallback_requests": {
+            "numerator": 0,
+            "denominator": 117,
+            "estimate": 0.0
+          },
+          "unfinished_subtasks": {
+            "numerator": 207,
+            "denominator": 546,
+            "estimate": 0.3791208791208791
+          },
+          "unfinished_requests": {
+            "numerator": 93,
+            "denominator": 117,
+            "estimate": 0.7948717948717948
+          },
+          "checked_completed_outputs": 339,
+          "incorrect_checked_outputs": 0,
+          "unknown_completed_outputs": 0,
+          "unique_retrieval_calls": 264,
+          "retrieval_attempts": 300,
+          "retrieval_retries": 36,
+          "requests_with_retrieval_retry": {
+            "numerator": 36,
+            "denominator": 117,
+            "estimate": 0.3076923076923077
+          },
+          "subtasks_using_retrieval_calls": 342,
+          "unique_tool_calls": 66,
+          "extra_executed_tasks": 0,
+          "unmatched_reference_tasks": 0
+        },
+        "exact_request_outcomes": {
+          "numerator": 24,
+          "denominator": 117,
+          "estimate": 0.20512820512820512
+        },
+        "exact_request_outcomes_by_size": {
+          "2": {
+            "numerator": 9,
+            "denominator": 39,
+            "estimate": 0.23076923076923078
+          },
+          "4": {
+            "numerator": 9,
+            "denominator": 39,
+            "estimate": 0.23076923076923078
+          },
+          "8": {
+            "numerator": 6,
+            "denominator": 39,
+            "estimate": 0.15384615384615385
+          }
+        },
+        "warm_batch_total_ms": 53.27
+      },
+      "by_variant": {
+        "missing_field": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "timeout_once": {
+          "exact_request_outcomes": {
+            "numerator": 9,
+            "denominator": 9,
+            "estimate": 1.0
+          },
+          "executions": {
+            "retrieval_retries": 9,
+            "required_retrieval_verified_correct": {
+              "numerator": 27,
+              "denominator": 27,
+              "estimate": 1.0
+            },
+            "unfinished_subtasks": {
+              "numerator": 0,
+              "denominator": 42,
+              "estimate": 0.0
+            }
+          }
+        },
+        "persistent_timeout": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 9,
+            "required_retrieval_verified_correct": {
+              "numerator": 18,
+              "denominator": 27,
+              "estimate": 0.6666666666666666
+            },
+            "unfinished_subtasks": {
+              "numerator": 18,
+              "denominator": 42,
+              "estimate": 0.42857142857142855
+            }
+          }
+        },
+        "conflict_beyond_top2": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "index_only_field": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "other_tenant_only": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "partial_once": {
+          "exact_request_outcomes": {
+            "numerator": 9,
+            "denominator": 9,
+            "estimate": 1.0
+          },
+          "executions": {
+            "retrieval_retries": 9,
+            "required_retrieval_verified_correct": {
+              "numerator": 27,
+              "denominator": 27,
+              "estimate": 1.0
+            },
+            "unfinished_subtasks": {
+              "numerator": 0,
+              "denominator": 42,
+              "estimate": 0.0
+            }
+          }
+        },
+        "missing_trusted_lookup": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "old_revision_only": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 18,
+              "denominator": 27,
+              "estimate": 0.6666666666666666
+            },
+            "unfinished_subtasks": {
+              "numerator": 18,
+              "denominator": 42,
+              "estimate": 0.42857142857142855
+            }
+          }
+        },
+        "body_drift": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "lost_conflicting_result": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 9,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "complete": {
+          "exact_request_outcomes": {
+            "numerator": 6,
+            "denominator": 9,
+            "estimate": 0.6666666666666666
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 24,
+              "denominator": 27,
+              "estimate": 0.8888888888888888
+            },
+            "unfinished_subtasks": {
+              "numerator": 3,
+              "denominator": 42,
+              "estimate": 0.07142857142857142
+            }
+          }
+        },
+        "generation_value_drift": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        }
+      }
+    },
+    "bounded_request_rate": {
+      "overall": {
+        "recommendations": {
+          "retrieve_recall": {
+            "numerator": 351,
+            "denominator": 351,
+            "estimate": 1.0,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 195,
+            "denominator": 195,
+            "estimate": 1.0,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "estimate": null,
+            "status": "not_evaluable"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 0,
+            "estimate": null,
+            "status": "not_evaluable"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 546,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 546,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "executions": {
+          "required_retrieval_attempted": {
+            "numerator": 342,
+            "denominator": 351,
+            "estimate": 0.9743589743589743
+          },
+          "required_retrieval_prepared": {
+            "numerator": 313,
+            "denominator": 351,
+            "estimate": 0.8917378917378918
+          },
+          "required_retrieval_verified_correct": {
+            "numerator": 221,
+            "denominator": 351,
+            "estimate": 0.6296296296296297
+          },
+          "nonrag_retrieval_attempted": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0
+          },
+          "skip_retrieval_attempted": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0
+          },
+          "clarify_retrieval_attempted": {
+            "numerator": 0,
+            "denominator": 0,
+            "estimate": null
+          },
+          "skip_observed_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 195,
+            "estimate": 0.0
+          },
+          "skip_correct": {
+            "numerator": 92,
+            "denominator": 195,
+            "estimate": 0.4717948717948718
+          },
+          "clarify_correct": {
+            "numerator": 0,
+            "denominator": 0,
+            "estimate": null
+          },
+          "fallback_requests": {
+            "numerator": 0,
+            "denominator": 117,
+            "estimate": 0.0
+          },
+          "unfinished_subtasks": {
+            "numerator": 233,
+            "denominator": 546,
+            "estimate": 0.4267399267399267
+          },
+          "unfinished_requests": {
+            "numerator": 106,
+            "denominator": 117,
+            "estimate": 0.905982905982906
+          },
+          "checked_completed_outputs": 313,
+          "incorrect_checked_outputs": 0,
+          "unknown_completed_outputs": 0,
+          "unique_retrieval_calls": 264,
+          "retrieval_attempts": 275,
+          "retrieval_retries": 11,
+          "requests_with_retrieval_retry": {
+            "numerator": 11,
+            "denominator": 117,
+            "estimate": 0.09401709401709402
+          },
+          "subtasks_using_retrieval_calls": 342,
+          "unique_tool_calls": 53,
+          "extra_executed_tasks": 0,
+          "unmatched_reference_tasks": 0
+        },
+        "exact_request_outcomes": {
+          "numerator": 11,
+          "denominator": 117,
+          "estimate": 0.09401709401709402
+        },
+        "exact_request_outcomes_by_size": {
+          "2": {
+            "numerator": 4,
+            "denominator": 39,
+            "estimate": 0.10256410256410256
+          },
+          "4": {
+            "numerator": 5,
+            "denominator": 39,
+            "estimate": 0.1282051282051282
+          },
+          "8": {
+            "numerator": 2,
+            "denominator": 39,
+            "estimate": 0.05128205128205128
+          }
+        },
+        "warm_batch_total_ms": 51.91
+      },
+      "by_variant": {
+        "missing_field": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "timeout_once": {
+          "exact_request_outcomes": {
+            "numerator": 3,
+            "denominator": 9,
+            "estimate": 0.3333333333333333
+          },
+          "executions": {
+            "retrieval_retries": 3,
+            "required_retrieval_verified_correct": {
+              "numerator": 21,
+              "denominator": 27,
+              "estimate": 0.7777777777777778
+            },
+            "unfinished_subtasks": {
+              "numerator": 12,
+              "denominator": 42,
+              "estimate": 0.2857142857142857
+            }
+          }
+        },
+        "persistent_timeout": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 4,
+            "required_retrieval_verified_correct": {
+              "numerator": 18,
+              "denominator": 27,
+              "estimate": 0.6666666666666666
+            },
+            "unfinished_subtasks": {
+              "numerator": 18,
+              "denominator": 42,
+              "estimate": 0.42857142857142855
+            }
+          }
+        },
+        "conflict_beyond_top2": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "index_only_field": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "other_tenant_only": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "partial_once": {
+          "exact_request_outcomes": {
+            "numerator": 2,
+            "denominator": 9,
+            "estimate": 0.2222222222222222
+          },
+          "executions": {
+            "retrieval_retries": 2,
+            "required_retrieval_verified_correct": {
+              "numerator": 20,
+              "denominator": 27,
+              "estimate": 0.7407407407407407
+            },
+            "unfinished_subtasks": {
+              "numerator": 14,
+              "denominator": 42,
+              "estimate": 0.3333333333333333
+            }
+          }
+        },
+        "missing_trusted_lookup": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "old_revision_only": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 18,
+              "denominator": 27,
+              "estimate": 0.6666666666666666
+            },
+            "unfinished_subtasks": {
+              "numerator": 18,
+              "denominator": 42,
+              "estimate": 0.42857142857142855
+            }
+          }
+        },
+        "body_drift": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "lost_conflicting_result": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 2,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        },
+        "complete": {
+          "exact_request_outcomes": {
+            "numerator": 6,
+            "denominator": 9,
+            "estimate": 0.6666666666666666
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 24,
+              "denominator": 27,
+              "estimate": 0.8888888888888888
+            },
+            "unfinished_subtasks": {
+              "numerator": 3,
+              "denominator": 42,
+              "estimate": 0.07142857142857142
+            }
+          }
+        },
+        "generation_value_drift": {
+          "exact_request_outcomes": {
+            "numerator": 0,
+            "denominator": 9,
+            "estimate": 0.0
+          },
+          "executions": {
+            "retrieval_retries": 0,
+            "required_retrieval_verified_correct": {
+              "numerator": 15,
+              "denominator": 27,
+              "estimate": 0.5555555555555556
+            },
+            "unfinished_subtasks": {
+              "numerator": 21,
+              "denominator": 42,
+              "estimate": 0.5
+            }
+          }
+        }
+      }
+    }
+  },
+  "paired_recovery_capacity": {
+    "eligible_requests": 36,
+    "diagnostically_recoverable_requests": 18,
+    "observed_recovered_requests_under_cap": 5,
+    "baseline_exact_requests": 6,
+    "best_exact_requests_under_cap": 17,
+    "expected_additional_exact_under_uniform_eligible_order": 5.5,
+    "scope": "counterfactual bound on these paired replays; no selection policy is given their reference outcomes"
+  }
+}

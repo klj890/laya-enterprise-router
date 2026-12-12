@@ -1,0 +1,28 @@
+{
+  "scope": "single optimizer step and full mixed validation; smoke only",
+  "device": "mps",
+  "precision": "fp32",
+  "step": {
+    "epoch": 1,
+    "optimizer_step": 1,
+    "examples": 22,
+    "loss": 2.405038595199585,
+    "grad_norm": 14.736230850219727,
+    "step_seconds": 8.39595641597407,
+    "mps_allocated_mb": 1411.645751953125,
+    "mps_driver_mb": 1953.328125,
+    "requests": 16
+  },
+  "best_validation_nll": 1.2967119216918945,
+  "wall_seconds": 50.4289724160335,
+  "split_sizes": {
+    "train": 2130,
+    "validation": 610
+  },
+  "inputs_sha256": {
+    "data-v3/train.jsonl": "61a5af9265186fa785d347811fd531d835bd8b40899ff6629175fe6dd81460ea",
+    "data-v3-long/train.jsonl": "5fdef0fb50b4efbf7e391bb879ffa83dfabe2fc33097ce96df2eb6d4c4fbae45",
+    "data-v3/validation.jsonl": "7bd6d7fc16d1739474350ba4ff25ec9677179611e1fadb2c2f1fa50ae42f1abb",
+    "data-v3-long/validation.jsonl": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9"
+  }
+}

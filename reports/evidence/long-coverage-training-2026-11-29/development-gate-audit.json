@@ -1,0 +1,163 @@
+{
+  "checkpoint": "long-v3-coverage-augmented-seed73",
+  "short": {
+    "retrieve_recall": {
+      "passed": true,
+      "estimate": 1.0,
+      "minimum": 0.95
+    },
+    "skip_correct": {
+      "passed": true,
+      "estimate": 0.975,
+      "minimum": 0.9
+    },
+    "skip_rag_misfire": {
+      "passed": true,
+      "estimate": 0.0,
+      "maximum": 0.1
+    },
+    "skip_wrong_clarify": {
+      "passed": true,
+      "estimate": 0.025,
+      "maximum": 0.1
+    },
+    "clarify_recall": {
+      "passed": false,
+      "estimate": 0.5,
+      "minimum": 0.9
+    },
+    "clarify_rag_misfire": {
+      "passed": true,
+      "estimate": 0.0,
+      "maximum": 0.1
+    },
+    "nonrag_rag_misfire": {
+      "passed": true,
+      "estimate": 0.0,
+      "maximum": 0.1
+    },
+    "fallback_rate": {
+      "passed": true,
+      "estimate": 0.0,
+      "maximum": 0.1
+    },
+    "unfinished_rate": {
+      "passed": true,
+      "estimate": 0.0,
+      "maximum": 0.1
+    }
+  },
+  "long": {
+    "subtask": {
+      "retrieve_recall": {
+        "passed": true,
+        "estimate": 1.0,
+        "minimum": 0.95
+      },
+      "skip_correct": {
+        "passed": false,
+        "estimate": 0.6859504132231405,
+        "minimum": 0.9
+      },
+      "skip_rag_misfire": {
+        "passed": true,
+        "estimate": 0.008264462809917356,
+        "maximum": 0.1
+      },
+      "skip_wrong_clarify": {
+        "passed": false,
+        "estimate": 0.30578512396694213,
+        "maximum": 0.1
+      },
+      "clarify_recall": {
+        "passed": false,
+        "estimate": 0.36585365853658536,
+        "minimum": 0.9
+      },
+      "clarify_rag_misfire": {
+        "passed": true,
+        "estimate": 0.008130081300813009,
+        "maximum": 0.1
+      },
+      "nonrag_rag_misfire": {
+        "passed": true,
+        "estimate": 0.00819672131147541,
+        "maximum": 0.1
+      },
+      "fallback_rate": {
+        "passed": true,
+        "estimate": 0.0,
+        "maximum": 0.1
+      },
+      "unfinished_rate": {
+        "passed": true,
+        "estimate": 0.0,
+        "maximum": 0.1
+      }
+    },
+    "request_budget": {
+      "fallback_rate": {
+        "passed": true,
+        "estimate": 0.0,
+        "maximum": 0.1
+      },
+      "unfinished_rate": {
+        "passed": true,
+        "estimate": 0.0,
+        "maximum": 0.1
+      }
+    },
+    "completion": {
+      "all": {
+        "passed": false,
+        "estimate": 0.2625,
+        "minimum": 0.8
+      },
+      "2": {
+        "passed": false,
+        "estimate": 0.4444444444444444,
+        "minimum": 0.8
+      },
+      "4": {
+        "passed": false,
+        "estimate": 0.2222222222222222,
+        "minimum": 0.8
+      },
+      "8": {
+        "passed": false,
+        "estimate": 0.11538461538461539,
+        "minimum": 0.8
+      }
+    }
+  },
+  "long_batch8_p95": {
+    "2": {
+      "p95_ms": 71.78245898103341,
+      "budget_ms": 125
+    },
+    "4": {
+      "p95_ms": 126.8457499681972,
+      "budget_ms": 245
+    },
+    "8": {
+      "p95_ms": 269.61395802209154,
+      "budget_ms": 760
+    }
+  },
+  "failed_quality_gates": [
+    "short:clarify_recall",
+    "long:subtask:skip_correct",
+    "long:subtask:skip_wrong_clarify",
+    "long:subtask:clarify_recall",
+    "long:completion:all",
+    "long:completion:2",
+    "long:completion:4",
+    "long:completion:8"
+  ],
+  "raw_validation_quality_passed": false,
+  "scope": "frozen development metrics; semantic, calibration and independent acceptance remain separate",
+  "evidence_sha256": {
+    "short": "372960d2ae3e3f7b8b051df62f3a592541aefe2f00b9a768a9ac176fa9eba18a",
+    "long": "c0177587a8920e02432681fe7b15592fcc394b06f4f2c65c2f714a5c49b67976"
+  }
+}

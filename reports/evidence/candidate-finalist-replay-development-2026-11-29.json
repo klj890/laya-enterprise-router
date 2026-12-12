@@ -1,0 +1,403 @@
+{
+  "scope": "synthetic development only",
+  "freeze_policy_sha256": "26c035d97b504a81873fd6d9e4d3edcea64ae9448b372a45cb52a0f2270963f2",
+  "synthetic_policy": {
+    "arm_policy_sha256": {
+      "fixed": "78e8c0c0ca0ec46f9e9533a7f5814f596fe58b1f0fb44493e914a11647f67864",
+      "near-margin": "15f6d8d4e594aa5bbcd862dfbcfa938511c0e9b4c5df899e1df6016fddbc69af",
+      "stable": "f68bfd7cc9e3164fa6bfe12c2212bfa9586cb5c82bf830a05a65a69107b2f852"
+    },
+    "rubric_sha256": "1ff770a07c32e14713a54c89cc5f936e4d7e21d9b8f13f7757598d949b6023d7",
+    "price_version": "synthetic-v1",
+    "currency": "USD",
+    "deadline_ms": 100,
+    "deadline_violation_max": 0.05,
+    "quality_min": 0.9,
+    "noninferiority_margin": 0.05,
+    "critical_failure_max": 0.05,
+    "minimum_cost_saving": 0.2,
+    "familywise_alpha": 0.05,
+    "request_set_sha256": "4519d6a3eac653bab2ea53fde975b601da1699905d0f9710b71ec7d3bde3fc3b"
+  },
+  "single_unadjusted": {
+    "economic_replay_gate": {
+      "status": "passed",
+      "tests": {
+        "quality_noninferiority": {
+          "value": -0.046875,
+          "threshold": -0.05,
+          "field": "lower",
+          "passed": true
+        },
+        "minimum_savings": {
+          "value": 0.4000000000000001,
+          "threshold": 0.2,
+          "field": "lower",
+          "passed": true
+        },
+        "absolute_quality": {
+          "value": 0.984375,
+          "threshold": 0.9,
+          "field": "estimate",
+          "passed": true
+        },
+        "critical_failure": {
+          "value": 0.0,
+          "threshold": 0.05,
+          "field": "estimate",
+          "passed": true
+        },
+        "deadline": {
+          "value": 0.0,
+          "threshold": 0.05,
+          "field": "estimate",
+          "passed": true
+        }
+      }
+    },
+    "paired_quality_delta": {
+      "status": "ok",
+      "clusters": 32,
+      "iterations": 10000,
+      "valid_iterations": 10000,
+      "numerator": -1.0,
+      "denominator": 64.0,
+      "estimate": -0.015625,
+      "lower": -0.046875,
+      "upper": 0.0,
+      "method": "scenario_family_cluster_bootstrap_linear",
+      "seed": 20260928,
+      "observed_requests": 64,
+      "requests": 64
+    },
+    "paired_cost_saving_fraction": {
+      "status": "ok",
+      "clusters": 32,
+      "iterations": 10000,
+      "valid_iterations": 10000,
+      "numerator": 1.2800000000000002,
+      "denominator": 3.2,
+      "estimate": 0.4000000000000001,
+      "lower": 0.4000000000000001,
+      "upper": 0.4000000000000001,
+      "method": "scenario_family_cluster_bootstrap_linear",
+      "seed": 20260928,
+      "observed_requests": 64,
+      "requests": 64
+    }
+  },
+  "scenarios": {
+    "all_registered_receipts": {
+      "status": "evaluated",
+      "multiplicity": {
+        "method": "bonferroni_one_sided_percentile_cluster_bootstrap",
+        "familywise_alpha": 0.05,
+        "registered_primary_tests": 4,
+        "primary_endpoints": [
+          "quality_noninferiority",
+          "minimum_savings"
+        ],
+        "lower_tail_probability": 0.0125
+      },
+      "request_set_sha256": "4519d6a3eac653bab2ea53fde975b601da1699905d0f9710b71ec7d3bde3fc3b",
+      "comparison_policy_sha256": "55b8c2751cacf8fb4378cdfd7bbb4135d952dd26672cdecb2889a53428414fbd",
+      "passing_finalists": [
+        "stable"
+      ],
+      "source_sha256": {
+        "requests": "faeb28259d55eb2430a11a7cc381b65c1378b22496e5d902167bfd5cf1cdac69",
+        "receipts": "2ce5f18fa50a7648d344fb9638917501e40199a8f5831a368008d9feb6a93674",
+        "policy": "26c035d97b504a81873fd6d9e4d3edcea64ae9448b372a45cb52a0f2270963f2"
+      },
+      "finalist_reports": {
+        "near-margin": {
+          "economic_replay_gate": {
+            "status": "failed",
+            "tests": {
+              "quality_noninferiority": {
+                "value": -0.0625,
+                "threshold": -0.05,
+                "field": "lower",
+                "passed": false
+              },
+              "minimum_savings": {
+                "value": 0.4000000000000001,
+                "threshold": 0.2,
+                "field": "lower",
+                "passed": true
+              },
+              "absolute_quality": {
+                "value": 0.984375,
+                "threshold": 0.9,
+                "field": "estimate",
+                "passed": true
+              },
+              "critical_failure": {
+                "value": 0.0,
+                "threshold": 0.05,
+                "field": "estimate",
+                "passed": true
+              },
+              "deadline": {
+                "value": 0.0,
+                "threshold": 0.05,
+                "field": "estimate",
+                "passed": true
+              }
+            }
+          },
+          "paired_quality_delta": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": -1.0,
+            "denominator": 64.0,
+            "estimate": -0.015625,
+            "lower": -0.0625,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "paired_cost_saving_fraction": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 1.2800000000000002,
+            "denominator": 3.2,
+            "estimate": 0.4000000000000001,
+            "lower": 0.4000000000000001,
+            "upper": 0.4000000000000001,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "requests": 64,
+          "clusters": 32
+        },
+        "stable": {
+          "economic_replay_gate": {
+            "status": "passed",
+            "tests": {
+              "quality_noninferiority": {
+                "value": 0.0,
+                "threshold": -0.05,
+                "field": "lower",
+                "passed": true
+              },
+              "minimum_savings": {
+                "value": 0.3,
+                "threshold": 0.2,
+                "field": "lower",
+                "passed": true
+              },
+              "absolute_quality": {
+                "value": 1.0,
+                "threshold": 0.9,
+                "field": "estimate",
+                "passed": true
+              },
+              "critical_failure": {
+                "value": 0.0,
+                "threshold": 0.05,
+                "field": "estimate",
+                "passed": true
+              },
+              "deadline": {
+                "value": 0.0,
+                "threshold": 0.05,
+                "field": "estimate",
+                "passed": true
+              }
+            }
+          },
+          "paired_quality_delta": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "paired_cost_saving_fraction": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.96,
+            "denominator": 3.2,
+            "estimate": 0.3,
+            "lower": 0.3,
+            "upper": 0.3,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "requests": 64,
+          "clusters": 32
+        }
+      }
+    },
+    "stable_receipts_missing": {
+      "status": "insufficient_evidence",
+      "multiplicity": {
+        "method": "bonferroni_one_sided_percentile_cluster_bootstrap",
+        "familywise_alpha": 0.05,
+        "registered_primary_tests": 4,
+        "primary_endpoints": [
+          "quality_noninferiority",
+          "minimum_savings"
+        ],
+        "lower_tail_probability": 0.0125
+      },
+      "request_set_sha256": "4519d6a3eac653bab2ea53fde975b601da1699905d0f9710b71ec7d3bde3fc3b",
+      "comparison_policy_sha256": "55b8c2751cacf8fb4378cdfd7bbb4135d952dd26672cdecb2889a53428414fbd",
+      "passing_finalists": [],
+      "source_sha256": {
+        "requests": "faeb28259d55eb2430a11a7cc381b65c1378b22496e5d902167bfd5cf1cdac69",
+        "receipts": "b1bd0ee00ea34e6506b0887c98a8f02539758e1876bfe9fd322452cffcd9deda",
+        "policy": "26c035d97b504a81873fd6d9e4d3edcea64ae9448b372a45cb52a0f2270963f2"
+      },
+      "finalist_reports": {
+        "near-margin": {
+          "economic_replay_gate": {
+            "status": "failed",
+            "tests": {
+              "quality_noninferiority": {
+                "value": -0.0625,
+                "threshold": -0.05,
+                "field": "lower",
+                "passed": false
+              },
+              "minimum_savings": {
+                "value": 0.4000000000000001,
+                "threshold": 0.2,
+                "field": "lower",
+                "passed": true
+              },
+              "absolute_quality": {
+                "value": 0.984375,
+                "threshold": 0.9,
+                "field": "estimate",
+                "passed": true
+              },
+              "critical_failure": {
+                "value": 0.0,
+                "threshold": 0.05,
+                "field": "estimate",
+                "passed": true
+              },
+              "deadline": {
+                "value": 0.0,
+                "threshold": 0.05,
+                "field": "estimate",
+                "passed": true
+              }
+            }
+          },
+          "paired_quality_delta": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": -1.0,
+            "denominator": 64.0,
+            "estimate": -0.015625,
+            "lower": -0.0625,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "paired_cost_saving_fraction": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 1.2800000000000002,
+            "denominator": 3.2,
+            "estimate": 0.4000000000000001,
+            "lower": 0.4000000000000001,
+            "upper": 0.4000000000000001,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "requests": 64,
+          "clusters": 32
+        },
+        "stable": {
+          "economic_replay_gate": {
+            "status": "insufficient_evidence",
+            "tests": {
+              "quality_noninferiority": {
+                "value": null,
+                "threshold": -0.05,
+                "field": "lower",
+                "passed": null
+              },
+              "minimum_savings": {
+                "value": null,
+                "threshold": 0.2,
+                "field": "lower",
+                "passed": null
+              },
+              "absolute_quality": {
+                "value": null,
+                "threshold": 0.9,
+                "field": "estimate",
+                "passed": null
+              },
+              "critical_failure": {
+                "value": null,
+                "threshold": 0.05,
+                "field": "estimate",
+                "passed": null
+              },
+              "deadline": {
+                "value": null,
+                "threshold": 0.05,
+                "field": "estimate",
+                "passed": null
+              }
+            }
+          },
+          "paired_quality_delta": {
+            "status": "incomplete",
+            "observed_requests": 0,
+            "requests": 64,
+            "estimate": null,
+            "lower": null,
+            "upper": null
+          },
+          "paired_cost_saving_fraction": {
+            "status": "incomplete",
+            "observed_requests": 0,
+            "requests": 64,
+            "estimate": null,
+            "lower": null,
+            "upper": null
+          },
+          "requests": 64,
+          "clusters": 32
+        }
+      }
+    }
+  },
+  "missing_frozen_pin": "rejected",
+  "mutated_frozen_policy": "rejected"
+}

@@ -1,0 +1,39 @@
+{
+  "reading_scope": [
+    "long/train",
+    "long/validation",
+    "authored development diagnostics"
+  ],
+  "frozen_source_requests": {
+    "train": 200,
+    "validation": 80
+  },
+  "frozen_source_sha256": {
+    "train": "5fdef0fb50b4efbf7e391bb879ffa83dfabe2fc33097ce96df2eb6d4c4fbae45",
+    "validation": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9"
+  },
+  "added_context_pair_requests": 36,
+  "added_coverage_requests": 192,
+  "splits": {
+    "train": {
+      "requests": 428,
+      "rows": 1194,
+      "actions": {
+        "skip": 426,
+        "retrieve": 384,
+        "clarify": 384
+      },
+      "sha256": "f098315067a8586b70c59ecfeb74e95c7018c7d8edf5efc4adfde0f506a01486"
+    },
+    "validation": {
+      "requests": 80,
+      "rows": 370,
+      "actions": {
+        "skip": 121,
+        "retrieve": 126,
+        "clarify": 123
+      },
+      "sha256": "6b8ac399c5218c7ec36e9b953af738f8f4e3222489d1a8f215640539b4e861ce"
+    }
+  }
+}

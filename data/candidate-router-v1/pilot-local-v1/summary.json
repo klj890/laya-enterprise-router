@@ -1,0 +1,49 @@
+{
+  "schema_version": "local-pilot-review-v1",
+  "input_files": [
+    {
+      "path": "requests/train.jsonl",
+      "sha256": "453317c177d292e82fd5f6ef69aaef5c2c31f5ddf0c3aab29e960d77087fbcb1"
+    },
+    {
+      "path": "requests/validation.jsonl",
+      "sha256": "3474e2e4f330ad1128182112f845f7e5cd5711eae6653739f7faf6f0c858f3d3"
+    }
+  ],
+  "request_count": 2585,
+  "connected_group_count": 1029,
+  "answerability_counts": {
+    "review_pending": 2517,
+    "self_contained": 68
+  },
+  "target_counts": {
+    "train": 240,
+    "validation": 60
+  },
+  "draft_counts": {
+    "train": 241,
+    "validation": 62
+  },
+  "target_deviations": {
+    "train": 1,
+    "validation": 2
+  },
+  "draft_sha256": "717da9dca56f96140eafb6cb5f61a9155e110b23f9e77c59da2427ee238aaaac",
+  "reviews_sha256": "e2b3959ab22a0a0550d9a2ddd08c032532e9df475912963cd21b749b9a64a0af",
+  "smoke_sha256": "22b223d14937abe83d26eeaef7ccf4b6d194adc937f2f83170caed8b45a1e1b8",
+  "smoke_count": 5,
+  "smoke_target": 5,
+  "smoke_complete": true,
+  "smoke_scope": "train_only_operational_smoke_not_formal_outcomes_or_pilot_sampling",
+  "provenance_review_pending": true,
+  "provenance_policy": "mixed_partition_sidecar_not_read",
+  "remaining_gates": [
+    "split_specific_provenance_review",
+    "fixture_and_rubric_review",
+    "lane_counts_review",
+    "model_revision_and_budget_freeze"
+  ],
+  "outcome_count": 0,
+  "training_ready": false,
+  "execution_ready": false
+}

@@ -1,0 +1,30 @@
+{
+  "study": "context-controls",
+  "start": "2026-12-12T14:55:58.589+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_context_controls.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/context-replay-2026-12-12/context-controls.json"
+  ],
+  "cwd": "repository root",
+  "env": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "original_sha256": "0543936f69e0f0879fd03e0aa89435acb33cde8ca26aac7c0558b62f302c24c7",
+  "plan_sha256": "9b7b6b684999fd1c4209fa9cd41b1c912baa7b82347121b276ca44feff0447cd",
+  "code_sha256": "8df36b1286c878270bd297e54d7b0af36d3c066d897d41e7de67e75297bf1e2a",
+  "returncode": 0,
+  "stdout": "Encoded question 893\nEncoded history 1375\nEncoded joint 5359\nquestion {'folds': 41, 'short': 138, 'long': 136, 'free': 21, 'binding': 164, 'independent': 105}\nhistory {'folds': 91, 'short': 80, 'long': 126, 'free': 38, 'binding': 128, 'independent': 150}\njoint {'folds': 80, 'short': 101, 'long': 73, 'free': 30, 'binding': 148, 'independent': 176}\nmixed_joint {'folds': 75, 'short': 223, 'long': 152, 'free': 30, 'binding': 132, 'independent': 154}\nbinding_joint {'folds': 74, 'short': 186, 'long': 143, 'free': 31, 'binding': 172, 'independent': 152}\n",
+  "stderr": "\nLoading weights:   0%|          | 0/199 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 199/199 [00:00<00:00, 21527.56it/s]\n",
+  "process_seconds": 40.853362040999855,
+  "replay_sha256": "f4d129479be7fefb1e39fcd809a002bdc79de3cd5eb1d57f95cff60829fd7dcb",
+  "verified_prediction_rows": 7510,
+  "matched_except_timing": true,
+  "finish": "2026-12-12T14:56:39.455+08:00"
+}

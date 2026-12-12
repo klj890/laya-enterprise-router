@@ -1,0 +1,253 @@
+{
+  "blind_design": {
+    "additional_requests_for_full_grid_if_each_request_is_a_distinct_family": 30,
+    "illustrative_balanced_lengths_per_task_count": [
+      27,
+      27,
+      26
+    ],
+    "minimum_families_per_slice": 30,
+    "minimum_requests_to_support_all_size_by_length_cells": 270,
+    "recommended_requests_per_task_count": 80,
+    "recommended_total_requests": 240
+  },
+  "calibration_design": {
+    "current_data_can_cover_minimum_total": false,
+    "declared_long_calibration_requests": 80,
+    "minimum_for_independent_long_thresholds": 120,
+    "minimum_requests_per_gold_action": 30,
+    "total_shortfall": 40
+  },
+  "data_manifest_sha256": "5739d876a0e28f753afed8420df6f861fec759cbe5fe76d16ad4963cfa2e4a3d",
+  "development": {
+    "execution": {
+      "clarify": {
+        "families": 57,
+        "family_support": "meets_minimum",
+        "reference_subtasks": 123,
+        "requests": 57
+      },
+      "direct": {
+        "families": 0,
+        "family_support": "no_support",
+        "reference_subtasks": 0,
+        "requests": 0
+      },
+      "live_tool": {
+        "families": 58,
+        "family_support": "meets_minimum",
+        "reference_subtasks": 121,
+        "requests": 58
+      },
+      "retrieve": {
+        "families": 58,
+        "family_support": "meets_minimum",
+        "reference_subtasks": 126,
+        "requests": 58
+      }
+    },
+    "gold_action": {
+      "clarify": {
+        "families": 57,
+        "family_support": "meets_minimum",
+        "reference_subtasks": 123,
+        "requests": 57
+      },
+      "retrieve": {
+        "families": 58,
+        "family_support": "meets_minimum",
+        "reference_subtasks": 126,
+        "requests": 58
+      },
+      "skip": {
+        "families": 58,
+        "family_support": "meets_minimum",
+        "reference_subtasks": 121,
+        "requests": 58
+      }
+    },
+    "gold_action_by_size": {
+      "clarifyx2": {
+        "families": 15,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 18,
+        "requests": 15
+      },
+      "clarifyx4": {
+        "families": 21,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 33,
+        "requests": 21
+      },
+      "clarifyx8": {
+        "families": 21,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 72,
+        "requests": 21
+      },
+      "retrievex2": {
+        "families": 15,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 17,
+        "requests": 15
+      },
+      "retrievex4": {
+        "families": 22,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 37,
+        "requests": 22
+      },
+      "retrievex8": {
+        "families": 21,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 72,
+        "requests": 21
+      },
+      "skipx2": {
+        "families": 16,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 19,
+        "requests": 16
+      },
+      "skipx4": {
+        "families": 22,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 38,
+        "requests": 22
+      },
+      "skipx8": {
+        "families": 20,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 64,
+        "requests": 20
+      }
+    },
+    "length": {
+      "1024": {
+        "families": 27,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 126,
+        "requests": 27
+      },
+      "4096": {
+        "families": 27,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 126,
+        "requests": 27
+      },
+      "512": {
+        "families": 26,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 118,
+        "requests": 26
+      }
+    },
+    "overall": {
+      "families": 80,
+      "family_support": "meets_minimum",
+      "reference_subtasks": 370,
+      "requests": 80
+    },
+    "request_structure": {
+      "has_dependencies": {
+        "families": 53,
+        "family_support": "meets_minimum",
+        "reference_subtasks": 316,
+        "requests": 53
+      },
+      "no_retrieval": {
+        "families": 22,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 84,
+        "requests": 22
+      },
+      "retrieve_and_live_tool": {
+        "families": 44,
+        "family_support": "meets_minimum",
+        "reference_subtasks": 234,
+        "requests": 44
+      }
+    },
+    "size": {
+      "2": {
+        "families": 27,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 54,
+        "requests": 27
+      },
+      "4": {
+        "families": 27,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 108,
+        "requests": 27
+      },
+      "8": {
+        "families": 26,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 208,
+        "requests": 26
+      }
+    },
+    "size_by_length": {
+      "2x1024": {
+        "families": 9,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 18,
+        "requests": 9
+      },
+      "2x4096": {
+        "families": 9,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 18,
+        "requests": 9
+      },
+      "2x512": {
+        "families": 9,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 18,
+        "requests": 9
+      },
+      "4x1024": {
+        "families": 9,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 36,
+        "requests": 9
+      },
+      "4x4096": {
+        "families": 9,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 36,
+        "requests": 9
+      },
+      "4x512": {
+        "families": 9,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 36,
+        "requests": 9
+      },
+      "8x1024": {
+        "families": 9,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 72,
+        "requests": 9
+      },
+      "8x4096": {
+        "families": 9,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 72,
+        "requests": 9
+      },
+      "8x512": {
+        "families": 8,
+        "family_support": "diagnostic_only",
+        "reference_subtasks": 64,
+        "requests": 8
+      }
+    }
+  },
+  "device": "cpu",
+  "plan_sha256": "dd29ec4f6718c0df99b5c3dab01acd0ab27120324880a0c2a6819db90841f4f0",
+  "protocol_sha256": "6656699bcd35440740b41c630db66f5379771ddb500490c377cdbfccf04c3ed2",
+  "scope": "dataset support only; frozen long validation and planning metadata",
+  "validation_sha256": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9"
+}

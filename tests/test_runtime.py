@@ -10,7 +10,8 @@ from enterprise_router.evaluate import classification_metrics, routing_metrics
 from enterprise_router.runtime import (LABELS, apply_policy, check_partition_isolation,
                                        choose_skip_policy, collate, encode_rows, fit_temperature, load_questions,
                                        probabilities, read_rows)
-from enterprise_router.train import accumulation_windows, freeze_model, main as train_main
+from enterprise_router.train import (accumulation_windows, freeze_model, group_training_requests,
+                                     main as train_main, request_accumulation_windows)
 
 
 class CharacterTokenizer:
@@ -22,6 +23,16 @@ class CharacterTokenizer:
 
 
 class RuntimeTests(unittest.TestCase):
+    def test_request_windows_weight_two_and_eight_subtasks_equally(self):
+        rows = [{"request_id": label} for label in (["a"] * 2 + ["b"] * 8 + ["c"])]
+        groups = group_training_requests(rows)
+        windows = list(request_accumulation_windows(groups, batch_size=4, requests_per_step=2))
+        self.assertEqual([count for _, count in windows], [2, 1])
+        self.assertEqual([len(batch) for batch in windows[0][0]], [4, 4, 2])
+        weights = dict(item for batch in windows[0][0] for item in batch)
+        self.assertEqual([sum(weights[index] for index in group) for group in groups[:2]], [1, 1])
+        self.assertEqual(windows[1][0], [[(10, 1.0)]])
+
     def test_official_left_truncation_preserves_latest_intent_and_dynamic_padding(self):
         from laya import Agent
         agent = Agent.__new__(Agent)

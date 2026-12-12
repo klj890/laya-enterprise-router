@@ -1,0 +1,40 @@
+{
+  "study": "context-sources",
+  "start": "2026-12-12T17:48:06.962+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_context_sources.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/context-sources-2026-12-12-repeat/results.json"
+  ],
+  "cwd": "project root",
+  "environment": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "runner_sha256": "1600e22a05669bdaaf0db75231db4d8c09cbcc2c71d1d3ca9e03aad8bfdcc7f6",
+  "code_sha256": "be76d0dc01541b994a6a27b61ee32a2b6ab27a855f7c5784768715a2ead87412",
+  "plan_sha256": "7881693d7836a1306163b3b05902f2d017a5958d3eb21f328eae24566f4a421e",
+  "os": "Darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "python": "3.13.2",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.17.0",
+    "numpy": "2.5.3",
+    "laya": "0.3.21",
+    "tokenizers": "0.23.2"
+  },
+  "mps_available": true,
+  "returncode": 0,
+  "stdout": "H/O 103 241 118 35 311 26 17 22\nH/C 90 241 118 26 287 26 22 22\nH/N 96 241 121 28 281 21 11 37\nH/OC 91 241 118 35 309 26 22 27\nH/ON 96 241 118 36 308 26 16 29\nH/CN 85 241 118 20 285 21 21 30\nH/OCN 94 241 118 37 308 26 22 26\nJ/O 111 241 138 32 301 25 22 23\nJ/C 70 241 118 22 280 22 22 24\nJ/N 118 241 99 22 280 21 11 31\nJ/OC 105 241 123 31 302 26 25 27\nJ/ON 113 241 120 36 298 22 22 29\nJ/CN 102 241 118 18 282 21 18 32\nJ/OCN 112 241 117 30 301 23 22 28\n",
+  "stderr": "\nLoading weights:   0%|          | 0/199 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 199/199 [00:00<00:00, 27204.67it/s]\n",
+  "result_sha256": "8bad8b404a4d53bf1cf113b778a4c675c757282dfb1bbe40c19926438b9c73ed",
+  "finish": "2026-12-12T17:48:30.745+08:00",
+  "process_seconds": 23.773155625000072
+}

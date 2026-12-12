@@ -1,0 +1,60 @@
+{
+  "schema_version": "candidate-router-price-v1",
+  "price_version": "candidate-price-snapshot-20260929",
+  "captured_at": "2026-09-29T00:00:00+08:00",
+  "currency": "USD",
+  "unit": "per_million_tokens",
+  "status": "planning_snapshot_not_billing_authorization",
+  "entries": [
+    {
+      "provider": "Qwen",
+      "model_id": "Qwen/Qwen3.5-9B",
+      "input": null,
+      "output": null,
+      "note": "Local execution. Account GPU rental, wall time, utilization, storage, and retries separately; null is not zero.",
+      "source": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/main"
+    },
+    {
+      "provider": "OpenAI",
+      "model_id": "gpt-6-luna",
+      "input": 0.1,
+      "output": 0.5,
+      "source": "https://developers.openai.com/api/docs/models"
+    },
+    {
+      "provider": "OpenAI",
+      "model_id": "gpt-6-sol",
+      "input": 2.0,
+      "output": 10.0,
+      "source": "https://developers.openai.com/api/docs/models"
+    },
+    {
+      "provider": "Google",
+      "model_id": "gemini-3.8-flash",
+      "input": 0.75,
+      "output": 3.75,
+      "effective_through": "2026-12-31",
+      "note": "Introductory price; refresh the catalog before execution after this date.",
+      "source": "https://ai.google.dev/gemini-api/docs/latest-model"
+    },
+    {
+      "provider": "Anthropic",
+      "model_id": "claude-sonnet-5",
+      "input": 2.0,
+      "output": 10.0,
+      "source": "https://www.anthropic.com/news/claude-sonnet-5"
+    },
+    {
+      "provider": "OpenAI",
+      "model_id": "gpt-6-astra",
+      "input": 10.0,
+      "output": 50.0,
+      "source": "https://developers.openai.com/api/docs/models"
+    }
+  ],
+  "refresh_rules": [
+    "Refresh and version this snapshot immediately before paid outcome collection.",
+    "Record actual billed usage and the provider-returned model identifier per outcome.",
+    "Do not substitute zero for unknown price, usage, cache, reasoning-token, tax, or currency-conversion fields."
+  ]
+}

@@ -55,6 +55,23 @@ def accumulation_windows(indices, batch_size, accumulation):
         yield window, sum(map(len, window))
 
 
+def group_training_requests(rows):
+    """Keep every projected subtask in its original request."""
+    groups = {}
+    for index, row in enumerate(rows):
+        groups.setdefault(row["request_id"], []).append(index)
+    return list(groups.values())
+
+
+def request_accumulation_windows(groups, batch_size, requests_per_step):
+    """Yield row minibatches weighted equally over complete requests."""
+    for start in range(0, len(groups), requests_per_step):
+        requests = groups[start:start + requests_per_step]
+        weighted = [(index, 1 / len(request)) for request in requests for index in request]
+        minibatches = [weighted[i:i + batch_size] for i in range(0, len(weighted), batch_size)]
+        yield minibatches, len(requests)
+
+
 def balanced_class_weights(counts):
     """Inverse train frequency; never derive loss weights from held-out labels."""
     if any(counts[label] <= 0 for label in LABELS):
@@ -153,11 +170,15 @@ def main(argv=None):
     parser.add_argument("--unfreeze-last-encoder-layers", type=int, choices=(0, 1), default=0,
                         help="E3 candidate: additionally train exactly the final encoder layer")
     parser.add_argument("--max-steps", type=int, default=0, help="0=unlimited; smoke-check limit")
+    parser.add_argument("--requests-per-step", type=int,
+                        help="Average over this many complete requests per optimizer step")
     args = parser.parse_args(argv)
     if args.candidate_only and args.calibrate_only:
         parser.error("--candidate-only and --calibrate-only are mutually exclusive")
     if args.unfreeze_last_encoder_layers and not args.candidate_only:
         parser.error("encoder unfreezing requires --candidate-only")
+    if args.requests_per_step is not None and (args.requests_per_step < 1 or not args.candidate_only):
+        parser.error("positive --requests-per-step requires --candidate-only")
     if min(args.epochs, args.batch_size, args.accumulation, args.patience) < 1:
         parser.error("epochs/batch-size/accumulation/patience must be positive")
     if not math.isfinite(args.lr) or args.lr <= 0 or not math.isfinite(args.clip_grad) or args.clip_grad <= 0:
@@ -190,6 +211,11 @@ def main(argv=None):
     agent.cfg["max_len"], agent.cfg["head_max_len"] = args.max_len, args.head_max_len
     encoded = {split: encode_rows(agent, questions, rows, args.max_len, args.head_max_len)
                for split, rows in partitions.items()}
+    if args.requests_per_step:
+        for split, rows in partitions.items():
+            for row, item in zip(rows, encoded[split], strict=True):
+                if row.get("projected_subtask_id") and item["state_truncated"]:
+                    raise ValueError(f"Projected subtask would lose input context: {row['id']}")
     loss_weights = torch.tensor(weight_values, dtype=torch.float32, device=agent.device) if weight_values else None
     parameters = freeze_model(agent.model, args.unfreeze_last_encoder_layers)
     trainable = sum(parameter.numel() for parameter in parameters)
@@ -215,21 +241,32 @@ def main(argv=None):
     best, stale, best_state, steps, history = float("inf"), 0, None, 0, []
     best_epoch = None
     log_path = output / "training_log.jsonl"
+    request_groups = group_training_requests(partitions["train"]) if args.requests_per_step else None
     for epoch in range(1, args.epochs + 1):
         set_training_modes(agent.model, args.unfreeze_last_encoder_layers)
-        indices = list(range(len(encoded["train"])))
-        random.shuffle(indices)
-        for window, count in accumulation_windows(indices, args.batch_size, args.accumulation):
+        if request_groups is None:
+            indices = list(range(len(encoded["train"])))
+            random.shuffle(indices)
+            windows = accumulation_windows(indices, args.batch_size, args.accumulation)
+        else:
+            groups = list(request_groups)
+            random.shuffle(groups)
+            windows = request_accumulation_windows(groups, args.batch_size, args.requests_per_step)
+        for window, count in windows:
             synchronize(agent.device)
             began = time.perf_counter()
             optimizer.zero_grad(set_to_none=True)
             loss_sum = 0.0
-            for batch_indices in window:
+            for minibatch in window:
+                batch_indices, row_weights = (zip(*minibatch) if request_groups is not None else (minibatch, None))
                 batch = collate([encoded["train"][index] for index in batch_indices],
                                 agent.tok.pad_token_id, agent.device)
                 logits, _ = agent.model(*(batch[key] for key in INPUT_KEYS),
                                         detach_encoder=not args.unfreeze_last_encoder_layers)
-                loss = F.cross_entropy(logits[:, :3], batch["label"], weight=loss_weights, reduction="sum")
+                loss = F.cross_entropy(logits[:, :3], batch["label"], weight=loss_weights,
+                                       reduction="sum" if row_weights is None else "none")
+                if row_weights is not None:
+                    loss = (loss * torch.tensor(row_weights, device=agent.device, dtype=loss.dtype)).sum()
                 if not torch.isfinite(loss):
                     raise FloatingPointError("Non-finite training loss")
                 (loss / count).backward()
@@ -238,9 +275,11 @@ def main(argv=None):
             optimizer.step()
             synchronize(agent.device)
             steps += 1
-            entry = {"epoch": epoch, "optimizer_step": steps, "examples": count,
+            entry = {"epoch": epoch, "optimizer_step": steps, "examples": sum(map(len, window)),
                      "loss": loss_sum / count, "grad_norm": float(norm.detach().cpu()),
                      "step_seconds": time.perf_counter() - began, **memory_stats(agent.device)}
+            if request_groups is not None:
+                entry["requests"] = count
             with log_path.open("a", encoding="utf-8") as stream:
                 stream.write(json.dumps(entry) + "\n")
             print(json.dumps(entry), flush=True)

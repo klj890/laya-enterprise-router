@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Source-only provenance sidecar; never model training features",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["request_id", "original_record"],
+  "properties": {
+    "request_id": {"type": "string", "minLength": 1},
+    "original_record": {"type": "object"},
+    "original_split": {"enum": ["train", "validation", "calibration"]},
+    "file": {"type": "string"},
+    "level_semantics": {"const": "constraint_evolution_not_capability_tier"}
+  }
+}

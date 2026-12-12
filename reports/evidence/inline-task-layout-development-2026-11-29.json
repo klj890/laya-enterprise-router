@@ -1,0 +1,38 @@
+{
+  "scope": "synthetic inline ordinal layouts; real local checkpoint and in-process HTTP smoke, no quality gate",
+  "device": "mps",
+  "precision": "fp32",
+  "frozen_layout_compatibility": {
+    "train": {
+      "identical_plans": 200,
+      "sha256": "5fdef0fb50b4efbf7e391bb879ffa83dfabe2fc33097ce96df2eb6d4c4fbae45"
+    },
+    "validation": {
+      "identical_plans": 80,
+      "sha256": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9"
+    }
+  },
+  "api_and_spans": {
+    "paired_requests": 24,
+    "paired_matching_by_task_count": {
+      "2": 8,
+      "4": 8,
+      "8": 8
+    },
+    "paired_subtasks": 112,
+    "rejected_by_reason": {
+      "ambiguous_inline_list": 2,
+      "nonconsecutive_inline_numbering": 2,
+      "unclosed_inline_reference": 1,
+      "mixed_task_layouts": 1,
+      "invalid_explicit_dependency": 1,
+      "uncovered_possible_task": 3,
+      "task_budget_exceeded": 1
+    },
+    "short_without_extra_task": {
+      "quoted_single": 2
+    },
+    "fixture_sha256": "ef068a3e6b381eddf07fe0f3a8690289cfb8c5ea969e81723ae97be56d5f1a36"
+  },
+  "checkpoint_sha256": "bcef88d944f676adfe4f53b1d4d570142c36887954466cd3a6bfc94d4bf880d9"
+}

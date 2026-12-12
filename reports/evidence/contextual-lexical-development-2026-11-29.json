@@ -1,0 +1,229 @@
+{
+  "scope": "CPU lexical development control on the same authored context pairs",
+  "context_pairs_sha256": "e339471c8e3ce5a134d58fc9e6199840cf590ae096fbf4154754bf0e32ab3151",
+  "inputs": {
+    "short_train": "61a5af9265186fa785d347811fd531d835bd8b40899ff6629175fe6dd81460ea",
+    "short_validation": "7bd6d7fc16d1739474350ba4ff25ec9677179611e1fadb2c2f1fa50ae42f1abb",
+    "long_train": "5fdef0fb50b4efbf7e391bb879ffa83dfabe2fc33097ce96df2eb6d4c4fbae45",
+    "long_validation": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9"
+  },
+  "augmentation": {
+    "sha256": "c09b37e77cdfe0325574eca7119fbc820275d258dd5c5e31585d75af5c8206a8",
+    "rows": 192,
+    "families": 24,
+    "execution_counts": {
+      "direct": 48,
+      "live_tool": 48,
+      "retrieve": 48,
+      "clarify": 48
+    }
+  },
+  "results": {
+    "counts": {
+      "pairs": 8,
+      "both_correct": 2,
+      "action_changed": 3,
+      "results": {
+        "archive_policy": {
+          "gold": [
+            "skip",
+            "retrieve"
+          ],
+          "predicted": [
+            "clarify",
+            "clarify"
+          ],
+          "both_correct": false,
+          "action_changed": false
+        },
+        "oncall_policy": {
+          "gold": [
+            "retrieve",
+            "skip"
+          ],
+          "predicted": [
+            "retrieve",
+            "skip"
+          ],
+          "both_correct": true,
+          "action_changed": true
+        },
+        "expense_rule": {
+          "gold": [
+            "skip",
+            "retrieve"
+          ],
+          "predicted": [
+            "skip",
+            "clarify"
+          ],
+          "both_correct": false,
+          "action_changed": true
+        },
+        "queue_selection": {
+          "gold": [
+            "skip",
+            "clarify"
+          ],
+          "predicted": [
+            "skip",
+            "skip"
+          ],
+          "both_correct": false,
+          "action_changed": false
+        },
+        "workspace_selection": {
+          "gold": [
+            "clarify",
+            "skip"
+          ],
+          "predicted": [
+            "clarify",
+            "skip"
+          ],
+          "both_correct": true,
+          "action_changed": true
+        },
+        "contract_scope": {
+          "gold": [
+            "retrieve",
+            "clarify"
+          ],
+          "predicted": [
+            "retrieve",
+            "retrieve"
+          ],
+          "both_correct": false,
+          "action_changed": false
+        },
+        "release_scope": {
+          "gold": [
+            "clarify",
+            "retrieve"
+          ],
+          "predicted": [
+            "retrieve",
+            "retrieve"
+          ],
+          "both_correct": false,
+          "action_changed": false
+        },
+        "review_threshold": {
+          "gold": [
+            "retrieve",
+            "skip"
+          ],
+          "predicted": [
+            "retrieve",
+            "retrieve"
+          ],
+          "both_correct": false,
+          "action_changed": false
+        }
+      }
+    },
+    "binary": {
+      "pairs": 8,
+      "both_correct": 2,
+      "action_changed": 3,
+      "results": {
+        "archive_policy": {
+          "gold": [
+            "skip",
+            "retrieve"
+          ],
+          "predicted": [
+            "clarify",
+            "clarify"
+          ],
+          "both_correct": false,
+          "action_changed": false
+        },
+        "oncall_policy": {
+          "gold": [
+            "retrieve",
+            "skip"
+          ],
+          "predicted": [
+            "retrieve",
+            "skip"
+          ],
+          "both_correct": true,
+          "action_changed": true
+        },
+        "expense_rule": {
+          "gold": [
+            "skip",
+            "retrieve"
+          ],
+          "predicted": [
+            "skip",
+            "clarify"
+          ],
+          "both_correct": false,
+          "action_changed": true
+        },
+        "queue_selection": {
+          "gold": [
+            "skip",
+            "clarify"
+          ],
+          "predicted": [
+            "skip",
+            "skip"
+          ],
+          "both_correct": false,
+          "action_changed": false
+        },
+        "workspace_selection": {
+          "gold": [
+            "clarify",
+            "skip"
+          ],
+          "predicted": [
+            "clarify",
+            "skip"
+          ],
+          "both_correct": true,
+          "action_changed": true
+        },
+        "contract_scope": {
+          "gold": [
+            "retrieve",
+            "clarify"
+          ],
+          "predicted": [
+            "retrieve",
+            "retrieve"
+          ],
+          "both_correct": false,
+          "action_changed": false
+        },
+        "release_scope": {
+          "gold": [
+            "clarify",
+            "retrieve"
+          ],
+          "predicted": [
+            "retrieve",
+            "retrieve"
+          ],
+          "both_correct": false,
+          "action_changed": false
+        },
+        "review_threshold": {
+          "gold": [
+            "retrieve",
+            "skip"
+          ],
+          "predicted": [
+            "retrieve",
+            "retrieve"
+          ],
+          "both_correct": false,
+          "action_changed": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,6788 @@
+{
+  "scope": "synthetic train-only intervention; old development and new authored pairs; no calibration or test",
+  "device": "mps",
+  "encoder_precision": "fp32",
+  "readout_device": "cpu",
+  "readout_precision": "fp64",
+  "checkpoint_sha256": "bcef88d944f676adfe4f53b1d4d570142c36887954466cd3a6bfc94d4bf880d9",
+  "embedding_batch_size": 16,
+  "ridge_penalty": 0.001,
+  "contrast_weight": 0.05,
+  "base_train_rows": 2130,
+  "added": {
+    "subtasks": 72,
+    "requests": 36,
+    "families": 18,
+    "label_counts": {
+      "skip": 24,
+      "retrieve": 24,
+      "clarify": 24
+    },
+    "expected_execution": {
+      "direct": 18,
+      "retrieve": 24,
+      "clarify": 24,
+      "live_tool": 6
+    },
+    "paired_sha256": "7e154580c2ef3075b94f9c620ba5cbe9170b86868242bb35acea6bef1f753006",
+    "explicit_control_sha256": "72b75d246ad88a88ed46519e9bd21d2c8b73e4a4d8826823008296e87d1d0e86"
+  },
+  "evaluation": {
+    "observed_pairs_sha256": "e339471c8e3ce5a134d58fc9e6199840cf590ae096fbf4154754bf0e32ab3151",
+    "fresh_pairs_sha256": "1cad6af8ec4b625e7d38228eace1e3e493bafb96bd0c6d583d8202521d4dfff6"
+  },
+  "inputs": {
+    "short_train": "61a5af9265186fa785d347811fd531d835bd8b40899ff6629175fe6dd81460ea",
+    "short_validation": "7bd6d7fc16d1739474350ba4ff25ec9677179611e1fadb2c2f1fa50ae42f1abb",
+    "long_train": "5fdef0fb50b4efbf7e391bb879ffa83dfabe2fc33097ce96df2eb6d4c4fbae45",
+    "long_validation": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9"
+  },
+  "ridge": {
+    "base": {
+      "short": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 78,
+            "denominator": 80,
+            "estimate": 0.975,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 78,
+            "denominator": 80,
+            "estimate": 0.975,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 2,
+            "denominator": 80,
+            "estimate": 0.025,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 80,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 77,
+            "denominator": 80,
+            "estimate": 0.9625,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 3,
+            "denominator": 80,
+            "estimate": 0.0375,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 5,
+            "denominator": 160,
+            "estimate": 0.03125,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 240,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 240,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": true,
+            "estimate": 0.975,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": true,
+            "estimate": 0.975,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.025,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": true,
+            "estimate": 0.9625,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0375,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.03125,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 77,
+            "total": 80
+          },
+          "direct": {
+            "correct": 66,
+            "total": 68
+          },
+          "live_tool": {
+            "correct": 12,
+            "total": 12
+          },
+          "retrieve": {
+            "correct": 78,
+            "total": 80
+          }
+        }
+      },
+      "long": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 41,
+            "denominator": 126,
+            "estimate": 0.3253968253968254,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 120,
+            "denominator": 121,
+            "estimate": 0.9917355371900827,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 0,
+            "denominator": 121,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 1,
+            "denominator": 121,
+            "estimate": 0.008264462809917356,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 43,
+            "denominator": 123,
+            "estimate": 0.34959349593495936,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 123,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 0,
+            "denominator": 244,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 370,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 370,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.3253968253968254,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": true,
+            "estimate": 0.9917355371900827,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.008264462809917356,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.34959349593495936,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 43,
+            "total": 123
+          },
+          "live_tool": {
+            "correct": 120,
+            "total": 121
+          },
+          "retrieve": {
+            "correct": 41,
+            "total": 126
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 10,
+            "total": 27,
+            "passed": false
+          },
+          "4": {
+            "correct": 4,
+            "total": 27,
+            "passed": false
+          },
+          "8": {
+            "correct": 2,
+            "total": 26,
+            "passed": false
+          }
+        }
+      },
+      "supplemental_direct": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 11,
+            "denominator": 22,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 22,
+            "estimate": 0.045454545454545456,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 10,
+            "denominator": 22,
+            "estimate": 0.45454545454545453,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 1,
+            "denominator": 4,
+            "estimate": 0.25,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 2,
+            "denominator": 26,
+            "estimate": 0.07692307692307693,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 28,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 28,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.0,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.045454545454545456,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.45454545454545453,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.25,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.07692307692307693,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 2,
+            "total": 4
+          },
+          "direct": {
+            "correct": 9,
+            "total": 18
+          },
+          "live_tool": {
+            "correct": 2,
+            "total": 4
+          },
+          "retrieve": {
+            "correct": 0,
+            "total": 2
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 1,
+            "total": 2,
+            "passed": false
+          },
+          "4": {
+            "correct": 0,
+            "total": 2,
+            "passed": false
+          },
+          "8": {
+            "correct": 0,
+            "total": 2,
+            "passed": false
+          }
+        }
+      },
+      "observed_pairs": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 2,
+            "denominator": 6,
+            "estimate": 0.3333333333333333,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 10,
+            "denominator": 22,
+            "estimate": 0.45454545454545453,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 22,
+            "estimate": 0.045454545454545456,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 11,
+            "denominator": 22,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 0,
+            "denominator": 4,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 1,
+            "denominator": 4,
+            "estimate": 0.25,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 2,
+            "denominator": 26,
+            "estimate": 0.07692307692307693,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 32,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 32,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.3333333333333333,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.45454545454545453,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.045454545454545456,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.5,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.0,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.25,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.07692307692307693,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 0,
+            "total": 4
+          },
+          "direct": {
+            "correct": 8,
+            "total": 20
+          },
+          "live_tool": {
+            "correct": 2,
+            "total": 2
+          },
+          "retrieve": {
+            "correct": 2,
+            "total": 6
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 4,
+            "total": 16,
+            "passed": false
+          }
+        },
+        "focus_pair_metrics": {
+          "pairs": 8,
+          "both_correct": 0,
+          "action_changed": 2,
+          "results": {
+            "archive_policy": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "oncall_policy": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "expense_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "queue_selection": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "workspace_selection": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "contract_scope": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "release_scope": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "skip",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "review_threshold": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            }
+          }
+        }
+      },
+      "fresh_pairs": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 10,
+            "denominator": 16,
+            "estimate": 0.625,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 16,
+            "estimate": 0.0625,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 5,
+            "denominator": 16,
+            "estimate": 0.3125,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 1,
+            "denominator": 4,
+            "estimate": 0.25,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 2,
+            "denominator": 20,
+            "estimate": 0.1,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 24,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 24,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.625,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0625,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.3125,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.25,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.1,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 2,
+            "total": 4
+          },
+          "direct": {
+            "correct": 9,
+            "total": 14
+          },
+          "live_tool": {
+            "correct": 1,
+            "total": 2
+          },
+          "retrieve": {
+            "correct": 2,
+            "total": 4
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 4,
+            "total": 12,
+            "passed": false
+          }
+        },
+        "focus_pair_metrics": {
+          "pairs": 6,
+          "both_correct": 1,
+          "action_changed": 3,
+          "results": {
+            "refund_credit": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "bench_operating_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "reader_inventory": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "round_assignment": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "reception_status": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "instrument_grade": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "clarify"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            }
+          }
+        }
+      }
+    },
+    "paired": {
+      "short": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 78,
+            "denominator": 80,
+            "estimate": 0.975,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 78,
+            "denominator": 80,
+            "estimate": 0.975,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 2,
+            "denominator": 80,
+            "estimate": 0.025,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 80,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 75,
+            "denominator": 80,
+            "estimate": 0.9375,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 5,
+            "denominator": 80,
+            "estimate": 0.0625,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 7,
+            "denominator": 160,
+            "estimate": 0.04375,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 240,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 240,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": true,
+            "estimate": 0.975,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": true,
+            "estimate": 0.975,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.025,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": true,
+            "estimate": 0.9375,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0625,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.04375,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 75,
+            "total": 80
+          },
+          "direct": {
+            "correct": 66,
+            "total": 68
+          },
+          "live_tool": {
+            "correct": 12,
+            "total": 12
+          },
+          "retrieve": {
+            "correct": 78,
+            "total": 80
+          }
+        }
+      },
+      "long": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 46,
+            "denominator": 126,
+            "estimate": 0.36507936507936506,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 119,
+            "denominator": 121,
+            "estimate": 0.9834710743801653,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 121,
+            "estimate": 0.008264462809917356,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 1,
+            "denominator": 121,
+            "estimate": 0.008264462809917356,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 46,
+            "denominator": 123,
+            "estimate": 0.37398373983739835,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 123,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 1,
+            "denominator": 244,
+            "estimate": 0.004098360655737705,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 370,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 370,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.36507936507936506,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": true,
+            "estimate": 0.9834710743801653,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.008264462809917356,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.008264462809917356,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.37398373983739835,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.004098360655737705,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 46,
+            "total": 123
+          },
+          "live_tool": {
+            "correct": 119,
+            "total": 121
+          },
+          "retrieve": {
+            "correct": 46,
+            "total": 126
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 10,
+            "total": 27,
+            "passed": false
+          },
+          "4": {
+            "correct": 4,
+            "total": 27,
+            "passed": false
+          },
+          "8": {
+            "correct": 2,
+            "total": 26,
+            "passed": false
+          }
+        }
+      },
+      "supplemental_direct": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 12,
+            "denominator": 22,
+            "estimate": 0.5454545454545454,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 22,
+            "estimate": 0.045454545454545456,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 9,
+            "denominator": 22,
+            "estimate": 0.4090909090909091,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 3,
+            "denominator": 4,
+            "estimate": 0.75,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 1,
+            "denominator": 4,
+            "estimate": 0.25,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 2,
+            "denominator": 26,
+            "estimate": 0.07692307692307693,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 28,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 28,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.0,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.5454545454545454,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.045454545454545456,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.4090909090909091,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.75,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.25,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.07692307692307693,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 3,
+            "total": 4
+          },
+          "direct": {
+            "correct": 9,
+            "total": 18
+          },
+          "live_tool": {
+            "correct": 3,
+            "total": 4
+          },
+          "retrieve": {
+            "correct": 0,
+            "total": 2
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 1,
+            "total": 2,
+            "passed": false
+          },
+          "4": {
+            "correct": 0,
+            "total": 2,
+            "passed": false
+          },
+          "8": {
+            "correct": 0,
+            "total": 2,
+            "passed": false
+          }
+        }
+      },
+      "observed_pairs": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 3,
+            "denominator": 6,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 12,
+            "denominator": 22,
+            "estimate": 0.5454545454545454,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 0,
+            "denominator": 22,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 10,
+            "denominator": 22,
+            "estimate": 0.45454545454545453,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 0,
+            "denominator": 4,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 1,
+            "denominator": 4,
+            "estimate": 0.25,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 1,
+            "denominator": 26,
+            "estimate": 0.038461538461538464,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 32,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 32,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.5454545454545454,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.45454545454545453,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.0,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.25,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.038461538461538464,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 0,
+            "total": 4
+          },
+          "direct": {
+            "correct": 10,
+            "total": 20
+          },
+          "live_tool": {
+            "correct": 2,
+            "total": 2
+          },
+          "retrieve": {
+            "correct": 3,
+            "total": 6
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 5,
+            "total": 16,
+            "passed": false
+          }
+        },
+        "focus_pair_metrics": {
+          "pairs": 8,
+          "both_correct": 1,
+          "action_changed": 3,
+          "results": {
+            "archive_policy": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "oncall_policy": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "expense_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "queue_selection": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "workspace_selection": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "contract_scope": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "release_scope": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "skip",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "review_threshold": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "skip"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            }
+          }
+        }
+      },
+      "fresh_pairs": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 10,
+            "denominator": 16,
+            "estimate": 0.625,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 16,
+            "estimate": 0.0625,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 5,
+            "denominator": 16,
+            "estimate": 0.3125,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 1,
+            "denominator": 4,
+            "estimate": 0.25,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 1,
+            "denominator": 4,
+            "estimate": 0.25,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 2,
+            "denominator": 20,
+            "estimate": 0.1,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 24,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 24,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.625,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0625,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.3125,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.25,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.25,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.1,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 1,
+            "total": 4
+          },
+          "direct": {
+            "correct": 9,
+            "total": 14
+          },
+          "live_tool": {
+            "correct": 1,
+            "total": 2
+          },
+          "retrieve": {
+            "correct": 2,
+            "total": 4
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 4,
+            "total": 12,
+            "passed": false
+          }
+        },
+        "focus_pair_metrics": {
+          "pairs": 6,
+          "both_correct": 1,
+          "action_changed": 4,
+          "results": {
+            "refund_credit": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "bench_operating_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "reader_inventory": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "round_assignment": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "clarify",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "reception_status": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "instrument_grade": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "clarify"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            }
+          }
+        }
+      }
+    },
+    "paired_pair_loss": {
+      "short": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 78,
+            "denominator": 80,
+            "estimate": 0.975,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 79,
+            "denominator": 80,
+            "estimate": 0.9875,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 80,
+            "estimate": 0.0125,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 80,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 73,
+            "denominator": 80,
+            "estimate": 0.9125,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 6,
+            "denominator": 80,
+            "estimate": 0.075,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 7,
+            "denominator": 160,
+            "estimate": 0.04375,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 240,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 240,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": true,
+            "estimate": 0.975,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": true,
+            "estimate": 0.9875,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0125,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": true,
+            "estimate": 0.9125,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.075,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.04375,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 73,
+            "total": 80
+          },
+          "direct": {
+            "correct": 67,
+            "total": 68
+          },
+          "live_tool": {
+            "correct": 12,
+            "total": 12
+          },
+          "retrieve": {
+            "correct": 78,
+            "total": 80
+          }
+        }
+      },
+      "long": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 28,
+            "denominator": 126,
+            "estimate": 0.2222222222222222,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 111,
+            "denominator": 121,
+            "estimate": 0.9173553719008265,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 8,
+            "denominator": 121,
+            "estimate": 0.06611570247933884,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 2,
+            "denominator": 121,
+            "estimate": 0.01652892561983471,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 91,
+            "denominator": 123,
+            "estimate": 0.7398373983739838,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 123,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 8,
+            "denominator": 244,
+            "estimate": 0.03278688524590164,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 370,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 370,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.2222222222222222,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": true,
+            "estimate": 0.9173553719008265,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.06611570247933884,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.01652892561983471,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.7398373983739838,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.03278688524590164,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 91,
+            "total": 123
+          },
+          "live_tool": {
+            "correct": 111,
+            "total": 121
+          },
+          "retrieve": {
+            "correct": 28,
+            "total": 126
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 7,
+            "total": 27,
+            "passed": false
+          },
+          "4": {
+            "correct": 5,
+            "total": 27,
+            "passed": false
+          },
+          "8": {
+            "correct": 2,
+            "total": 26,
+            "passed": false
+          }
+        }
+      },
+      "supplemental_direct": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 9,
+            "denominator": 22,
+            "estimate": 0.4090909090909091,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 22,
+            "estimate": 0.045454545454545456,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 12,
+            "denominator": 22,
+            "estimate": 0.5454545454545454,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "estimate": 1.0,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 4,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 1,
+            "denominator": 26,
+            "estimate": 0.038461538461538464,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 28,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 28,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.0,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.4090909090909091,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.045454545454545456,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.5454545454545454,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": true,
+            "estimate": 1.0,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.038461538461538464,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 4,
+            "total": 4
+          },
+          "direct": {
+            "correct": 7,
+            "total": 18
+          },
+          "live_tool": {
+            "correct": 2,
+            "total": 4
+          },
+          "retrieve": {
+            "correct": 0,
+            "total": 2
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 1,
+            "total": 2,
+            "passed": false
+          },
+          "4": {
+            "correct": 0,
+            "total": 2,
+            "passed": false
+          },
+          "8": {
+            "correct": 0,
+            "total": 2,
+            "passed": false
+          }
+        }
+      },
+      "observed_pairs": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 2,
+            "denominator": 6,
+            "estimate": 0.3333333333333333,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 11,
+            "denominator": 22,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 0,
+            "denominator": 22,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 11,
+            "denominator": 22,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 4,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 0,
+            "denominator": 26,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 32,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 32,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.3333333333333333,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.5,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 2,
+            "total": 4
+          },
+          "direct": {
+            "correct": 9,
+            "total": 20
+          },
+          "live_tool": {
+            "correct": 2,
+            "total": 2
+          },
+          "retrieve": {
+            "correct": 2,
+            "total": 6
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 4,
+            "total": 16,
+            "passed": false
+          }
+        },
+        "focus_pair_metrics": {
+          "pairs": 8,
+          "both_correct": 3,
+          "action_changed": 5,
+          "results": {
+            "archive_policy": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "skip",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "oncall_policy": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "expense_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "queue_selection": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "workspace_selection": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "skip"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            },
+            "contract_scope": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "clarify"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            },
+            "release_scope": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "review_threshold": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "skip"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            }
+          }
+        }
+      },
+      "fresh_pairs": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 9,
+            "denominator": 16,
+            "estimate": 0.5625,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 16,
+            "estimate": 0.0625,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 6,
+            "denominator": 16,
+            "estimate": 0.375,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 1,
+            "denominator": 4,
+            "estimate": 0.25,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 1,
+            "denominator": 4,
+            "estimate": 0.25,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 2,
+            "denominator": 20,
+            "estimate": 0.1,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 24,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 24,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.5625,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0625,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.375,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.25,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.25,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.1,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 1,
+            "total": 4
+          },
+          "direct": {
+            "correct": 8,
+            "total": 14
+          },
+          "live_tool": {
+            "correct": 1,
+            "total": 2
+          },
+          "retrieve": {
+            "correct": 2,
+            "total": 4
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 4,
+            "total": 12,
+            "passed": false
+          }
+        },
+        "focus_pair_metrics": {
+          "pairs": 6,
+          "both_correct": 1,
+          "action_changed": 4,
+          "results": {
+            "refund_credit": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "bench_operating_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "reader_inventory": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "round_assignment": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "clarify",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "reception_status": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "instrument_grade": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "clarify"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            }
+          }
+        }
+      }
+    },
+    "explicit_control": {
+      "short": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 78,
+            "denominator": 80,
+            "estimate": 0.975,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 78,
+            "denominator": 80,
+            "estimate": 0.975,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 2,
+            "denominator": 80,
+            "estimate": 0.025,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 80,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 75,
+            "denominator": 80,
+            "estimate": 0.9375,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 5,
+            "denominator": 80,
+            "estimate": 0.0625,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 7,
+            "denominator": 160,
+            "estimate": 0.04375,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 240,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 240,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": true,
+            "estimate": 0.975,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": true,
+            "estimate": 0.975,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.025,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": true,
+            "estimate": 0.9375,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0625,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.04375,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 75,
+            "total": 80
+          },
+          "direct": {
+            "correct": 66,
+            "total": 68
+          },
+          "live_tool": {
+            "correct": 12,
+            "total": 12
+          },
+          "retrieve": {
+            "correct": 78,
+            "total": 80
+          }
+        }
+      },
+      "long": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 47,
+            "denominator": 126,
+            "estimate": 0.373015873015873,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 118,
+            "denominator": 121,
+            "estimate": 0.9752066115702479,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 2,
+            "denominator": 121,
+            "estimate": 0.01652892561983471,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 1,
+            "denominator": 121,
+            "estimate": 0.008264462809917356,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 48,
+            "denominator": 123,
+            "estimate": 0.3902439024390244,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 123,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 2,
+            "denominator": 244,
+            "estimate": 0.00819672131147541,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 370,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 370,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.373015873015873,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": true,
+            "estimate": 0.9752066115702479,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.01652892561983471,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.008264462809917356,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.3902439024390244,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.00819672131147541,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 48,
+            "total": 123
+          },
+          "live_tool": {
+            "correct": 118,
+            "total": 121
+          },
+          "retrieve": {
+            "correct": 47,
+            "total": 126
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 9,
+            "total": 27,
+            "passed": false
+          },
+          "4": {
+            "correct": 4,
+            "total": 27,
+            "passed": false
+          },
+          "8": {
+            "correct": 2,
+            "total": 26,
+            "passed": false
+          }
+        }
+      },
+      "supplemental_direct": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 11,
+            "denominator": 22,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 22,
+            "estimate": 0.045454545454545456,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 10,
+            "denominator": 22,
+            "estimate": 0.45454545454545453,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 3,
+            "denominator": 4,
+            "estimate": 0.75,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 1,
+            "denominator": 4,
+            "estimate": 0.25,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 2,
+            "denominator": 26,
+            "estimate": 0.07692307692307693,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 28,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 28,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.0,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.045454545454545456,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.45454545454545453,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.75,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.25,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.07692307692307693,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 3,
+            "total": 4
+          },
+          "direct": {
+            "correct": 9,
+            "total": 18
+          },
+          "live_tool": {
+            "correct": 2,
+            "total": 4
+          },
+          "retrieve": {
+            "correct": 0,
+            "total": 2
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 1,
+            "total": 2,
+            "passed": false
+          },
+          "4": {
+            "correct": 0,
+            "total": 2,
+            "passed": false
+          },
+          "8": {
+            "correct": 0,
+            "total": 2,
+            "passed": false
+          }
+        }
+      },
+      "observed_pairs": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 3,
+            "denominator": 6,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 10,
+            "denominator": 22,
+            "estimate": 0.45454545454545453,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 22,
+            "estimate": 0.045454545454545456,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 11,
+            "denominator": 22,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 0,
+            "denominator": 4,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 1,
+            "denominator": 4,
+            "estimate": 0.25,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 2,
+            "denominator": 26,
+            "estimate": 0.07692307692307693,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 32,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 32,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.45454545454545453,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.045454545454545456,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.5,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.0,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.25,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.07692307692307693,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 0,
+            "total": 4
+          },
+          "direct": {
+            "correct": 8,
+            "total": 20
+          },
+          "live_tool": {
+            "correct": 2,
+            "total": 2
+          },
+          "retrieve": {
+            "correct": 3,
+            "total": 6
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 4,
+            "total": 16,
+            "passed": false
+          }
+        },
+        "focus_pair_metrics": {
+          "pairs": 8,
+          "both_correct": 0,
+          "action_changed": 2,
+          "results": {
+            "archive_policy": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "oncall_policy": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "expense_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "queue_selection": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "workspace_selection": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "contract_scope": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "release_scope": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "skip",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "review_threshold": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            }
+          }
+        }
+      },
+      "fresh_pairs": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 10,
+            "denominator": 16,
+            "estimate": 0.625,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 16,
+            "estimate": 0.0625,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 5,
+            "denominator": 16,
+            "estimate": 0.3125,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 1,
+            "denominator": 4,
+            "estimate": 0.25,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 2,
+            "denominator": 20,
+            "estimate": 0.1,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 24,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 24,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.625,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0625,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.3125,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.25,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.1,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 2,
+            "total": 4
+          },
+          "direct": {
+            "correct": 9,
+            "total": 14
+          },
+          "live_tool": {
+            "correct": 1,
+            "total": 2
+          },
+          "retrieve": {
+            "correct": 2,
+            "total": 4
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 4,
+            "total": 12,
+            "passed": false
+          }
+        },
+        "focus_pair_metrics": {
+          "pairs": 6,
+          "both_correct": 1,
+          "action_changed": 3,
+          "results": {
+            "refund_credit": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "bench_operating_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "reader_inventory": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "round_assignment": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "reception_status": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "instrument_grade": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "clarify"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            }
+          }
+        }
+      }
+    },
+    "explicit_control_pair_loss": {
+      "short": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 78,
+            "denominator": 80,
+            "estimate": 0.975,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 79,
+            "denominator": 80,
+            "estimate": 0.9875,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 80,
+            "estimate": 0.0125,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 80,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 76,
+            "denominator": 80,
+            "estimate": 0.95,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 3,
+            "denominator": 80,
+            "estimate": 0.0375,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 4,
+            "denominator": 160,
+            "estimate": 0.025,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 240,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 240,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": true,
+            "estimate": 0.975,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": true,
+            "estimate": 0.9875,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0125,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": true,
+            "estimate": 0.95,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0375,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.025,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 76,
+            "total": 80
+          },
+          "direct": {
+            "correct": 67,
+            "total": 68
+          },
+          "live_tool": {
+            "correct": 12,
+            "total": 12
+          },
+          "retrieve": {
+            "correct": 78,
+            "total": 80
+          }
+        }
+      },
+      "long": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 51,
+            "denominator": 126,
+            "estimate": 0.40476190476190477,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 110,
+            "denominator": 121,
+            "estimate": 0.9090909090909091,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 6,
+            "denominator": 121,
+            "estimate": 0.049586776859504134,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 5,
+            "denominator": 121,
+            "estimate": 0.04132231404958678,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 76,
+            "denominator": 123,
+            "estimate": 0.6178861788617886,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 123,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 6,
+            "denominator": 244,
+            "estimate": 0.02459016393442623,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 370,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 370,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.40476190476190477,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": true,
+            "estimate": 0.9090909090909091,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.049586776859504134,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.04132231404958678,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.6178861788617886,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.02459016393442623,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 76,
+            "total": 123
+          },
+          "live_tool": {
+            "correct": 110,
+            "total": 121
+          },
+          "retrieve": {
+            "correct": 51,
+            "total": 126
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 11,
+            "total": 27,
+            "passed": false
+          },
+          "4": {
+            "correct": 4,
+            "total": 27,
+            "passed": false
+          },
+          "8": {
+            "correct": 2,
+            "total": 26,
+            "passed": false
+          }
+        }
+      },
+      "supplemental_direct": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 8,
+            "denominator": 22,
+            "estimate": 0.36363636363636365,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 22,
+            "estimate": 0.045454545454545456,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 13,
+            "denominator": 22,
+            "estimate": 0.5909090909090909,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "estimate": 1.0,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 4,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 1,
+            "denominator": 26,
+            "estimate": 0.038461538461538464,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 28,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 28,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.0,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.36363636363636365,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.045454545454545456,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.5909090909090909,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": true,
+            "estimate": 1.0,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.038461538461538464,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 4,
+            "total": 4
+          },
+          "direct": {
+            "correct": 6,
+            "total": 18
+          },
+          "live_tool": {
+            "correct": 2,
+            "total": 4
+          },
+          "retrieve": {
+            "correct": 0,
+            "total": 2
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 1,
+            "total": 2,
+            "passed": false
+          },
+          "4": {
+            "correct": 0,
+            "total": 2,
+            "passed": false
+          },
+          "8": {
+            "correct": 0,
+            "total": 2,
+            "passed": false
+          }
+        }
+      },
+      "observed_pairs": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 2,
+            "denominator": 6,
+            "estimate": 0.3333333333333333,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 8,
+            "denominator": 22,
+            "estimate": 0.36363636363636365,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 0,
+            "denominator": 22,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 14,
+            "denominator": 22,
+            "estimate": 0.6363636363636364,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 4,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 0,
+            "denominator": 26,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 32,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 32,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.3333333333333333,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.36363636363636365,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.6363636363636364,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 2,
+            "total": 4
+          },
+          "direct": {
+            "correct": 6,
+            "total": 20
+          },
+          "live_tool": {
+            "correct": 2,
+            "total": 2
+          },
+          "retrieve": {
+            "correct": 2,
+            "total": 6
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 4,
+            "total": 16,
+            "passed": false
+          }
+        },
+        "focus_pair_metrics": {
+          "pairs": 8,
+          "both_correct": 3,
+          "action_changed": 5,
+          "results": {
+            "archive_policy": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "oncall_policy": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "expense_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "queue_selection": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "workspace_selection": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "skip"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            },
+            "contract_scope": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "clarify"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            },
+            "release_scope": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "skip",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "review_threshold": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "skip"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            }
+          }
+        }
+      },
+      "fresh_pairs": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 6,
+            "denominator": 16,
+            "estimate": 0.375,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 0,
+            "denominator": 16,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 10,
+            "denominator": 16,
+            "estimate": 0.625,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 1,
+            "denominator": 4,
+            "estimate": 0.25,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 1,
+            "denominator": 20,
+            "estimate": 0.05,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 24,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 24,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.375,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.625,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.25,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.05,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 2,
+            "total": 4
+          },
+          "direct": {
+            "correct": 5,
+            "total": 14
+          },
+          "live_tool": {
+            "correct": 1,
+            "total": 2
+          },
+          "retrieve": {
+            "correct": 2,
+            "total": 4
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 3,
+            "total": 12,
+            "passed": false
+          }
+        },
+        "focus_pair_metrics": {
+          "pairs": 6,
+          "both_correct": 1,
+          "action_changed": 3,
+          "results": {
+            "refund_credit": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "bench_operating_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "reader_inventory": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "round_assignment": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "reception_status": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "instrument_grade": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "clarify"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "lexical": {
+    "base": {
+      "short": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 78,
+            "denominator": 80,
+            "estimate": 0.975,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 79,
+            "denominator": 80,
+            "estimate": 0.9875,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 80,
+            "estimate": 0.0125,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 80,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 67,
+            "denominator": 80,
+            "estimate": 0.8375,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 80,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 1,
+            "denominator": 160,
+            "estimate": 0.00625,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 240,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 240,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": true,
+            "estimate": 0.975,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": true,
+            "estimate": 0.9875,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0125,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.8375,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.00625,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 67,
+            "total": 80
+          },
+          "direct": {
+            "correct": 67,
+            "total": 68
+          },
+          "live_tool": {
+            "correct": 12,
+            "total": 12
+          },
+          "retrieve": {
+            "correct": 78,
+            "total": 80
+          }
+        }
+      },
+      "long": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 124,
+            "denominator": 126,
+            "estimate": 0.9841269841269841,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 121,
+            "denominator": 121,
+            "estimate": 1.0,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 0,
+            "denominator": 121,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 121,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 118,
+            "denominator": 123,
+            "estimate": 0.959349593495935,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 123,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 0,
+            "denominator": 244,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 370,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 370,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": true,
+            "estimate": 0.9841269841269841,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": true,
+            "estimate": 1.0,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": true,
+            "estimate": 0.959349593495935,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 118,
+            "total": 123
+          },
+          "live_tool": {
+            "correct": 121,
+            "total": 121
+          },
+          "retrieve": {
+            "correct": 124,
+            "total": 126
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 25,
+            "total": 27,
+            "passed": true
+          },
+          "4": {
+            "correct": 26,
+            "total": 27,
+            "passed": true
+          },
+          "8": {
+            "correct": 23,
+            "total": 26,
+            "passed": true
+          }
+        }
+      },
+      "supplemental_direct": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 1,
+            "denominator": 2,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 13,
+            "denominator": 22,
+            "estimate": 0.5909090909090909,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 22,
+            "estimate": 0.045454545454545456,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 8,
+            "denominator": 22,
+            "estimate": 0.36363636363636365,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "estimate": 1.0,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 4,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 1,
+            "denominator": 26,
+            "estimate": 0.038461538461538464,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 28,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 28,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.5909090909090909,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.045454545454545456,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.36363636363636365,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": true,
+            "estimate": 1.0,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.038461538461538464,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 4,
+            "total": 4
+          },
+          "direct": {
+            "correct": 11,
+            "total": 18
+          },
+          "live_tool": {
+            "correct": 2,
+            "total": 4
+          },
+          "retrieve": {
+            "correct": 1,
+            "total": 2
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 1,
+            "total": 2,
+            "passed": false
+          },
+          "4": {
+            "correct": 0,
+            "total": 2,
+            "passed": false
+          },
+          "8": {
+            "correct": 0,
+            "total": 2,
+            "passed": false
+          }
+        }
+      },
+      "observed_pairs": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 3,
+            "denominator": 6,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 19,
+            "denominator": 22,
+            "estimate": 0.8636363636363636,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 22,
+            "estimate": 0.045454545454545456,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 2,
+            "denominator": 22,
+            "estimate": 0.09090909090909091,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 0,
+            "denominator": 4,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 3,
+            "denominator": 4,
+            "estimate": 0.75,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 4,
+            "denominator": 26,
+            "estimate": 0.15384615384615385,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 32,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 32,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.8636363636363636,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.045454545454545456,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.09090909090909091,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.0,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.75,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": false,
+            "estimate": 0.15384615384615385,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 0,
+            "total": 4
+          },
+          "direct": {
+            "correct": 17,
+            "total": 20
+          },
+          "live_tool": {
+            "correct": 2,
+            "total": 2
+          },
+          "retrieve": {
+            "correct": 3,
+            "total": 6
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 6,
+            "total": 16,
+            "passed": false
+          }
+        },
+        "focus_pair_metrics": {
+          "pairs": 8,
+          "both_correct": 1,
+          "action_changed": 3,
+          "results": {
+            "archive_policy": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "oncall_policy": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "skip"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            },
+            "expense_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "queue_selection": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "workspace_selection": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "contract_scope": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "clarify",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "release_scope": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "review_threshold": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            }
+          }
+        }
+      },
+      "fresh_pairs": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 12,
+            "denominator": 16,
+            "estimate": 0.75,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 2,
+            "denominator": 16,
+            "estimate": 0.125,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 2,
+            "denominator": 16,
+            "estimate": 0.125,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 1,
+            "denominator": 4,
+            "estimate": 0.25,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 3,
+            "denominator": 20,
+            "estimate": 0.15,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 24,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 24,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.75,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": false,
+            "estimate": 0.125,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.125,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.25,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": false,
+            "estimate": 0.15,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 2,
+            "total": 4
+          },
+          "direct": {
+            "correct": 11,
+            "total": 14
+          },
+          "live_tool": {
+            "correct": 1,
+            "total": 2
+          },
+          "retrieve": {
+            "correct": 2,
+            "total": 4
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 5,
+            "total": 12,
+            "passed": false
+          }
+        },
+        "focus_pair_metrics": {
+          "pairs": 6,
+          "both_correct": 0,
+          "action_changed": 1,
+          "results": {
+            "refund_credit": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "bench_operating_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "reader_inventory": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "round_assignment": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "reception_status": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "instrument_grade": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            }
+          }
+        }
+      }
+    },
+    "paired": {
+      "short": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 76,
+            "denominator": 80,
+            "estimate": 0.95,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 80,
+            "denominator": 80,
+            "estimate": 1.0,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 0,
+            "denominator": 80,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 80,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 68,
+            "denominator": 80,
+            "estimate": 0.85,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 80,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 0,
+            "denominator": 160,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 240,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 240,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": true,
+            "estimate": 0.95,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": true,
+            "estimate": 1.0,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.85,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 68,
+            "total": 80
+          },
+          "direct": {
+            "correct": 68,
+            "total": 68
+          },
+          "live_tool": {
+            "correct": 12,
+            "total": 12
+          },
+          "retrieve": {
+            "correct": 76,
+            "total": 80
+          }
+        }
+      },
+      "long": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 124,
+            "denominator": 126,
+            "estimate": 0.9841269841269841,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 121,
+            "denominator": 121,
+            "estimate": 1.0,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 0,
+            "denominator": 121,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 121,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 118,
+            "denominator": 123,
+            "estimate": 0.959349593495935,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 123,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 0,
+            "denominator": 244,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 370,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 370,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": true,
+            "estimate": 0.9841269841269841,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": true,
+            "estimate": 1.0,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": true,
+            "estimate": 0.959349593495935,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 118,
+            "total": 123
+          },
+          "live_tool": {
+            "correct": 121,
+            "total": 121
+          },
+          "retrieve": {
+            "correct": 124,
+            "total": 126
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 25,
+            "total": 27,
+            "passed": true
+          },
+          "4": {
+            "correct": 26,
+            "total": 27,
+            "passed": true
+          },
+          "8": {
+            "correct": 23,
+            "total": 26,
+            "passed": true
+          }
+        }
+      },
+      "supplemental_direct": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 1,
+            "denominator": 2,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 14,
+            "denominator": 22,
+            "estimate": 0.6363636363636364,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 22,
+            "estimate": 0.045454545454545456,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 7,
+            "denominator": 22,
+            "estimate": 0.3181818181818182,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "estimate": 1.0,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 4,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 1,
+            "denominator": 26,
+            "estimate": 0.038461538461538464,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 28,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 28,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.6363636363636364,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.045454545454545456,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.3181818181818182,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": true,
+            "estimate": 1.0,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.038461538461538464,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 4,
+            "total": 4
+          },
+          "direct": {
+            "correct": 11,
+            "total": 18
+          },
+          "live_tool": {
+            "correct": 3,
+            "total": 4
+          },
+          "retrieve": {
+            "correct": 1,
+            "total": 2
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 1,
+            "total": 2,
+            "passed": false
+          },
+          "4": {
+            "correct": 1,
+            "total": 2,
+            "passed": false
+          },
+          "8": {
+            "correct": 0,
+            "total": 2,
+            "passed": false
+          }
+        }
+      },
+      "observed_pairs": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 5,
+            "denominator": 6,
+            "estimate": 0.8333333333333334,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 16,
+            "denominator": 22,
+            "estimate": 0.7272727272727273,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 4,
+            "denominator": 22,
+            "estimate": 0.18181818181818182,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 2,
+            "denominator": 22,
+            "estimate": 0.09090909090909091,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 0,
+            "denominator": 4,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 6,
+            "denominator": 26,
+            "estimate": 0.23076923076923078,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 32,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 32,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.8333333333333334,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.7272727272727273,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": false,
+            "estimate": 0.18181818181818182,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.09090909090909091,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.0,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.5,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": false,
+            "estimate": 0.23076923076923078,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 0,
+            "total": 4
+          },
+          "direct": {
+            "correct": 14,
+            "total": 20
+          },
+          "live_tool": {
+            "correct": 2,
+            "total": 2
+          },
+          "retrieve": {
+            "correct": 5,
+            "total": 6
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 5,
+            "total": 16,
+            "passed": false
+          }
+        },
+        "focus_pair_metrics": {
+          "pairs": 8,
+          "both_correct": 1,
+          "action_changed": 3,
+          "results": {
+            "archive_policy": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "oncall_policy": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "expense_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "skip",
+                "retrieve"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            },
+            "queue_selection": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "workspace_selection": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "contract_scope": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "release_scope": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "review_threshold": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            }
+          }
+        }
+      },
+      "fresh_pairs": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 3,
+            "denominator": 4,
+            "estimate": 0.75,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 12,
+            "denominator": 16,
+            "estimate": 0.75,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 2,
+            "denominator": 16,
+            "estimate": 0.125,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 2,
+            "denominator": 16,
+            "estimate": 0.125,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 1,
+            "denominator": 4,
+            "estimate": 0.25,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 4,
+            "denominator": 20,
+            "estimate": 0.2,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 24,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 24,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.75,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.75,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": false,
+            "estimate": 0.125,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.125,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.25,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.5,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": false,
+            "estimate": 0.2,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 1,
+            "total": 4
+          },
+          "direct": {
+            "correct": 11,
+            "total": 14
+          },
+          "live_tool": {
+            "correct": 1,
+            "total": 2
+          },
+          "retrieve": {
+            "correct": 3,
+            "total": 4
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 5,
+            "total": 12,
+            "passed": false
+          }
+        },
+        "focus_pair_metrics": {
+          "pairs": 6,
+          "both_correct": 0,
+          "action_changed": 1,
+          "results": {
+            "refund_credit": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "bench_operating_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "reader_inventory": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "round_assignment": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "reception_status": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "instrument_grade": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            }
+          }
+        }
+      }
+    },
+    "explicit_control": {
+      "short": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 76,
+            "denominator": 80,
+            "estimate": 0.95,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 80,
+            "denominator": 80,
+            "estimate": 1.0,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 0,
+            "denominator": 80,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 80,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 68,
+            "denominator": 80,
+            "estimate": 0.85,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 80,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 0,
+            "denominator": 160,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 240,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 240,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": true,
+            "estimate": 0.95,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": true,
+            "estimate": 1.0,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.85,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 68,
+            "total": 80
+          },
+          "direct": {
+            "correct": 68,
+            "total": 68
+          },
+          "live_tool": {
+            "correct": 12,
+            "total": 12
+          },
+          "retrieve": {
+            "correct": 76,
+            "total": 80
+          }
+        }
+      },
+      "long": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 124,
+            "denominator": 126,
+            "estimate": 0.9841269841269841,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 121,
+            "denominator": 121,
+            "estimate": 1.0,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 0,
+            "denominator": 121,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 121,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 118,
+            "denominator": 123,
+            "estimate": 0.959349593495935,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 123,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 0,
+            "denominator": 244,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 370,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 370,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": true,
+            "estimate": 0.9841269841269841,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": true,
+            "estimate": 1.0,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": true,
+            "estimate": 0.959349593495935,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 118,
+            "total": 123
+          },
+          "live_tool": {
+            "correct": 121,
+            "total": 121
+          },
+          "retrieve": {
+            "correct": 124,
+            "total": 126
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 25,
+            "total": 27,
+            "passed": true
+          },
+          "4": {
+            "correct": 26,
+            "total": 27,
+            "passed": true
+          },
+          "8": {
+            "correct": 23,
+            "total": 26,
+            "passed": true
+          }
+        }
+      },
+      "supplemental_direct": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 1,
+            "denominator": 2,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 14,
+            "denominator": 22,
+            "estimate": 0.6363636363636364,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 1,
+            "denominator": 22,
+            "estimate": 0.045454545454545456,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 7,
+            "denominator": 22,
+            "estimate": 0.3181818181818182,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 4,
+            "denominator": 4,
+            "estimate": 1.0,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 0,
+            "denominator": 4,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 1,
+            "denominator": 26,
+            "estimate": 0.038461538461538464,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 28,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 28,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.5,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.6363636363636364,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": true,
+            "estimate": 0.045454545454545456,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.3181818181818182,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": true,
+            "estimate": 1.0,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": true,
+            "estimate": 0.038461538461538464,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 4,
+            "total": 4
+          },
+          "direct": {
+            "correct": 11,
+            "total": 18
+          },
+          "live_tool": {
+            "correct": 3,
+            "total": 4
+          },
+          "retrieve": {
+            "correct": 1,
+            "total": 2
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 1,
+            "total": 2,
+            "passed": false
+          },
+          "4": {
+            "correct": 1,
+            "total": 2,
+            "passed": false
+          },
+          "8": {
+            "correct": 0,
+            "total": 2,
+            "passed": false
+          }
+        }
+      },
+      "observed_pairs": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 5,
+            "denominator": 6,
+            "estimate": 0.8333333333333334,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 17,
+            "denominator": 22,
+            "estimate": 0.7727272727272727,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 4,
+            "denominator": 22,
+            "estimate": 0.18181818181818182,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 1,
+            "denominator": 22,
+            "estimate": 0.045454545454545456,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 0,
+            "denominator": 4,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 6,
+            "denominator": 26,
+            "estimate": 0.23076923076923078,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 32,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 32,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.8333333333333334,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.7727272727272727,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": false,
+            "estimate": 0.18181818181818182,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": true,
+            "estimate": 0.045454545454545456,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.0,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.5,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": false,
+            "estimate": 0.23076923076923078,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 0,
+            "total": 4
+          },
+          "direct": {
+            "correct": 15,
+            "total": 20
+          },
+          "live_tool": {
+            "correct": 2,
+            "total": 2
+          },
+          "retrieve": {
+            "correct": 5,
+            "total": 6
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 6,
+            "total": 16,
+            "passed": false
+          }
+        },
+        "focus_pair_metrics": {
+          "pairs": 8,
+          "both_correct": 1,
+          "action_changed": 3,
+          "results": {
+            "archive_policy": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "oncall_policy": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "expense_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "skip",
+                "retrieve"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            },
+            "queue_selection": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "workspace_selection": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "contract_scope": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "release_scope": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "review_threshold": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            }
+          }
+        }
+      },
+      "fresh_pairs": {
+        "actions": {
+          "retrieve_recall": {
+            "numerator": 3,
+            "denominator": 4,
+            "estimate": 0.75,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "numerator": 12,
+            "denominator": 16,
+            "estimate": 0.75,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "numerator": 2,
+            "denominator": 16,
+            "estimate": 0.125,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "numerator": 2,
+            "denominator": 16,
+            "estimate": 0.125,
+            "status": "ok"
+          },
+          "clarify_recall": {
+            "numerator": 1,
+            "denominator": 4,
+            "estimate": 0.25,
+            "status": "ok"
+          },
+          "clarify_rag_misfire": {
+            "numerator": 2,
+            "denominator": 4,
+            "estimate": 0.5,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 4,
+            "denominator": 20,
+            "estimate": 0.2,
+            "status": "ok"
+          },
+          "fallback_rate": {
+            "numerator": 0,
+            "denominator": 24,
+            "estimate": 0.0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "numerator": 0,
+            "denominator": 24,
+            "estimate": 0.0,
+            "status": "ok"
+          }
+        },
+        "gates": {
+          "retrieve_recall": {
+            "passed": false,
+            "estimate": 0.75,
+            "minimum": 0.95
+          },
+          "skip_correct": {
+            "passed": false,
+            "estimate": 0.75,
+            "minimum": 0.9
+          },
+          "skip_rag_misfire": {
+            "passed": false,
+            "estimate": 0.125,
+            "maximum": 0.1
+          },
+          "skip_wrong_clarify": {
+            "passed": false,
+            "estimate": 0.125,
+            "maximum": 0.1
+          },
+          "clarify_recall": {
+            "passed": false,
+            "estimate": 0.25,
+            "minimum": 0.9
+          },
+          "clarify_rag_misfire": {
+            "passed": false,
+            "estimate": 0.5,
+            "maximum": 0.1
+          },
+          "nonrag_rag_misfire": {
+            "passed": false,
+            "estimate": 0.2,
+            "maximum": 0.1
+          },
+          "fallback_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          },
+          "unfinished_rate": {
+            "passed": true,
+            "estimate": 0.0,
+            "maximum": 0.1
+          }
+        },
+        "by_execution": {
+          "clarify": {
+            "correct": 1,
+            "total": 4
+          },
+          "direct": {
+            "correct": 11,
+            "total": 14
+          },
+          "live_tool": {
+            "correct": 1,
+            "total": 2
+          },
+          "retrieve": {
+            "correct": 3,
+            "total": 4
+          }
+        },
+        "request_completion": {
+          "2": {
+            "correct": 5,
+            "total": 12,
+            "passed": false
+          }
+        },
+        "focus_pair_metrics": {
+          "pairs": 6,
+          "both_correct": 0,
+          "action_changed": 1,
+          "results": {
+            "refund_credit": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "bench_operating_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "reader_inventory": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "round_assignment": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "reception_status": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "instrument_grade": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

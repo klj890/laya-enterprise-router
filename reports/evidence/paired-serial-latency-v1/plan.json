@@ -1,0 +1,214 @@
+{
+  "budget": {
+    "global_seconds_including_preflight_load_warmup_and_scoring": 900,
+    "request_max_seconds": 300,
+    "retry_count": 0
+  },
+  "candidate_order": [
+    "4b",
+    "9b"
+  ],
+  "code_hashes": {
+    "scripts/run_paired_screen_next.py": "e2f4a64e20e0733f509ec83a0016460bdeca827467ec14112bd5438ba045f88c",
+    "scripts/run_paired_serial_latency.py": "ec92e1b4e7d1f84bc4bd8e207d58c8067a61adfc2c46941d88dae8dcd30966ec",
+    "scripts/run_public_screen_v2_feasibility.py": "a905655477a361390194f3f60e43744fe52c5c272c9144e40f1c91c665808055",
+    "scripts/run_public_screen_v3_feasibility.py": "fb229efbd8485f8221f6767bcb9998957ac9d6c3aa3ee57fef94a36cfbee167a",
+    "scripts/run_public_screen_v4_batch_feasibility.py": "0bd9d46585ad460f9dc7aeed859e844d94202da8924538c21878c4ec6d3f92bd",
+    "scripts/run_public_screen_v4_batch_quality.py": "05251639f216216b7a40b23d95c77427333146db1a38b1686cbe150c7f50b0bc",
+    "scripts/run_public_screen_v4b_batch_quality.py": "24da873b5de3b5cca7038bb98d0ebbb9206b7e16fd3b7d412db06665d53a7edd",
+    "src/enterprise_router/paired_screen_next.py": "c4463c6abca84d28e6740f891e3c5af7d8e88ae73fb566e744dea1d0b84447e2",
+    "src/enterprise_router/paired_serial_latency.py": "d64fdd337b7d8e8d6eadfe134e4424348f1a4a52826c76a261f7e0062e1fc32b",
+    "src/enterprise_router/public_benchmark_protocol.py": "997146f4aed1f6a7f16404783f606ad3df0be154ebb8ca783989e00488e33421",
+    "src/enterprise_router/public_screen_runner.py": "59aa8e49e5f73c786e4eaec2941ffad681905c97760200236284a4226338e9ee",
+    "src/enterprise_router/public_screen_v2_feasibility.py": "439f2c20defc03dbe7cf0dede0feda944e88b3b418adae0409f2d7ba652c7dc7",
+    "src/enterprise_router/public_screen_v3_feasibility.py": "07a5a707dee98bd8ce8c8fccb033ad24642da6221e60cfe961efb53be446bd82",
+    "src/enterprise_router/public_screen_v4_batch_feasibility.py": "4142b16cc236c44dd19f6a87c2d7332da385a201eb8e9e128a380a657c3e84ca",
+    "src/enterprise_router/public_screen_v4_batch_quality.py": "42a2ba39307b818404d4fb89d9ebd754421796bf3d2e1db0d37df95be7d2d2c7",
+    "src/enterprise_router/public_screen_v4b_batch_quality.py": "a22d8518f2d5539acb4ee116cf9c8c1301431c8d21102c79abcc72e7d79e6351"
+  },
+  "data_hashes": {
+    "manifest.json": "a46b4d9449029eb12ac153b0e2a4b159949160eb4561600b3716135391fc723b",
+    "requests.jsonl": "32d1223a20c06d3eabd156237ae4a094f93a5073eb66309f53b320e8d966c4c6",
+    "verifiers.jsonl": "216272047089dfc52a122ed76d3c268607960b1260b4b35da8b887b20e3d102c"
+  },
+  "engine": {
+    "CUDA_HOME": "unset",
+    "PATH_requires": "venv/bin/ninja",
+    "VLLM_USE_FLASHINFER_SAMPLER": "0",
+    "batch_size": 1,
+    "concurrency": 1,
+    "disable_log_stats": false,
+    "enable_prefix_caching": false,
+    "enforce_eager": true,
+    "generation_config": "vllm",
+    "gpu_memory_utilization": 0.8,
+    "language_model_only": true,
+    "max_model_len": 8192,
+    "max_num_seqs": 1,
+    "name": "vllm",
+    "numeric_guard_scope": "engine errors, returned token IDs and exact length; not full-logits finite scan",
+    "sampler": "native",
+    "seed": 20260930,
+    "tensor_parallel_size": 1,
+    "timing_metrics": "RequestOutput.metrics.first_token_ts",
+    "trust_remote_code": false,
+    "version": "0.30.0"
+  },
+  "generation": {
+    "enable_thinking": false,
+    "max_input_tokens": 4096,
+    "max_new_tokens": "original cap per panel row",
+    "n": 1,
+    "seed": 20260930,
+    "temperature": 0.0
+  },
+  "manifest_sha256": "a46b4d9449029eb12ac153b0e2a4b159949160eb4561600b3716135391fc723b",
+  "model_identities": {
+    "4b": {
+      "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "config.json": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+      "model.safetensors.index.json": "cf3f798ee02ba45f9622aa8892a47369ab667d0afbf154ee7c2212de42e6302d",
+      "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8"
+    },
+    "9b": {
+      "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "config.json": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+      "model.safetensors.index.json": "26d3539b516be613f39563617cb9d33b3f83d401298125be392c80cefb8f7fe5",
+      "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8"
+    }
+  },
+  "model_revisions": {
+    "4b": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "9b": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "paid_api_calls": 0,
+  "panel": [
+    {
+      "family_id": "bbh:50ea9755d90029a77c7bf8dc7601ca47a57359005ab410a1a5572f72cbf9ee70",
+      "input_chars": 480,
+      "max_new_tokens": 256,
+      "request_id": "public-screen-v1:bbh:50ea9755d90029a77c7bf8dc7601ca47a57359005ab410a1a5572f72cbf9ee70",
+      "request_sha256": "82954b7e22549791785752e6f37ee47745011d8c02c39a2f3b5a444515603aba",
+      "sequence_index": 80,
+      "source_id": "bbh"
+    },
+    {
+      "family_id": "bbh:b2b2edcb0b7b66b12b770fdae9b8419032a9672a8ad40447eecb8b39d708735b",
+      "input_chars": 684,
+      "max_new_tokens": 256,
+      "request_id": "public-screen-v1:bbh:b2b2edcb0b7b66b12b770fdae9b8419032a9672a8ad40447eecb8b39d708735b",
+      "request_sha256": "faa29bfe7975ef8f325fed81e209194c663544cc22c7ac9f6bb4f7c8dc131e65",
+      "sequence_index": 92,
+      "source_id": "bbh"
+    },
+    {
+      "family_id": "bbh:beac88847d2d82f181a6b21b89ad90a216031e41ebcd9d8dde8c659ab69d9ab1",
+      "input_chars": 568,
+      "max_new_tokens": 256,
+      "request_id": "public-screen-v1:bbh:beac88847d2d82f181a6b21b89ad90a216031e41ebcd9d8dde8c659ab69d9ab1",
+      "request_sha256": "aec1db857d0a0a8d06e808a0bf3113412d9a1e2ee376f35f0929bf2092d1e8f8",
+      "sequence_index": 105,
+      "source_id": "bbh"
+    },
+    {
+      "family_id": "bbh:ce356489908ab52c8ad1d97833753bcb4addd1fa95f48ed0e09d77113685448f",
+      "input_chars": 880,
+      "max_new_tokens": 256,
+      "request_id": "public-screen-v1:bbh:ce356489908ab52c8ad1d97833753bcb4addd1fa95f48ed0e09d77113685448f",
+      "request_sha256": "abf39f8567219eed68db749438b309f475a9efde0b9a13f8fe969b3e85638037",
+      "sequence_index": 116,
+      "source_id": "bbh"
+    },
+    {
+      "family_id": "gsm8k:994ec75b655e0847c27559275630f512d84c460d7f1a7e373e73c787194212b7",
+      "input_chars": 313,
+      "max_new_tokens": 256,
+      "request_id": "public-screen-v1:gsm8k:994ec75b655e0847c27559275630f512d84c460d7f1a7e373e73c787194212b7",
+      "request_sha256": "d71e28eb31c7038fc706941ce940f525bdedcd187e5c996dd0c200d912ea869e",
+      "sequence_index": 46,
+      "source_id": "gsm8k"
+    },
+    {
+      "family_id": "gsm8k:79b03f57da19060316bddb5cdf9192fdb5ce59c2a0fb56f98486800b73de8c6f",
+      "input_chars": 230,
+      "max_new_tokens": 256,
+      "request_id": "public-screen-v1:gsm8k:79b03f57da19060316bddb5cdf9192fdb5ce59c2a0fb56f98486800b73de8c6f",
+      "request_sha256": "690f47be3ce1237c159b3110f08b1144fd4f9c1f408a4ff940fdd6db4405718f",
+      "sequence_index": 47,
+      "source_id": "gsm8k"
+    },
+    {
+      "family_id": "gsm8k:f3248c6476f7b59d7f87e6100aa32945fb3d4b230dfbb4b30efdef2911d997f8",
+      "input_chars": 678,
+      "max_new_tokens": 256,
+      "request_id": "public-screen-v1:gsm8k:f3248c6476f7b59d7f87e6100aa32945fb3d4b230dfbb4b30efdef2911d997f8",
+      "request_sha256": "94e5013b855b045dc1235fb640dc478fa0cee8ea3f3df736592dce21df5fa33d",
+      "sequence_index": 68,
+      "source_id": "gsm8k"
+    },
+    {
+      "family_id": "gsm8k:8c712cbc2ca877a5a9641846fbd8a89535b51e8c6008b48c6a8e6a224b1b38b5",
+      "input_chars": 290,
+      "max_new_tokens": 256,
+      "request_id": "public-screen-v1:gsm8k:8c712cbc2ca877a5a9641846fbd8a89535b51e8c6008b48c6a8e6a224b1b38b5",
+      "request_sha256": "018517b75e2534cf04008b0c12e4d92cbf90877105735d1b1a6e65bed1f2f85e",
+      "sequence_index": 69,
+      "source_id": "gsm8k"
+    },
+    {
+      "family_id": "ifeval:aba7d9c5305775fc9f43ad34573f3f3742cd18d021fe373c89cb66c0757192ee",
+      "input_chars": 163,
+      "max_new_tokens": 1536,
+      "request_id": "public-screen-v1:ifeval:aba7d9c5305775fc9f43ad34573f3f3742cd18d021fe373c89cb66c0757192ee",
+      "request_sha256": "fae5976e837811dcbf89cf8f741674a8329f4594118a5a416a04b62c63f4fbe3",
+      "sequence_index": 14,
+      "source_id": "ifeval"
+    },
+    {
+      "family_id": "ifeval:88c1e61a2f1c5e322ff317b2246827277272a3f8f1268b0ef5fae8e7aa1e2615",
+      "input_chars": 213,
+      "max_new_tokens": 3072,
+      "request_id": "public-screen-v1:ifeval:88c1e61a2f1c5e322ff317b2246827277272a3f8f1268b0ef5fae8e7aa1e2615",
+      "request_sha256": "53cc116f6fa2baac4ccf4fa622e3146c9f3355694d54a635e1043dae8fcbdfda",
+      "sequence_index": 30,
+      "source_id": "ifeval"
+    },
+    {
+      "family_id": "ifeval:0f2c8cef4f6ece0f2f4809ce26fd5688d413a6f2667166b979cd2ec833839430",
+      "input_chars": 200,
+      "max_new_tokens": 1024,
+      "request_id": "public-screen-v1:ifeval:0f2c8cef4f6ece0f2f4809ce26fd5688d413a6f2667166b979cd2ec833839430",
+      "request_sha256": "a5978208719f4268d54ff925b45b0a3f58af65345b6176c9224c401421b20ea0",
+      "sequence_index": 31,
+      "source_id": "ifeval"
+    },
+    {
+      "family_id": "ifeval:1f854431879106d26b66f1537dfea8a3cf639b2f0232b92ade331ab872d8be60",
+      "input_chars": 291,
+      "max_new_tokens": 1024,
+      "request_id": "public-screen-v1:ifeval:1f854431879106d26b66f1537dfea8a3cf639b2f0232b92ade331ab872d8be60",
+      "request_sha256": "ae629d8ada97353832994ac3597f953ae0eba75c34b2d8904e11c5c4f96d6e73",
+      "sequence_index": 33,
+      "source_id": "ifeval"
+    }
+  ],
+  "precision": "bfloat16",
+  "request_count": 12,
+  "selection": "per source four; highest and second-highest cap if distinct, then two low-cap length halves; otherwise four input-character-length quartiles; SHA256 tie choice",
+  "selection_inputs": "requests, frozen cap, source and input character length only; no outcomes or scores",
+  "split": "screening_dev",
+  "timing_scope": "local warm-resident C=1 tokenization+vLLM completion; excludes loading, scoring, network, and model switching",
+  "version": "paired-serial-latency-v1",
+  "weight_sha256": {
+    "4b": {
+      "model.safetensors-00001-of-00002.safetensors": "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+      "model.safetensors-00002-of-00002.safetensors": "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188"
+    },
+    "9b": {
+      "model.safetensors-00001-of-00004.safetensors": "db6f444b43d318c92f360a13a25561a6a65b10c0631b8ed305a426dbaa6c380e",
+      "model.safetensors-00002-of-00004.safetensors": "31c7d7e2dd5d207840b31cc59083c8f4c4718959149e0358c0364052bb9a0330",
+      "model.safetensors-00003-of-00004.safetensors": "7ec36ba3a4176a44c3c0876ad80c56a2f70c84bf008d82e9501df642f17dadec",
+      "model.safetensors-00004-of-00004.safetensors": "b62b0c4cd7e44edee103ee8f4fe225f246d5e768e07bfd5f25b63a8aa1fdd0c6"
+    }
+  }
+}

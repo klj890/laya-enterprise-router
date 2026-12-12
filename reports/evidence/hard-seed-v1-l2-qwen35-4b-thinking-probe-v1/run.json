@@ -1,0 +1,81 @@
+{
+  "schema_version": "hard-thinking-probe-v1",
+  "run_plan": {
+    "schema_version": "local-hard-thinking-probe-plan-v1",
+    "run_id": "hard-seed-v1-l2-qwen35-4b-thinking-probe-v1",
+    "status": "frozen_before_execution",
+    "candidate_config_id": "l2-qwen35-4b-bf16-thinking-probe",
+    "model_id": "Qwen/Qwen3.5-4B",
+    "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "transformers_version": "5.17.0",
+    "device": "NVIDIA A100-PCIE-40GB",
+    "precision": "bfloat16",
+    "request_ids": [
+      "hard-seed-v1-inventory_event_replay-01",
+      "hard-seed-v1-tiered_integer_invoice-01",
+      "hard-seed-v1-schedule_assignment-01",
+      "hard-seed-v1-budget_subset_selection-01",
+      "hard-seed-v1-effective_policy_resolution-01",
+      "hard-seed-v1-source_priority_snapshot-01",
+      "hard-seed-v1-ledger_filtered_aggregate-01",
+      "hard-seed-v1-cross_table_join_lookup-01",
+      "hard-seed-v1-conditional_required_fields-01",
+      "hard-seed-v1-ambiguous_entity_resolution-01"
+    ],
+    "request_count": 10,
+    "repeat_count": 1,
+    "generation": {
+      "enable_thinking": true,
+      "max_input_tokens": 4096,
+      "max_new_tokens": 2048,
+      "do_sample": true,
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "repetition_penalty": 1.0,
+      "seed": 20260929
+    },
+    "budget": {
+      "max_wall_seconds": 720,
+      "per_request_timeout_seconds": 60,
+      "max_requests": 10,
+      "max_truncations": 1,
+      "max_malformed_boundaries": 1,
+      "retry_count": 0,
+      "hourly_price": null,
+      "currency": null
+    },
+    "continuation_gate": {
+      "minimum_strict_passes": 6,
+      "minimum_recoveries_from_4b_nonthinking_failures": 3,
+      "minimum_valid_reasoning_boundaries": 9
+    },
+    "evidence_scope": "train-only thinking diagnostic, not router training, validation, independent test or production evidence",
+    "paid_api_calls": 0
+  },
+  "run_plan_sha256": "fe46f252a42dcb5e710469e1b4f1f10c8b3ef63c63b08bb30e03b285b996c2e1",
+  "seed_manifest_sha256": "04fe1610728b26a2298414b70c6da95e24910a3db0cf5acf9b8dd2ec86e8d83a",
+  "started_unix": 1790681573.8171525,
+  "status": "stopped_timeout",
+  "attempted": 1,
+  "scope": "selected_synthetic_train_only",
+  "paid_api_calls": 0,
+  "timeout_guard": "POSIX per-request alarm plus required outer timeout 750s",
+  "runtime": {
+    "hostname": "ZDL36G",
+    "python": "3.12.4",
+    "torch": "2.6.0+cu124",
+    "transformers": "5.17.0",
+    "torch_cuda": "12.4",
+    "precision": "bfloat16",
+    "device": "NVIDIA A100-PCIE-40GB",
+    "load_seconds": 3.7603845167905092
+  },
+  "diagnostic_counts": {
+    "infrastructure": 1
+  },
+  "ended_unix": 1790681638.244493,
+  "wall_seconds": 64.4274422377348,
+  "peak_memory_allocated_bytes": 0,
+  "peak_memory_reserved_bytes": 0
+}

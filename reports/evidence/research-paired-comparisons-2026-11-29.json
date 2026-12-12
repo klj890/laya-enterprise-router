@@ -1,0 +1,685 @@
+{
+  "device": "CPU (arm64)",
+  "public_candidates": {
+    "hashes": {
+      "4b": "cfac594723e49af3a85e41fbe2a9e773f3e661a0df8e1b82028b4273de7e81b0",
+      "9b": "65cd92c61509ec08ea4ac80df5505503e21a92aa98d5207625de7a1589a17aee"
+    },
+    "paired_4b_to_9b": {
+      "gained": 14,
+      "lost": 13,
+      "mcnemar_exact_two_sided_descriptive_p": 1.0,
+      "paired_delta": {
+        "clusters": 120,
+        "denominator": 120.0,
+        "estimate": 0.008333333333333333,
+        "iterations": 10000,
+        "lower": -0.075,
+        "method": "scenario_family_cluster_bootstrap_linear",
+        "numerator": 1.0,
+        "seed": 20260928,
+        "status": "ok",
+        "upper": 0.09166666666666666,
+        "valid_iterations": 10000
+      }
+    },
+    "scope": "retrospective CPU replay of frozen public screening_dev, batch-8 outcome labels",
+    "strict_counts": {
+      "fixed_4b": 67,
+      "fixed_9b": 68,
+      "oracle": 81,
+      "random_seed_42": 69,
+      "source_rule": 67
+    }
+  },
+  "routing": {
+    "checkpoint_identity_by_archive": {
+      "coverage": "missing_artifact_hashes",
+      "mixed": "missing_artifact_hashes",
+      "rebuild": "missing_artifact_hashes"
+    },
+    "long": {
+      "absolute": {
+        "coverage": {
+          "2": {
+            "clusters": 27,
+            "denominator": 27.0,
+            "estimate": 0.4444444444444444,
+            "iterations": 10000,
+            "lower": null,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": 12.0,
+            "status": "insufficient_support",
+            "upper": null,
+            "valid_iterations": 0
+          },
+          "4": {
+            "clusters": 27,
+            "denominator": 27.0,
+            "estimate": 0.2222222222222222,
+            "iterations": 10000,
+            "lower": null,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": 6.0,
+            "status": "insufficient_support",
+            "upper": null,
+            "valid_iterations": 0
+          },
+          "8": {
+            "clusters": 26,
+            "denominator": 26.0,
+            "estimate": 0.11538461538461539,
+            "iterations": 10000,
+            "lower": null,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": 3.0,
+            "status": "insufficient_support",
+            "upper": null,
+            "valid_iterations": 0
+          },
+          "all": {
+            "clusters": 80,
+            "denominator": 80.0,
+            "estimate": 0.2625,
+            "iterations": 10000,
+            "lower": 0.175,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": 21.0,
+            "seed": 20260928,
+            "status": "ok",
+            "upper": 0.3625,
+            "valid_iterations": 10000
+          }
+        },
+        "mixed": {
+          "2": {
+            "clusters": 27,
+            "denominator": 27.0,
+            "estimate": 0.48148148148148145,
+            "iterations": 10000,
+            "lower": null,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": 13.0,
+            "status": "insufficient_support",
+            "upper": null,
+            "valid_iterations": 0
+          },
+          "4": {
+            "clusters": 27,
+            "denominator": 27.0,
+            "estimate": 0.2222222222222222,
+            "iterations": 10000,
+            "lower": null,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": 6.0,
+            "status": "insufficient_support",
+            "upper": null,
+            "valid_iterations": 0
+          },
+          "8": {
+            "clusters": 26,
+            "denominator": 26.0,
+            "estimate": 0.11538461538461539,
+            "iterations": 10000,
+            "lower": null,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": 3.0,
+            "status": "insufficient_support",
+            "upper": null,
+            "valid_iterations": 0
+          },
+          "all": {
+            "clusters": 80,
+            "denominator": 80.0,
+            "estimate": 0.275,
+            "iterations": 10000,
+            "lower": 0.175,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": 22.0,
+            "seed": 20260928,
+            "status": "ok",
+            "upper": 0.375,
+            "valid_iterations": 10000
+          }
+        },
+        "rebuild-e3": {
+          "2": {
+            "clusters": 27,
+            "denominator": 27.0,
+            "estimate": 0.4074074074074074,
+            "iterations": 10000,
+            "lower": null,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": 11.0,
+            "status": "insufficient_support",
+            "upper": null,
+            "valid_iterations": 0
+          },
+          "4": {
+            "clusters": 27,
+            "denominator": 27.0,
+            "estimate": 0.14814814814814814,
+            "iterations": 10000,
+            "lower": null,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": 4.0,
+            "status": "insufficient_support",
+            "upper": null,
+            "valid_iterations": 0
+          },
+          "8": {
+            "clusters": 26,
+            "denominator": 26.0,
+            "estimate": 0.15384615384615385,
+            "iterations": 10000,
+            "lower": null,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": 4.0,
+            "status": "insufficient_support",
+            "upper": null,
+            "valid_iterations": 0
+          },
+          "all": {
+            "clusters": 80,
+            "denominator": 80.0,
+            "estimate": 0.2375,
+            "iterations": 10000,
+            "lower": 0.15,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": 19.0,
+            "seed": 20260928,
+            "status": "ok",
+            "upper": 0.3375,
+            "valid_iterations": 10000
+          }
+        }
+      },
+      "paired": {
+        "2": {
+          "mixed_to_coverage": {
+            "gained": 7,
+            "lost": 8,
+            "mcnemar_exact_two_sided_descriptive_p": 1.0,
+            "paired_delta": {
+              "clusters": 27,
+              "denominator": 27.0,
+              "estimate": -0.037037037037037035,
+              "iterations": 10000,
+              "lower": null,
+              "method": "scenario_family_cluster_bootstrap_linear",
+              "numerator": -1.0,
+              "status": "insufficient_support",
+              "upper": null,
+              "valid_iterations": 0
+            }
+          },
+          "rebuild-e3_to_mixed": {
+            "gained": 2,
+            "lost": 0,
+            "mcnemar_exact_two_sided_descriptive_p": 0.5,
+            "paired_delta": {
+              "clusters": 27,
+              "denominator": 27.0,
+              "estimate": 0.07407407407407407,
+              "iterations": 10000,
+              "lower": null,
+              "method": "scenario_family_cluster_bootstrap_linear",
+              "numerator": 2.0,
+              "status": "insufficient_support",
+              "upper": null,
+              "valid_iterations": 0
+            }
+          }
+        },
+        "4": {
+          "mixed_to_coverage": {
+            "gained": 3,
+            "lost": 3,
+            "mcnemar_exact_two_sided_descriptive_p": 1.0,
+            "paired_delta": {
+              "clusters": 27,
+              "denominator": 27.0,
+              "estimate": 0.0,
+              "iterations": 10000,
+              "lower": null,
+              "method": "scenario_family_cluster_bootstrap_linear",
+              "numerator": 0.0,
+              "status": "insufficient_support",
+              "upper": null,
+              "valid_iterations": 0
+            }
+          },
+          "rebuild-e3_to_mixed": {
+            "gained": 3,
+            "lost": 1,
+            "mcnemar_exact_two_sided_descriptive_p": 0.625,
+            "paired_delta": {
+              "clusters": 27,
+              "denominator": 27.0,
+              "estimate": 0.07407407407407407,
+              "iterations": 10000,
+              "lower": null,
+              "method": "scenario_family_cluster_bootstrap_linear",
+              "numerator": 2.0,
+              "status": "insufficient_support",
+              "upper": null,
+              "valid_iterations": 0
+            }
+          }
+        },
+        "8": {
+          "mixed_to_coverage": {
+            "gained": 0,
+            "lost": 0,
+            "mcnemar_exact_two_sided_descriptive_p": 1.0,
+            "paired_delta": {
+              "clusters": 26,
+              "denominator": 26.0,
+              "estimate": 0.0,
+              "iterations": 10000,
+              "lower": null,
+              "method": "scenario_family_cluster_bootstrap_linear",
+              "numerator": 0.0,
+              "status": "insufficient_support",
+              "upper": null,
+              "valid_iterations": 0
+            }
+          },
+          "rebuild-e3_to_mixed": {
+            "gained": 2,
+            "lost": 3,
+            "mcnemar_exact_two_sided_descriptive_p": 1.0,
+            "paired_delta": {
+              "clusters": 26,
+              "denominator": 26.0,
+              "estimate": -0.038461538461538464,
+              "iterations": 10000,
+              "lower": null,
+              "method": "scenario_family_cluster_bootstrap_linear",
+              "numerator": -1.0,
+              "status": "insufficient_support",
+              "upper": null,
+              "valid_iterations": 0
+            }
+          }
+        },
+        "all": {
+          "mixed_to_coverage": {
+            "gained": 10,
+            "lost": 11,
+            "mcnemar_exact_two_sided_descriptive_p": 1.0,
+            "paired_delta": {
+              "clusters": 80,
+              "denominator": 80.0,
+              "estimate": -0.0125,
+              "iterations": 10000,
+              "lower": -0.125,
+              "method": "scenario_family_cluster_bootstrap_linear",
+              "numerator": -1.0,
+              "seed": 20260928,
+              "status": "ok",
+              "upper": 0.1,
+              "valid_iterations": 10000
+            }
+          },
+          "rebuild-e3_to_mixed": {
+            "gained": 7,
+            "lost": 4,
+            "mcnemar_exact_two_sided_descriptive_p": 0.548828125,
+            "paired_delta": {
+              "clusters": 80,
+              "denominator": 80.0,
+              "estimate": 0.0375,
+              "iterations": 10000,
+              "lower": -0.0375,
+              "method": "scenario_family_cluster_bootstrap_linear",
+              "numerator": 3.0,
+              "seed": 20260928,
+              "status": "ok",
+              "upper": 0.1125,
+              "valid_iterations": 10000
+            }
+          }
+        }
+      }
+    },
+    "short": {
+      "absolute": {
+        "coverage": {
+          "accuracy": {
+            "denominator": 240,
+            "estimate": 0.825,
+            "lower": 0.7719145005483109,
+            "numerator": 198,
+            "status": "ok",
+            "upper": 0.8678454514896757
+          },
+          "by_action": {
+            "clarify": {
+              "denominator": 80,
+              "estimate": 0.5,
+              "lower": 0.3929741508611972,
+              "numerator": 40,
+              "status": "ok",
+              "upper": 0.6070258491388028
+            },
+            "retrieve": {
+              "denominator": 80,
+              "estimate": 1.0,
+              "lower": 0.9541818704644728,
+              "numerator": 80,
+              "status": "ok",
+              "upper": 0.9999999999999999
+            },
+            "skip": {
+              "denominator": 80,
+              "estimate": 0.975,
+              "lower": 0.9133556701442198,
+              "numerator": 78,
+              "status": "ok",
+              "upper": 0.9931171067970292
+            }
+          }
+        },
+        "mixed": {
+          "accuracy": {
+            "denominator": 240,
+            "estimate": 0.8625,
+            "lower": 0.8131895522590333,
+            "numerator": 207,
+            "status": "ok",
+            "upper": 0.9003888557833366
+          },
+          "by_action": {
+            "clarify": {
+              "denominator": 80,
+              "estimate": 0.625,
+              "lower": 0.5154872546314301,
+              "numerator": 50,
+              "status": "ok",
+              "upper": 0.7230582129846882
+            },
+            "retrieve": {
+              "denominator": 80,
+              "estimate": 0.9875,
+              "lower": 0.9325372992233133,
+              "numerator": 79,
+              "status": "ok",
+              "upper": 0.9977900244795476
+            },
+            "skip": {
+              "denominator": 80,
+              "estimate": 0.975,
+              "lower": 0.9133556701442198,
+              "numerator": 78,
+              "status": "ok",
+              "upper": 0.9931171067970292
+            }
+          }
+        },
+        "rebuild-e1": {
+          "accuracy": {
+            "denominator": 240,
+            "estimate": 0.6958333333333333,
+            "lower": 0.6349223805185311,
+            "numerator": 167,
+            "status": "ok",
+            "upper": 0.7505740008376915
+          },
+          "by_action": {
+            "clarify": {
+              "denominator": 80,
+              "estimate": 0.5375,
+              "lower": 0.42904357591268794,
+              "numerator": 43,
+              "status": "ok",
+              "upper": 0.6425200643721475
+            },
+            "retrieve": {
+              "denominator": 80,
+              "estimate": 0.9625,
+              "lower": 0.8954527990995489,
+              "numerator": 77,
+              "status": "ok",
+              "upper": 0.9871654310800886
+            },
+            "skip": {
+              "denominator": 80,
+              "estimate": 0.5875,
+              "lower": 0.47804040345890164,
+              "numerator": 47,
+              "status": "ok",
+              "upper": 0.6889414238723812
+            }
+          }
+        },
+        "rebuild-e3": {
+          "accuracy": {
+            "denominator": 240,
+            "estimate": 0.8791666666666667,
+            "lower": 0.8318500890607975,
+            "numerator": 211,
+            "status": "ok",
+            "upper": 0.9145365216501872
+          },
+          "by_action": {
+            "clarify": {
+              "denominator": 80,
+              "estimate": 0.8,
+              "lower": 0.6995375627182917,
+              "numerator": 64,
+              "status": "ok",
+              "upper": 0.8729715595603921
+            },
+            "retrieve": {
+              "denominator": 80,
+              "estimate": 0.975,
+              "lower": 0.9133556701442198,
+              "numerator": 78,
+              "status": "ok",
+              "upper": 0.9931171067970292
+            },
+            "skip": {
+              "denominator": 80,
+              "estimate": 0.8625,
+              "lower": 0.7703289993301339,
+              "numerator": 69,
+              "status": "ok",
+              "upper": 0.9214528567566089
+            }
+          }
+        },
+        "run-3": {
+          "accuracy": {
+            "denominator": 240,
+            "estimate": 0.475,
+            "lower": 0.4127137961345513,
+            "numerator": 114,
+            "status": "ok",
+            "upper": 0.5380738998625266
+          },
+          "by_action": {
+            "clarify": {
+              "denominator": 80,
+              "estimate": 0.425,
+              "lower": 0.3225656178960177,
+              "numerator": 34,
+              "status": "ok",
+              "upper": 0.5343071015343113
+            },
+            "retrieve": {
+              "denominator": 80,
+              "estimate": 0.65,
+              "lower": 0.5408000664880767,
+              "numerator": 52,
+              "status": "ok",
+              "upper": 0.7454544946512652
+            },
+            "skip": {
+              "denominator": 80,
+              "estimate": 0.35,
+              "lower": 0.25454550534873466,
+              "numerator": 28,
+              "status": "ok",
+              "upper": 0.45919993351192334
+            }
+          }
+        },
+        "seed73-frozen-control": {
+          "accuracy": {
+            "denominator": 240,
+            "estimate": 0.7333333333333333,
+            "lower": 0.67403117563904,
+            "numerator": 176,
+            "status": "ok",
+            "upper": 0.7852836617215657
+          },
+          "by_action": {
+            "clarify": {
+              "denominator": 80,
+              "estimate": 0.6375,
+              "lower": 0.5281079450222215,
+              "numerator": 51,
+              "status": "ok",
+              "upper": 0.7342920693555084
+            },
+            "retrieve": {
+              "denominator": 80,
+              "estimate": 0.9875,
+              "lower": 0.9325372992233133,
+              "numerator": 79,
+              "status": "ok",
+              "upper": 0.9977900244795476
+            },
+            "skip": {
+              "denominator": 80,
+              "estimate": 0.575,
+              "lower": 0.4656928984656886,
+              "numerator": 46,
+              "status": "ok",
+              "upper": 0.6774343821039822
+            }
+          }
+        }
+      },
+      "matched_seed73_nll": {
+        "frozen": 0.8306347131729126,
+        "last_encoder_layer_unfrozen": 0.4470974802970886
+      },
+      "paired": {
+        "mixed_to_coverage": {
+          "gained": 5,
+          "lost": 14,
+          "paired_delta": {
+            "clusters": 80,
+            "denominator": 240.0,
+            "estimate": -0.0375,
+            "iterations": 10000,
+            "lower": -0.075,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": -9.0,
+            "seed": 20260928,
+            "status": "ok",
+            "upper": -0.004166666666666667,
+            "valid_iterations": 10000
+          }
+        },
+        "rebuild-e1_to_rebuild-e3": {
+          "gained": 49,
+          "lost": 5,
+          "paired_delta": {
+            "clusters": 80,
+            "denominator": 240.0,
+            "estimate": 0.18333333333333332,
+            "iterations": 10000,
+            "lower": 0.1290625000000001,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": 44.0,
+            "seed": 20260928,
+            "status": "ok",
+            "upper": 0.24166666666666667,
+            "valid_iterations": 10000
+          }
+        },
+        "rebuild-e3_to_mixed": {
+          "gained": 10,
+          "lost": 14,
+          "paired_delta": {
+            "clusters": 80,
+            "denominator": 240.0,
+            "estimate": -0.016666666666666666,
+            "iterations": 10000,
+            "lower": -0.058333333333333334,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": -4.0,
+            "seed": 20260928,
+            "status": "ok",
+            "upper": 0.025,
+            "valid_iterations": 10000
+          }
+        },
+        "run-3_to_rebuild-e3": {
+          "gained": 116,
+          "lost": 19,
+          "paired_delta": {
+            "clusters": 80,
+            "denominator": 240.0,
+            "estimate": 0.4041666666666667,
+            "iterations": 10000,
+            "lower": 0.32083333333333336,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": 97.0,
+            "seed": 20260928,
+            "status": "ok",
+            "upper": 0.4875,
+            "valid_iterations": 10000
+          }
+        },
+        "seed73-frozen-control_to_rebuild-e3": {
+          "gained": 40,
+          "lost": 5,
+          "paired_delta": {
+            "clusters": 80,
+            "denominator": 240.0,
+            "estimate": 0.14583333333333334,
+            "iterations": 10000,
+            "lower": 0.09166666666666666,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "numerator": 35.0,
+            "seed": 20260928,
+            "status": "ok",
+            "upper": 0.2,
+            "valid_iterations": 10000
+          }
+        }
+      }
+    },
+    "source_hashes": {
+      "coverage": {
+        "long_data_sha256": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9",
+        "long_evidence_sha256": "c0177587a8920e02432681fe7b15592fcc394b06f4f2c65c2f714a5c49b67976",
+        "short_data_sha256": "7bd6d7fc16d1739474350ba4ff25ec9677179611e1fadb2c2f1fa50ae42f1abb",
+        "short_evidence_sha256": "372960d2ae3e3f7b8b051df62f3a592541aefe2f00b9a768a9ac176fa9eba18a"
+      },
+      "mixed": {
+        "long_data_sha256": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9",
+        "long_evidence_sha256": "ecb50eb7302800351264cc4b67d5e0ca59ca950bf8aa6ff6eaa0b2f70a49518a",
+        "short_data_sha256": "7bd6d7fc16d1739474350ba4ff25ec9677179611e1fadb2c2f1fa50ae42f1abb",
+        "short_evidence_sha256": "d87f6e7b09c6a929aa8801a5208b2fc5e9e1163c1a8c03c483b820e46f768ae9"
+      },
+      "rebuild": {
+        "long_data_sha256": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9",
+        "long_evidence_sha256": "8792213246b59836bf679d8765bcb70c2bfe56de7549480b3560eaa2e712597d",
+        "short_data_sha256": "7bd6d7fc16d1739474350ba4ff25ec9677179611e1fadb2c2f1fa50ae42f1abb",
+        "short_evidence_sha256": "e3aaee411cc01818b965e69b513f39d511827d1e9166c55b0f95206a647f6b43"
+      },
+      "seed73-frozen-control": {
+        "short_data_sha256": "7bd6d7fc16d1739474350ba4ff25ec9677179611e1fadb2c2f1fa50ae42f1abb",
+        "short_evidence_sha256": "4ff46808f79a77fa5f11a17ca5637357e8f0452d6928ed498ecc6e81bccc90a4"
+      }
+    }
+  },
+  "scope": "retrospective synthetic validation and public screening comparisons; no new model inference",
+  "statistics": "short Wilson intervals; signed paired scenario-family bootstrap; descriptive McNemar for singleton families",
+  "total_replay_seconds": 6.359
+}

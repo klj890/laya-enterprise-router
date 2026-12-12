@@ -1,0 +1,129 @@
+{
+  "candidate_synthetic_panel": {
+    "manifest": "data/candidate-router-v1/candidate-target-development-v1/manifest.json",
+    "planned_outcome_slots": 1200,
+    "recorded_outcome_slots": 0,
+    "sha256": "870b1fae26777fb8d600d5249464d7ba1258da16eb6a3552891f1464b39fb07a",
+    "split_counts": {
+      "calibration-cert": 0,
+      "calibration-fit": 0,
+      "train": 240,
+      "validation": 60
+    },
+    "verified_data_files": 6
+  },
+  "e3": {
+    "archive_records": "rebuilt, remote verification and CPU smoke match",
+    "checkpoint": "e3-v3-seed73-rebuild",
+    "deployment_ready": false,
+    "local_candidate": "not checked",
+    "model_sha256": "5e1163ae6cd2b40e35d3949c8de5b2a3001c74001b6e2afb4e82dbfd9141af6f",
+    "optimizer_steps": 900,
+    "remote_status": "historical records only",
+    "validation_nll": 0.4470974802970886
+  },
+  "file_audit_seconds": 0.58,
+  "frozen_inputs": {
+    "data-v3-long/train.jsonl": {
+      "bytes": 2032078,
+      "rows": 200,
+      "sha256": "5fdef0fb50b4efbf7e391bb879ffa83dfabe2fc33097ce96df2eb6d4c4fbae45"
+    },
+    "data-v3-long/validation.jsonl": {
+      "bytes": 852945,
+      "rows": 80,
+      "sha256": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9"
+    },
+    "data-v3/train.jsonl": {
+      "bytes": 1410593,
+      "rows": 1200,
+      "sha256": "61a5af9265186fa785d347811fd531d835bd8b40899ff6629175fe6dd81460ea"
+    },
+    "data-v3/validation.jsonl": {
+      "bytes": 287860,
+      "rows": 240,
+      "sha256": "7bd6d7fc16d1739474350ba4ff25ec9677179611e1fadb2c2f1fa50ae42f1abb"
+    }
+  },
+  "handoff_artifacts_sha256": {
+    "README.md": "be2d679d0804074e258500211564ddfac49b8323d310efeac2945fb44d011502",
+    "docs/plans/2026-09-28-rag-routing-precision.md": "dd29ec4f6718c0df99b5c3dab01acd0ab27120324880a0c2a6819db90841f4f0",
+    "docs/plans/2026-09-29-candidate-router-experiment-matrix.md": "30d802af98d82cffa5ad750a9e31ecbc8ea684467cf8ee705e59042788964a3c",
+    "reports/data-v3-card.md": "b82047eb8eb3c843dd5a7d5ce7e555f1722336b9d96b9a3997401bad3af63692",
+    "reports/evaluation-protocol-v3.json": "6656699bcd35440740b41c630db66f5379771ddb500490c377cdbfccf04c3ed2",
+    "reports/evidence/candidate-serial-frontier-development-2026-11-29.json": "efa1f3a4f88af2749e36d3ee9f82f4ec8cd03ba5875895c92108742bee995610",
+    "reports/evidence/candidate-target-prompt-preflight-2026-11-29.json": "0798d85b5333174c6fb3198e05b5cf25ac8406c96febf00845a7e1dec6590a59",
+    "reports/evidence/gliner-external-baseline-development-2026-11-29.json": "aeed3b648fea1d46a5c3f1be66d98ef908ad8586fffb7daff7f19d3cd1265f3f",
+    "reports/evidence/long-candidate-complementarity-development-2026-11-29.json": "3f6685c46f75d5a3fe1e27102e1b3731a7173bb902357e6196b20ee01e7e1b64",
+    "reports/evidence/long-evaluation-support-development-2026-11-29.json": "f87c4216be42834b60b52ec6e4a884fce96f5bab6b8214739c530ba7fda5d9ce",
+    "reports/evidence/rag-development-calibration-2026-11-29.json": "c9250e553f1c275b387a2162aab3de18070fce114729f4ef039ad57a89443d76",
+    "reports/evidence/research-development-regression-2026-11-29.json": "748a1565414e3d23115eb28543a0b7c7c6d14e977f39b44ce327c761f8869af7",
+    "reports/evidence/research-paired-comparisons-2026-11-29.json": "ca9ad4e675d141dd423d2084cf6e6790818c5398464cb687dee68219b63a0308",
+    "reports/evidence/short-fallback-budget-development-2026-11-29.json": "a7979e9b8bdb8b568adeb7d9e34e7fd349e65c535a1bedf612899f504a99c3d3",
+    "reports/model-card-v3.md": "e1ad1b701da5b51b43d1bd59065ba2d6b2d1470093556397879fff62208b0d7f",
+    "reports/thesis-research-summary.md": "4fd9d8e7a42e7b871b5e6805516259e2e6a14c70049bb7a6484748ffb61a033f",
+    "reports/validation-implementation-2026-11-29.md": "ec08ee8d611be90f88164684abdd8914cf8ebb0c9567ee7117f8342c8b3107d7",
+    "requirements.lock.txt": "8ea03ca4272155ae167b3e75cb29e001ee988d92c17f9646cb46d167a518c4ee",
+    "schema.json": "7dcf45a71655f0e2a6b336cf88d701aab79bb7b51090cf05333f27a37950e4ea",
+    "schemas/candidate-router/outcome.schema.json": "d70e452658b7e2fe91f980596db7317953fc6b3333798ccce15e67e68c995dbe",
+    "scripts/audit_candidate_serial_frontier.py": "bb57ee3f35885961a9e916500108d254eff04fe376a1e18ecd07c24bdb677787",
+    "scripts/audit_long_candidate_complementarity.py": "bb6babf91a1a91b22e70f6d705305a657a6b06bc2d1895a41910dd71c2897c10",
+    "scripts/audit_long_evaluation_support.py": "551674111a1c3312b366220d46409993b97f9f6e86f7e71290bc8db3f3f9f0b2",
+    "scripts/audit_research_comparisons.py": "83697ddf8ddc87279c1a9fe7fa3b0570ef060ad99cd792c50b0d8b2e631c2b93",
+    "scripts/audit_research_handoff.py": "849a27e9dba50c31ef8c80bd731ce3d41b1dcfa93821ed3fa45b72d2403f700f",
+    "scripts/prepare_candidate_target_development.py": "aa71b363dc8364b9b865dcb71dc6549b9a6a8ab73cc58274c50893e5c057f550",
+    "scripts/rebuild_e3_candidates.sh": "bb43d53ca6b8440d0d4c133422489c4526baddce2ace16221029a14b0edb6cac",
+    "scripts/run_candidate_target_prompt_preflight.sh": "0c231dcbd08bcac190e946ab9c6eeae6fdb711c8f4435070198049923ba6a6d1",
+    "scripts/run_gliner_external_baseline.sh": "51e64216b0c99bf0ff283c6043e91d719375e2c479d2f5ee43620a43852f58d9",
+    "scripts/transfer_checkpoint.py": "04809b039581b86108c56f4135ef9c4afec9cab99621a9a6d05d498fada57d4b",
+    "scripts/validate_candidate_target_prompt_capacity.py": "170a157ac7af33c6e9ad29701022420a8e5c04e788ca7117d7b8472c7ebcc2e8",
+    "scripts/validate_gliner_external_baseline.py": "4ae9112016b1169ecd797a403fbaeca6cba48bc6c25e1ae15a689187f8258af8",
+    "scripts/validate_long_route.py": "5385d59911163e20c2c34d7b6c54b373c623eeaf8a58bf22e81e492faf23a5c8",
+    "scripts/validate_rag_development_calibration.py": "d6dbd0eb4e09784de95aa21fb7ad91013a0033068065d5b7f854a2ffd7bdd70b",
+    "scripts/validate_short_candidates.py": "0705875133ba095b59a82f747b573bb62d0a915d894f87b4b30c6acb574e7122",
+    "scripts/validate_short_fallback_budget.py": "2b9a8688c35d824cbd967a8ad7f125688ef2c7c48e7cb767d8137a16b44cbce3",
+    "scripts/verify_research_development.py": "7891b592e06eb63a3355ee9b65969ae95b9e4e6beee83b9be90815b9caba95fb",
+    "src/enterprise_router/candidate_matrix.py": "aeff7f57b5f990d962478ebe45900a0e3b137d34d7394209bd84afb6d4c6e887",
+    "src/enterprise_router/long_dispatch.py": "b807f4554319beef0ef02cb55024bda4893dd18d229137e958bc61223226d1cb",
+    "src/enterprise_router/long_route.py": "c3b70b821eb843041651926c495828e4c61d96743961614f75f8d39acccafe07",
+    "src/enterprise_router/replay_metrics.py": "03bd7dccf42c41ee1125d9e01e0f56528909fe688f9f7662c2110cf98bb7b2bf",
+    "src/enterprise_router/runtime.py": "5b61bf96e2ca98c8ea37ef25447acc23000e7753a34656cebe952b786783fc0e",
+    "src/enterprise_router/serve.py": "b0e7c6334af6052133ff6c483b00a08474b4f14180cb3c8f43a68e8b9bda446f",
+    "tests/test_candidate_matrix.py": "e94e3813a7f6495a2a7ed95c88092bd46204cc4a4ca2d98aaf815ccb9a1ae1df",
+    "tests/test_candidate_target_development.py": "20bf172497f8964e4053ab603a1287bdf1811f05776ca98ac57b39d5645c3c43"
+  },
+  "host_architecture": "arm64",
+  "local_api_smoke": {
+    "device": "mps",
+    "first_route_ms": 315.68295800025226,
+    "load_plus_smoke_seconds": 4.60386012500021,
+    "precision": "fp32",
+    "raw_choices": [
+      "retrieve",
+      "clarify"
+    ],
+    "routed_actions": [
+      "retrieve",
+      "clarify"
+    ]
+  },
+  "run3": {
+    "artifact_sha256": {
+      "encoder/config.json": "83f6916d13ef0f556ac461f28308dc2bffa7ebeadee8ec9e2db5812020ea5bb4",
+      "model.safetensors": "bcef88d944f676adfe4f53b1d4d570142c36887954466cd3a6bfc94d4bf880d9",
+      "rl_agent_config.json": "01b0d6eaa128129adfb4ec242c2302e9b870103d4e32bdcad0d2c4e4befcf408",
+      "schema.json": "7dcf45a71655f0e2a6b336cf88d701aab79bb7b51090cf05333f27a37950e4ea",
+      "tokenizer/tokenizer.json": "609d8f4c067cd3950f88594c5a802616cea245823836ef5848ee4fc40aab5b6f",
+      "tokenizer/tokenizer_config.json": "6c6b2d8e3c84ce0e671c129cd6b374b235d6f9863042a5836358d00a89bbb5a1"
+    },
+    "automatic_skip": false,
+    "criteria_order": {
+      "clarify": "\u5f53\u524d\u4efb\u52a1\u6216\u6307\u4ee3\u5bf9\u8c61\u4e0d\u660e\u786e\uff0c\u5df2\u6709\u5bf9\u8bdd\u5386\u53f2\u4e5f\u4e0d\u80fd\u8865\u8db3\uff0c\u9700\u8981\u5148\u6f84\u6e05",
+      "retrieve": "\u81f3\u5c11\u4e00\u90e8\u5206\u7b54\u6848\u4f9d\u8d56\u672c\u4f01\u4e1a\u4e13\u6709\u4ea7\u54c1\u8bf4\u660e\u3001\u5185\u90e8\u5236\u5ea6\u3001\u6d41\u7a0b\u3001\u89c4\u8303\u6216\u5386\u53f2\u77e5\u8bc6\u8d44\u6599\uff0c\u5305\u62ec\u4e0e\u5b9e\u65f6\u67e5\u8be2\u7ed3\u5408\u7684\u4efb\u52a1",
+      "skip": "\u4ec5\u9700\u516c\u5f00\u77e5\u8bc6\u3001\u901a\u7528\u5206\u6790\u3001\u5b9e\u65f6\u5de5\u5177\u67e5\u8be2\uff0c\u6216\u7528\u6237\u63d0\u4f9b\u7684\u6587\u672c\u5df2\u7ecf\u8db3\u4ee5\u5b8c\u6210\u7ffb\u8bd1\u3001\u6539\u5199\u3001\u603b\u7ed3\u7b49\u4efb\u52a1"
+    },
+    "final_resolves_to": "checkpoints/run-3",
+    "policy_sha256": "eb2632a3a28a227bb93adfd451b97d982fde1f27946bed55f27f7e8ccc7eb651"
+  },
+  "scope": "local file audit and historical checkpoint records"
+}

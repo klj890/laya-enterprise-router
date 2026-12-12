@@ -1,0 +1,58 @@
+{
+  "schema_version": "local-hard-candidate-run-plan-v1",
+  "run_id": "hard-seed-v1-l1-qwen35-9b-v1",
+  "status": "frozen_before_execution",
+  "candidate_config_id": "l1-qwen35-9b-bf16-nonthinking",
+  "model_id": "Qwen/Qwen3.5-9B",
+  "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "model_repository_bytes": 19329393661,
+  "transformers_version": "5.17.0",
+  "device": "NVIDIA A100-PCIE-40GB",
+  "precision": "bfloat16",
+  "request_count": 60,
+  "repeat_count": 1,
+  "generation": {
+    "enable_thinking": false,
+    "max_input_tokens": 4096,
+    "max_new_tokens": 128,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "seed": 20260929
+  },
+  "tokenizer_preflight": {
+    "request_count": 60,
+    "minimum_tokens": 124,
+    "mean_tokens": 490.28333333333336,
+    "median_tokens": 288.0,
+    "maximum_tokens": 1802,
+    "over_4096": 0,
+    "tokenizer_config_sha256": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+    "chat_template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+  },
+  "budget": {
+    "max_wall_seconds": 1200,
+    "max_generated_tokens": 7680,
+    "retry_count": 0,
+    "hourly_price": null,
+    "currency": null
+  },
+  "entry_gate": {
+    "source_run_id": "hard-seed-v1-l0-qwen35-4b-v1",
+    "source_strict_pass": 11,
+    "source_semantic_failures": 41,
+    "source_semantic_failure_domain_count": 5,
+    "difficulty_audit": "passed_reference_correctness_and_partition_checks; compare_9b_for_discriminative_value"
+  },
+  "stop_conditions": [
+    "any hard seed audit failure",
+    "any tokenizer input above 4096 tokens",
+    "two same-class infrastructure anomalies in the first ten requests",
+    "more than ten percent timeout, OOM, truncation or execution errors after thirty attempts",
+    "wall clock reaches 1200 seconds"
+  ],
+  "evidence_scope": "hard synthetic development seed, not independent test or production validation",
+  "paid_api_calls": 0
+}

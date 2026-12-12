@@ -1,0 +1,137 @@
+{
+  "method": "supervised_cross_entropy_not_RLCD",
+  "arguments": {
+    "base_model": "/private/tmp/laya-e3-rebuild.2c1Box/e1-v3-seed42-rebuild",
+    "data_dir": "data-v3",
+    "schema": "schema.json",
+    "output": "/private/tmp/laya-e3-rebuild.2c1Box/e3-seed73-frozen-control",
+    "device": "mps",
+    "epochs": 12,
+    "batch_size": 4,
+    "accumulation": 4,
+    "max_len": 256,
+    "head_max_len": 128,
+    "lr": 5e-05,
+    "seed": 73,
+    "patience": 13,
+    "clip_grad": 1.0,
+    "balanced_loss": false,
+    "calibrate_only": false,
+    "candidate_only": true,
+    "unfreeze_last_encoder_layers": 0,
+    "max_steps": 900
+  },
+  "trainable_parameters": 14770945,
+  "optimizer_steps": 900,
+  "best_validation_nll": 0.8306347131729126,
+  "best_epoch": 1,
+  "validation_history": [
+    {
+      "epoch": 1,
+      "validation_nll": 0.8306347131729126,
+      "validation_accuracy": 0.7333333492279053
+    },
+    {
+      "epoch": 2,
+      "validation_nll": 1.0558165311813354,
+      "validation_accuracy": 0.7208333611488342
+    },
+    {
+      "epoch": 3,
+      "validation_nll": 1.0167334079742432,
+      "validation_accuracy": 0.7291666865348816
+    },
+    {
+      "epoch": 4,
+      "validation_nll": 1.0837562084197998,
+      "validation_accuracy": 0.762499988079071
+    },
+    {
+      "epoch": 5,
+      "validation_nll": 1.1060333251953125,
+      "validation_accuracy": 0.7666666507720947
+    },
+    {
+      "epoch": 6,
+      "validation_nll": 1.1597940921783447,
+      "validation_accuracy": 0.7708333134651184
+    },
+    {
+      "epoch": 7,
+      "validation_nll": 1.32301664352417,
+      "validation_accuracy": 0.7749999761581421
+    },
+    {
+      "epoch": 8,
+      "validation_nll": 1.234184741973877,
+      "validation_accuracy": 0.7875000238418579
+    },
+    {
+      "epoch": 9,
+      "validation_nll": 1.5498011112213135,
+      "validation_accuracy": 0.7791666388511658
+    },
+    {
+      "epoch": 10,
+      "validation_nll": 0.9843426942825317,
+      "validation_accuracy": 0.824999988079071
+    },
+    {
+      "epoch": 11,
+      "validation_nll": 1.382849931716919,
+      "validation_accuracy": 0.8125
+    },
+    {
+      "epoch": 12,
+      "validation_nll": 1.4301012754440308,
+      "validation_accuracy": 0.8166666626930237
+    }
+  ],
+  "train_size": 1200,
+  "split_sizes": {
+    "train": 1200,
+    "validation": 240
+  },
+  "class_counts": {
+    "train": {
+      "retrieve": 400,
+      "skip": 400,
+      "clarify": 400
+    },
+    "validation": {
+      "retrieve": 80,
+      "skip": 80,
+      "clarify": 80
+    }
+  },
+  "class_weights": null,
+  "calibration": null,
+  "temperature": 1.0,
+  "test_used": false,
+  "labels": [
+    "retrieve",
+    "skip",
+    "clarify"
+  ],
+  "inference_precision": "fp32",
+  "policy_rounding": "Agent_4_decimals",
+  "training_mode": "candidate_only",
+  "experiment": "E1",
+  "dataset_version": 3,
+  "deployment_ready": false,
+  "calibration_used": false,
+  "selection_metric": "request_weighted_validation_nll",
+  "selection_temperature": 1.0,
+  "source_checkpoint": {
+    "path": "/private/tmp/laya-e3-rebuild.2c1Box/e1-v3-seed42-rebuild",
+    "sha256": {
+      "model.safetensors": "7a22b9306dc43def9a62f309cc1a3e6f5e9b00f85d5a285c5948113fe9191232",
+      "rl_agent_config.json": "4ba162871ef9b90735332da1bad675acbdc7125395c2dceac27b89be93a21fae"
+    }
+  },
+  "challenge_used": false,
+  "unfreeze_last_encoder_layers": 0,
+  "unfrozen_encoder_parameter_names": [],
+  "run_wall_seconds": 720.0579480830347,
+  "wall_seconds": 720.0579480830347
+}

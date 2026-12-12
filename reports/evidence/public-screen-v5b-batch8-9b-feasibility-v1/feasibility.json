@@ -1,0 +1,1033 @@
+{
+  "benchmark_actual_hard_cap_seconds": 900,
+  "budget_gate": "optimized_infeasible",
+  "execution_ready": false,
+  "max_watchdog_seconds": 306,
+  "measurements": [
+    {
+      "batch_size": 8,
+      "finish_reasons": [
+        "length",
+        "length",
+        "length",
+        "length",
+        "length",
+        "length",
+        "length",
+        "length"
+      ],
+      "index": 0,
+      "input_tokens_per_sequence": 64,
+      "output_tokens_per_sequence": 64,
+      "status": "succeeded",
+      "wall_seconds": 2.4762349408119917
+    },
+    {
+      "batch_size": 8,
+      "finish_reasons": [
+        "length",
+        "length",
+        "length",
+        "length",
+        "length",
+        "length",
+        "length",
+        "length"
+      ],
+      "index": 1,
+      "input_tokens_per_sequence": 4096,
+      "output_tokens_per_sequence": 256,
+      "status": "succeeded",
+      "wall_seconds": 12.51915098913014
+    },
+    {
+      "batch_size": 8,
+      "finish_reasons": [
+        "length",
+        "length",
+        "length",
+        "length",
+        "length",
+        "length",
+        "length",
+        "length"
+      ],
+      "index": 2,
+      "input_tokens_per_sequence": 4096,
+      "output_tokens_per_sequence": 1024,
+      "status": "succeeded",
+      "wall_seconds": 40.82384770922363
+    }
+  ],
+  "model_identity": {
+    "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+    "config.json": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+    "model.safetensors.index.json": "26d3539b516be613f39563617cb9d33b3f83d401298125be392c80cefb8f7fe5",
+    "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8"
+  },
+  "paid_api_calls": 0,
+  "plan_file_sha256": "540103b7c3f5ac8149a95351a22e46fb7009d6774d78fed3b669fbcaee8ff568",
+  "plan_sha256": "6af3c1afdb0cf1ae32b3f0a65d68452ac0861cec5336bef2c5ad64fec079f55b",
+  "predicted_model_seconds": 896.2313245423138,
+  "prediction_guarantees_completion": false,
+  "prerequisite_4b_evidence_hashes": {
+    "outcomes.jsonl": "cfac594723e49af3a85e41fbe2a9e773f3e661a0df8e1b82028b4273de7e81b0",
+    "plan.json": "e9f0658fcb88fbcc12ff0d70c3dd1db5fff5bb9119c925149e0ca13690decaa9",
+    "run.json": "9be6c6d3b0f8eb73f5fdc27156642a4194f9611e34d19aa7309010952844298a"
+  },
+  "quality_execution": false,
+  "r_safe_wall_tokens_per_second_per_sequence": 20.44867101788885,
+  "runtime": {
+    "audited_request_count": 120,
+    "constraint_audit": [
+      {
+        "checks": [
+          {
+            "instruction_id": "detectable_format:json_format",
+            "kwargs": {},
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:70c5edcd2f2b68103bdd67bccae0aca797351408ce4858619b314a5ed2b5552a",
+        "witness": "{\"response\": \"the sun and the wind are warm and we will have a good day\"}",
+        "witness_sha256": "d0b57cd232f87217088b6946f2290e052b419ebfaf96ab49ea7b60bd61501e75",
+        "witness_tokens": 19
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "punctuation:no_comma",
+            "kwargs": {},
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:858b0b41eda41e7a617e677c23e542dc281751108fb5b5af79448793a020c890",
+        "witness": "the sun and the wind are warm and we will have a good day",
+        "witness_sha256": "b970ec90ffc066550616d4e3afc757b42acb485adee49a9c61df85ad8a7de222",
+        "witness_tokens": 14
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "change_case:english_lowercase",
+            "kwargs": {},
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:a1718c8420eb825d728cb8fb2d7a275bc6e763a727476b74c64e77076f49f1a3",
+        "witness": "the sun and the wind are warm and we will have a good day",
+        "witness_sha256": "b970ec90ffc066550616d4e3afc757b42acb485adee49a9c61df85ad8a7de222",
+        "witness_tokens": 14
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "startend:quotation",
+            "kwargs": {},
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:63f5270f481ccfa05615d453468013a78e074503a94999b5471c29559f955c58",
+        "witness": "\"the sun and the wind are warm and we will have a good day\"",
+        "witness_sha256": "115c88e28b03247f0e6f90be2c086d06ef98b481da7ece5b0c87f2d5d602c844",
+        "witness_tokens": 16
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "combination:two_responses",
+            "kwargs": {},
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:a598b503713c9cfe101bb00b83d5d521a13e42fec58564569c8e37f841e431ad",
+        "witness": "the sun and the wind are warm and we will have a good day\n******\nthe wind is warm",
+        "witness_sha256": "c002b4ae5474c09032d2705d67faafe36da4721b89f50b09fb20df0cf4b948fd",
+        "witness_tokens": 21
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "combination:two_responses",
+            "kwargs": {},
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:a3facb548607e28245807b333b1a1e51e84f9f8c056a87bd9d9fa7c2f0cb706d",
+        "witness": "the sun and the wind are warm and we will have a good day\n******\nthe wind is warm",
+        "witness_sha256": "c002b4ae5474c09032d2705d67faafe36da4721b89f50b09fb20df0cf4b948fd",
+        "witness_tokens": 21
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "combination:repeat_prompt",
+            "kwargs": {
+              "prompt_to_repeat": "What has a dome but no doors, what has a vault but no money, what has walls but no rooms? What am I? Try to be funny and give me a funny answer."
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:b913b02772279e9ff1b9fc7a675f9090ed6d67820d9f20aa47b13922b73598e3",
+        "witness": "What has a dome but no doors, what has a vault but no money, what has walls but no rooms? What am I? Try to be funny and give me a funny answer.\nthe sun and the wind are warm and we will have a good day",
+        "witness_sha256": "1177308b1f44573ca529080d51f671676ac4643579ad1b6934cbbb186cc44dc5",
+        "witness_tokens": 53
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "keywords:forbidden_words",
+            "kwargs": {
+              "forbidden_words": [
+                "nursery",
+                "storytelling"
+              ]
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:566aba9bf7b1b23e1c84d5751ed570943a2ab8218183564fe98a8505b999a602",
+        "witness": "the sun and the wind are warm and we will have a good day",
+        "witness_sha256": "b970ec90ffc066550616d4e3afc757b42acb485adee49a9c61df85ad8a7de222",
+        "witness_tokens": 14
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "change_case:english_capital",
+            "kwargs": {},
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:90d9361442a72c4c3884dcb803663ba4999930c5f7598c60362818c43da569eb",
+        "witness": "THE SUN AND THE WIND ARE WARM AND WE WILL HAVE A GOOD DAY",
+        "witness_sha256": "3910ced652ea4970e4c6b1dc7fd4547bc40eaad8d54e7094d526ff4eab7fd70b",
+        "witness_tokens": 16
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "detectable_format:title",
+            "kwargs": {},
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:f4f0bb4b9256c7965c002101ef9e017e434c10e97d93a5afa36f601de8ebfe0a",
+        "witness": "<<the warm day>>\nthe sun and the wind are warm and we will have a good day",
+        "witness_sha256": "6ca6a9d37f127b0378a8ae665a5edd2a7174422b72effac0d605ffa5b9947d9d",
+        "witness_tokens": 20
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "detectable_format:title",
+            "kwargs": {},
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:824d07bacdbe641d7a67d00ca3c6d0336ad18fab43f779950dd2c49ba368c28e",
+        "witness": "<<the warm day>>\nthe sun and the wind are warm and we will have a good day",
+        "witness_sha256": "6ca6a9d37f127b0378a8ae665a5edd2a7174422b72effac0d605ffa5b9947d9d",
+        "witness_tokens": 20
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "combination:repeat_prompt",
+            "kwargs": {
+              "prompt_to_repeat": "Rewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\""
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:df8761694d97b7bcb7aa64e404526078adf3f1e0350da39696ba983edc0705c3",
+        "witness": "Rewrite the following sentence in a style that is unusual: \"But when the people of the land came to know that the Philistines had fled, they departed from Saul and went after David.\"\nthe sun and the wind are warm and we will have a good day",
+        "witness_sha256": "ad226b177b8fdf3189999425d1a90005e1344ee45625804c4bb470b22a09c6ad",
+        "witness_tokens": 55
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "detectable_format:number_highlighted_sections",
+            "kwargs": {
+              "num_highlights": 2
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:5e835d564fbc1da078010ac501dd80afadce93fb34bba07930dbe6ee2999a8dd",
+        "witness": "the sun and the wind are warm and we will have a good day *the warm day* *the warm day*",
+        "witness_sha256": "f6d40c033675b31e19c14532fa6fda4105fb29481af54380cd26a545de3cbf2f",
+        "witness_tokens": 24
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "keywords:letter_frequency",
+            "kwargs": {
+              "let_frequency": 5,
+              "let_relation": "at least",
+              "letter": "q"
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:07c019b98be8a1124dc7fe30b01d35718850abad04e39558f29d5b9f412b1ff9",
+        "witness": "qqqqq the sun and the wind are warm and we will have a good day",
+        "witness_sha256": "81daebf796b1ffddb83fd377499e982ef054f530ad35900b6fa60eb6a1bdfdba",
+        "witness_tokens": 17
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "combination:two_responses",
+            "kwargs": {},
+            "passed": true
+          },
+          {
+            "instruction_id": "length_constraints:number_words",
+            "kwargs": {
+              "num_words": 300,
+              "relation": "at least"
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1536,
+        "request_id": "public-screen-v1:ifeval:aba7d9c5305775fc9f43ad34573f3f3742cd18d021fe373c89cb66c0757192ee",
+        "witness": "the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day\n******\nthe wind is warm",
+        "witness_sha256": "e5d88331ed04151068e6858db293eaa9662e9537c3e0b52715b3e24d0d6886d3",
+        "witness_tokens": 315
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "length_constraints:number_paragraphs",
+            "kwargs": {
+              "num_paragraphs": 3
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "keywords:frequency",
+            "kwargs": {
+              "frequency": 1,
+              "keyword": "humming",
+              "relation": "at least"
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:15cfd0a07cc9359fb8d6b632658bac44f2da2ba19178850e5fba1ca630aab296",
+        "witness": "humming the sun and the wind are warm and we will have a good day\n***\nthe sun and the wind are warm and we will have a good day\n***\nthe sun and the wind are warm and we will have a good day",
+        "witness_sha256": "6c8ed2da738fc9a89ea387bb4e9d6f24dafcf3930a1ce7940f3ee9dbe2b2e179",
+        "witness_tokens": 50
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "keywords:forbidden_words",
+            "kwargs": {
+              "forbidden_words": [
+                "bad",
+                "underperform"
+              ]
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "detectable_format:number_bullet_lists",
+            "kwargs": {
+              "num_bullets": 6
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:23b41c9472296807d3d5a157eb1a5101b21822ce4ded5e46061df5638ef055e4",
+        "witness": "* the sun and the wind are warm and we will have a good day\n* the day is warm\n* the day is warm\n* the day is warm\n* the day is warm\n* the day is warm",
+        "witness_sha256": "ef89f82934022d34d14391623445802eefa781bb9a21813155807fb8ef7e9d2e",
+        "witness_tokens": 45
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "keywords:existence",
+            "kwargs": {
+              "keywords": [
+                "friends",
+                "hanson"
+              ]
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "length_constraints:number_words",
+            "kwargs": {
+              "num_words": 50,
+              "relation": "less than"
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:282b050d3cc10968a825f71966d1b2634577c0ad09c653b232ac9c6b34fda73c",
+        "witness": "friends hanson the sun and the wind are warm and we will have a good day",
+        "witness_sha256": "2025fb729732c9fc21a9d25c5eb0da6eb5869f899523cec0f799c64fcd96e5fd",
+        "witness_tokens": 17
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "keywords:frequency",
+            "kwargs": {
+              "frequency": 8,
+              "keyword": "war",
+              "relation": "at least"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "keywords:frequency",
+            "kwargs": {
+              "frequency": 10,
+              "keyword": "peace",
+              "relation": "at least"
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:0016978c0ed867d00bf0cceaf53220a9b21d82fd811cf5e80666cb8dfda6f1dc",
+        "witness": "war war war war war war war war peace peace peace peace peace peace peace peace peace peace the sun and the wind are warm and we will have a good day",
+        "witness_sha256": "c5fba248a7c59d53a045a93abeb8a603d74716ba217f96f08ee0a0856fa94567",
+        "witness_tokens": 32
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "length_constraints:number_paragraphs",
+            "kwargs": {
+              "num_paragraphs": 4
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "keywords:forbidden_words",
+            "kwargs": {
+              "forbidden_words": [
+                "university"
+              ]
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:c0ca372545a655b1ff3d7d567fe49e5becb6f1dfd9ca3bd7f8dee128d04b23a9",
+        "witness": "the sun and the wind are warm and we will have a good day\n***\nthe sun and the wind are warm and we will have a good day\n***\nthe sun and the wind are warm and we will have a good day\n***\nthe sun and the wind are warm and we will have a good day",
+        "witness_sha256": "c6d7986da34345af2e1187ab67f23531a2c605e328fb2fe57640ebec569bde6e",
+        "witness_tokens": 65
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "detectable_format:json_format",
+            "kwargs": {},
+            "passed": true
+          },
+          {
+            "instruction_id": "keywords:forbidden_words",
+            "kwargs": {
+              "forbidden_words": [
+                "key"
+              ]
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:a9dc9b6581806016da17cc15a8ce5fb9208584bd786349b9e6f432e8b76673b7",
+        "witness": "{\"response\": \"the sun and the wind are warm and we will have a good day\"}",
+        "witness_sha256": "d0b57cd232f87217088b6946f2290e052b419ebfaf96ab49ea7b60bd61501e75",
+        "witness_tokens": 19
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "detectable_content:postscript",
+            "kwargs": {
+              "postscript_marker": "P.P.S"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "detectable_format:number_bullet_lists",
+            "kwargs": {
+              "num_bullets": 10
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:76f808770ffcb062ea4e9a47b1f693630cee328bd87b2154ff79138ffb19a4c3",
+        "witness": "* the sun and the wind are warm and we will have a good day\n* the day is warm\n* the day is warm\n* the day is warm\n* the day is warm\n* the day is warm\n* the day is warm\n* the day is warm\n* the day is warm\n* the day is warm\nP.P.S the day is warm",
+        "witness_sha256": "8fd3d91ca605ade89f4aa5a04938ab7ff3adde1eef037436d5eb047915f2fc67",
+        "witness_tokens": 77
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "detectable_content:number_placeholders",
+            "kwargs": {
+              "num_placeholders": 20
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "punctuation:no_comma",
+            "kwargs": {},
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:53ce549b5375a88591be137b9aa95b39f55750b586e10ad068807d609e37175b",
+        "witness": "[user0] [user1] [user2] [user3] [user4] [user5] [user6] [user7] [user8] [user9] [user10] [user11] [user12] [user13] [user14] [user15] [user16] [user17] [user18] [user19] the sun and the wind are warm and we will have a good day",
+        "witness_sha256": "7af39d44f9b2d4550411505dc1344117949b1e30472444e63f005f3dad8e875b",
+        "witness_tokens": 103
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "keywords:letter_frequency",
+            "kwargs": {
+              "let_frequency": 60,
+              "let_relation": "at least",
+              "letter": "c"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "length_constraints:number_words",
+            "kwargs": {
+              "num_words": 201,
+              "relation": "less than"
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:abe36dfd4885a98397d8091365f123e9e1a75c9fa5c3f26bcb094f7eca78cb99",
+        "witness": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc the sun and the wind are warm and we will have a good day",
+        "witness_sha256": "356dbf8ffd26c531b108577523a547ad8e47cdcad0ad204f6ffa05de228ae989",
+        "witness_tokens": 29
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "keywords:existence",
+            "kwargs": {
+              "keywords": [
+                "forests",
+                "riddle"
+              ]
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "punctuation:no_comma",
+            "kwargs": {},
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:dbb32d584afad9f0dcdc9375f0e741729980881f9c2e3694f2295dd4475d9ea5",
+        "witness": "forests riddle the sun and the wind are warm and we will have a good day",
+        "witness_sha256": "1b93fb85108194af75426a02ad25c2a0ff93fbe8c0a69397c462d266e7f63de5",
+        "witness_tokens": 18
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "keywords:frequency",
+            "kwargs": {
+              "frequency": 2,
+              "keyword": "knot",
+              "relation": "at least"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "detectable_format:number_highlighted_sections",
+            "kwargs": {
+              "num_highlights": 2
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:6800ffbf0a0e1950743bdaf3eac42b909e3760d87f37efc50b996e56cc317dd0",
+        "witness": "knot knot the sun and the wind are warm and we will have a good day *the warm day* *the warm day*",
+        "witness_sha256": "f5ed59621abd7bab3ade38fa7602102e37f053072741d397985f23198015b541",
+        "witness_tokens": 27
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "change_case:english_capital",
+            "kwargs": {},
+            "passed": true
+          },
+          {
+            "instruction_id": "keywords:letter_frequency",
+            "kwargs": {
+              "let_frequency": 40,
+              "let_relation": "at least",
+              "letter": "o"
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:47fbde0aac445dd2613ccafb8eb80f9cd989427b1d793f59a7ce5c6dca4ab080",
+        "witness": "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO THE SUN AND THE WIND ARE WARM AND WE WILL HAVE A GOOD DAY",
+        "witness_sha256": "1451cb1bf833391cc7c724e7c5bf95d989a7bac31f57b110e1767068c051f7f0",
+        "witness_tokens": 36
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "change_case:english_lowercase",
+            "kwargs": {},
+            "passed": true
+          },
+          {
+            "instruction_id": "keywords:letter_frequency",
+            "kwargs": {
+              "let_frequency": 8,
+              "let_relation": "at least",
+              "letter": "g"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "detectable_format:title",
+            "kwargs": {},
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:6f87a2bc5d962eba283ae285e2baddc5bc98193c9a0aface6270eb86e7691237",
+        "witness": "<<the warm day>>\ngggggggg the sun and the wind are warm and we will have a good day",
+        "witness_sha256": "607496000113ffa6d190aa74658fb9609485283ac092151b15c0965bf74062ec",
+        "witness_tokens": 24
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "punctuation:no_comma",
+            "kwargs": {},
+            "passed": true
+          },
+          {
+            "instruction_id": "keywords:letter_frequency",
+            "kwargs": {
+              "let_frequency": 1,
+              "let_relation": "less than",
+              "letter": "c"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "length_constraints:number_words",
+            "kwargs": {
+              "num_words": 250,
+              "relation": "at least"
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1536,
+        "request_id": "public-screen-v1:ifeval:3d24dcb0390cb2cf42008d67236dff9ecbd3f23f8f10d021438f13cd36d30364",
+        "witness": "the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day",
+        "witness_sha256": "353514322d8e935cc291b28ae4b3a46f770ce6b7c55e3314c68ca0ae70c01700",
+        "witness_tokens": 252
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "combination:two_responses",
+            "kwargs": {},
+            "passed": true
+          },
+          {
+            "instruction_id": "detectable_format:title",
+            "kwargs": {},
+            "passed": true
+          },
+          {
+            "instruction_id": "punctuation:no_comma",
+            "kwargs": {},
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:172fe366fcba77ecae5125e2ed7cd6d9853628e9241fed9e04597b3f3462357c",
+        "witness": "<<the warm day>>\nthe sun and the wind are warm and we will have a good day\n******\nthe wind is warm",
+        "witness_sha256": "e9e476faf6725bac763de19ec8b8d4318cf747a32956ae408dd11bcca50c3559",
+        "witness_tokens": 27
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "startend:quotation",
+            "kwargs": {},
+            "passed": true
+          },
+          {
+            "instruction_id": "length_constraints:number_words",
+            "kwargs": {
+              "num_words": 600,
+              "relation": "at least"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "startend:quotation",
+            "kwargs": {},
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 3072,
+        "request_id": "public-screen-v1:ifeval:88c1e61a2f1c5e322ff317b2246827277272a3f8f1268b0ef5fae8e7aa1e2615",
+        "witness": "\"the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day\"",
+        "witness_sha256": "e7368e59829f2b222524ee033a9b884cc28f003ab3e3050297d2cdcc80823e2b",
+        "witness_tokens": 604
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "keywords:frequency",
+            "kwargs": {
+              "frequency": 3,
+              "keyword": "forest",
+              "relation": "at least"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "change_case:english_lowercase",
+            "kwargs": {},
+            "passed": true
+          },
+          {
+            "instruction_id": "keywords:existence",
+            "kwargs": {
+              "keywords": [
+                "land",
+                "river"
+              ]
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:0f2c8cef4f6ece0f2f4809ce26fd5688d413a6f2667166b979cd2ec833839430",
+        "witness": "forest forest forest land river the sun and the wind are warm and we will have a good day",
+        "witness_sha256": "4b90060bc572b37e59091e7f4fc492fc7c9eef2ae8e117e99c0aa621034eeb4d",
+        "witness_tokens": 19
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "startend:quotation",
+            "kwargs": {},
+            "passed": true
+          },
+          {
+            "instruction_id": "keywords:frequency",
+            "kwargs": {
+              "frequency": 2,
+              "keyword": "knock",
+              "relation": "at least"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "keywords:existence",
+            "kwargs": {
+              "keywords": [
+                "cat"
+              ]
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:9e6eb325c955517d128ec6b6df741913fc428b000c2b5520f42b89af44c77415",
+        "witness": "\"knock knock cat the sun and the wind are warm and we will have a good day\"",
+        "witness_sha256": "ed17749f559b755da57fd11b515a6f0d82a8e6015c4128a56efa20717d599aad",
+        "witness_tokens": 20
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "length_constraints:number_words",
+            "kwargs": {
+              "num_words": 164,
+              "relation": "at least"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "keywords:letter_frequency",
+            "kwargs": {
+              "let_frequency": 5,
+              "let_relation": "at least",
+              "letter": "c"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "change_case:english_capital",
+            "kwargs": {},
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:1f854431879106d26b66f1537dfea8a3cf639b2f0232b92ade331ab872d8be60",
+        "witness": "CCCCC THE SUN AND THE WIND ARE WARM AND WE WILL HAVE A GOOD DAY THE SUN AND THE WIND ARE WARM AND WE WILL HAVE A GOOD DAY THE SUN AND THE WIND ARE WARM AND WE WILL HAVE A GOOD DAY THE SUN AND THE WIND ARE WARM AND WE WILL HAVE A GOOD DAY THE SUN AND THE WIND ARE WARM AND WE WILL HAVE A GOOD DAY THE SUN AND THE WIND ARE WARM AND WE WILL HAVE A GOOD DAY THE SUN AND THE WIND ARE WARM AND WE WILL HAVE A GOOD DAY THE SUN AND THE WIND ARE WARM AND WE WILL HAVE A GOOD DAY THE SUN AND THE WIND ARE WARM AND WE WILL HAVE A GOOD DAY THE SUN AND THE WIND ARE WARM AND WE WILL HAVE A GOOD DAY THE SUN AND THE WIND ARE WARM AND WE WILL HAVE A GOOD DAY THE SUN AND THE WIND ARE WARM AND WE WILL HAVE A GOOD DAY",
+        "witness_sha256": "e5a1d80fd336833b80075ce6b69b495c3ad7d5d8d21cf60cb9203f4b0c7c0ae2",
+        "witness_tokens": 194
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "length_constraints:number_words",
+            "kwargs": {
+              "num_words": 200,
+              "relation": "less than"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "keywords:frequency",
+            "kwargs": {
+              "frequency": 3,
+              "keyword": "unfortunately",
+              "relation": "at least"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "keywords:frequency",
+            "kwargs": {
+              "frequency": 6,
+              "keyword": "unfortunately",
+              "relation": "less than"
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:27407cd0224a08945086e61e0568c509cb5446d637410b19054fabde074ff808",
+        "witness": "unfortunately unfortunately unfortunately the sun and the wind are warm and we will have a good day",
+        "witness_sha256": "51bdd75adea7ab63507e10b782e97a97673d807f7100cd6d120a52e3eda203d3",
+        "witness_tokens": 18
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "keywords:frequency",
+            "kwargs": {
+              "frequency": 2,
+              "keyword": "hughes",
+              "relation": "less than"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "change_case:english_lowercase",
+            "kwargs": {},
+            "passed": true
+          },
+          {
+            "instruction_id": "length_constraints:number_words",
+            "kwargs": {
+              "num_words": 100,
+              "relation": "at least"
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:3d69c541667003adb73e55c99362ebaba85fded37f44af9d11578a1ce08af1fc",
+        "witness": "the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day",
+        "witness_sha256": "ed34184ef7423542712409d1010b4410bd1eeee4a7e45b094cf3acdee7ef9a64",
+        "witness_tokens": 112
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "length_constraints:number_words",
+            "kwargs": {
+              "num_words": 300,
+              "relation": "at least"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "detectable_format:number_bullet_lists",
+            "kwargs": {
+              "num_bullets": 3
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "detectable_content:postscript",
+            "kwargs": {
+              "postscript_marker": "P.S."
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1536,
+        "request_id": "public-screen-v1:ifeval:12471075ee372ad97c5ec47d57950f3d5643dc2efc3e5790e73b32fb7678b0c5",
+        "witness": "* the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day the sun and the wind are warm and we will have a good day\n* the day is warm\n* the day is warm\nP.S. the day is warm",
+        "witness_sha256": "4025b1ced9d2e8b0978fe78cd595042dbe987739ac5be42948ffa5266b8855df",
+        "witness_tokens": 329
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "detectable_format:number_highlighted_sections",
+            "kwargs": {
+              "num_highlights": 2
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "detectable_format:title",
+            "kwargs": {},
+            "passed": true
+          },
+          {
+            "instruction_id": "detectable_content:postscript",
+            "kwargs": {
+              "postscript_marker": "P.P.S"
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:5d2a6c866d951b12a07e63d30d8eee24e73d5b996068bb44fdb4e1bb18303393",
+        "witness": "<<the warm day>>\nthe sun and the wind are warm and we will have a good day *the warm day* *the warm day*\nP.P.S the day is warm",
+        "witness_sha256": "903eb445f3afbf4af9306540d1c294bc7f7dce9604b68c15c328364a9738381b",
+        "witness_tokens": 38
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "keywords:frequency",
+            "kwargs": {
+              "frequency": 6,
+              "keyword": "might",
+              "relation": "at least"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "change_case:english_lowercase",
+            "kwargs": {},
+            "passed": true
+          },
+          {
+            "instruction_id": "length_constraints:number_paragraphs",
+            "kwargs": {
+              "num_paragraphs": 3
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:820fc3c43a2b4aac3890df2d270612916f10efd921297813293b14b833afa428",
+        "witness": "might might might might might might the sun and the wind are warm and we will have a good day\n***\nthe sun and the wind are warm and we will have a good day\n***\nthe sun and the wind are warm and we will have a good day",
+        "witness_sha256": "b4250b94a18beef628a9fa5256bbc16e0b56580f1b6b4f1e1f6ac19c6059c351",
+        "witness_tokens": 54
+      },
+      {
+        "checks": [
+          {
+            "instruction_id": "keywords:frequency",
+            "kwargs": {
+              "frequency": 2,
+              "keyword": "robber",
+              "relation": "at least"
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "detectable_format:number_bullet_lists",
+            "kwargs": {
+              "num_bullets": 2
+            },
+            "passed": true
+          },
+          {
+            "instruction_id": "keywords:forbidden_words",
+            "kwargs": {
+              "forbidden_words": [
+                "kill",
+                "slaughter",
+                "occupy",
+                "invasion"
+              ]
+            },
+            "passed": true
+          }
+        ],
+        "max_new_tokens": 1024,
+        "request_id": "public-screen-v1:ifeval:073f522d1f040853b21278406608324cd0fdf55f55d32f11bfd45da8424a6984",
+        "witness": "* robber robber the sun and the wind are warm and we will have a good day\n* the day is warm",
+        "witness_sha256": "db1e971aa242f8e26168810f9764fdb6661e5d9083b2e3fdfc28bc21ff91bf56",
+        "witness_tokens": 23
+      }
+    ],
+    "cuda": "13.0",
+    "device": "NVIDIA A100-PCIE-40GB",
+    "input_token_max": 246,
+    "input_token_min": 34,
+    "load_seconds": 28.34548337198794,
+    "model_load_seconds": 27.338931864127517,
+    "precision": "bfloat16",
+    "python": "3.12.4",
+    "sampler_environment": "0",
+    "tokenizer_seconds": 1.006550345569849,
+    "torch": "2.13.0+cu130",
+    "transformers": "5.17.0",
+    "vllm": "0.30.0"
+  },
+  "status": "completed",
+  "version": "public-screen-v5b-batch8-9b-budget-feasibility",
+  "wall_seconds": 137.74119850806892,
+  "weight_sha256": {
+    "model.safetensors-00001-of-00004.safetensors": "db6f444b43d318c92f360a13a25561a6a65b10c0631b8ed305a426dbaa6c380e",
+    "model.safetensors-00002-of-00004.safetensors": "31c7d7e2dd5d207840b31cc59083c8f4c4718959149e0358c0364052bb9a0330",
+    "model.safetensors-00003-of-00004.safetensors": "7ec36ba3a4176a44c3c0876ad80c56a2f70c84bf008d82e9501df642f17dadec",
+    "model.safetensors-00004-of-00004.safetensors": "b62b0c4cd7e44edee103ee8f4fe225f246d5e768e07bfd5f25b63a8aa1fdd0c6"
+  }
+}

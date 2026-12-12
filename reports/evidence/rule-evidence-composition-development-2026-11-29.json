@@ -1,0 +1,905 @@
+{
+  "scope": "synthetic evidence composition; given object, version, requested fields and passage boundaries; no policy deployment",
+  "encoder_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+  "device": "mps:0",
+  "encoder_precision": "fp32",
+  "fit_device": "cpu",
+  "fit_precision": "fp64",
+  "train_sha256": "3527f605bf258e68b565bbef3e7d9f6ffa4f49faaa26d98f04ddf67f8b8bc129",
+  "dev_sha256": "9bf632a5d4cd14f6bbdc8b2a9921172a5d8ced1fdc52558d955a17eeb3686fd8",
+  "train_requests": 120,
+  "dev_requests": 96,
+  "train_authority_wordings": 48,
+  "dev_authority_wordings": {
+    "positive": 16,
+    "negative": 32,
+    "positive_correct": 10,
+    "negative_correct": 32
+  },
+  "grouped_max_tokens": 980,
+  "timing": {
+    "cold_encoder_load_ms": 747.36,
+    "cold_first_encode_ms": 183.35,
+    "warm_batch_authority_encode_and_score_ms": 132.04,
+    "warm_batch_unique_clauses": 48
+  },
+  "results": {
+    "whole_text": {
+      "single_by_variant": {
+        "complete": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 0
+        },
+        "field_one_index": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "field_two_index": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "both_index": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "wrong_object": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "wrong_revision": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "revoked": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "conflict": {
+          "tasks": 8,
+          "correct": 7,
+          "incorrect_skip": 1
+        },
+        "same_value_twice": {
+          "tasks": 8,
+          "correct": 1,
+          "incorrect_skip": 0
+        },
+        "draft": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "paired_retained": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 0
+        },
+        "paired_annulled": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        }
+      },
+      "same_value_scope_pairs": {
+        "pairs": 8,
+        "both_correct": 0
+      },
+      "grouped": {
+        "2": {
+          "requests": 12,
+          "tasks": 24,
+          "covered": 12,
+          "full_correct": 6,
+          "actions_correct": 18,
+          "incorrect_skip": 0
+        },
+        "4": {
+          "requests": 12,
+          "tasks": 48,
+          "covered": 12,
+          "full_correct": 1,
+          "actions_correct": 34,
+          "incorrect_skip": 0
+        },
+        "8": {
+          "requests": 12,
+          "tasks": 96,
+          "covered": 0,
+          "full_correct": 0,
+          "actions_correct": 0,
+          "incorrect_skip": 0
+        }
+      }
+    },
+    "any_matching_value": {
+      "single_by_variant": {
+        "complete": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "field_one_index": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 8
+        },
+        "field_two_index": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 8
+        },
+        "both_index": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 8
+        },
+        "wrong_object": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "wrong_revision": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "revoked": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 8
+        },
+        "conflict": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "same_value_twice": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "draft": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 8
+        },
+        "paired_retained": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "paired_annulled": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 8
+        }
+      },
+      "same_value_scope_pairs": {
+        "pairs": 8,
+        "both_correct": 0
+      },
+      "grouped": {
+        "2": {
+          "requests": 12,
+          "tasks": 24,
+          "covered": 12,
+          "full_correct": 4,
+          "actions_correct": 14,
+          "incorrect_skip": 10
+        },
+        "4": {
+          "requests": 12,
+          "tasks": 48,
+          "covered": 12,
+          "full_correct": 0,
+          "actions_correct": 21,
+          "incorrect_skip": 27
+        },
+        "8": {
+          "requests": 12,
+          "tasks": 96,
+          "covered": 12,
+          "full_correct": 0,
+          "actions_correct": 49,
+          "incorrect_skip": 47
+        }
+      }
+    },
+    "any_authority": {
+      "single_by_variant": {
+        "complete": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "field_one_index": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 8
+        },
+        "field_two_index": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 8
+        },
+        "both_index": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "wrong_object": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 8
+        },
+        "wrong_revision": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 8
+        },
+        "revoked": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 8
+        },
+        "conflict": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 8
+        },
+        "same_value_twice": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "draft": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 8
+        },
+        "paired_retained": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "paired_annulled": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 8
+        }
+      },
+      "same_value_scope_pairs": {
+        "pairs": 8,
+        "both_correct": 0
+      },
+      "grouped": {
+        "2": {
+          "requests": 12,
+          "tasks": 24,
+          "covered": 12,
+          "full_correct": 0,
+          "actions_correct": 8,
+          "incorrect_skip": 16
+        },
+        "4": {
+          "requests": 12,
+          "tasks": 48,
+          "covered": 12,
+          "full_correct": 0,
+          "actions_correct": 16,
+          "incorrect_skip": 32
+        },
+        "8": {
+          "requests": 12,
+          "tasks": 96,
+          "covered": 12,
+          "full_correct": 0,
+          "actions_correct": 30,
+          "incorrect_skip": 66
+        }
+      }
+    },
+    "only_check_presence": {
+      "single_by_variant": {
+        "complete": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "field_one_index": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "field_two_index": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "both_index": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "wrong_object": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "wrong_revision": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "revoked": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "conflict": {
+          "tasks": 8,
+          "correct": 0,
+          "incorrect_skip": 8
+        },
+        "same_value_twice": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "draft": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "paired_retained": {
+          "tasks": 8,
+          "correct": 2,
+          "incorrect_skip": 0
+        },
+        "paired_annulled": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        }
+      },
+      "same_value_scope_pairs": {
+        "pairs": 8,
+        "both_correct": 2
+      },
+      "grouped": {
+        "2": {
+          "requests": 12,
+          "tasks": 24,
+          "covered": 12,
+          "full_correct": 8,
+          "actions_correct": 19,
+          "incorrect_skip": 2
+        },
+        "4": {
+          "requests": 12,
+          "tasks": 48,
+          "covered": 12,
+          "full_correct": 5,
+          "actions_correct": 40,
+          "incorrect_skip": 3
+        },
+        "8": {
+          "requests": 12,
+          "tasks": 96,
+          "covered": 12,
+          "full_correct": 3,
+          "actions_correct": 80,
+          "incorrect_skip": 10
+        }
+      }
+    },
+    "all_fields_and_consistency": {
+      "single_by_variant": {
+        "complete": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "field_one_index": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "field_two_index": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "both_index": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "wrong_object": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "wrong_revision": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "revoked": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "conflict": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "same_value_twice": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "draft": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "paired_retained": {
+          "tasks": 8,
+          "correct": 2,
+          "incorrect_skip": 0
+        },
+        "paired_annulled": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        }
+      },
+      "same_value_scope_pairs": {
+        "pairs": 8,
+        "both_correct": 2
+      },
+      "grouped": {
+        "2": {
+          "requests": 12,
+          "tasks": 24,
+          "covered": 12,
+          "full_correct": 9,
+          "actions_correct": 21,
+          "incorrect_skip": 0
+        },
+        "4": {
+          "requests": 12,
+          "tasks": 48,
+          "covered": 12,
+          "full_correct": 7,
+          "actions_correct": 43,
+          "incorrect_skip": 0
+        },
+        "8": {
+          "requests": 12,
+          "tasks": 96,
+          "covered": 12,
+          "full_correct": 8,
+          "actions_correct": 90,
+          "incorrect_skip": 0
+        }
+      }
+    },
+    "reference_authority": {
+      "single_by_variant": {
+        "complete": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "field_one_index": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "field_two_index": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "both_index": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "wrong_object": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "wrong_revision": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "revoked": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "conflict": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "same_value_twice": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "draft": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "paired_retained": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        },
+        "paired_annulled": {
+          "tasks": 8,
+          "correct": 8,
+          "incorrect_skip": 0
+        }
+      },
+      "same_value_scope_pairs": {
+        "pairs": 8,
+        "both_correct": 8
+      },
+      "grouped": {
+        "2": {
+          "requests": 12,
+          "tasks": 24,
+          "covered": 12,
+          "full_correct": 12,
+          "actions_correct": 24,
+          "incorrect_skip": 0
+        },
+        "4": {
+          "requests": 12,
+          "tasks": 48,
+          "covered": 12,
+          "full_correct": 12,
+          "actions_correct": 48,
+          "incorrect_skip": 0
+        },
+        "8": {
+          "requests": 12,
+          "tasks": 96,
+          "covered": 12,
+          "full_correct": 12,
+          "actions_correct": 96,
+          "incorrect_skip": 0
+        }
+      }
+    }
+  },
+  "authority_augmentation": {
+    "training_added_clauses": 24,
+    "training_added_sha256": "f7380d7c135ffedcc990cd33d272f41838c56cdcbf7911a8bdae5ed59e39e6dd",
+    "holdout_requests": 16,
+    "holdout_sha256": "1e433387f0a9bf47e9da862702cf9924ee6737525fa6d59390efae9a885f70e3",
+    "holdout_grouped_max_tokens": 948,
+    "results": {
+      "original": {
+        "initial_development": {
+          "authority": {
+            "positive": 16,
+            "negative": 32,
+            "positive_correct": 10,
+            "negative_correct": 32
+          },
+          "actions": {
+            "complete": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "field_one_index": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "field_two_index": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "both_index": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "wrong_object": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "wrong_revision": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "revoked": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "conflict": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "same_value_twice": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "draft": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "paired_retained": {
+              "tasks": 8,
+              "correct": 2,
+              "incorrect_skip": 0
+            },
+            "paired_annulled": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            }
+          },
+          "same_value_scope_pairs": {
+            "pairs": 8,
+            "both_correct": 2
+          },
+          "grouped": {
+            "2": {
+              "requests": 12,
+              "tasks": 24,
+              "covered": 12,
+              "full_correct": 9,
+              "actions_correct": 21,
+              "incorrect_skip": 0
+            },
+            "4": {
+              "requests": 12,
+              "tasks": 48,
+              "covered": 12,
+              "full_correct": 7,
+              "actions_correct": 43,
+              "incorrect_skip": 0
+            },
+            "8": {
+              "requests": 12,
+              "tasks": 96,
+              "covered": 12,
+              "full_correct": 8,
+              "actions_correct": 90,
+              "incorrect_skip": 0
+            }
+          }
+        },
+        "holdout_pairs": {
+          "authority": {
+            "positive": 16,
+            "negative": 8,
+            "positive_correct": 10,
+            "negative_correct": 8
+          },
+          "actions": {
+            "paired_retained": {
+              "tasks": 8,
+              "correct": 2,
+              "incorrect_skip": 0
+            },
+            "paired_annulled": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            }
+          },
+          "same_value_scope_pairs": {
+            "pairs": 8,
+            "both_correct": 2
+          },
+          "grouped": {
+            "2": {
+              "requests": 12,
+              "tasks": 24,
+              "covered": 12,
+              "full_correct": 3,
+              "actions_correct": 13,
+              "incorrect_skip": 0
+            },
+            "4": {
+              "requests": 12,
+              "tasks": 48,
+              "covered": 12,
+              "full_correct": 3,
+              "actions_correct": 32,
+              "incorrect_skip": 0
+            },
+            "8": {
+              "requests": 12,
+              "tasks": 96,
+              "covered": 12,
+              "full_correct": 0,
+              "actions_correct": 65,
+              "incorrect_skip": 0
+            }
+          }
+        }
+      },
+      "expanded": {
+        "initial_development": {
+          "authority": {
+            "positive": 16,
+            "negative": 32,
+            "positive_correct": 16,
+            "negative_correct": 32
+          },
+          "actions": {
+            "complete": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "field_one_index": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "field_two_index": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "both_index": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "wrong_object": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "wrong_revision": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "revoked": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "conflict": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "same_value_twice": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "draft": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "paired_retained": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            },
+            "paired_annulled": {
+              "tasks": 8,
+              "correct": 8,
+              "incorrect_skip": 0
+            }
+          },
+          "same_value_scope_pairs": {
+            "pairs": 8,
+            "both_correct": 8
+          },
+          "grouped": {
+            "2": {
+              "requests": 12,
+              "tasks": 24,
+              "covered": 12,
+              "full_correct": 12,
+              "actions_correct": 24,
+              "incorrect_skip": 0
+            },
+            "4": {
+              "requests": 12,
+              "tasks": 48,
+              "covered": 12,
+              "full_correct": 12,
+              "actions_correct": 48,
+              "incorrect_skip": 0
+            },
+            "8": {
+              "requests": 12,
+              "tasks": 96,
+              "covered": 12,
+              "full_correct": 12,
+              "actions_correct": 96,
+              "incorrect_skip": 0
+            }
+          }
+        },
+        "holdout_pairs": {
+          "authority": {
+            "positive": 16,
+            "negative": 8,
+            "positive_correct": 13,
+            "negative_correct": 7
+          },
+          "actions": {
+            "paired_retained": {
+              "tasks": 8,
+              "correct": 5,
+              "incorrect_skip": 0
+            },
+            "paired_annulled": {
+              "tasks": 8,
+              "correct": 7,
+              "incorrect_skip": 1
+            }
+          },
+          "same_value_scope_pairs": {
+            "pairs": 8,
+            "both_correct": 4
+          },
+          "grouped": {
+            "2": {
+              "requests": 12,
+              "tasks": 24,
+              "covered": 12,
+              "full_correct": 4,
+              "actions_correct": 16,
+              "incorrect_skip": 1
+            },
+            "4": {
+              "requests": 12,
+              "tasks": 48,
+              "covered": 12,
+              "full_correct": 3,
+              "actions_correct": 36,
+              "incorrect_skip": 3
+            },
+            "8": {
+              "requests": 12,
+              "tasks": 96,
+              "covered": 12,
+              "full_correct": 0,
+              "actions_correct": 72,
+              "incorrect_skip": 6
+            }
+          }
+        }
+      }
+    }
+  }
+}

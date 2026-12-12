@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "verifier_id",
+    "request_id",
+    "expected",
+    "kind"
+  ],
+  "properties": {
+    "verifier_id": {
+      "type": "string",
+      "pattern": "^bridge-seed-v1-"
+    },
+    "request_id": {
+      "type": "string",
+      "pattern": "^bridge-seed-v1-"
+    },
+    "kind": {
+      "const": "strict_json_exact_v1"
+    },
+    "expected": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "answer"
+      ],
+      "properties": {
+        "answer": {
+          "oneOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 32,
+              "pattern": "^[A-Za-z0-9_]+$"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

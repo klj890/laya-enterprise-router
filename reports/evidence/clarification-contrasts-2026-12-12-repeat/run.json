@@ -1,0 +1,40 @@
+{
+  "study": "clarification-contrasts",
+  "start": "2026-12-12T16:31:53.687+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_clarification_contrasts.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/clarification-contrasts-2026-12-12-repeat/results.json"
+  ],
+  "cwd": "project root",
+  "environment": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "runner_sha256": "1600e22a05669bdaaf0db75231db4d8c09cbcc2c71d1d3ca9e03aad8bfdcc7f6",
+  "code_sha256": "85eb9e43f40c60f806310e3fae0b6d03aeef234400d2004679035b2ba996b4a0",
+  "plan_sha256": "c5db7a3bd067c50d2d501177c4b1335b7adcaf9cdb778209a7a6aa5373bb6f91",
+  "os": "Darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "python": "3.13.2",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.17.0",
+    "numpy": "2.5.3",
+    "laya": "0.3.21",
+    "tokenizers": "0.23.2"
+  },
+  "mps_available": true,
+  "returncode": 0,
+  "stdout": "plain_pooled 33 31 41\nplain_routed 31 32 37\nplain_both 31 31 37\npair_pooled 34 31 43\npair_routed 35 32 50\npair_both 36 31 50\nvariance_pooled 37 31 50\nvariance_routed 37 32 53\nvariance_both 37 31 53\ncombined_pooled 38 31 61\ncombined_routed 38 32 61\ncombined_both 38 31 61\n",
+  "stderr": "\nLoading weights:   0%|          | 0/199 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 199/199 [00:00<00:00, 18168.62it/s]\n",
+  "result_sha256": "8a70299116b318319567953c6bc4e67a6c8a6236b0c9553b7c0eace2fe38bea4",
+  "finish": "2026-12-12T16:32:11.809+08:00",
+  "process_seconds": 18.110730749998766
+}

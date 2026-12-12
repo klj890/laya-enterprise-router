@@ -1,0 +1,263 @@
+{
+  "scope": "raw logits, fixed authored development pairs, no external calls",
+  "context_pairs_sha256": "1cad6af8ec4b625e7d38228eace1e3e493bafb96bd0c6d583d8202521d4dfff6",
+  "device": "mps",
+  "precision": "fp32",
+  "within_request_batch_size": 2,
+  "torch_intraop_threads": 5,
+  "runs": [
+    {
+      "checkpoint": "run-3",
+      "sha256": "bcef88d944f676adfe4f53b1d4d570142c36887954466cd3a6bfc94d4bf880d9",
+      "results": {
+        "joint": {
+          "pairs": 6,
+          "both_correct": 0,
+          "action_changed": 3,
+          "results": {
+            "refund_credit": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "bench_operating_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "reader_inventory": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "round_assignment": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "skip",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "reception_status": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "instrument_grade": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "clarify",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            }
+          },
+          "all_task_actions_correct": 13,
+          "all_task_actions_total": 24
+        },
+        "task_only": {
+          "pairs": 6,
+          "both_correct": 0,
+          "action_changed": 0,
+          "results": {
+            "refund_credit": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "bench_operating_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "reader_inventory": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "round_assignment": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "reception_status": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "instrument_grade": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            }
+          },
+          "all_task_actions_correct": 6,
+          "all_task_actions_total": 24
+        },
+        "joint_history": {
+          "pairs": 6,
+          "both_correct": 1,
+          "action_changed": 4,
+          "results": {
+            "refund_credit": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "bench_operating_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "reader_inventory": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "skip"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            },
+            "round_assignment": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "skip",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "reception_status": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "instrument_grade": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "clarify",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            }
+          },
+          "all_task_actions_correct": 16,
+          "all_task_actions_total": 24
+        }
+      },
+      "relocation": {
+        "focus_rows": 12,
+        "invariant_focus_actions": 10
+      }
+    }
+  ]
+}

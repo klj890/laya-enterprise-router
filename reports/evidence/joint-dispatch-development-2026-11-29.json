@@ -1,0 +1,338 @@
+{
+  "scope": "real checkpoint routing and synthetic retrieval, tool, generation, verification, retry, and pricing fixtures",
+  "checkpoint_sha256": "bcef88d944f676adfe4f53b1d4d570142c36887954466cd3a6bfc94d4bf880d9",
+  "device": "mps",
+  "precision": "fp32",
+  "simulated_generation_unit_cost": 20,
+  "fixtures": {
+    "verified_eight": {
+      "tasks": [
+        {
+          "status": "completed",
+          "candidate_config_id": "low",
+          "stage": "completion",
+          "subtask_id": "1"
+        },
+        {
+          "status": "completed",
+          "candidate_config_id": "low",
+          "stage": "completion",
+          "subtask_id": "2"
+        },
+        {
+          "status": "completed",
+          "candidate_config_id": "low",
+          "stage": "completion",
+          "subtask_id": "3"
+        },
+        {
+          "status": "completed",
+          "candidate_config_id": "low",
+          "stage": "completion",
+          "subtask_id": "4"
+        },
+        {
+          "status": "completed",
+          "candidate_config_id": "low",
+          "stage": "completion",
+          "subtask_id": "5"
+        },
+        {
+          "status": "completed",
+          "candidate_config_id": "low",
+          "stage": "completion",
+          "subtask_id": "6"
+        },
+        {
+          "status": "completed",
+          "candidate_config_id": "low",
+          "stage": "completion",
+          "subtask_id": "7"
+        },
+        {
+          "status": "completed",
+          "candidate_config_id": "low",
+          "stage": "completion",
+          "subtask_id": "8"
+        }
+      ],
+      "request_completed": true,
+      "retrieval_dispatches": 2,
+      "tool_dispatches": 1,
+      "generation_budget": 200,
+      "generation_cost_with_retries": 180,
+      "events": {
+        "generation_attempts": 9,
+        "retry_attempts": 1,
+        "generation_timeouts": 1,
+        "verified": 8,
+        "verification_failures": 0,
+        "budget_unassigned": 0
+      },
+      "simulated_costs": {
+        "router": 0,
+        "retrieval": 20,
+        "tools": 5,
+        "generation": 160,
+        "verification": 16,
+        "retry": 20
+      },
+      "simulated_cost_total": 221,
+      "local_elapsed_ms": 0.4584590205922723,
+      "fixture_stage_sums_ms": {
+        "retrieval_sum_ms": 0.0027919886633753777,
+        "selection_sum_ms": 0.08054199861362576,
+        "generation_sum_ms": 0.03571086563169956,
+        "verification_sum_ms": 0.07133116014301777,
+        "tool_sum_ms": 0.0005830079317092896
+      }
+    },
+    "source_and_completion_failures": {
+      "tasks": [
+        {
+          "status": "failed",
+          "reason": "verification_failed",
+          "stage": "completion",
+          "subtask_id": "1"
+        },
+        {
+          "status": "completed",
+          "candidate_config_id": "low",
+          "stage": "completion",
+          "subtask_id": "2"
+        },
+        {
+          "status": "timeout",
+          "stage": "retrieval",
+          "subtask_id": "3"
+        },
+        {
+          "status": "dependency_blocked",
+          "subtask_id": "4"
+        },
+        {
+          "status": "dependency_blocked",
+          "subtask_id": "5"
+        },
+        {
+          "status": "awaiting_input",
+          "subtask_id": "6"
+        },
+        {
+          "status": "handoff",
+          "subtask_id": "7"
+        }
+      ],
+      "request_completed": false,
+      "retrieval_dispatches": 2,
+      "tool_dispatches": 0,
+      "generation_budget": 200,
+      "generation_cost_with_retries": 40,
+      "events": {
+        "generation_attempts": 2,
+        "retry_attempts": 0,
+        "generation_timeouts": 0,
+        "verified": 1,
+        "verification_failures": 1,
+        "budget_unassigned": 0
+      },
+      "simulated_costs": {
+        "router": 0,
+        "retrieval": 20,
+        "tools": 0,
+        "generation": 40,
+        "verification": 4,
+        "retry": 0
+      },
+      "simulated_cost_total": 64,
+      "local_elapsed_ms": 0.17887505237013102,
+      "fixture_stage_sums_ms": {
+        "retrieval_sum_ms": 0.0029579969123005867,
+        "selection_sum_ms": 0.019791012164205313,
+        "generation_sum_ms": 0.005709065590053797,
+        "verification_sum_ms": 0.015541969332844019
+      }
+    },
+    "budget_exhaustion": {
+      "tasks": [
+        {
+          "status": "completed",
+          "candidate_config_id": "low",
+          "stage": "completion",
+          "subtask_id": "1"
+        },
+        {
+          "status": "abstained",
+          "reason": "generation_budget_exhausted",
+          "stage": "completion",
+          "subtask_id": "2"
+        },
+        {
+          "status": "dependency_blocked",
+          "subtask_id": "3"
+        }
+      ],
+      "request_completed": false,
+      "retrieval_dispatches": 0,
+      "tool_dispatches": 0,
+      "generation_budget": 25,
+      "generation_cost_with_retries": 20,
+      "events": {
+        "generation_attempts": 1,
+        "retry_attempts": 0,
+        "generation_timeouts": 0,
+        "verified": 1,
+        "verification_failures": 0,
+        "budget_unassigned": 1
+      },
+      "simulated_costs": {
+        "router": 0,
+        "retrieval": 0,
+        "tools": 0,
+        "generation": 20,
+        "verification": 2,
+        "retry": 0
+      },
+      "simulated_cost_total": 22,
+      "local_elapsed_ms": 0.04012498538941145,
+      "fixture_stage_sums_ms": {
+        "selection_sum_ms": 0.01187401358038187,
+        "generation_sum_ms": 0.003207998815923929,
+        "verification_sum_ms": 0.006875023245811462
+      }
+    },
+    "retry_exhaustion": {
+      "tasks": [
+        {
+          "status": "timeout",
+          "reason": "generation_budget_exhausted",
+          "stage": "completion",
+          "subtask_id": "1"
+        },
+        {
+          "status": "dependency_blocked",
+          "subtask_id": "2"
+        }
+      ],
+      "request_completed": false,
+      "retrieval_dispatches": 0,
+      "tool_dispatches": 0,
+      "generation_budget": 25,
+      "generation_cost_with_retries": 20,
+      "events": {
+        "generation_attempts": 1,
+        "retry_attempts": 0,
+        "generation_timeouts": 1,
+        "verified": 0,
+        "verification_failures": 0,
+        "budget_unassigned": 1
+      },
+      "simulated_costs": {
+        "router": 0,
+        "retrieval": 0,
+        "tools": 0,
+        "generation": 20,
+        "verification": 0,
+        "retry": 0
+      },
+      "simulated_cost_total": 20,
+      "local_elapsed_ms": 0.018708989955484867,
+      "fixture_stage_sums_ms": {
+        "selection_sum_ms": 0.008417002391070127
+      }
+    },
+    "tool_timeout": {
+      "tasks": [
+        {
+          "status": "timeout",
+          "stage": "tool",
+          "subtask_id": "1"
+        },
+        {
+          "status": "dependency_blocked",
+          "subtask_id": "2"
+        }
+      ],
+      "request_completed": false,
+      "retrieval_dispatches": 0,
+      "tool_dispatches": 1,
+      "generation_budget": 200,
+      "generation_cost_with_retries": 0,
+      "events": {
+        "generation_attempts": 0,
+        "retry_attempts": 0,
+        "generation_timeouts": 0,
+        "verified": 0,
+        "verification_failures": 0,
+        "budget_unassigned": 0
+      },
+      "simulated_costs": {
+        "router": 0,
+        "retrieval": 0,
+        "tools": 5,
+        "generation": 0,
+        "verification": 0,
+        "retry": 0
+      },
+      "simulated_cost_total": 5,
+      "local_elapsed_ms": 0.009958050213754177,
+      "fixture_stage_sums_ms": {
+        "tool_sum_ms": 0.0010830117389559746
+      }
+    }
+  },
+  "real_checkpoint_route": {
+    "raw_choices": [
+      "retrieve",
+      "clarify"
+    ],
+    "routed_actions": [
+      "retrieve",
+      "clarify"
+    ],
+    "routing_ms": 335.968833998777,
+    "synthetic_downstream": {
+      "tasks": [
+        {
+          "status": "completed",
+          "candidate_config_id": "low",
+          "stage": "completion",
+          "subtask_id": "subtask-1"
+        },
+        {
+          "status": "awaiting_input",
+          "subtask_id": "subtask-2"
+        }
+      ],
+      "request_completed": false,
+      "retrieval_dispatches": 1,
+      "tool_dispatches": 0,
+      "generation_budget": 60,
+      "generation_cost_with_retries": 20,
+      "events": {
+        "generation_attempts": 1,
+        "retry_attempts": 0,
+        "generation_timeouts": 0,
+        "verified": 1,
+        "verification_failures": 0,
+        "budget_unassigned": 0
+      },
+      "simulated_costs": {
+        "router": 0,
+        "retrieval": 10,
+        "tools": 0,
+        "generation": 20,
+        "verification": 2,
+        "retry": 0
+      },
+      "simulated_cost_total": 32,
+      "local_elapsed_ms": 0.2678340533748269,
+      "fixture_stage_sums_ms": {
+        "retrieval_sum_ms": 0.0038750004023313522,
+        "selection_sum_ms": 0.0392080401070416,
+        "generation_sum_ms": 0.011625001206994057,
+        "verification_sum_ms": 0.028916983865201473
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "study": "evidence-gate",
+  "start": "2026-12-12T15:55:01.055+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_evidence_gate.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/evidence-gate-2026-12-12-repeat/results.json"
+  ],
+  "cwd": "project root",
+  "environment": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "runner_sha256": "1600e22a05669bdaaf0db75231db4d8c09cbcc2c71d1d3ca9e03aad8bfdcc7f6",
+  "code_sha256": "9a114448334383d48736e0de71ea519c0be3d7b5ab6e075b61df60225d0387ed",
+  "plan_sha256": "55921b43588817569511b60420ce894916ae26204cfc689816dd259ff50cf8dd",
+  "os": "Darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "python": "3.13.2",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.17.0",
+    "numpy": "2.5.3",
+    "laya": "0.3.21",
+    "tokenizers": "0.23.2"
+  },
+  "mps_available": true,
+  "returncode": 0,
+  "stdout": "body 24 0 0\ntask 31 16 96\nbackground 14 11 186\njoint 37 14 43\nexpanded 50 12 21\nboth 51 12 18\ncos_crossed 50 9 23\ncos_relation 37 2 0\ntask_cos 51 9 14\n",
+  "stderr": "\nLoading weights:   0%|          | 0/199 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 199/199 [00:00<00:00, 16496.69it/s]\n",
+  "result_sha256": "d5ad0de4e35e9165e7c56f2ecd89dec6e4b2eb6d9e6acffc2b068a756a82a53b",
+  "finish": "2026-12-12T15:55:25.808+08:00",
+  "process_seconds": 24.739453958000013
+}

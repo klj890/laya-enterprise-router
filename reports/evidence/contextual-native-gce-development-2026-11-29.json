@@ -1,0 +1,442 @@
+{
+  "scope": "raw logits, fixed authored development pairs, no external calls",
+  "context_pairs_sha256": "e339471c8e3ce5a134d58fc9e6199840cf590ae096fbf4154754bf0e32ab3151",
+  "device": "cpu",
+  "precision": "fp32",
+  "within_request_batch_size": 2,
+  "torch_intraop_threads": 2,
+  "runs": [
+    {
+      "checkpoint": "run-3",
+      "sha256": "bcef88d944f676adfe4f53b1d4d570142c36887954466cd3a6bfc94d4bf880d9",
+      "results": {
+        "joint": {
+          "pairs": 8,
+          "both_correct": 1,
+          "action_changed": 3,
+          "results": {
+            "archive_policy": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "oncall_policy": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "skip"
+              ],
+              "both_correct": true,
+              "action_changed": true
+            },
+            "expense_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "queue_selection": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "workspace_selection": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "contract_scope": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "skip",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": true
+            },
+            "release_scope": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "review_threshold": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            }
+          },
+          "all_task_actions_correct": 16,
+          "all_task_actions_total": 32
+        },
+        "task_only": {
+          "pairs": 8,
+          "both_correct": 0,
+          "action_changed": 0,
+          "results": {
+            "archive_policy": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "oncall_policy": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "expense_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "queue_selection": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "workspace_selection": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "contract_scope": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "release_scope": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "review_threshold": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "skip",
+                "skip"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            }
+          },
+          "all_task_actions_correct": 6,
+          "all_task_actions_total": 32
+        }
+      }
+    },
+    {
+      "checkpoint": "e3-v3-seed73-rebuild",
+      "sha256": "5e1163ae6cd2b40e35d3949c8de5b2a3001c74001b6e2afb4e82dbfd9141af6f",
+      "results": {
+        "joint": {
+          "pairs": 8,
+          "both_correct": 0,
+          "action_changed": 0,
+          "results": {
+            "archive_policy": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "oncall_policy": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "expense_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "queue_selection": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "workspace_selection": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "contract_scope": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "release_scope": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "review_threshold": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            }
+          },
+          "all_task_actions_correct": 7,
+          "all_task_actions_total": 32
+        },
+        "task_only": {
+          "pairs": 8,
+          "both_correct": 0,
+          "action_changed": 0,
+          "results": {
+            "archive_policy": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "oncall_policy": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "expense_rule": {
+              "gold": [
+                "skip",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "queue_selection": {
+              "gold": [
+                "skip",
+                "clarify"
+              ],
+              "predicted": [
+                "retrieve",
+                "retrieve"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "workspace_selection": {
+              "gold": [
+                "clarify",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "contract_scope": {
+              "gold": [
+                "retrieve",
+                "clarify"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "release_scope": {
+              "gold": [
+                "clarify",
+                "retrieve"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            },
+            "review_threshold": {
+              "gold": [
+                "retrieve",
+                "skip"
+              ],
+              "predicted": [
+                "clarify",
+                "clarify"
+              ],
+              "both_correct": false,
+              "action_changed": false
+            }
+          },
+          "all_task_actions_correct": 3,
+          "all_task_actions_total": 32
+        }
+      }
+    }
+  ]
+}

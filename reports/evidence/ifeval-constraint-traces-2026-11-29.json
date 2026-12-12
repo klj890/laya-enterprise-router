@@ -1,0 +1,162 @@
+{
+  "scope": "mechanical checker traces; original outcomes unchanged",
+  "bundle_sha256": "29420a5769f0aaf44381052b31366c8354c0c9ac73a12dcdf85a0e20180787fa",
+  "traces": [
+    {
+      "request_id": "public-screen-v1:ifeval:f4f0bb4b9256c7965c002101ef9e017e434c10e97d93a5afa36f601de8ebfe0a",
+      "sequence_index": 9,
+      "review_status": "pending_human",
+      "results": {
+        "four": {
+          "finish_reason": "length",
+          "response_sha256": "2338dd75f7e8541f87e66f31c8a0f31d556fc4cfb490ca05d39a2b137e28504d",
+          "constraints": [
+            {
+              "instruction_id": "detectable_format:title",
+              "passed": true
+            }
+          ],
+          "original_failure": "truncation"
+        },
+        "nine": {
+          "finish_reason": "length",
+          "response_sha256": "4028948fda2999d17c8246349c1d7b03ba8faa9e4cb08acf86c73d1a2e038291",
+          "constraints": [
+            {
+              "instruction_id": "detectable_format:title",
+              "passed": true
+            }
+          ],
+          "original_failure": "truncation"
+        }
+      }
+    },
+    {
+      "request_id": "public-screen-v1:ifeval:abe36dfd4885a98397d8091365f123e9e1a75c9fa5c3f26bcb094f7eca78cb99",
+      "sequence_index": 23,
+      "review_status": "pending_human",
+      "results": {
+        "four": {
+          "finish_reason": "length",
+          "response_sha256": "1fe1e8b3a92e068816e4e8ccd5917aa56f96f1342ac5ff02978b9d2c971b294f",
+          "constraints": [
+            {
+              "instruction_id": "keywords:letter_frequency",
+              "passed": true
+            },
+            {
+              "instruction_id": "length_constraints:number_words",
+              "passed": false
+            }
+          ],
+          "original_failure": "truncation"
+        },
+        "nine": {
+          "finish_reason": "length",
+          "response_sha256": "3abc94a93a42d0eee5c8dda0315f9f1343e2ba36b552ab512c435fd4989c1ac6",
+          "constraints": [
+            {
+              "instruction_id": "keywords:letter_frequency",
+              "passed": true
+            },
+            {
+              "instruction_id": "length_constraints:number_words",
+              "passed": true
+            }
+          ],
+          "original_failure": "truncation"
+        }
+      }
+    },
+    {
+      "request_id": "public-screen-v1:ifeval:3d24dcb0390cb2cf42008d67236dff9ecbd3f23f8f10d021438f13cd36d30364",
+      "sequence_index": 28,
+      "review_status": "pending_human",
+      "results": {
+        "four": {
+          "finish_reason": "stop",
+          "response_sha256": "6bd852e1a692041e48995657fa96cc262fd13048ac2cd15afa9b137c1e7cf658",
+          "constraints": [
+            {
+              "instruction_id": "punctuation:no_comma",
+              "passed": true
+            },
+            {
+              "instruction_id": "keywords:letter_frequency",
+              "passed": false
+            },
+            {
+              "instruction_id": "length_constraints:number_words",
+              "passed": true
+            }
+          ],
+          "original_failure": "strict_mismatch"
+        },
+        "nine": {
+          "finish_reason": "stop",
+          "response_sha256": "dbfc57b58b759829e035aaa482cbb6094d2c0a1f41ec98ee6a745d40952e420d",
+          "constraints": [
+            {
+              "instruction_id": "punctuation:no_comma",
+              "passed": true
+            },
+            {
+              "instruction_id": "keywords:letter_frequency",
+              "passed": false
+            },
+            {
+              "instruction_id": "length_constraints:number_words",
+              "passed": true
+            }
+          ],
+          "original_failure": "strict_mismatch"
+        }
+      }
+    },
+    {
+      "request_id": "public-screen-v1:ifeval:1f854431879106d26b66f1537dfea8a3cf639b2f0232b92ade331ab872d8be60",
+      "sequence_index": 33,
+      "review_status": "pending_human",
+      "results": {
+        "four": {
+          "finish_reason": "stop",
+          "response_sha256": "fe499ae14dc21ef242b14c757d5dc6a1a24e2431bccd7989fdca927c54f14aee",
+          "constraints": [
+            {
+              "instruction_id": "length_constraints:number_words",
+              "passed": false
+            },
+            {
+              "instruction_id": "keywords:letter_frequency",
+              "passed": true
+            },
+            {
+              "instruction_id": "change_case:english_capital",
+              "passed": true
+            }
+          ],
+          "original_failure": "strict_mismatch"
+        },
+        "nine": {
+          "finish_reason": "stop",
+          "response_sha256": "de79acaa79e8738086819f2859b625f7c16012d0487ecd98d0b587d1ff30bc4a",
+          "constraints": [
+            {
+              "instruction_id": "length_constraints:number_words",
+              "passed": false
+            },
+            {
+              "instruction_id": "keywords:letter_frequency",
+              "passed": true
+            },
+            {
+              "instruction_id": "change_case:english_capital",
+              "passed": true
+            }
+          ],
+          "original_failure": "strict_mismatch"
+        }
+      }
+    }
+  ]
+}

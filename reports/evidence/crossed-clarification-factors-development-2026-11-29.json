@@ -1,0 +1,168 @@
+{
+  "cold_first_encode_ms": 126.09,
+  "cold_load_ms": 724.21,
+  "cpu_fit_ms": 15.58,
+  "crossed_separate_reference_diagnostic": {
+    "reference_binding": {
+      "actions_correct": 27,
+      "all_four_states_correct": 3,
+      "bound_correct": 32,
+      "by_gold_correct": {
+        "clarify": 16,
+        "retrieve": 7,
+        "skip": 4
+      },
+      "by_gold_total": {
+        "clarify": 16,
+        "retrieve": 8,
+        "skip": 8
+      },
+      "long_exact_by_size": {
+        "2": 23,
+        "4": 15,
+        "8": 8
+      },
+      "material_correct": 22,
+      "unbound_with_material_wrongly_processed": 0
+    },
+    "reference_material": {
+      "actions_correct": 30,
+      "all_four_states_correct": 7,
+      "bound_correct": 30,
+      "by_gold_correct": {
+        "clarify": 16,
+        "retrieve": 7,
+        "skip": 7
+      },
+      "by_gold_total": {
+        "clarify": 16,
+        "retrieve": 8,
+        "skip": 8
+      },
+      "long_exact_by_size": {
+        "2": 28,
+        "4": 24,
+        "8": 16
+      },
+      "material_correct": 32,
+      "unbound_with_material_wrongly_processed": 0
+    }
+  },
+  "development_families": 8,
+  "development_rows": 32,
+  "development_sha256": "685cd9ed2c302478a8ce0667043588200ff4f287f0197c6b9cb36ced976c8933",
+  "encoder_device": "mps",
+  "encoder_precision": "fp32",
+  "encoder_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+  "long_composition_sha256": "27d4f0b8a7d3ca50c4848e4cbda2d034b941ff3c57226fee7a9104580ef21a11",
+  "long_requests": 96,
+  "long_tasks": 448,
+  "methods": {
+    "conditional_joint": {
+      "actions_correct": 21,
+      "all_four_states_correct": 1,
+      "bound_correct": 25,
+      "by_gold_correct": {
+        "clarify": 12,
+        "retrieve": 6,
+        "skip": 3
+      },
+      "by_gold_total": {
+        "clarify": 16,
+        "retrieve": 8,
+        "skip": 8
+      },
+      "long_exact_by_size": {
+        "2": 16,
+        "4": 12,
+        "8": 8
+      },
+      "material_correct": 20,
+      "unbound_with_material_wrongly_processed": 2
+    },
+    "crossed_joint": {
+      "actions_correct": 20,
+      "all_four_states_correct": 0,
+      "bound_correct": 25,
+      "by_gold_correct": {
+        "clarify": 12,
+        "retrieve": 6,
+        "skip": 2
+      },
+      "by_gold_total": {
+        "clarify": 16,
+        "retrieve": 8,
+        "skip": 8
+      },
+      "long_exact_by_size": {
+        "2": 14,
+        "4": 8,
+        "8": 8
+      },
+      "material_correct": 19,
+      "unbound_with_material_wrongly_processed": 2
+    },
+    "crossed_separate": {
+      "actions_correct": 26,
+      "all_four_states_correct": 3,
+      "bound_correct": 30,
+      "by_gold_correct": {
+        "clarify": 16,
+        "retrieve": 6,
+        "skip": 4
+      },
+      "by_gold_total": {
+        "clarify": 16,
+        "retrieve": 8,
+        "skip": 8
+      },
+      "long_exact_by_size": {
+        "2": 22,
+        "4": 15,
+        "8": 8
+      },
+      "material_correct": 22,
+      "unbound_with_material_wrongly_processed": 0
+    },
+    "flat_joint": {
+      "actions_correct": 22,
+      "all_four_states_correct": 1,
+      "by_gold_correct": {
+        "clarify": 13,
+        "retrieve": 6,
+        "skip": 3
+      },
+      "by_gold_total": {
+        "clarify": 16,
+        "retrieve": 8,
+        "skip": 8
+      },
+      "long_exact_by_size": {
+        "2": 16,
+        "4": 11,
+        "8": 8
+      }
+    }
+  },
+  "previous_single_passage": {
+    "conditional_joint": {
+      "correct": 13,
+      "three_states_correct": 1
+    },
+    "crossed_joint": {
+      "correct": 14,
+      "three_states_correct": 2
+    },
+    "flat_joint": {
+      "correct": 8,
+      "three_states_correct": 0
+    }
+  },
+  "readout_device": "cpu",
+  "readout_precision": "fp64",
+  "scope": "synthetic development; fixed text, crossed evidence and given passage boundaries; no formal data",
+  "train_sha256": "66e9998da5d4979eb5894891a17f87e48a0cf237b2337ba8921e95a26567fb3f",
+  "training_families": 8,
+  "training_rows": 32,
+  "warm_train_and_development_embedding_ms": 667.38
+}

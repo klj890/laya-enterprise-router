@@ -1,0 +1,94 @@
+{
+  "data_ready": true,
+  "execution_ready": false,
+  "family_count": 15,
+  "family_counts": {
+    "count_active": 4,
+    "difference": 4,
+    "lookup": 4,
+    "maximum": 4,
+    "minimum_price": 4,
+    "missing_currency": 4,
+    "missing_dates": 4,
+    "missing_recipient": 4,
+    "missing_target": 4,
+    "missing_unit": 4,
+    "product": 4,
+    "sort": 4,
+    "stock_total": 4,
+    "sum": 4,
+    "threshold": 4
+  },
+  "files": {
+    "fixtures.jsonl": "bec8d24dd0068ce85ae842933db17c743e9eeb6bccc2dd3dadd37de059e9e522",
+    "requests/train.jsonl": "c11b8904d6a286e030bae622e51d0e51d636038e088c625ff21c6ddbb2b4f68a",
+    "requests/validation.jsonl": "174b1e3d7b5881548189b460de61f8908bb11ea84ff425bbc7e642ec8a8d601e",
+    "rubrics.jsonl": "4145595b6482be9d6dab2184ef1bd05a44f0cf93272c8c10cdf5df16ce16ce31",
+    "verifiers.jsonl": "9bdb462f655e77a86acbafe6c391570a7795dc56bba5ddb4b71611db6444085c"
+  },
+  "input_max_tokens_recommended": 1024,
+  "input_policy": "generated_in_memory_no_existing_partition_reads",
+  "lane_counts": {
+    "clarification_expected": 20,
+    "fixture_backed": 20,
+    "self_contained": 20
+  },
+  "outcome_count": 0,
+  "partition_counts": {
+    "train": 48,
+    "validation": 12
+  },
+  "partition_lane_counts": {
+    "train": {
+      "clarification_expected": 16,
+      "fixture_backed": 16,
+      "self_contained": 16
+    },
+    "validation": {
+      "clarification_expected": 4,
+      "fixture_backed": 4,
+      "self_contained": 4
+    }
+  },
+  "protocol_source_sha256": "e42cfad522c841704de99e992ae47bf05d774d86b6949499ec5f38a0b74bf6dd",
+  "provenance": "ai_synthetic",
+  "remaining_gates": [
+    "candidate_revision_and_budget_freeze",
+    "execution_preflight",
+    "real_candidate_outcomes"
+  ],
+  "request_count": 60,
+  "schema_version": "pilot-seed-v1",
+  "schemas": {
+    "fixture.schema.json": {
+      "path": "schemas/candidate-router/fixture.schema.json",
+      "schema_version": "pilot-seed-v1",
+      "sha256": "8a397da03c6c34797d880ba40de2e58c7bad62b23133a23fec00791b8825f12b"
+    },
+    "pilot-manifest.schema.json": {
+      "path": "schemas/candidate-router/pilot-manifest.schema.json",
+      "schema_version": "pilot-seed-v1",
+      "sha256": "c0eaec06fdd5c5fd248a125cf75b47f0a89850bf8e16d50fc954b291a3f0f071"
+    },
+    "pilot-request.schema.json": {
+      "path": "schemas/candidate-router/pilot-request.schema.json",
+      "schema_version": "pilot-seed-v1",
+      "sha256": "adcba500bd1fae46a9c01e24e0b319cd1e74af84948f167da407f124ece6faaa"
+    },
+    "rubric.schema.json": {
+      "path": "schemas/candidate-router/rubric.schema.json",
+      "schema_version": "pilot-seed-v1",
+      "sha256": "218f262e6e67162820c3791611a3530e2977a356b5583a106459d02b906c03cf"
+    },
+    "verifier.schema.json": {
+      "path": "schemas/candidate-router/verifier.schema.json",
+      "schema_version": "pilot-seed-v1",
+      "sha256": "f344406f5d568fd714d410b7f729f1fcd1615ee48f66d39880af9239509e412a"
+    }
+  },
+  "scope": "deterministic_seed_only_not_business_acceptance_or_independent_test",
+  "seed_max_new_tokens_recommended": 128,
+  "standard_max_new_tokens_recommended": 256,
+  "training_ready": false,
+  "verifier_source_sha256": "eab12da53a61cdf139cd7882bf97f90ba8da8b95260c7d9b9405100401a9a349"
+}

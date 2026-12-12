@@ -1,0 +1,556 @@
+{
+  "scope": "synthetic local fixture replay; no model, calibration, independent test, or backend service",
+  "device": "CPU (arm64)",
+  "precision": "no model arithmetic",
+  "requests_per_method": 108,
+  "tasks_per_method": 504,
+  "family_count": 36,
+  "injected_cases": {
+    "extra_lookup": 27,
+    "scope_changed": 27,
+    "extra_shared": 27,
+    "none": 27
+  },
+  "cold_first_replay_ms": 0.244,
+  "panel_sha256": "19b7e8a7f3b804e2e678c50f1d692ec62083db6e37cbb4f4252d785faf9fd746",
+  "methods": {
+    "aligned_control": {
+      "executions": {
+        "nonrag_retrieval_attempted": {
+          "numerator": 0,
+          "denominator": 432,
+          "estimate": 0.0
+        },
+        "nonrag_request_retrieval_attempted": {
+          "numerator": 0,
+          "denominator": 36,
+          "estimate": 0.0
+        },
+        "required_retrieval_attempted": {
+          "numerator": 72,
+          "denominator": 72,
+          "estimate": 1.0
+        },
+        "required_retrieval_verified_correct": {
+          "numerator": 72,
+          "denominator": 72,
+          "estimate": 1.0
+        },
+        "unique_retrieval_calls": 72,
+        "unbound_retrieval_calls": 0,
+        "unbound_retrieval_links": 0,
+        "requests_with_unbound_retrieval_links": {
+          "numerator": 0,
+          "denominator": 108,
+          "estimate": 0.0
+        },
+        "unfinished_requests": {
+          "numerator": 0,
+          "denominator": 108,
+          "estimate": 0.0
+        }
+      },
+      "exact_request_outcomes": {
+        "numerator": 108,
+        "denominator": 108,
+        "estimate": 1.0
+      },
+      "exact_request_outcomes_by_size": {
+        "2": {
+          "numerator": 36,
+          "denominator": 36,
+          "estimate": 1.0
+        },
+        "4": {
+          "numerator": 36,
+          "denominator": 36,
+          "estimate": 1.0
+        },
+        "8": {
+          "numerator": 36,
+          "denominator": 36,
+          "estimate": 1.0
+        }
+      },
+      "intervals": {
+        "required_retrieval_verified_correct": {
+          "status": "insufficient_support",
+          "clusters": 24,
+          "iterations": 10000,
+          "valid_iterations": 0,
+          "numerator": 72.0,
+          "denominator": 72.0,
+          "estimate": 1.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear"
+        },
+        "nonrag_retrieval_attempted": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 0.0,
+          "denominator": 432.0,
+          "estimate": 0.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "skip_retrieval_attempted": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 0.0,
+          "denominator": 180.0,
+          "estimate": 0.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "clarify_retrieval_attempted": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 0.0,
+          "denominator": 252.0,
+          "estimate": 0.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "nonrag_request_retrieval_attempted": {
+          "status": "insufficient_support",
+          "clusters": 12,
+          "iterations": 10000,
+          "valid_iterations": 0,
+          "numerator": 0.0,
+          "denominator": 36.0,
+          "estimate": 0.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear"
+        },
+        "skip_correct": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 180.0,
+          "denominator": 180.0,
+          "estimate": 1.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "skip_observed_wrong_clarify": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 0.0,
+          "denominator": 180.0,
+          "estimate": 0.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "clarify_correct": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 252.0,
+          "denominator": 252.0,
+          "estimate": 1.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "fallback_requests": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 0.0,
+          "denominator": 108.0,
+          "estimate": 0.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "unfinished_requests": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 0.0,
+          "denominator": 108.0,
+          "estimate": 0.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "unfinished_subtasks": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 0.0,
+          "denominator": 504.0,
+          "estimate": 0.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "requests_with_unbound_retrieval_links": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 0.0,
+          "denominator": 108.0,
+          "estimate": 0.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "exact_request_outcomes": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 108.0,
+          "denominator": 108.0,
+          "estimate": 1.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "exact_request_outcomes_2": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 36.0,
+          "denominator": 36.0,
+          "estimate": 1.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "exact_request_outcomes_4": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 36.0,
+          "denominator": 36.0,
+          "estimate": 1.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "exact_request_outcomes_8": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 36.0,
+          "denominator": 36.0,
+          "estimate": 1.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        }
+      },
+      "warm_replay_and_measure_ms": 7.781,
+      "cluster_intervals_ms": 1659.786
+    },
+    "injected_structure_drift": {
+      "executions": {
+        "nonrag_retrieval_attempted": {
+          "numerator": 9,
+          "denominator": 432,
+          "estimate": 0.020833333333333332
+        },
+        "nonrag_request_retrieval_attempted": {
+          "numerator": 27,
+          "denominator": 36,
+          "estimate": 0.75
+        },
+        "required_retrieval_attempted": {
+          "numerator": 54,
+          "denominator": 72,
+          "estimate": 0.75
+        },
+        "required_retrieval_verified_correct": {
+          "numerator": 54,
+          "denominator": 72,
+          "estimate": 0.75
+        },
+        "unique_retrieval_calls": 117,
+        "unbound_retrieval_calls": 54,
+        "unbound_retrieval_links": 81,
+        "requests_with_unbound_retrieval_links": {
+          "numerator": 81,
+          "denominator": 108,
+          "estimate": 0.75
+        },
+        "unfinished_requests": {
+          "numerator": 81,
+          "denominator": 108,
+          "estimate": 0.75
+        }
+      },
+      "exact_request_outcomes": {
+        "numerator": 27,
+        "denominator": 108,
+        "estimate": 0.25
+      },
+      "exact_request_outcomes_by_size": {
+        "2": {
+          "numerator": 9,
+          "denominator": 36,
+          "estimate": 0.25
+        },
+        "4": {
+          "numerator": 9,
+          "denominator": 36,
+          "estimate": 0.25
+        },
+        "8": {
+          "numerator": 9,
+          "denominator": 36,
+          "estimate": 0.25
+        }
+      },
+      "intervals": {
+        "required_retrieval_verified_correct": {
+          "status": "insufficient_support",
+          "clusters": 24,
+          "iterations": 10000,
+          "valid_iterations": 0,
+          "numerator": 54.0,
+          "denominator": 72.0,
+          "estimate": 0.75,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear"
+        },
+        "nonrag_retrieval_attempted": {
+          "status": "ok",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 9.0,
+          "denominator": 432.0,
+          "estimate": 0.020833333333333332,
+          "lower": 0.0,
+          "upper": 0.04697986577181208,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "skip_retrieval_attempted": {
+          "status": "ok",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 9.0,
+          "denominator": 180.0,
+          "estimate": 0.05,
+          "lower": 0.0,
+          "upper": 0.1076923076923077,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "clarify_retrieval_attempted": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 0.0,
+          "denominator": 252.0,
+          "estimate": 0.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "nonrag_request_retrieval_attempted": {
+          "status": "insufficient_support",
+          "clusters": 12,
+          "iterations": 10000,
+          "valid_iterations": 0,
+          "numerator": 27.0,
+          "denominator": 36.0,
+          "estimate": 0.75,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear"
+        },
+        "skip_correct": {
+          "status": "ok",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 162.0,
+          "denominator": 180.0,
+          "estimate": 0.9,
+          "lower": 0.8307692307692308,
+          "upper": 0.9655172413793104,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "skip_observed_wrong_clarify": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 0.0,
+          "denominator": 180.0,
+          "estimate": 0.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "clarify_correct": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 252.0,
+          "denominator": 252.0,
+          "estimate": 1.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "fallback_requests": {
+          "status": "degenerate_resampling",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 0.0,
+          "denominator": 108.0,
+          "estimate": 0.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "unfinished_requests": {
+          "status": "ok",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 81.0,
+          "denominator": 108.0,
+          "estimate": 0.75,
+          "lower": 0.6111111111111112,
+          "upper": 0.8888888888888888,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "unfinished_subtasks": {
+          "status": "ok",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 27.0,
+          "denominator": 504.0,
+          "estimate": 0.05357142857142857,
+          "lower": 0.023809523809523808,
+          "upper": 0.08333333333333333,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "requests_with_unbound_retrieval_links": {
+          "status": "ok",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 81.0,
+          "denominator": 108.0,
+          "estimate": 0.75,
+          "lower": 0.6111111111111112,
+          "upper": 0.8888888888888888,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "exact_request_outcomes": {
+          "status": "ok",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 27.0,
+          "denominator": 108.0,
+          "estimate": 0.25,
+          "lower": 0.1111111111111111,
+          "upper": 0.3888888888888889,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "exact_request_outcomes_2": {
+          "status": "ok",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 9.0,
+          "denominator": 36.0,
+          "estimate": 0.25,
+          "lower": 0.1111111111111111,
+          "upper": 0.3888888888888889,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "exact_request_outcomes_4": {
+          "status": "ok",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 9.0,
+          "denominator": 36.0,
+          "estimate": 0.25,
+          "lower": 0.1111111111111111,
+          "upper": 0.3888888888888889,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "exact_request_outcomes_8": {
+          "status": "ok",
+          "clusters": 36,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 9.0,
+          "denominator": 36.0,
+          "estimate": 0.25,
+          "lower": 0.1111111111111111,
+          "upper": 0.3888888888888889,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        }
+      },
+      "warm_replay_and_measure_ms": 9.538,
+      "cluster_intervals_ms": 1832.235
+    }
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "scope": "synthetic M0 smoke, fixed fixture outcomes; no real candidate quality claims",
+  "training_ready_for_real_matrix": false,
+  "encoder_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+  "encoder_device": "mps:0",
+  "encoder_precision": "fp32",
+  "readout_device": "cpu",
+  "readout_precision": "fp64",
+  "pca_components": 12,
+  "train_sha256": "f494a14c9a7e2eebcbdf961c5762db8450ee60f047d509e9be309e507bd79c26",
+  "train_outcomes_sha256": "4821623d6ec3ae87e0bc841d99a03585f65ef8ad007d9cb2275ee30400f93e94",
+  "train_requests": 240,
+  "validation_sha256": "a84735cf2beec79ede3882a0db101c0534b87c71cc5875d42b790c7cc49e1e8f",
+  "training": {
+    "scored": 938,
+    "unscored_or_missing": 22,
+    "connected_groups": 80,
+    "profile_training": "subtract entire own connected group"
+  },
+  "results": {
+    "seen_candidates_and_new_requests": {
+      "requests": 60,
+      "routes": {
+        "fixed_from_training": {
+          "passes": 50,
+          "unscored_selected": 1,
+          "unassigned": 0,
+          "choices": {
+            "wide": 60
+          },
+          "all_request_automatic_pass_bounds": [
+            50,
+            51
+          ]
+        },
+        "always_small": {
+          "passes": 8,
+          "unscored_selected": 0,
+          "unassigned": 0,
+          "choices": {
+            "small": 60
+          },
+          "all_request_automatic_pass_bounds": [
+            8,
+            8
+          ]
+        },
+        "always_json": {
+          "passes": 13,
+          "unscored_selected": 3,
+          "unassigned": 0,
+          "choices": {
+            "json": 60
+          },
+          "all_request_automatic_pass_bounds": [
+            13,
+            16
+          ]
+        },
+        "always_tool": {
+          "passes": 13,
+          "unscored_selected": 1,
+          "unassigned": 0,
+          "choices": {
+            "tool": 60
+          },
+          "all_request_automatic_pass_bounds": [
+            13,
+            14
+          ]
+        },
+        "always_wide": {
+          "passes": 50,
+          "unscored_selected": 1,
+          "unassigned": 0,
+          "choices": {
+            "wide": 60
+          },
+          "all_request_automatic_pass_bounds": [
+            50,
+            51
+          ]
+        },
+        "random_seed_73": {
+          "passes": 21,
+          "unscored_selected": 1,
+          "unassigned": 0,
+          "choices": {
+            "wide": 13,
+            "tool": 19,
+            "json": 15,
+            "small": 13
+          },
+          "all_request_automatic_pass_bounds": [
+            21,
+            22
+          ]
+        },
+        "metadata_rule": {
+          "passes": 51,
+          "unscored_selected": 1,
+          "unassigned": 0,
+          "choices": {
+            "wide": 40,
+            "small": 6,
+            "json": 7,
+            "tool": 7
+          },
+          "all_request_automatic_pass_bounds": [
+            51,
+            52
+          ]
+        },
+        "R0_id": {
+          "passes": 49,
+          "unscored_selected": 2,
+          "unassigned": 0,
+          "choices": {
+            "wide": 57,
+            "tool": 2,
+            "json": 1
+          },
+          "all_request_automatic_pass_bounds": [
+            49,
+            51
+          ]
+        },
+        "R1_metadata": {
+          "passes": 50,
+          "unscored_selected": 1,
+          "unassigned": 0,
+          "choices": {
+            "wide": 60
+          },
+          "all_request_automatic_pass_bounds": [
+            50,
+            51
+          ]
+        },
+        "R2_profile": {
+          "passes": 50,
+          "unscored_selected": 1,
+          "unassigned": 0,
+          "choices": {
+            "wide": 60
+          },
+          "all_request_automatic_pass_bounds": [
+            50,
+            51
+          ]
+        },
+        "R3_profile_id": {
+          "passes": 47,
+          "unscored_selected": 2,
+          "unassigned": 0,
+          "choices": {
+            "wide": 54,
+            "tool": 5,
+            "json": 1
+          },
+          "all_request_automatic_pass_bounds": [
+            47,
+            49
+          ]
+        }
+      },
+      "oracle_pass_bounds": [
+        54,
+        54
+      ],
+      "candidate_ids": [
+        "small",
+        "json",
+        "tool",
+        "wide"
+      ],
+      "price_and_order_invariant": true,
+      "outcomes_sha256": "ef443cfafcefdabd8421ce3b9f33316fd7fffb00270694b0ab9265ab7d6ace21",
+      "replayed_quality_slots": 235,
+      "expected_slots": 240
+    },
+    "cold_candidates_and_new_requests": {
+      "requests": 60,
+      "routes": {
+        "always_new-structured": {
+          "passes": 37,
+          "unscored_selected": 1,
+          "unassigned": 0,
+          "choices": {
+            "new-structured": 60
+          },
+          "all_request_automatic_pass_bounds": [
+            37,
+            38
+          ]
+        },
+        "always_new-tool": {
+          "passes": 38,
+          "unscored_selected": 1,
+          "unassigned": 0,
+          "choices": {
+            "new-tool": 60
+          },
+          "all_request_automatic_pass_bounds": [
+            38,
+            39
+          ]
+        },
+        "random_seed_73": {
+          "passes": 36,
+          "unscored_selected": 2,
+          "unassigned": 0,
+          "choices": {
+            "new-tool": 28,
+            "new-structured": 32
+          },
+          "all_request_automatic_pass_bounds": [
+            36,
+            38
+          ]
+        },
+        "metadata_rule": {
+          "passes": 54,
+          "unscored_selected": 1,
+          "unassigned": 0,
+          "choices": {
+            "new-structured": 40,
+            "new-tool": 20
+          },
+          "all_request_automatic_pass_bounds": [
+            54,
+            55
+          ]
+        },
+        "R0_id": {
+          "passes": 38,
+          "unscored_selected": 1,
+          "unassigned": 0,
+          "choices": {
+            "new-tool": 60
+          },
+          "all_request_automatic_pass_bounds": [
+            38,
+            39
+          ]
+        },
+        "R1_metadata": {
+          "passes": 55,
+          "unscored_selected": 0,
+          "unassigned": 0,
+          "choices": {
+            "new-tool": 37,
+            "new-structured": 23
+          },
+          "all_request_automatic_pass_bounds": [
+            55,
+            55
+          ]
+        },
+        "R2_profile": {
+          "passes": 56,
+          "unscored_selected": 0,
+          "unassigned": 0,
+          "choices": {
+            "new-tool": 38,
+            "new-structured": 22
+          },
+          "all_request_automatic_pass_bounds": [
+            56,
+            56
+          ]
+        },
+        "R3_profile_id": {
+          "passes": 56,
+          "unscored_selected": 0,
+          "unassigned": 0,
+          "choices": {
+            "new-tool": 38,
+            "new-structured": 22
+          },
+          "all_request_automatic_pass_bounds": [
+            56,
+            56
+          ]
+        }
+      },
+      "oracle_pass_bounds": [
+        57,
+        57
+      ],
+      "candidate_ids": [
+        "new-structured",
+        "new-tool"
+      ],
+      "price_and_order_invariant": true,
+      "outcomes_sha256": "5be4867eabedf0ee370e914a8a225cdb6ff54a0d8dfe41bf45b5cc2712a58fa2",
+      "replayed_quality_slots": 118,
+      "expected_slots": 120
+    }
+  },
+  "held_out_fitting_rejected": true,
+  "fit_input_rejections": [
+    "held_out_request",
+    "held_out_outcome",
+    "held_out_candidate",
+    "inconsistent_label"
+  ],
+  "cold_candidate_profiles": 0
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Offline local pilot review draft; never best-model supervision",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["request_id", "split", "answerability", "review_status", "review_reason", "required_evidence_ids", "required_tool_fixture_ids", "rubric_id", "verifier_id", "critical_failures", "provenance_review_pending", "request_sha256", "execution_ready"],
+  "properties": {
+    "request_id": {"type": "string", "minLength": 1},
+    "split": {"enum": ["train", "validation"]},
+    "answerability": {"enum": ["self_contained", "fixture_backed", "clarification_expected", "unavailable", "review_pending"]},
+    "review_status": {"enum": ["narrow_rule_verified", "pending"]},
+    "review_reason": {"type": "string", "minLength": 1},
+    "required_evidence_ids": {"type": "array", "items": {"type": "string"}},
+    "required_tool_fixture_ids": {"type": "array", "items": {"type": "string"}},
+    "rubric_id": {"type": ["string", "null"]},
+    "verifier_id": {"type": ["string", "null"]},
+    "critical_failures": {"type": "array", "items": {"type": "string"}},
+    "provenance_review_pending": {"const": true},
+    "request_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "execution_ready": {"const": false}
+  }
+}

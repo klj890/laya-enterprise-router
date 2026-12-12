@@ -1,0 +1,2516 @@
+{
+  "scope": "post-hoc development diagnostic on validation; auxiliary classification applied to all rows",
+  "rule": "Keep E3 except for skip/clarify disagreements, where the lexical prediction wins",
+  "input_artifacts": {
+    "e3_sha256": "e3aaee411cc01818b965e69b513f39d511827d1e9166c55b0f95206a647f6b43",
+    "lexical_sha256": "488a197a6189df8ae5e70049b28e34eecee715c8129c47e81ec40abd49fba205"
+  },
+  "rows": 240,
+  "overrides": 26,
+  "oracle_correct": 239,
+  "metrics": {
+    "retrieve_recall": {
+      "numerator": 78,
+      "denominator": 80,
+      "estimate": 0.975,
+      "status": "ok"
+    },
+    "skip_correct": {
+      "numerator": 79,
+      "denominator": 80,
+      "estimate": 0.9875,
+      "status": "ok"
+    },
+    "skip_rag_misfire": {
+      "numerator": 0,
+      "denominator": 80,
+      "estimate": 0.0,
+      "status": "ok"
+    },
+    "skip_wrong_clarify": {
+      "numerator": 1,
+      "denominator": 80,
+      "estimate": 0.0125,
+      "status": "ok"
+    },
+    "clarify_recall": {
+      "numerator": 80,
+      "denominator": 80,
+      "estimate": 1.0,
+      "status": "ok"
+    },
+    "clarify_rag_misfire": {
+      "numerator": 0,
+      "denominator": 80,
+      "estimate": 0.0,
+      "status": "ok"
+    },
+    "nonrag_rag_misfire": {
+      "numerator": 0,
+      "denominator": 160,
+      "estimate": 0.0,
+      "status": "ok"
+    },
+    "fallback_rate": {
+      "numerator": 240,
+      "denominator": 240,
+      "estimate": 1.0,
+      "status": "ok"
+    },
+    "unfinished_rate": {
+      "numerator": 0,
+      "denominator": 240,
+      "estimate": 0.0,
+      "status": "ok"
+    }
+  },
+  "gates_counting_auxiliary_as_secondary": {
+    "retrieve_recall": {
+      "passed": true,
+      "estimate": 0.975,
+      "minimum": 0.95
+    },
+    "skip_correct": {
+      "passed": true,
+      "estimate": 0.9875,
+      "minimum": 0.9
+    },
+    "skip_rag_misfire": {
+      "passed": true,
+      "estimate": 0.0,
+      "maximum": 0.1
+    },
+    "skip_wrong_clarify": {
+      "passed": true,
+      "estimate": 0.0125,
+      "maximum": 0.1
+    },
+    "clarify_recall": {
+      "passed": true,
+      "estimate": 1.0,
+      "minimum": 0.9
+    },
+    "clarify_rag_misfire": {
+      "passed": true,
+      "estimate": 0.0,
+      "maximum": 0.1
+    },
+    "nonrag_rag_misfire": {
+      "passed": true,
+      "estimate": 0.0,
+      "maximum": 0.1
+    },
+    "fallback_rate": {
+      "passed": false,
+      "estimate": 1.0,
+      "maximum": 0.1
+    },
+    "unfinished_rate": {
+      "passed": true,
+      "estimate": 0.0,
+      "maximum": 0.1
+    }
+  },
+  "predictions": [
+    {
+      "id": "v3-validation-technical-family-000-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-000-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-000-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-001-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-001-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-001-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-002-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-002-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-002-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-003-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-003-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-003-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-004-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-004-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-004-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-005-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-005-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-005-clarify",
+      "gold_action": "clarify",
+      "e3": "skip",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-006-retrieve",
+      "gold_action": "retrieve",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-006-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-006-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-007-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-007-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-007-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-008-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-008-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-008-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-009-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-009-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-009-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-010-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-010-skip",
+      "gold_action": "skip",
+      "e3": "clarify",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-010-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-011-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-011-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-011-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-012-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-012-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-012-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-013-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-013-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-013-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-014-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-014-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-014-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-015-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-015-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-015-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-016-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-016-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-016-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-017-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-017-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-017-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-018-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-018-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-018-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-019-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-019-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-technical-family-019-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-000-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-000-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-000-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-001-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-001-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-001-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-002-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-002-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-002-clarify",
+      "gold_action": "clarify",
+      "e3": "skip",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-003-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-003-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-003-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-004-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-004-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-004-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-005-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-005-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-005-clarify",
+      "gold_action": "clarify",
+      "e3": "skip",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-006-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-006-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-006-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-007-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-007-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-007-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-008-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-008-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-008-clarify",
+      "gold_action": "clarify",
+      "e3": "skip",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-009-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-009-skip",
+      "gold_action": "skip",
+      "e3": "clarify",
+      "char_nb": "retrieve",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": false,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-009-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-010-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-010-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-010-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-011-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-011-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-011-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-012-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-012-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-012-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-013-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-013-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-013-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-014-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-014-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-014-clarify",
+      "gold_action": "clarify",
+      "e3": "skip",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-015-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-015-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-015-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-016-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-016-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-016-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-017-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-017-skip",
+      "gold_action": "skip",
+      "e3": "clarify",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-017-clarify",
+      "gold_action": "clarify",
+      "e3": "skip",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-018-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-018-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-018-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-019-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-019-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-operations-family-019-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-000-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-000-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-000-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-001-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-001-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-001-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-002-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-002-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-002-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-003-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-003-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-003-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-004-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-004-skip",
+      "gold_action": "skip",
+      "e3": "clarify",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-004-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-005-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-005-skip",
+      "gold_action": "skip",
+      "e3": "clarify",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-005-clarify",
+      "gold_action": "clarify",
+      "e3": "skip",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-006-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-006-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-006-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-007-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-007-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-007-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-008-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-008-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-008-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-009-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-009-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-009-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-010-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-010-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-010-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-011-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-011-skip",
+      "gold_action": "skip",
+      "e3": "clarify",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-011-clarify",
+      "gold_action": "clarify",
+      "e3": "skip",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-012-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-012-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-012-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-013-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-013-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-013-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-014-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-014-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-014-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-015-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-015-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-015-clarify",
+      "gold_action": "clarify",
+      "e3": "skip",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-016-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-016-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-016-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-017-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-017-skip",
+      "gold_action": "skip",
+      "e3": "clarify",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-017-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-018-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-018-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-018-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-019-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-019-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-business-family-019-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-000-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-000-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-000-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-001-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-001-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-001-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-002-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-002-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-002-clarify",
+      "gold_action": "clarify",
+      "e3": "skip",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-003-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-003-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-003-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-004-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-004-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-004-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-005-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-005-skip",
+      "gold_action": "skip",
+      "e3": "clarify",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-005-clarify",
+      "gold_action": "clarify",
+      "e3": "skip",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-006-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-006-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-006-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-007-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-007-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-007-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-008-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-008-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-008-clarify",
+      "gold_action": "clarify",
+      "e3": "skip",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-009-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-009-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-009-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-010-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-010-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-010-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-011-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-011-skip",
+      "gold_action": "skip",
+      "e3": "clarify",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-011-clarify",
+      "gold_action": "clarify",
+      "e3": "skip",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-012-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-012-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-012-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-013-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-013-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-013-clarify",
+      "gold_action": "clarify",
+      "e3": "skip",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-014-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-014-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-014-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-015-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-015-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-015-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-016-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-016-skip",
+      "gold_action": "skip",
+      "e3": "clarify",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-016-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-017-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-017-skip",
+      "gold_action": "skip",
+      "e3": "clarify",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-017-clarify",
+      "gold_action": "clarify",
+      "e3": "skip",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-018-retrieve",
+      "gold_action": "retrieve",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-018-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "retrieve",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-018-clarify",
+      "gold_action": "clarify",
+      "e3": "skip",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": true,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-019-retrieve",
+      "gold_action": "retrieve",
+      "e3": "retrieve",
+      "char_nb": "retrieve",
+      "final_action": "retrieve",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-019-skip",
+      "gold_action": "skip",
+      "e3": "skip",
+      "char_nb": "skip",
+      "final_action": "skip",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    },
+    {
+      "id": "v3-validation-general-family-019-clarify",
+      "gold_action": "clarify",
+      "e3": "clarify",
+      "char_nb": "clarify",
+      "final_action": "clarify",
+      "overridden": false,
+      "oracle_correct": true,
+      "fallback_used": true
+    }
+  ]
+}

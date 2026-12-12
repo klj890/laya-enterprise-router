@@ -1,0 +1,34 @@
+{
+  "study": "evidence-gate",
+  "start": "2026-12-12T15:55:01.055+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_evidence_gate.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/evidence-gate-2026-12-12-repeat/results.json"
+  ],
+  "cwd": "project root",
+  "environment": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "runner_sha256": "1600e22a05669bdaaf0db75231db4d8c09cbcc2c71d1d3ca9e03aad8bfdcc7f6",
+  "code_sha256": "9a114448334383d48736e0de71ea519c0be3d7b5ab6e075b61df60225d0387ed",
+  "plan_sha256": "55921b43588817569511b60420ce894916ae26204cfc689816dd259ff50cf8dd",
+  "os": "Darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "python": "3.13.2",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.17.0",
+    "numpy": "2.5.3",
+    "laya": "0.3.21",
+    "tokenizers": "0.23.2"
+  },
+  "mps_available": true
+}

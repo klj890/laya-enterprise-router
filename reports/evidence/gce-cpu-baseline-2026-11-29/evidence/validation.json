@@ -1,0 +1,3978 @@
+{
+  "checkpoint": "/home/wangtao/laya-router-validation/gce-cpu-baseline-2026-11-29/checkpoints/run-3",
+  "device": "cpu",
+  "temperature": 2.5299999713897705,
+  "policy": {
+    "minimum_precision": 0.99,
+    "minimum_selected": 20,
+    "selection_split": "calibration",
+    "fallback": "retrieve",
+    "statistical_guarantee": false,
+    "enabled": false,
+    "threshold": null,
+    "calibration_selected": 0,
+    "calibration_correct": 0,
+    "calibration_precision": null
+  },
+  "raw_forward": {
+    "n": 240,
+    "accuracy": 0.475,
+    "macro_f1": 0.47202306287273604,
+    "class_metrics": {
+      "retrieve": {
+        "precision": 0.611764705882353,
+        "recall": 0.65,
+        "f1": 0.6303030303030304,
+        "support": 80
+      },
+      "skip": {
+        "precision": 0.3835616438356164,
+        "recall": 0.35,
+        "f1": 0.3660130718954248,
+        "support": 80
+      },
+      "clarify": {
+        "precision": 0.4146341463414634,
+        "recall": 0.425,
+        "f1": 0.41975308641975306,
+        "support": 80
+      }
+    },
+    "confusion_matrix": [
+      [
+        52,
+        14,
+        14
+      ],
+      [
+        18,
+        28,
+        34
+      ],
+      [
+        15,
+        31,
+        34
+      ]
+    ],
+    "confusion_order": [
+      "retrieve",
+      "skip",
+      "clarify"
+    ],
+    "confusion_rows": "actual",
+    "confusion_columns": "predicted"
+  },
+  "agent_calibrated": {
+    "n": 240,
+    "accuracy": 0.475,
+    "macro_f1": 0.47202306287273604,
+    "class_metrics": {
+      "retrieve": {
+        "precision": 0.611764705882353,
+        "recall": 0.65,
+        "f1": 0.6303030303030304,
+        "support": 80
+      },
+      "skip": {
+        "precision": 0.3835616438356164,
+        "recall": 0.35,
+        "f1": 0.3660130718954248,
+        "support": 80
+      },
+      "clarify": {
+        "precision": 0.4146341463414634,
+        "recall": 0.425,
+        "f1": 0.41975308641975306,
+        "support": 80
+      }
+    },
+    "confusion_matrix": [
+      [
+        52,
+        14,
+        14
+      ],
+      [
+        18,
+        28,
+        34
+      ],
+      [
+        15,
+        31,
+        34
+      ]
+    ],
+    "confusion_order": [
+      "retrieve",
+      "skip",
+      "clarify"
+    ],
+    "confusion_rows": "actual",
+    "confusion_columns": "predicted"
+  },
+  "deployment_policy": {
+    "n": 240,
+    "accuracy": 0.4166666666666667,
+    "macro_f1": 0.32479164505308294,
+    "class_metrics": {
+      "retrieve": {
+        "precision": 0.4177215189873418,
+        "recall": 0.825,
+        "f1": 0.5546218487394958,
+        "support": 80
+      },
+      "skip": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 80
+      },
+      "clarify": {
+        "precision": 0.4146341463414634,
+        "recall": 0.425,
+        "f1": 0.41975308641975306,
+        "support": 80
+      }
+    },
+    "confusion_matrix": [
+      [
+        66,
+        0,
+        14
+      ],
+      [
+        46,
+        0,
+        34
+      ],
+      [
+        46,
+        0,
+        34
+      ]
+    ],
+    "confusion_order": [
+      "retrieve",
+      "skip",
+      "clarify"
+    ],
+    "confusion_rows": "actual",
+    "confusion_columns": "predicted"
+  },
+  "deployment_routing": {
+    "auto_skip_count": 0,
+    "auto_skip_coverage": 0.0,
+    "auto_skip_correct": 0,
+    "auto_skip_precision": null,
+    "missed_retrieval_count": 14,
+    "missed_retrieval_rate": 0.175,
+    "retrieve_misrouted_to_skip": 0,
+    "excessive_clarify_count": 48,
+    "excessive_clarify_rate": 0.2
+  },
+  "per_domain": {
+    "business": {
+      "agent": {
+        "n": 60,
+        "accuracy": 0.5166666666666667,
+        "macro_f1": 0.509661153480003,
+        "class_metrics": {
+          "retrieve": {
+            "precision": 0.6521739130434783,
+            "recall": 0.75,
+            "f1": 0.6976744186046512,
+            "support": 20
+          },
+          "skip": {
+            "precision": 0.42105263157894735,
+            "recall": 0.4,
+            "f1": 0.41025641025641024,
+            "support": 20
+          },
+          "clarify": {
+            "precision": 0.4444444444444444,
+            "recall": 0.4,
+            "f1": 0.4210526315789474,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            15,
+            3,
+            2
+          ],
+          [
+            4,
+            8,
+            8
+          ],
+          [
+            4,
+            8,
+            8
+          ]
+        ],
+        "confusion_order": [
+          "retrieve",
+          "skip",
+          "clarify"
+        ],
+        "confusion_rows": "actual",
+        "confusion_columns": "predicted"
+      },
+      "policy": {
+        "n": 60,
+        "accuracy": 0.43333333333333335,
+        "macro_f1": 0.33389926428975664,
+        "class_metrics": {
+          "retrieve": {
+            "precision": 0.42857142857142855,
+            "recall": 0.9,
+            "f1": 0.5806451612903225,
+            "support": 20
+          },
+          "skip": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 20
+          },
+          "clarify": {
+            "precision": 0.4444444444444444,
+            "recall": 0.4,
+            "f1": 0.4210526315789474,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            18,
+            0,
+            2
+          ],
+          [
+            12,
+            0,
+            8
+          ],
+          [
+            12,
+            0,
+            8
+          ]
+        ],
+        "confusion_order": [
+          "retrieve",
+          "skip",
+          "clarify"
+        ],
+        "confusion_rows": "actual",
+        "confusion_columns": "predicted"
+      }
+    },
+    "general": {
+      "agent": {
+        "n": 60,
+        "accuracy": 0.48333333333333334,
+        "macro_f1": 0.4606836239535008,
+        "class_metrics": {
+          "retrieve": {
+            "precision": 0.6296296296296297,
+            "recall": 0.85,
+            "f1": 0.723404255319149,
+            "support": 20
+          },
+          "skip": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3,
+            "f1": 0.3157894736842105,
+            "support": 20
+          },
+          "clarify": {
+            "precision": 0.4,
+            "recall": 0.3,
+            "f1": 0.34285714285714286,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            17,
+            2,
+            1
+          ],
+          [
+            6,
+            6,
+            8
+          ],
+          [
+            4,
+            10,
+            6
+          ]
+        ],
+        "confusion_order": [
+          "retrieve",
+          "skip",
+          "clarify"
+        ],
+        "confusion_rows": "actual",
+        "confusion_columns": "predicted"
+      },
+      "policy": {
+        "n": 60,
+        "accuracy": 0.4166666666666667,
+        "macro_f1": 0.3091575091575091,
+        "class_metrics": {
+          "retrieve": {
+            "precision": 0.4222222222222222,
+            "recall": 0.95,
+            "f1": 0.5846153846153845,
+            "support": 20
+          },
+          "skip": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 20
+          },
+          "clarify": {
+            "precision": 0.4,
+            "recall": 0.3,
+            "f1": 0.34285714285714286,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            1
+          ],
+          [
+            12,
+            0,
+            8
+          ],
+          [
+            14,
+            0,
+            6
+          ]
+        ],
+        "confusion_order": [
+          "retrieve",
+          "skip",
+          "clarify"
+        ],
+        "confusion_rows": "actual",
+        "confusion_columns": "predicted"
+      }
+    },
+    "operations": {
+      "agent": {
+        "n": 60,
+        "accuracy": 0.45,
+        "macro_f1": 0.4515669515669516,
+        "class_metrics": {
+          "retrieve": {
+            "precision": 0.5625,
+            "recall": 0.45,
+            "f1": 0.5,
+            "support": 20
+          },
+          "skip": {
+            "precision": 0.42105263157894735,
+            "recall": 0.4,
+            "f1": 0.41025641025641024,
+            "support": 20
+          },
+          "clarify": {
+            "precision": 0.4,
+            "recall": 0.5,
+            "f1": 0.4444444444444445,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            9,
+            4,
+            7
+          ],
+          [
+            4,
+            8,
+            8
+          ],
+          [
+            3,
+            7,
+            10
+          ]
+        ],
+        "confusion_order": [
+          "retrieve",
+          "skip",
+          "clarify"
+        ],
+        "confusion_rows": "actual",
+        "confusion_columns": "predicted"
+      },
+      "policy": {
+        "n": 60,
+        "accuracy": 0.38333333333333336,
+        "macro_f1": 0.3057239057239058,
+        "class_metrics": {
+          "retrieve": {
+            "precision": 0.37142857142857144,
+            "recall": 0.65,
+            "f1": 0.4727272727272728,
+            "support": 20
+          },
+          "skip": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 20
+          },
+          "clarify": {
+            "precision": 0.4,
+            "recall": 0.5,
+            "f1": 0.4444444444444445,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            13,
+            0,
+            7
+          ],
+          [
+            12,
+            0,
+            8
+          ],
+          [
+            10,
+            0,
+            10
+          ]
+        ],
+        "confusion_order": [
+          "retrieve",
+          "skip",
+          "clarify"
+        ],
+        "confusion_rows": "actual",
+        "confusion_columns": "predicted"
+      }
+    },
+    "technical": {
+      "agent": {
+        "n": 60,
+        "accuracy": 0.45,
+        "macro_f1": 0.4476574476574477,
+        "class_metrics": {
+          "retrieve": {
+            "precision": 0.5789473684210527,
+            "recall": 0.55,
+            "f1": 0.5641025641025641,
+            "support": 20
+          },
+          "skip": {
+            "precision": 0.35294117647058826,
+            "recall": 0.3,
+            "f1": 0.3243243243243243,
+            "support": 20
+          },
+          "clarify": {
+            "precision": 0.4166666666666667,
+            "recall": 0.5,
+            "f1": 0.45454545454545453,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            11,
+            5,
+            4
+          ],
+          [
+            4,
+            6,
+            10
+          ],
+          [
+            4,
+            6,
+            10
+          ]
+        ],
+        "confusion_order": [
+          "retrieve",
+          "skip",
+          "clarify"
+        ],
+        "confusion_rows": "actual",
+        "confusion_columns": "predicted"
+      },
+      "policy": {
+        "n": 60,
+        "accuracy": 0.43333333333333335,
+        "macro_f1": 0.341991341991342,
+        "class_metrics": {
+          "retrieve": {
+            "precision": 0.4444444444444444,
+            "recall": 0.8,
+            "f1": 0.5714285714285714,
+            "support": 20
+          },
+          "skip": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 20
+          },
+          "clarify": {
+            "precision": 0.4166666666666667,
+            "recall": 0.5,
+            "f1": 0.45454545454545453,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            16,
+            0,
+            4
+          ],
+          [
+            10,
+            0,
+            10
+          ],
+          [
+            10,
+            0,
+            10
+          ]
+        ],
+        "confusion_order": [
+          "retrieve",
+          "skip",
+          "clarify"
+        ],
+        "confusion_rows": "actual",
+        "confusion_columns": "predicted"
+      }
+    }
+  },
+  "probability_contract_max_error": 7.741594314547573e-06,
+  "truncated_rows": 0,
+  "forward_timing": {
+    "scope": "batch model.forward only; encoding/collation excluded",
+    "batch_size": 4,
+    "calls": 60,
+    "total_seconds": 201.88995474699936,
+    "mean_ms": 3364.8325791166562,
+    "p50_ms": 3407.5186285000427,
+    "p95_ms": 3609.5983120001165,
+    "examples_per_second": 1.1887664262481938
+  },
+  "deployment_timing": {
+    "scope": "single request Agent tokenization/forward/decode/policy; checkpoint load excluded",
+    "calls": 240,
+    "total_seconds": 218.91294087400138,
+    "mean_ms": 912.1372536416724,
+    "p50_ms": 887.8815125000301,
+    "p95_ms": 995.3878310000164,
+    "examples_per_second": 1.0963262338069617
+  },
+  "warmup_calls_excluded": 5,
+  "memory_after_evaluation": {},
+  "predictions": [
+    {
+      "id": "v3-validation-technical-family-000-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.2685,
+        "skip": 0.4811,
+        "clarify": 0.2504
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-000-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0796,
+        "skip": 0.375,
+        "clarify": 0.5455
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-000-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1464,
+        "skip": 0.4095,
+        "clarify": 0.444
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-001-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.6703,
+        "skip": 0.145,
+        "clarify": 0.1848
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-001-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0767,
+        "skip": 0.4372,
+        "clarify": 0.4862
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-001-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.275,
+        "skip": 0.4651,
+        "clarify": 0.2599
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-002-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.924,
+        "skip": 0.0461,
+        "clarify": 0.0299
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-002-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.9121,
+        "skip": 0.058,
+        "clarify": 0.0298
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-002-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0605,
+        "skip": 0.4682,
+        "clarify": 0.4713
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-003-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.6793,
+        "skip": 0.1832,
+        "clarify": 0.1375
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-003-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0322,
+        "skip": 0.2286,
+        "clarify": 0.7392
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-003-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0843,
+        "skip": 0.4248,
+        "clarify": 0.4909
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-004-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.2701,
+        "skip": 0.3847,
+        "clarify": 0.3453
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-004-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.4211,
+        "skip": 0.2892,
+        "clarify": 0.2897
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-004-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.3619,
+        "skip": 0.353,
+        "clarify": 0.2851
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-005-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.6866,
+        "skip": 0.1615,
+        "clarify": 0.1519
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-005-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.1015,
+        "skip": 0.4636,
+        "clarify": 0.4349
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-005-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1329,
+        "skip": 0.2951,
+        "clarify": 0.572
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-006-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.2951,
+        "skip": 0.5301,
+        "clarify": 0.1749
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-006-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1108,
+        "skip": 0.2062,
+        "clarify": 0.683
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-006-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.2033,
+        "skip": 0.352,
+        "clarify": 0.4447
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-007-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.4301,
+        "skip": 0.2941,
+        "clarify": 0.2758
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-007-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.158,
+        "skip": 0.5173,
+        "clarify": 0.3247
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-007-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.7965,
+        "skip": 0.1202,
+        "clarify": 0.0833
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-008-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.2413,
+        "skip": 0.2157,
+        "clarify": 0.543
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-008-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.5382,
+        "skip": 0.2172,
+        "clarify": 0.2446
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-008-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0489,
+        "skip": 0.4863,
+        "clarify": 0.4648
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-009-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.2108,
+        "skip": 0.4052,
+        "clarify": 0.384
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-009-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0199,
+        "skip": 0.3938,
+        "clarify": 0.5864
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-009-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1413,
+        "skip": 0.3586,
+        "clarify": 0.5002
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-010-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.6508,
+        "skip": 0.213,
+        "clarify": 0.1361
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-010-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0741,
+        "skip": 0.5264,
+        "clarify": 0.3994
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-010-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.4011,
+        "skip": 0.3863,
+        "clarify": 0.2125
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-011-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0685,
+        "skip": 0.2838,
+        "clarify": 0.6477
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-011-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0825,
+        "skip": 0.6019,
+        "clarify": 0.3155
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-011-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.9082,
+        "skip": 0.0588,
+        "clarify": 0.0331
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-012-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0832,
+        "skip": 0.6642,
+        "clarify": 0.2525
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-012-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0356,
+        "skip": 0.2074,
+        "clarify": 0.757
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-012-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0801,
+        "skip": 0.4181,
+        "clarify": 0.5018
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-013-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.4824,
+        "skip": 0.2073,
+        "clarify": 0.3103
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-013-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.1831,
+        "skip": 0.4635,
+        "clarify": 0.3533
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-013-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.1176,
+        "skip": 0.6071,
+        "clarify": 0.2754
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-014-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.8506,
+        "skip": 0.0598,
+        "clarify": 0.0896
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-014-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.347,
+        "skip": 0.2412,
+        "clarify": 0.4118
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-014-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0758,
+        "skip": 0.5279,
+        "clarify": 0.3963
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-015-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.5746,
+        "skip": 0.2005,
+        "clarify": 0.2249
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-015-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0481,
+        "skip": 0.2739,
+        "clarify": 0.6779
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-015-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1346,
+        "skip": 0.3473,
+        "clarify": 0.5181
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-016-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.4658,
+        "skip": 0.2603,
+        "clarify": 0.2739
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-016-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.4021,
+        "skip": 0.2462,
+        "clarify": 0.3516
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-016-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.353,
+        "skip": 0.3549,
+        "clarify": 0.2921
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-017-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1964,
+        "skip": 0.3065,
+        "clarify": 0.4971
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-017-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0436,
+        "skip": 0.5037,
+        "clarify": 0.4527
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-017-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1267,
+        "skip": 0.3248,
+        "clarify": 0.5484
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-018-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.6519,
+        "skip": 0.2202,
+        "clarify": 0.1279
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-018-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1165,
+        "skip": 0.3999,
+        "clarify": 0.4836
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-018-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0917,
+        "skip": 0.4313,
+        "clarify": 0.477
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-019-retrieve",
+      "domain": "technical",
+      "actual": "retrieve",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.3523,
+        "skip": 0.2685,
+        "clarify": 0.3792
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-019-skip",
+      "domain": "technical",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1215,
+        "skip": 0.4194,
+        "clarify": 0.459
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-technical-family-019-clarify",
+      "domain": "technical",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.1655,
+        "skip": 0.5474,
+        "clarify": 0.2871
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-000-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.6086,
+        "skip": 0.2242,
+        "clarify": 0.1671
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-000-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1158,
+        "skip": 0.4005,
+        "clarify": 0.4837
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-000-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.1027,
+        "skip": 0.5016,
+        "clarify": 0.3958
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-001-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.9155,
+        "skip": 0.0424,
+        "clarify": 0.0421
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-001-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.1237,
+        "skip": 0.4834,
+        "clarify": 0.393
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-001-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.6176,
+        "skip": 0.2691,
+        "clarify": 0.1133
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-002-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1766,
+        "skip": 0.2623,
+        "clarify": 0.5611
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-002-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.2318,
+        "skip": 0.3385,
+        "clarify": 0.4297
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-002-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0589,
+        "skip": 0.3933,
+        "clarify": 0.5478
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-003-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.4735,
+        "skip": 0.3233,
+        "clarify": 0.2032
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-003-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.062,
+        "skip": 0.4399,
+        "clarify": 0.4982
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-003-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1396,
+        "skip": 0.3658,
+        "clarify": 0.4947
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-004-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.3228,
+        "skip": 0.3242,
+        "clarify": 0.3531
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-004-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.4056,
+        "skip": 0.3584,
+        "clarify": 0.2361
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-004-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.3783,
+        "skip": 0.3327,
+        "clarify": 0.2891
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-005-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.2792,
+        "skip": 0.142,
+        "clarify": 0.5788
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-005-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.066,
+        "skip": 0.4511,
+        "clarify": 0.4829
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-005-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0623,
+        "skip": 0.3045,
+        "clarify": 0.6332
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-006-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.9285,
+        "skip": 0.0505,
+        "clarify": 0.021
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-006-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0294,
+        "skip": 0.4016,
+        "clarify": 0.569
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-006-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0395,
+        "skip": 0.3929,
+        "clarify": 0.5676
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-007-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.8741,
+        "skip": 0.0519,
+        "clarify": 0.074
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-007-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.1489,
+        "skip": 0.5341,
+        "clarify": 0.3171
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-007-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.176,
+        "skip": 0.4251,
+        "clarify": 0.399
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-008-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.5443,
+        "skip": 0.1752,
+        "clarify": 0.2805
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-008-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.8891,
+        "skip": 0.0673,
+        "clarify": 0.0436
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-008-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0262,
+        "skip": 0.6494,
+        "clarify": 0.3244
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-009-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.3218,
+        "skip": 0.3047,
+        "clarify": 0.3734
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-009-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0228,
+        "skip": 0.7111,
+        "clarify": 0.2661
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-009-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1133,
+        "skip": 0.3234,
+        "clarify": 0.5633
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-010-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.3101,
+        "skip": 0.3319,
+        "clarify": 0.358
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-010-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.3795,
+        "skip": 0.3415,
+        "clarify": 0.279
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-010-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.2323,
+        "skip": 0.4037,
+        "clarify": 0.364
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-011-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.2115,
+        "skip": 0.1577,
+        "clarify": 0.6307
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-011-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0258,
+        "skip": 0.3223,
+        "clarify": 0.6519
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-011-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0885,
+        "skip": 0.3789,
+        "clarify": 0.5326
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-012-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.2041,
+        "skip": 0.6274,
+        "clarify": 0.1686
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-012-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.065,
+        "skip": 0.4411,
+        "clarify": 0.4939
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-012-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1107,
+        "skip": 0.4046,
+        "clarify": 0.4846
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-013-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.3146,
+        "skip": 0.3833,
+        "clarify": 0.3021
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-013-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0921,
+        "skip": 0.5934,
+        "clarify": 0.3145
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-013-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.1535,
+        "skip": 0.5695,
+        "clarify": 0.277
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-014-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.5129,
+        "skip": 0.1886,
+        "clarify": 0.2985
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-014-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.7625,
+        "skip": 0.1635,
+        "clarify": 0.074
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-014-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0543,
+        "skip": 0.4669,
+        "clarify": 0.4788
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-015-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.2002,
+        "skip": 0.697,
+        "clarify": 0.1028
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-015-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0611,
+        "skip": 0.5328,
+        "clarify": 0.4061
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-015-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0961,
+        "skip": 0.483,
+        "clarify": 0.4209
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-016-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.9246,
+        "skip": 0.047,
+        "clarify": 0.0284
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-016-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.2081,
+        "skip": 0.4549,
+        "clarify": 0.337
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-016-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.1318,
+        "skip": 0.493,
+        "clarify": 0.3752
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-017-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.2689,
+        "skip": 0.1683,
+        "clarify": 0.5628
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-017-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0679,
+        "skip": 0.4747,
+        "clarify": 0.4574
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-017-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0868,
+        "skip": 0.2993,
+        "clarify": 0.6139
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-018-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.441,
+        "skip": 0.4728,
+        "clarify": 0.0862
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-018-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0505,
+        "skip": 0.3286,
+        "clarify": 0.6209
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-018-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0884,
+        "skip": 0.4385,
+        "clarify": 0.4731
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-019-retrieve",
+      "domain": "operations",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.7711,
+        "skip": 0.1158,
+        "clarify": 0.1131
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-019-skip",
+      "domain": "operations",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.2603,
+        "skip": 0.5182,
+        "clarify": 0.2215
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-operations-family-019-clarify",
+      "domain": "operations",
+      "actual": "clarify",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.6788,
+        "skip": 0.218,
+        "clarify": 0.1032
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-000-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.5584,
+        "skip": 0.1764,
+        "clarify": 0.2652
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-000-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1029,
+        "skip": 0.1818,
+        "clarify": 0.7153
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-000-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1094,
+        "skip": 0.423,
+        "clarify": 0.4677
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-001-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.8265,
+        "skip": 0.0585,
+        "clarify": 0.1151
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-001-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0798,
+        "skip": 0.4817,
+        "clarify": 0.4385
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-001-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.2235,
+        "skip": 0.5014,
+        "clarify": 0.2752
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-002-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.3749,
+        "skip": 0.2785,
+        "clarify": 0.3466
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-002-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.403,
+        "skip": 0.3783,
+        "clarify": 0.2187
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-002-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0833,
+        "skip": 0.5911,
+        "clarify": 0.3255
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-003-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.5675,
+        "skip": 0.3327,
+        "clarify": 0.0998
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-003-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0464,
+        "skip": 0.2916,
+        "clarify": 0.6621
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-003-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.056,
+        "skip": 0.2831,
+        "clarify": 0.6609
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-004-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.6368,
+        "skip": 0.1922,
+        "clarify": 0.171
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-004-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.3809,
+        "skip": 0.2059,
+        "clarify": 0.4131
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-004-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.6567,
+        "skip": 0.2083,
+        "clarify": 0.1349
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-005-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.3025,
+        "skip": 0.2352,
+        "clarify": 0.4622
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-005-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0733,
+        "skip": 0.4847,
+        "clarify": 0.442
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-005-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0598,
+        "skip": 0.3244,
+        "clarify": 0.6158
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-006-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.376,
+        "skip": 0.4578,
+        "clarify": 0.1662
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-006-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0899,
+        "skip": 0.4533,
+        "clarify": 0.4568
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-006-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0817,
+        "skip": 0.44,
+        "clarify": 0.4783
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-007-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.9242,
+        "skip": 0.0369,
+        "clarify": 0.0389
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-007-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0941,
+        "skip": 0.4877,
+        "clarify": 0.4182
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-007-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.3107,
+        "skip": 0.4806,
+        "clarify": 0.2087
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-008-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.8334,
+        "skip": 0.0458,
+        "clarify": 0.1208
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-008-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.5251,
+        "skip": 0.2758,
+        "clarify": 0.199
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-008-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0651,
+        "skip": 0.6016,
+        "clarify": 0.3333
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-009-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.582,
+        "skip": 0.2969,
+        "clarify": 0.1211
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-009-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0538,
+        "skip": 0.5497,
+        "clarify": 0.3965
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-009-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.144,
+        "skip": 0.3816,
+        "clarify": 0.4744
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-010-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.9304,
+        "skip": 0.0385,
+        "clarify": 0.0311
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-010-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.4392,
+        "skip": 0.2382,
+        "clarify": 0.3226
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-010-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.5626,
+        "skip": 0.2822,
+        "clarify": 0.1553
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-011-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.592,
+        "skip": 0.1776,
+        "clarify": 0.2304
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-011-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0484,
+        "skip": 0.6364,
+        "clarify": 0.3152
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-011-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0724,
+        "skip": 0.4518,
+        "clarify": 0.4757
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-012-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.3906,
+        "skip": 0.5313,
+        "clarify": 0.0781
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-012-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0896,
+        "skip": 0.2299,
+        "clarify": 0.6805
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-012-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.141,
+        "skip": 0.3652,
+        "clarify": 0.4938
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-013-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.8882,
+        "skip": 0.0476,
+        "clarify": 0.0641
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-013-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.1463,
+        "skip": 0.4578,
+        "clarify": 0.396
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-013-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.1709,
+        "skip": 0.5621,
+        "clarify": 0.267
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-014-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.2418,
+        "skip": 0.3212,
+        "clarify": 0.437
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-014-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.5229,
+        "skip": 0.3258,
+        "clarify": 0.1513
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-014-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0455,
+        "skip": 0.562,
+        "clarify": 0.3925
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-015-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.5729,
+        "skip": 0.3775,
+        "clarify": 0.0496
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-015-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.058,
+        "skip": 0.2524,
+        "clarify": 0.6896
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-015-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.2608,
+        "skip": 0.4232,
+        "clarify": 0.316
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-016-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.6678,
+        "skip": 0.1635,
+        "clarify": 0.1687
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-016-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.3882,
+        "skip": 0.1774,
+        "clarify": 0.4345
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-016-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.6109,
+        "skip": 0.1888,
+        "clarify": 0.2003
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-017-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.5689,
+        "skip": 0.1716,
+        "clarify": 0.2595
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-017-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0348,
+        "skip": 0.533,
+        "clarify": 0.4322
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-017-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.7966,
+        "skip": 0.1384,
+        "clarify": 0.0649
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-018-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.2333,
+        "skip": 0.5806,
+        "clarify": 0.1861
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-018-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0767,
+        "skip": 0.3202,
+        "clarify": 0.6031
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-018-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.064,
+        "skip": 0.3398,
+        "clarify": 0.5962
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-019-retrieve",
+      "domain": "business",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.9311,
+        "skip": 0.0303,
+        "clarify": 0.0387
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-019-skip",
+      "domain": "business",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0817,
+        "skip": 0.5348,
+        "clarify": 0.3835
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-business-family-019-clarify",
+      "domain": "business",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.1614,
+        "skip": 0.5695,
+        "clarify": 0.269
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-000-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.8612,
+        "skip": 0.1218,
+        "clarify": 0.017
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-000-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0601,
+        "skip": 0.605,
+        "clarify": 0.3349
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-000-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1243,
+        "skip": 0.3294,
+        "clarify": 0.5463
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-001-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.8803,
+        "skip": 0.0637,
+        "clarify": 0.056
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-001-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0787,
+        "skip": 0.3644,
+        "clarify": 0.5569
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-001-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.1276,
+        "skip": 0.5094,
+        "clarify": 0.363
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-002-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.9699,
+        "skip": 0.0146,
+        "clarify": 0.0155
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-002-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.8063,
+        "skip": 0.1213,
+        "clarify": 0.0724
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-002-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0233,
+        "skip": 0.6342,
+        "clarify": 0.3425
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-003-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.4836,
+        "skip": 0.4337,
+        "clarify": 0.0827
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-003-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0391,
+        "skip": 0.6324,
+        "clarify": 0.3285
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-003-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.2169,
+        "skip": 0.2937,
+        "clarify": 0.4895
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-004-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.3922,
+        "skip": 0.2481,
+        "clarify": 0.3597
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-004-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.4665,
+        "skip": 0.212,
+        "clarify": 0.3214
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-004-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.4487,
+        "skip": 0.2959,
+        "clarify": 0.2554
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-005-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.7992,
+        "skip": 0.0519,
+        "clarify": 0.1488
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-005-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.06,
+        "skip": 0.5563,
+        "clarify": 0.3838
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-005-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1589,
+        "skip": 0.2635,
+        "clarify": 0.5776
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-006-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.3017,
+        "skip": 0.6193,
+        "clarify": 0.079
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-006-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0792,
+        "skip": 0.4549,
+        "clarify": 0.4659
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-006-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.1313,
+        "skip": 0.4392,
+        "clarify": 0.4295
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-007-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.8335,
+        "skip": 0.1219,
+        "clarify": 0.0446
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-007-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.3183,
+        "skip": 0.4284,
+        "clarify": 0.2533
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-007-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.386,
+        "skip": 0.418,
+        "clarify": 0.1959
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-008-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.469,
+        "skip": 0.2572,
+        "clarify": 0.2738
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-008-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.463,
+        "skip": 0.3038,
+        "clarify": 0.2332
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-008-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.11,
+        "skip": 0.5399,
+        "clarify": 0.3501
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-009-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.3956,
+        "skip": 0.5188,
+        "clarify": 0.0856
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-009-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0448,
+        "skip": 0.4398,
+        "clarify": 0.5154
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-009-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.2194,
+        "skip": 0.2762,
+        "clarify": 0.5044
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-010-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.6715,
+        "skip": 0.1662,
+        "clarify": 0.1624
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-010-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.5389,
+        "skip": 0.1558,
+        "clarify": 0.3054
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-010-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.6951,
+        "skip": 0.2069,
+        "clarify": 0.098
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-011-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.2363,
+        "skip": 0.1948,
+        "clarify": 0.5689
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-011-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0448,
+        "skip": 0.4275,
+        "clarify": 0.5276
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-011-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.2974,
+        "skip": 0.2283,
+        "clarify": 0.4743
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-012-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.732,
+        "skip": 0.2176,
+        "clarify": 0.0504
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-012-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0884,
+        "skip": 0.2606,
+        "clarify": 0.651
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-012-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.2317,
+        "skip": 0.4766,
+        "clarify": 0.2918
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-013-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.963,
+        "skip": 0.0224,
+        "clarify": 0.0146
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-013-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.2533,
+        "skip": 0.5087,
+        "clarify": 0.238
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-013-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.7202,
+        "skip": 0.1533,
+        "clarify": 0.1265
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-014-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.9093,
+        "skip": 0.0273,
+        "clarify": 0.0634
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-014-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.6536,
+        "skip": 0.143,
+        "clarify": 0.2034
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-014-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0873,
+        "skip": 0.4706,
+        "clarify": 0.4421
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-015-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.73,
+        "skip": 0.22,
+        "clarify": 0.05
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-015-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.0351,
+        "skip": 0.4368,
+        "clarify": 0.5282
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-015-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.2747,
+        "skip": 0.4334,
+        "clarify": 0.2918
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-016-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.5522,
+        "skip": 0.1625,
+        "clarify": 0.2853
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-016-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.3525,
+        "skip": 0.3328,
+        "clarify": 0.3147
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-016-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.5437,
+        "skip": 0.249,
+        "clarify": 0.2074
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-017-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.6918,
+        "skip": 0.0567,
+        "clarify": 0.2515
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-017-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.0519,
+        "skip": 0.515,
+        "clarify": 0.4331
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-017-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.15,
+        "skip": 0.2369,
+        "clarify": 0.6131
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-018-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.7774,
+        "skip": 0.1994,
+        "clarify": 0.0232
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-018-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.2052,
+        "skip": 0.3468,
+        "clarify": 0.448
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-018-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.3703,
+        "skip": 0.4125,
+        "clarify": 0.2172
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-019-retrieve",
+      "domain": "general",
+      "actual": "retrieve",
+      "forward_choice": "retrieve",
+      "agent_choice": "retrieve",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.904,
+        "skip": 0.0361,
+        "clarify": 0.0599
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-019-skip",
+      "domain": "general",
+      "actual": "skip",
+      "forward_choice": "clarify",
+      "agent_choice": "clarify",
+      "policy_choice": "clarify",
+      "agent_probabilities": {
+        "retrieve": 0.1954,
+        "skip": 0.3987,
+        "clarify": 0.4058
+      },
+      "state_truncated": false
+    },
+    {
+      "id": "v3-validation-general-family-019-clarify",
+      "domain": "general",
+      "actual": "clarify",
+      "forward_choice": "skip",
+      "agent_choice": "skip",
+      "policy_choice": "retrieve",
+      "agent_probabilities": {
+        "retrieve": 0.2387,
+        "skip": 0.5097,
+        "clarify": 0.2516
+      },
+      "state_truncated": false
+    }
+  ],
+  "data_scope": {
+    "scored": "data-v3/validation.jsonl, 240 AI-authored synthetic requests",
+    "long_data": "data-v3-long/validation.jsonl, 80 rows inventoried only",
+    "train_calibration_test_challenge_read": false
+  },
+  "measurement": {
+    "precision": "fp32",
+    "torch_default_threads_before_override": 1,
+    "torch_cpu_threads": 2,
+    "torch_cpu_interop_threads": 1,
+    "peak_rss_kib": 2997184,
+    "wall_seconds_load_and_validation_excluding_python_imports": 458.568338497,
+    "forward_scores_finite": true,
+    "platform": "Linux-6.12.117+deb13-cloud-amd64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  }
+}

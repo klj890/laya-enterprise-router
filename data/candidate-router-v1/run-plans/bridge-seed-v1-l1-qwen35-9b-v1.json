@@ -1,0 +1,43 @@
+{
+  "schema_version": "local-bridge-candidate-run-plan-v1",
+  "run_id": "bridge-seed-v1-l1-qwen35-9b-v1",
+  "status": "frozen_before_execution",
+  "candidate_config_id": "l1-qwen35-9b-bf16-nonthinking",
+  "model_id": "Qwen/Qwen3.5-9B",
+  "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "transformers_commit": "a73a2ba70af1d0c4998555ac4e9a79a6210f1ccf",
+  "device": "NVIDIA A100-PCIE-40GB",
+  "precision": "bfloat16",
+  "request_count": 60,
+  "repeat_count": 1,
+  "generation": {
+    "enable_thinking": false,
+    "max_input_tokens": 4096,
+    "max_new_tokens": 128,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1,
+    "seed": 20260929
+  },
+  "budget": {
+    "max_wall_seconds": 1200,
+    "max_generated_tokens": 7680,
+    "retry_count": 0,
+    "hourly_price": null,
+    "currency": null
+  },
+  "stop_conditions": [
+    "any prerequisite 4B evidence hash drift or unmet 9B expansion gate",
+    "any bridge seed audit failure",
+    "any tokenizer input above 4096 tokens",
+    "two same-class infrastructure anomalies in the first ten requests",
+    "more than ten percent timeout, OOM, truncation or execution errors after thirty attempts",
+    "wall clock reaches 1200 seconds"
+  ],
+  "expansion_gate": "incomplete: not evaluable; pass<=24: audit; pass>=54 and semantic<=3: pause; pass25-53 and semantic>=6 across>=2 domains: run9B; otherwise hold",
+  "evidence_scope": "bridge synthetic development seed, not independent test or production validation",
+  "paid_api_calls": 0,
+  "prerequisite_4b_run_sha256": "c447002b5da1b53195e80816d2ea6804f33eb209770d99b7a76ace75003fc4cb"
+}

@@ -57,15 +57,18 @@ def ceil_to_five(value):
 def cluster_bootstrap_interval(rows, numerator_key="numerator", denominator_key="denominator",
                                cluster_key="scenario_family_id", iterations=10_000,
                                seed=20_260_928, minimum_clusters=30,
-                               minimum_valid_iterations=None):
+                               minimum_valid_iterations=None, *, bounded=True, tail_probability=.025):
     """Bootstrap a ratio by resampling whole scenario families.
 
     Each row contributes integer/float numerator and denominator amounts. A sampled
     family carries all of its rows, so correlated subtasks never become independent
-    bootstrap units.
+    bootstrap units. Set bounded=False for signed effects or costs per request.
+    The tail probability applies to each end of the reported interval.
     """
     if iterations < 1:
         raise ValueError("iterations must be positive")
+    if not 0 < tail_probability < .5:
+        raise ValueError("tail_probability must lie between zero and one half")
     groups = defaultdict(list)
     for row in rows:
         family = row.get(cluster_key)
@@ -73,9 +76,10 @@ def cluster_bootstrap_interval(rows, numerator_key="numerator", denominator_key=
             raise ValueError(f"missing {cluster_key}")
         numerator = row.get(numerator_key)
         denominator = row.get(denominator_key)
-        if not isinstance(numerator, (int, float)) or not isinstance(denominator, (int, float)):
-            raise ValueError("bootstrap contributions must be numeric")
-        if denominator < 0 or numerator < 0 or numerator > denominator:
+        if (not isinstance(numerator, (int, float)) or not isinstance(denominator, (int, float))
+                or not math.isfinite(numerator) or not math.isfinite(denominator) or denominator < 0):
+            raise ValueError("bootstrap contributions must be finite with a nonnegative denominator")
+        if bounded and (numerator < 0 or numerator > denominator):
             raise ValueError("requires 0 <= numerator <= denominator")
         groups[family].append((float(numerator), float(denominator)))
 
@@ -104,8 +108,8 @@ def cluster_bootstrap_interval(rows, numerator_key="numerator", denominator_key=
     return {"status": status, "clusters": len(families), "iterations": iterations,
             "valid_iterations": len(samples), "numerator": numerator,
             "denominator": denominator, "estimate": estimate,
-            "lower": _linear_quantile(samples, .025) if status == "ok" else None,
-            "upper": _linear_quantile(samples, .975) if status == "ok" else None,
+            "lower": _linear_quantile(samples, tail_probability) if status == "ok" else None,
+            "upper": _linear_quantile(samples, 1 - tail_probability) if status == "ok" else None,
             "method": "scenario_family_cluster_bootstrap_linear", "seed": seed}
 
 

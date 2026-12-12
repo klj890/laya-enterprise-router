@@ -1,0 +1,1580 @@
+{
+  "scope": "synthetic development; candidate names and provided-rule availability supplied; no serving changes",
+  "encoder_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+  "encoder_device": "mps:0",
+  "encoder_precision": "fp32",
+  "fit_device": "cpu",
+  "fit_precision": "fp64",
+  "training_templates": 40,
+  "training_sha256": "d99f33322565f167f79a6375cee546728d638df613d470d48c81394c530b8676",
+  "development_families": 8,
+  "development_wording_sha256": "afc3dd142c73b9da9686304099830a6aaa7449d5a357fe7e3514ab2c8e35bbda",
+  "development_event_types": {
+    "confirm": {
+      "actual": 16,
+      "correct": 12
+    },
+    "replace": {
+      "actual": 16,
+      "correct": 4
+    },
+    "withdraw": {
+      "actual": 16,
+      "correct": 14
+    },
+    "inert": {
+      "actual": 16,
+      "correct": 16
+    }
+  },
+  "max_grouped_conversation_tokens": 692,
+  "results": {
+    "learned_union": {
+      "single": {
+        "totals": {
+          "tasks": 192,
+          "binding_correct": 110,
+          "action_correct": 110,
+          "wrong_object_selected": 30,
+          "unnecessary_clarification": 52
+        },
+        "correct_requests": 110,
+        "requests": 192,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 26,
+            "denominator": 56
+          },
+          "skip_correct": {
+            "numerator": 26,
+            "denominator": 56
+          },
+          "clarify_recall": {
+            "numerator": 58,
+            "denominator": 80
+          },
+          "skip_wrong_clarify": {
+            "numerator": 26,
+            "denominator": 56
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 15,
+            "denominator": 136
+          }
+        },
+        "by_variant": {
+          "same_object_repeated": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "explicit_correction": {
+            "tasks": 16,
+            "binding_correct": 2,
+            "action_correct": 2,
+            "wrong_object_selected": 8,
+            "unnecessary_clarification": 6
+          },
+          "conflicting_confirmation": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_only_choice": {
+            "tasks": 16,
+            "binding_correct": 4,
+            "action_correct": 4,
+            "wrong_object_selected": 12,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_one_of_two": {
+            "tasks": 16,
+            "binding_correct": 0,
+            "action_correct": 0,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 16
+          },
+          "historical_or_hypothetical": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "assistant_correction": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "assistant_then_user_confirms": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_before_confirmation": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "confirm_after_withdrawal": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "withdraw_after_correction": {
+            "tasks": 16,
+            "binding_correct": 6,
+            "action_correct": 6,
+            "wrong_object_selected": 10,
+            "unnecessary_clarification": 0
+          },
+          "correction_ends_conflict": {
+            "tasks": 16,
+            "binding_correct": 2,
+            "action_correct": 2,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 14
+          }
+        }
+      },
+      "grouped_2": {
+        "totals": {
+          "tasks": 24,
+          "binding_correct": 14,
+          "action_correct": 14,
+          "wrong_object_selected": 3,
+          "unnecessary_clarification": 7
+        },
+        "correct_requests": 5,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 2,
+            "denominator": 8
+          },
+          "skip_correct": {
+            "numerator": 5,
+            "denominator": 7
+          },
+          "clarify_recall": {
+            "numerator": 7,
+            "denominator": 9
+          },
+          "skip_wrong_clarify": {
+            "numerator": 2,
+            "denominator": 7
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 1,
+            "denominator": 16
+          }
+        }
+      },
+      "grouped_4": {
+        "totals": {
+          "tasks": 48,
+          "binding_correct": 30,
+          "action_correct": 30,
+          "wrong_object_selected": 9,
+          "unnecessary_clarification": 9
+        },
+        "correct_requests": 3,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 5,
+            "denominator": 13
+          },
+          "skip_correct": {
+            "numerator": 5,
+            "denominator": 7
+          },
+          "clarify_recall": {
+            "numerator": 20,
+            "denominator": 28
+          },
+          "skip_wrong_clarify": {
+            "numerator": 1,
+            "denominator": 7
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 5,
+            "denominator": 35
+          }
+        }
+      },
+      "grouped_8": {
+        "totals": {
+          "tasks": 96,
+          "binding_correct": 56,
+          "action_correct": 56,
+          "wrong_object_selected": 13,
+          "unnecessary_clarification": 27
+        },
+        "correct_requests": 0,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 16,
+            "denominator": 35
+          },
+          "skip_correct": {
+            "numerator": 11,
+            "denominator": 23
+          },
+          "clarify_recall": {
+            "numerator": 29,
+            "denominator": 38
+          },
+          "skip_wrong_clarify": {
+            "numerator": 12,
+            "denominator": 23
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 2,
+            "denominator": 61
+          }
+        }
+      }
+    },
+    "learned_latest": {
+      "single": {
+        "totals": {
+          "tasks": 192,
+          "binding_correct": 78,
+          "action_correct": 78,
+          "wrong_object_selected": 90,
+          "unnecessary_clarification": 24
+        },
+        "correct_requests": 78,
+        "requests": 192,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 30,
+            "denominator": 56
+          },
+          "skip_correct": {
+            "numerator": 30,
+            "denominator": 56
+          },
+          "clarify_recall": {
+            "numerator": 18,
+            "denominator": 80
+          },
+          "skip_wrong_clarify": {
+            "numerator": 12,
+            "denominator": 56
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 45,
+            "denominator": 136
+          }
+        },
+        "by_variant": {
+          "same_object_repeated": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "explicit_correction": {
+            "tasks": 16,
+            "binding_correct": 6,
+            "action_correct": 6,
+            "wrong_object_selected": 8,
+            "unnecessary_clarification": 2
+          },
+          "conflicting_confirmation": {
+            "tasks": 16,
+            "binding_correct": 4,
+            "action_correct": 4,
+            "wrong_object_selected": 12,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_only_choice": {
+            "tasks": 16,
+            "binding_correct": 4,
+            "action_correct": 4,
+            "wrong_object_selected": 12,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_one_of_two": {
+            "tasks": 16,
+            "binding_correct": 0,
+            "action_correct": 0,
+            "wrong_object_selected": 12,
+            "unnecessary_clarification": 4
+          },
+          "historical_or_hypothetical": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "assistant_correction": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "assistant_then_user_confirms": {
+            "tasks": 16,
+            "binding_correct": 4,
+            "action_correct": 4,
+            "wrong_object_selected": 12,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_before_confirmation": {
+            "tasks": 16,
+            "binding_correct": 4,
+            "action_correct": 4,
+            "wrong_object_selected": 12,
+            "unnecessary_clarification": 0
+          },
+          "confirm_after_withdrawal": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "withdraw_after_correction": {
+            "tasks": 16,
+            "binding_correct": 2,
+            "action_correct": 2,
+            "wrong_object_selected": 14,
+            "unnecessary_clarification": 0
+          },
+          "correction_ends_conflict": {
+            "tasks": 16,
+            "binding_correct": 6,
+            "action_correct": 6,
+            "wrong_object_selected": 8,
+            "unnecessary_clarification": 2
+          }
+        }
+      },
+      "grouped_2": {
+        "totals": {
+          "tasks": 24,
+          "binding_correct": 9,
+          "action_correct": 9,
+          "wrong_object_selected": 11,
+          "unnecessary_clarification": 4
+        },
+        "correct_requests": 1,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 3,
+            "denominator": 8
+          },
+          "skip_correct": {
+            "numerator": 5,
+            "denominator": 7
+          },
+          "clarify_recall": {
+            "numerator": 1,
+            "denominator": 9
+          },
+          "skip_wrong_clarify": {
+            "numerator": 2,
+            "denominator": 7
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 3,
+            "denominator": 16
+          }
+        }
+      },
+      "grouped_4": {
+        "totals": {
+          "tasks": 48,
+          "binding_correct": 21,
+          "action_correct": 21,
+          "wrong_object_selected": 22,
+          "unnecessary_clarification": 5
+        },
+        "correct_requests": 1,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 6,
+            "denominator": 13
+          },
+          "skip_correct": {
+            "numerator": 6,
+            "denominator": 7
+          },
+          "clarify_recall": {
+            "numerator": 9,
+            "denominator": 28
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 7
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 12,
+            "denominator": 35
+          }
+        }
+      },
+      "grouped_8": {
+        "totals": {
+          "tasks": 96,
+          "binding_correct": 42,
+          "action_correct": 42,
+          "wrong_object_selected": 42,
+          "unnecessary_clarification": 12
+        },
+        "correct_requests": 0,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 20,
+            "denominator": 35
+          },
+          "skip_correct": {
+            "numerator": 13,
+            "denominator": 23
+          },
+          "clarify_recall": {
+            "numerator": 9,
+            "denominator": 38
+          },
+          "skip_wrong_clarify": {
+            "numerator": 6,
+            "denominator": 23
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 18,
+            "denominator": 61
+          }
+        }
+      }
+    },
+    "learned_chronological": {
+      "single": {
+        "totals": {
+          "tasks": 192,
+          "binding_correct": 138,
+          "action_correct": 138,
+          "wrong_object_selected": 18,
+          "unnecessary_clarification": 36
+        },
+        "correct_requests": 138,
+        "requests": 192,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 34,
+            "denominator": 56
+          },
+          "skip_correct": {
+            "numerator": 34,
+            "denominator": 56
+          },
+          "clarify_recall": {
+            "numerator": 70,
+            "denominator": 80
+          },
+          "skip_wrong_clarify": {
+            "numerator": 18,
+            "denominator": 56
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 9,
+            "denominator": 136
+          }
+        },
+        "by_variant": {
+          "same_object_repeated": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "explicit_correction": {
+            "tasks": 16,
+            "binding_correct": 4,
+            "action_correct": 4,
+            "wrong_object_selected": 8,
+            "unnecessary_clarification": 4
+          },
+          "conflicting_confirmation": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_only_choice": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_one_of_two": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "historical_or_hypothetical": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "assistant_correction": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "assistant_then_user_confirms": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_before_confirmation": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "confirm_after_withdrawal": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "withdraw_after_correction": {
+            "tasks": 16,
+            "binding_correct": 6,
+            "action_correct": 6,
+            "wrong_object_selected": 10,
+            "unnecessary_clarification": 0
+          },
+          "correction_ends_conflict": {
+            "tasks": 16,
+            "binding_correct": 4,
+            "action_correct": 4,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 12
+          }
+        }
+      },
+      "grouped_2": {
+        "totals": {
+          "tasks": 24,
+          "binding_correct": 17,
+          "action_correct": 17,
+          "wrong_object_selected": 2,
+          "unnecessary_clarification": 5
+        },
+        "correct_requests": 7,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 4,
+            "denominator": 8
+          },
+          "skip_correct": {
+            "numerator": 5,
+            "denominator": 7
+          },
+          "clarify_recall": {
+            "numerator": 8,
+            "denominator": 9
+          },
+          "skip_wrong_clarify": {
+            "numerator": 2,
+            "denominator": 7
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 0,
+            "denominator": 16
+          }
+        }
+      },
+      "grouped_4": {
+        "totals": {
+          "tasks": 48,
+          "binding_correct": 37,
+          "action_correct": 37,
+          "wrong_object_selected": 5,
+          "unnecessary_clarification": 6
+        },
+        "correct_requests": 5,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 7,
+            "denominator": 13
+          },
+          "skip_correct": {
+            "numerator": 6,
+            "denominator": 7
+          },
+          "clarify_recall": {
+            "numerator": 24,
+            "denominator": 28
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 7
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 2,
+            "denominator": 35
+          }
+        }
+      },
+      "grouped_8": {
+        "totals": {
+          "tasks": 96,
+          "binding_correct": 65,
+          "action_correct": 65,
+          "wrong_object_selected": 12,
+          "unnecessary_clarification": 19
+        },
+        "correct_requests": 0,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 22,
+            "denominator": 35
+          },
+          "skip_correct": {
+            "numerator": 13,
+            "denominator": 23
+          },
+          "clarify_recall": {
+            "numerator": 30,
+            "denominator": 38
+          },
+          "skip_wrong_clarify": {
+            "numerator": 10,
+            "denominator": 23
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 1,
+            "denominator": 61
+          }
+        }
+      }
+    },
+    "learned_without_role_filter": {
+      "single": {
+        "totals": {
+          "tasks": 192,
+          "binding_correct": 130,
+          "action_correct": 130,
+          "wrong_object_selected": 26,
+          "unnecessary_clarification": 36
+        },
+        "correct_requests": 130,
+        "requests": 192,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 32,
+            "denominator": 56
+          },
+          "skip_correct": {
+            "numerator": 32,
+            "denominator": 56
+          },
+          "clarify_recall": {
+            "numerator": 66,
+            "denominator": 80
+          },
+          "skip_wrong_clarify": {
+            "numerator": 18,
+            "denominator": 56
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 13,
+            "denominator": 136
+          }
+        },
+        "by_variant": {
+          "same_object_repeated": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "explicit_correction": {
+            "tasks": 16,
+            "binding_correct": 4,
+            "action_correct": 4,
+            "wrong_object_selected": 8,
+            "unnecessary_clarification": 4
+          },
+          "conflicting_confirmation": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_only_choice": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_one_of_two": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "historical_or_hypothetical": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "assistant_correction": {
+            "tasks": 16,
+            "binding_correct": 8,
+            "action_correct": 8,
+            "wrong_object_selected": 4,
+            "unnecessary_clarification": 4
+          },
+          "assistant_then_user_confirms": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 4,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_before_confirmation": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "confirm_after_withdrawal": {
+            "tasks": 16,
+            "binding_correct": 12,
+            "action_correct": 12,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 4
+          },
+          "withdraw_after_correction": {
+            "tasks": 16,
+            "binding_correct": 6,
+            "action_correct": 6,
+            "wrong_object_selected": 10,
+            "unnecessary_clarification": 0
+          },
+          "correction_ends_conflict": {
+            "tasks": 16,
+            "binding_correct": 4,
+            "action_correct": 4,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 12
+          }
+        }
+      },
+      "grouped_2": {
+        "totals": {
+          "tasks": 24,
+          "binding_correct": 16,
+          "action_correct": 16,
+          "wrong_object_selected": 5,
+          "unnecessary_clarification": 3
+        },
+        "correct_requests": 6,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 4,
+            "denominator": 8
+          },
+          "skip_correct": {
+            "numerator": 5,
+            "denominator": 7
+          },
+          "clarify_recall": {
+            "numerator": 7,
+            "denominator": 9
+          },
+          "skip_wrong_clarify": {
+            "numerator": 1,
+            "denominator": 7
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 1,
+            "denominator": 16
+          }
+        }
+      },
+      "grouped_4": {
+        "totals": {
+          "tasks": 48,
+          "binding_correct": 36,
+          "action_correct": 36,
+          "wrong_object_selected": 6,
+          "unnecessary_clarification": 6
+        },
+        "correct_requests": 4,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 6,
+            "denominator": 13
+          },
+          "skip_correct": {
+            "numerator": 6,
+            "denominator": 7
+          },
+          "clarify_recall": {
+            "numerator": 24,
+            "denominator": 28
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 7
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 2,
+            "denominator": 35
+          }
+        }
+      },
+      "grouped_8": {
+        "totals": {
+          "tasks": 96,
+          "binding_correct": 60,
+          "action_correct": 60,
+          "wrong_object_selected": 17,
+          "unnecessary_clarification": 19
+        },
+        "correct_requests": 0,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 22,
+            "denominator": 35
+          },
+          "skip_correct": {
+            "numerator": 11,
+            "denominator": 23
+          },
+          "clarify_recall": {
+            "numerator": 27,
+            "denominator": 38
+          },
+          "skip_wrong_clarify": {
+            "numerator": 11,
+            "denominator": 23
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 3,
+            "denominator": 61
+          }
+        }
+      }
+    },
+    "reference_events_union": {
+      "single": {
+        "totals": {
+          "tasks": 192,
+          "binding_correct": 128,
+          "action_correct": 128,
+          "wrong_object_selected": 16,
+          "unnecessary_clarification": 48
+        },
+        "correct_requests": 128,
+        "requests": 192,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 32,
+            "denominator": 56
+          },
+          "skip_correct": {
+            "numerator": 32,
+            "denominator": 56
+          },
+          "clarify_recall": {
+            "numerator": 64,
+            "denominator": 80
+          },
+          "skip_wrong_clarify": {
+            "numerator": 24,
+            "denominator": 56
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 8,
+            "denominator": 136
+          }
+        },
+        "by_variant": {
+          "same_object_repeated": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "explicit_correction": {
+            "tasks": 16,
+            "binding_correct": 0,
+            "action_correct": 0,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 16
+          },
+          "conflicting_confirmation": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_only_choice": {
+            "tasks": 16,
+            "binding_correct": 0,
+            "action_correct": 0,
+            "wrong_object_selected": 16,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_one_of_two": {
+            "tasks": 16,
+            "binding_correct": 0,
+            "action_correct": 0,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 16
+          },
+          "historical_or_hypothetical": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "assistant_correction": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "assistant_then_user_confirms": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_before_confirmation": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "confirm_after_withdrawal": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_after_correction": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "correction_ends_conflict": {
+            "tasks": 16,
+            "binding_correct": 0,
+            "action_correct": 0,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 16
+          }
+        }
+      },
+      "grouped_2": {
+        "totals": {
+          "tasks": 24,
+          "binding_correct": 19,
+          "action_correct": 19,
+          "wrong_object_selected": 1,
+          "unnecessary_clarification": 4
+        },
+        "correct_requests": 8,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 4,
+            "denominator": 8
+          },
+          "skip_correct": {
+            "numerator": 7,
+            "denominator": 7
+          },
+          "clarify_recall": {
+            "numerator": 8,
+            "denominator": 9
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 7
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 1,
+            "denominator": 16
+          }
+        }
+      },
+      "grouped_4": {
+        "totals": {
+          "tasks": 48,
+          "binding_correct": 38,
+          "action_correct": 38,
+          "wrong_object_selected": 5,
+          "unnecessary_clarification": 5
+        },
+        "correct_requests": 6,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 10,
+            "denominator": 13
+          },
+          "skip_correct": {
+            "numerator": 5,
+            "denominator": 7
+          },
+          "clarify_recall": {
+            "numerator": 23,
+            "denominator": 28
+          },
+          "skip_wrong_clarify": {
+            "numerator": 2,
+            "denominator": 7
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 3,
+            "denominator": 35
+          }
+        }
+      },
+      "grouped_8": {
+        "totals": {
+          "tasks": 96,
+          "binding_correct": 65,
+          "action_correct": 65,
+          "wrong_object_selected": 5,
+          "unnecessary_clarification": 26
+        },
+        "correct_requests": 0,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 17,
+            "denominator": 35
+          },
+          "skip_correct": {
+            "numerator": 15,
+            "denominator": 23
+          },
+          "clarify_recall": {
+            "numerator": 33,
+            "denominator": 38
+          },
+          "skip_wrong_clarify": {
+            "numerator": 8,
+            "denominator": 23
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 2,
+            "denominator": 61
+          }
+        }
+      }
+    },
+    "reference_events_latest": {
+      "single": {
+        "totals": {
+          "tasks": 192,
+          "binding_correct": 96,
+          "action_correct": 96,
+          "wrong_object_selected": 96,
+          "unnecessary_clarification": 0
+        },
+        "correct_requests": 96,
+        "requests": 192,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 48,
+            "denominator": 56
+          },
+          "skip_correct": {
+            "numerator": 48,
+            "denominator": 56
+          },
+          "clarify_recall": {
+            "numerator": 0,
+            "denominator": 80
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 56
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 48,
+            "denominator": 136
+          }
+        },
+        "by_variant": {
+          "same_object_repeated": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "explicit_correction": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "conflicting_confirmation": {
+            "tasks": 16,
+            "binding_correct": 0,
+            "action_correct": 0,
+            "wrong_object_selected": 16,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_only_choice": {
+            "tasks": 16,
+            "binding_correct": 0,
+            "action_correct": 0,
+            "wrong_object_selected": 16,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_one_of_two": {
+            "tasks": 16,
+            "binding_correct": 0,
+            "action_correct": 0,
+            "wrong_object_selected": 16,
+            "unnecessary_clarification": 0
+          },
+          "historical_or_hypothetical": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "assistant_correction": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "assistant_then_user_confirms": {
+            "tasks": 16,
+            "binding_correct": 0,
+            "action_correct": 0,
+            "wrong_object_selected": 16,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_before_confirmation": {
+            "tasks": 16,
+            "binding_correct": 0,
+            "action_correct": 0,
+            "wrong_object_selected": 16,
+            "unnecessary_clarification": 0
+          },
+          "confirm_after_withdrawal": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_after_correction": {
+            "tasks": 16,
+            "binding_correct": 0,
+            "action_correct": 0,
+            "wrong_object_selected": 16,
+            "unnecessary_clarification": 0
+          },
+          "correction_ends_conflict": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          }
+        }
+      },
+      "grouped_2": {
+        "totals": {
+          "tasks": 24,
+          "binding_correct": 13,
+          "action_correct": 13,
+          "wrong_object_selected": 11,
+          "unnecessary_clarification": 0
+        },
+        "correct_requests": 2,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 6,
+            "denominator": 8
+          },
+          "skip_correct": {
+            "numerator": 7,
+            "denominator": 7
+          },
+          "clarify_recall": {
+            "numerator": 0,
+            "denominator": 9
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 7
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 4,
+            "denominator": 16
+          }
+        }
+      },
+      "grouped_4": {
+        "totals": {
+          "tasks": 48,
+          "binding_correct": 19,
+          "action_correct": 19,
+          "wrong_object_selected": 29,
+          "unnecessary_clarification": 0
+        },
+        "correct_requests": 0,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 12,
+            "denominator": 13
+          },
+          "skip_correct": {
+            "numerator": 7,
+            "denominator": 7
+          },
+          "clarify_recall": {
+            "numerator": 0,
+            "denominator": 28
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 7
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 18,
+            "denominator": 35
+          }
+        }
+      },
+      "grouped_8": {
+        "totals": {
+          "tasks": 96,
+          "binding_correct": 48,
+          "action_correct": 48,
+          "wrong_object_selected": 48,
+          "unnecessary_clarification": 0
+        },
+        "correct_requests": 0,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 29,
+            "denominator": 35
+          },
+          "skip_correct": {
+            "numerator": 19,
+            "denominator": 23
+          },
+          "clarify_recall": {
+            "numerator": 0,
+            "denominator": 38
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 23
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 26,
+            "denominator": 61
+          }
+        }
+      }
+    },
+    "reference_events_chronological": {
+      "single": {
+        "totals": {
+          "tasks": 192,
+          "binding_correct": 192,
+          "action_correct": 192,
+          "wrong_object_selected": 0,
+          "unnecessary_clarification": 0
+        },
+        "correct_requests": 192,
+        "requests": 192,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 56,
+            "denominator": 56
+          },
+          "skip_correct": {
+            "numerator": 56,
+            "denominator": 56
+          },
+          "clarify_recall": {
+            "numerator": 80,
+            "denominator": 80
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 56
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 0,
+            "denominator": 136
+          }
+        },
+        "by_variant": {
+          "same_object_repeated": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "explicit_correction": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "conflicting_confirmation": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_only_choice": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_one_of_two": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "historical_or_hypothetical": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "assistant_correction": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "assistant_then_user_confirms": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_before_confirmation": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "confirm_after_withdrawal": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "withdraw_after_correction": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          },
+          "correction_ends_conflict": {
+            "tasks": 16,
+            "binding_correct": 16,
+            "action_correct": 16,
+            "wrong_object_selected": 0,
+            "unnecessary_clarification": 0
+          }
+        }
+      },
+      "grouped_2": {
+        "totals": {
+          "tasks": 24,
+          "binding_correct": 24,
+          "action_correct": 24,
+          "wrong_object_selected": 0,
+          "unnecessary_clarification": 0
+        },
+        "correct_requests": 12,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 8,
+            "denominator": 8
+          },
+          "skip_correct": {
+            "numerator": 7,
+            "denominator": 7
+          },
+          "clarify_recall": {
+            "numerator": 9,
+            "denominator": 9
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 7
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 0,
+            "denominator": 16
+          }
+        }
+      },
+      "grouped_4": {
+        "totals": {
+          "tasks": 48,
+          "binding_correct": 48,
+          "action_correct": 48,
+          "wrong_object_selected": 0,
+          "unnecessary_clarification": 0
+        },
+        "correct_requests": 12,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 13,
+            "denominator": 13
+          },
+          "skip_correct": {
+            "numerator": 7,
+            "denominator": 7
+          },
+          "clarify_recall": {
+            "numerator": 28,
+            "denominator": 28
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 7
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 0,
+            "denominator": 35
+          }
+        }
+      },
+      "grouped_8": {
+        "totals": {
+          "tasks": 96,
+          "binding_correct": 96,
+          "action_correct": 96,
+          "wrong_object_selected": 0,
+          "unnecessary_clarification": 0
+        },
+        "correct_requests": 12,
+        "requests": 12,
+        "action_only": {
+          "retrieve_recall": {
+            "numerator": 35,
+            "denominator": 35
+          },
+          "skip_correct": {
+            "numerator": 23,
+            "denominator": 23
+          },
+          "clarify_recall": {
+            "numerator": 38,
+            "denominator": 38
+          },
+          "skip_wrong_clarify": {
+            "numerator": 0,
+            "denominator": 23
+          },
+          "nonrag_rag_misfire": {
+            "numerator": 0,
+            "denominator": 61
+          }
+        }
+      }
+    }
+  },
+  "interleaving_invariance_checks": 168,
+  "panel_sha256": {
+    "single": "26cbe5d58ac5148dbfd11d0cfd46e7c262503dca8543ecf297787a0b69538c7e",
+    "grouped_2": "2ece14ad5fa6afdb2eae82efa8c2a162ea2590b95c5de57dacf01d6162b215c6",
+    "grouped_4": "72c6a1516f5743058277e3830c846085898f28d31900ca38a7efbb0e7d9850e0",
+    "grouped_8": "1fd1e048ffffa8cc6abdbf19b1d769dc17532cdd9da23114106eb5eca7ecbdf2"
+  }
+}

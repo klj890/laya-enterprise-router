@@ -1,0 +1,341 @@
+{
+  "case_count_per_method": 21,
+  "cold_first_replay_ms": 0.531,
+  "device": "CPU (arm64)",
+  "methods": {
+    "deadline_disabled": {
+      "completion_callback_calls": 98,
+      "metrics": {
+        "exact_request_outcomes": {
+          "denominator": 21,
+          "estimate": 1.0,
+          "numerator": 21
+        },
+        "exact_request_outcomes_by_size": {
+          "2": {
+            "denominator": 7,
+            "estimate": 1.0,
+            "numerator": 7
+          },
+          "4": {
+            "denominator": 7,
+            "estimate": 1.0,
+            "numerator": 7
+          },
+          "8": {
+            "denominator": 7,
+            "estimate": 1.0,
+            "numerator": 7
+          }
+        },
+        "executions": {
+          "checked_completed_outputs": 98,
+          "clarify_correct": {
+            "denominator": 0,
+            "estimate": null,
+            "numerator": 0
+          },
+          "clarify_retrieval_attempted": {
+            "denominator": 0,
+            "estimate": null,
+            "numerator": 0
+          },
+          "extra_executed_tasks": 0,
+          "fallback_requests": {
+            "denominator": 21,
+            "estimate": 0.0,
+            "numerator": 0
+          },
+          "incorrect_checked_outputs": 0,
+          "nonrag_retrieval_attempted": {
+            "denominator": 77,
+            "estimate": 0.0,
+            "numerator": 0
+          },
+          "requests_with_retrieval_retry": {
+            "denominator": 21,
+            "estimate": 0.2857142857142857,
+            "numerator": 6
+          },
+          "required_retrieval_attempted": {
+            "denominator": 21,
+            "estimate": 1.0,
+            "numerator": 21
+          },
+          "required_retrieval_prepared": {
+            "denominator": 21,
+            "estimate": 1.0,
+            "numerator": 21
+          },
+          "required_retrieval_verified_correct": {
+            "denominator": 21,
+            "estimate": 1.0,
+            "numerator": 21
+          },
+          "retrieval_attempts": 27,
+          "retrieval_retries": 6,
+          "skip_correct": {
+            "denominator": 77,
+            "estimate": 1.0,
+            "numerator": 77
+          },
+          "skip_observed_wrong_clarify": {
+            "denominator": 77,
+            "estimate": 0.0,
+            "numerator": 0
+          },
+          "skip_retrieval_attempted": {
+            "denominator": 77,
+            "estimate": 0.0,
+            "numerator": 0
+          },
+          "subtasks_using_retrieval_calls": 21,
+          "unfinished_requests": {
+            "denominator": 21,
+            "estimate": 0.0,
+            "numerator": 0
+          },
+          "unfinished_subtasks": {
+            "denominator": 98,
+            "estimate": 0.0,
+            "numerator": 0
+          },
+          "unique_retrieval_calls": 21,
+          "unique_tool_calls": 21,
+          "unknown_completed_outputs": 0,
+          "unmatched_reference_tasks": 0
+        },
+        "recommendations": {
+          "clarify_rag_misfire": {
+            "denominator": 0,
+            "estimate": null,
+            "numerator": 0,
+            "status": "not_evaluable"
+          },
+          "clarify_recall": {
+            "denominator": 0,
+            "estimate": null,
+            "numerator": 0,
+            "status": "not_evaluable"
+          },
+          "fallback_rate": {
+            "denominator": 98,
+            "estimate": 0.0,
+            "numerator": 0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "denominator": 77,
+            "estimate": 0.0,
+            "numerator": 0,
+            "status": "ok"
+          },
+          "retrieve_recall": {
+            "denominator": 21,
+            "estimate": 1.0,
+            "numerator": 21,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "denominator": 77,
+            "estimate": 1.0,
+            "numerator": 77,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "denominator": 77,
+            "estimate": 0.0,
+            "numerator": 0,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "denominator": 77,
+            "estimate": 0.0,
+            "numerator": 0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "denominator": 98,
+            "estimate": 0.0,
+            "numerator": 0,
+            "status": "ok"
+          }
+        }
+      },
+      "task_status_counts": {
+        "completed": 98
+      },
+      "warm_panel_replay_and_measure_ms": 4.097
+    },
+    "shared_deadline": {
+      "completion_callback_calls": 37,
+      "metrics": {
+        "exact_request_outcomes": {
+          "denominator": 21,
+          "estimate": 0.2857142857142857,
+          "numerator": 6
+        },
+        "exact_request_outcomes_by_size": {
+          "2": {
+            "denominator": 7,
+            "estimate": 0.2857142857142857,
+            "numerator": 2
+          },
+          "4": {
+            "denominator": 7,
+            "estimate": 0.2857142857142857,
+            "numerator": 2
+          },
+          "8": {
+            "denominator": 7,
+            "estimate": 0.2857142857142857,
+            "numerator": 2
+          }
+        },
+        "executions": {
+          "checked_completed_outputs": 34,
+          "clarify_correct": {
+            "denominator": 0,
+            "estimate": null,
+            "numerator": 0
+          },
+          "clarify_retrieval_attempted": {
+            "denominator": 0,
+            "estimate": null,
+            "numerator": 0
+          },
+          "extra_executed_tasks": 0,
+          "fallback_requests": {
+            "denominator": 21,
+            "estimate": 0.0,
+            "numerator": 0
+          },
+          "incorrect_checked_outputs": 0,
+          "nonrag_retrieval_attempted": {
+            "denominator": 77,
+            "estimate": 0.0,
+            "numerator": 0
+          },
+          "requests_with_retrieval_retry": {
+            "denominator": 21,
+            "estimate": 0.2857142857142857,
+            "numerator": 6
+          },
+          "required_retrieval_attempted": {
+            "denominator": 21,
+            "estimate": 0.8571428571428571,
+            "numerator": 18
+          },
+          "required_retrieval_prepared": {
+            "denominator": 21,
+            "estimate": 0.5714285714285714,
+            "numerator": 12
+          },
+          "required_retrieval_verified_correct": {
+            "denominator": 21,
+            "estimate": 0.5714285714285714,
+            "numerator": 12
+          },
+          "retrieval_attempts": 24,
+          "retrieval_retries": 6,
+          "skip_correct": {
+            "denominator": 77,
+            "estimate": 0.2857142857142857,
+            "numerator": 22
+          },
+          "skip_observed_wrong_clarify": {
+            "denominator": 77,
+            "estimate": 0.0,
+            "numerator": 0
+          },
+          "skip_retrieval_attempted": {
+            "denominator": 77,
+            "estimate": 0.0,
+            "numerator": 0
+          },
+          "subtasks_using_retrieval_calls": 18,
+          "unfinished_requests": {
+            "denominator": 21,
+            "estimate": 0.7142857142857143,
+            "numerator": 15
+          },
+          "unfinished_subtasks": {
+            "denominator": 98,
+            "estimate": 0.6530612244897959,
+            "numerator": 64
+          },
+          "unique_retrieval_calls": 18,
+          "unique_tool_calls": 12,
+          "unknown_completed_outputs": 0,
+          "unmatched_reference_tasks": 0
+        },
+        "recommendations": {
+          "clarify_rag_misfire": {
+            "denominator": 0,
+            "estimate": null,
+            "numerator": 0,
+            "status": "not_evaluable"
+          },
+          "clarify_recall": {
+            "denominator": 0,
+            "estimate": null,
+            "numerator": 0,
+            "status": "not_evaluable"
+          },
+          "fallback_rate": {
+            "denominator": 98,
+            "estimate": 0.0,
+            "numerator": 0,
+            "status": "ok"
+          },
+          "nonrag_rag_misfire": {
+            "denominator": 77,
+            "estimate": 0.0,
+            "numerator": 0,
+            "status": "ok"
+          },
+          "retrieve_recall": {
+            "denominator": 21,
+            "estimate": 1.0,
+            "numerator": 21,
+            "status": "ok"
+          },
+          "skip_correct": {
+            "denominator": 77,
+            "estimate": 1.0,
+            "numerator": 77,
+            "status": "ok"
+          },
+          "skip_rag_misfire": {
+            "denominator": 77,
+            "estimate": 0.0,
+            "numerator": 0,
+            "status": "ok"
+          },
+          "skip_wrong_clarify": {
+            "denominator": 77,
+            "estimate": 0.0,
+            "numerator": 0,
+            "status": "ok"
+          },
+          "unfinished_rate": {
+            "denominator": 98,
+            "estimate": 0.0,
+            "numerator": 0,
+            "status": "ok"
+          }
+        }
+      },
+      "task_status_counts": {
+        "completed": 34,
+        "dependency_blocked": 49,
+        "timeout": 15
+      },
+      "warm_panel_replay_and_measure_ms": 4.203
+    }
+  },
+  "numeric_precision": "no model arithmetic",
+  "panel_sha256": "ac1eabbb2b446596ab0554669e27a1633812797757bc9d834c9fa2fce7058eff",
+  "scope": "synthetic local development; simulated monotonic time; no model or backend service",
+  "task_count_per_method": 98
+}

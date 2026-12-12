@@ -1,0 +1,40 @@
+{
+  "study": "missing-arguments",
+  "start": "2026-12-12T15:53:13.025+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_missing_arguments.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/missing-arguments-2026-12-12/results.json"
+  ],
+  "cwd": "project root",
+  "environment": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "runner_sha256": "1600e22a05669bdaaf0db75231db4d8c09cbcc2c71d1d3ca9e03aad8bfdcc7f6",
+  "code_sha256": "c29bfd8ddebb2e4a7db081e082c624e4754dc6ee2c6b7912c4f568c35acf1cbd",
+  "plan_sha256": "6b227c3940da186fdead6d4a4563bc377a6325a27fd674a48a324c4808d8ffc2",
+  "os": "Darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "python": "3.13.2",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.17.0",
+    "numpy": "2.5.3",
+    "laya": "0.3.21",
+    "tokenizers": "0.23.2"
+  },
+  "mps_available": true,
+  "returncode": 0,
+  "stdout": "base {'correct': 20, 'total': 80} None {'correct': 51, 'total': 72}\nA {'correct': 20, 'total': 80} Counter() {'correct': 51, 'total': 72}\nB {'correct': 20, 'total': 80} Counter() {'correct': 51, 'total': 72}\nC {'correct': 33, 'total': 80} Counter({'clarify': 41}) {'correct': 31, 'total': 72}\nD {'correct': 20, 'total': 80} Counter({'clarify': 2}) {'correct': 31, 'total': 72}\nE {'correct': 20, 'total': 80} Counter({'retrieve': 2}) {'correct': 31, 'total': 72}\n",
+  "stderr": "\nLoading weights:   0%|          | 0/199 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 199/199 [00:00<00:00, 18030.47it/s]\n",
+  "result_sha256": "f57464f3e1c1606e4723c27f376d035fd6520e00b400ee9abaef6ebc86ee63ba",
+  "finish": "2026-12-12T15:53:41.569+08:00",
+  "process_seconds": 28.529104457998983
+}

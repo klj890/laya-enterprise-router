@@ -125,6 +125,46 @@ class ServeTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "not deployment-ready"), TestClient(app):
             pass
 
+    def test_experimental_long_route_returns_unsupported_without_short_inference(self):
+        app = create_app(self.root, "cpu", long_task=True)
+        plan = {"path": "long", "status": "unsupported", "action": "unsupported",
+                "reason": "classifier_context_would_truncate", "tasks": []}
+        with patch("enterprise_router.serve.classify_request", return_value=plan), TestClient(app) as client:
+            body = client.post("/route", json=self.payload).json()
+            self.assertEqual(body["action"], "unsupported")
+            self.assertIsNone(body["model_choice"])
+            self.assertEqual(body["long_request"], plan)
+            self.assertEqual(body["rag_dispatch_count"], 0)
+            self.assertEqual(self.agent.calls, [])
+
+    def test_short_response_shape_stays_compatible_with_long_routing_enabled(self):
+        app = create_app(self.root, "cpu", long_task=True)
+        decision = {"model_choice": "skip", "probabilities": self.agent.probs}
+        with (patch("enterprise_router.serve.classify_request", return_value={"path": "short", "status": "ready"}),
+              patch("enterprise_router.serve.classify_states", return_value=([decision], {})) as guarded):
+            with TestClient(app) as client:
+                body = client.post("/route", json=self.payload).json()
+        self.assertNotIn("long_request", body)
+        self.assertEqual(body["model_choice"], "skip")
+        self.assertEqual(body["action"], "retrieve")
+        self.assertEqual(self.agent.calls, [])
+        guarded.assert_called_once_with(self.agent, self.questions, [self.payload["state"]], None, 1)
+
+    def test_long_enabled_short_request_refuses_a_truncated_window(self):
+        app = create_app(self.root, "cpu", long_task=True)
+        ready = {"path": "short", "status": "ready", "action": None, "tasks": []}
+        timing = {"truncated_rows": 1, "forward_batches": 0}
+        with (patch("enterprise_router.serve.classify_request", return_value=ready),
+              patch("enterprise_router.serve.classify_states", return_value=([], timing)),
+              TestClient(app) as client):
+            body = client.post("/route", json=self.payload).json()
+        self.assertEqual(body["action"], "unsupported")
+        self.assertIsNone(body["model_choice"])
+        self.assertEqual(body["long_request"]["reason"], "classifier_context_would_truncate")
+        self.assertEqual(body["long_request"]["timing"], timing)
+        self.assertEqual(body["rag_dispatch_count"], 0)
+        self.assertEqual(self.agent.calls, [])
+
 
 if __name__ == "__main__":
     unittest.main()

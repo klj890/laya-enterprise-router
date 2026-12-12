@@ -1,0 +1,30 @@
+{
+  "study": "context-transfer",
+  "start": "2026-12-12T14:55:18.942+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_context_transfer.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/context-replay-2026-12-12/context-transfer.json"
+  ],
+  "cwd": "repository root",
+  "env": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "original_sha256": "e4114c7bd8b5e2730d8a6067e96f410375fd2e035703c7e4e1ba283c409fa21c",
+  "plan_sha256": "10663e3157837bbdfab26b5b22bf72c480666844015e84a6580eb69d93d941f3",
+  "code_sha256": "e6eecec20f4d922bc21d42918a49b1cbdb38ab6b799c77df69d3c01a4a57e69a",
+  "returncode": 0,
+  "stdout": "Input and split checks passed\nbase {'folds': 34, 'short': 233, 'long': 204, 'free': 15} defaultdict(<class 'collections.Counter'>, {'switch': Counter({'total': 24, 'changed': 3, 'both_correct': 2}), 'stable': Counter({'total': 8, 'both_correct': 2, 'changed': 0})})\njoined {'folds': 36, 'short': 227, 'long': 206, 'free': 16} defaultdict(<class 'collections.Counter'>, {'switch': Counter({'total': 24, 'changed': 5, 'both_correct': 2}), 'stable': Counter({'total': 8, 'both_correct': 2, 'changed': 1})})\nsplit {'folds': 36, 'short': 228, 'long': 196, 'free': 18} defaultdict(<class 'collections.Counter'>, {'switch': Counter({'total': 24, 'changed': 7, 'both_correct': 2}), 'stable': Counter({'total': 8, 'both_correct': 2, 'changed': 1})})\ncontrast {'folds': 49, 'short': 222, 'long': 215, 'free': 18} defaultdict(<class 'collections.Counter'>, {'switch': Counter({'total': 24, 'changed': 8, 'both_correct': 2}), 'stable': Counter({'total': 8, 'both_correct': 2, 'changed': 1})})\n",
+  "stderr": "",
+  "process_seconds": 39.64091433400063,
+  "replay_sha256": "99150e710aa0c56d5ad2b22fdf1a3cf335d5dedda1a50a754a056da567a8852f",
+  "verified_prediction_rows": 3128,
+  "matched_except_timing": true,
+  "finish": "2026-12-12T14:55:58.588+08:00"
+}

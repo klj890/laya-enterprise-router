@@ -1,0 +1,94 @@
+{
+  "checkpoint": "/private/tmp/laya-e3-rebuild.2c1Box/e3-v3-seed73-rebuild",
+  "device": "mps",
+  "batch_size": 8,
+  "manifest": {
+    "validation_sha256": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9",
+    "results_sha256": "8792213246b59836bf679d8765bcb70c2bfe56de7549480b3560eaa2e712597d"
+  },
+  "slices": {
+    "background:end": {
+      "total": 54,
+      "correct": 33,
+      "skip->clarify": 19,
+      "clarify->clarify": 17,
+      "retrieve->retrieve": 16,
+      "retrieve->clarify": 1,
+      "clarify->skip": 1
+    },
+    "background:middle": {
+      "total": 208,
+      "correct": 128,
+      "clarify->clarify": 69,
+      "retrieve->clarify": 9,
+      "skip->clarify": 63,
+      "retrieve->retrieve": 59,
+      "retrieve->skip": 4,
+      "skip->retrieve": 1,
+      "clarify->skip": 1,
+      "clarify->retrieve": 2
+    },
+    "background:start": {
+      "total": 108,
+      "correct": 63,
+      "retrieve->clarify": 6,
+      "retrieve->retrieve": 30,
+      "clarify->clarify": 33,
+      "skip->clarify": 37,
+      "retrieve->skip": 1,
+      "skip->retrieve": 1
+    },
+    "execution:clarify": {
+      "total": 123,
+      "correct": 119,
+      "clarify->clarify": 119,
+      "clarify->skip": 2,
+      "clarify->retrieve": 2
+    },
+    "execution:live_tool": {
+      "total": 121,
+      "correct": 0,
+      "skip->clarify": 119,
+      "skip->retrieve": 2
+    },
+    "execution:retrieve": {
+      "total": 126,
+      "correct": 105,
+      "retrieve->clarify": 16,
+      "retrieve->retrieve": 105,
+      "retrieve->skip": 5
+    },
+    "token_bucket:1024": {
+      "total": 126,
+      "correct": 69,
+      "skip->clarify": 52,
+      "retrieve->clarify": 2,
+      "retrieve->retrieve": 35,
+      "clarify->clarify": 34,
+      "retrieve->skip": 1,
+      "clarify->skip": 1,
+      "skip->retrieve": 1
+    },
+    "token_bucket:4096": {
+      "total": 126,
+      "correct": 76,
+      "skip->clarify": 38,
+      "clarify->clarify": 47,
+      "retrieve->retrieve": 29,
+      "retrieve->clarify": 8,
+      "retrieve->skip": 1,
+      "clarify->retrieve": 2,
+      "clarify->skip": 1
+    },
+    "token_bucket:512": {
+      "total": 118,
+      "correct": 79,
+      "clarify->clarify": 38,
+      "retrieve->retrieve": 41,
+      "skip->clarify": 29,
+      "retrieve->skip": 3,
+      "retrieve->clarify": 6,
+      "skip->retrieve": 1
+    }
+  }
+}

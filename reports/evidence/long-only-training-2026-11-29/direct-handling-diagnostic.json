@@ -1,0 +1,265 @@
+{
+  "scope": "authored diagnostic cases; not an independently reviewed blind set",
+  "fixture_sha256": "f13413d4fd60e93a661e49c008c87f7ea02123932a91c7403c2414f401d34f4d",
+  "results": [
+    {
+      "model": "long-only-seed73",
+      "device": "mps",
+      "precision": "fp32",
+      "requests": 6,
+      "complete": 1,
+      "by_execution": {
+        "clarify": {
+          "correct": 1,
+          "total": 4
+        },
+        "direct": {
+          "correct": 14,
+          "total": 18
+        },
+        "live_tool": {
+          "correct": 2,
+          "total": 4
+        },
+        "retrieve": {
+          "correct": 2,
+          "total": 2
+        }
+      },
+      "records": [
+        {
+          "id": "direct-panel-1",
+          "status": "classified_structural_only",
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ]
+        },
+        {
+          "id": "direct-panel-2",
+          "status": "classified_structural_only",
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ]
+        },
+        {
+          "id": "direct-panel-3",
+          "status": "classified_structural_only",
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ]
+        },
+        {
+          "id": "direct-panel-4",
+          "status": "classified_structural_only",
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ]
+        },
+        {
+          "id": "direct-panel-5",
+          "status": "classified_structural_only",
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ]
+        },
+        {
+          "id": "direct-panel-6",
+          "status": "classified_structural_only",
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

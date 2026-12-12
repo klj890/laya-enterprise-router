@@ -1,0 +1,526 @@
+{
+  "scope": "synthetic exact-span decoding on commas; offline; no routing actions or production readiness",
+  "encoder_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+  "encoder_device": "mps:0",
+  "encoder_precision": "fp32",
+  "fit_device": "cpu",
+  "fit_precision": "fp64",
+  "maximum_atomic_parts_per_sentence": 4,
+  "train_sha256": "63c887a02be8cc6debf37e520e49416b10d435416275d4b8f2795139d6322a8c",
+  "new_panel_sha256": "15ad059cc39acf28946138e6da633fc27556e924ac3387e02c429ed22d21e988",
+  "previous_panel_sha256": "51d71e885d08dfcb2fc6352d57211642cf11afb194363e5beb7a96a4eca82e3a",
+  "train_requests": 60,
+  "train_candidate_spans": 460,
+  "results": {
+    "candidate_oracle": {
+      "new_comma_panel": {
+        "by_kind": {
+          "two_tasks": {
+            "requests": 8,
+            "exact": 8,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 0
+          },
+          "one_with_constraint": {
+            "requests": 8,
+            "exact": 8,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 0
+          },
+          "trailing_old_instruction": {
+            "requests": 8,
+            "exact": 8,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 0
+          }
+        },
+        "three_variant_families": 8,
+        "all_variants_correct": 8
+      },
+      "previous_panel": {
+        "by_kind": {
+          "sentence_aligned_2": {
+            "requests": 8,
+            "exact": 8,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 0
+          },
+          "sentence_aligned_4": {
+            "requests": 8,
+            "exact": 8,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 0
+          },
+          "sentence_aligned_8": {
+            "requests": 8,
+            "exact": 8,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 0
+          },
+          "comma_compound": {
+            "requests": 10,
+            "exact": 10,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 0
+          },
+          "single_with_connector": {
+            "requests": 2,
+            "exact": 2,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 0
+          },
+          "reference_only": {
+            "requests": 1,
+            "exact": 1,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 0
+          },
+          "reference_unclosed": {
+            "requests": 1,
+            "exact": 0,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 1
+          }
+        },
+        "three_variant_families": 0,
+        "all_variants_correct": 0
+      }
+    },
+    "leading_verb_always_split": {
+      "new_comma_panel": {
+        "by_kind": {
+          "two_tasks": {
+            "requests": 8,
+            "exact": 3,
+            "missed": 6,
+            "extra": 0,
+            "rejected": 0
+          },
+          "one_with_constraint": {
+            "requests": 8,
+            "exact": 0,
+            "missed": 8,
+            "extra": 6,
+            "rejected": 0
+          },
+          "trailing_old_instruction": {
+            "requests": 8,
+            "exact": 2,
+            "missed": 3,
+            "extra": 5,
+            "rejected": 0
+          }
+        },
+        "three_variant_families": 8,
+        "all_variants_correct": 0
+      },
+      "previous_panel": {
+        "by_kind": {
+          "sentence_aligned_2": {
+            "requests": 8,
+            "exact": 0,
+            "missed": 8,
+            "extra": 4,
+            "rejected": 0
+          },
+          "sentence_aligned_4": {
+            "requests": 8,
+            "exact": 0,
+            "missed": 17,
+            "extra": 4,
+            "rejected": 0
+          },
+          "sentence_aligned_8": {
+            "requests": 8,
+            "exact": 0,
+            "missed": 33,
+            "extra": 4,
+            "rejected": 0
+          },
+          "comma_compound": {
+            "requests": 10,
+            "exact": 3,
+            "missed": 10,
+            "extra": 0,
+            "rejected": 0
+          },
+          "single_with_connector": {
+            "requests": 2,
+            "exact": 0,
+            "missed": 2,
+            "extra": 4,
+            "rejected": 0
+          },
+          "reference_only": {
+            "requests": 1,
+            "exact": 1,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 0
+          },
+          "reference_unclosed": {
+            "requests": 1,
+            "exact": 0,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 1
+          }
+        },
+        "three_variant_families": 0,
+        "all_variants_correct": 0
+      }
+    },
+    "leading_verb_never_split": {
+      "new_comma_panel": {
+        "by_kind": {
+          "two_tasks": {
+            "requests": 8,
+            "exact": 0,
+            "missed": 16,
+            "extra": 5,
+            "rejected": 0
+          },
+          "one_with_constraint": {
+            "requests": 8,
+            "exact": 5,
+            "missed": 3,
+            "extra": 0,
+            "rejected": 0
+          },
+          "trailing_old_instruction": {
+            "requests": 8,
+            "exact": 0,
+            "missed": 8,
+            "extra": 5,
+            "rejected": 0
+          }
+        },
+        "three_variant_families": 8,
+        "all_variants_correct": 0
+      },
+      "previous_panel": {
+        "by_kind": {
+          "sentence_aligned_2": {
+            "requests": 8,
+            "exact": 0,
+            "missed": 8,
+            "extra": 4,
+            "rejected": 0
+          },
+          "sentence_aligned_4": {
+            "requests": 8,
+            "exact": 0,
+            "missed": 17,
+            "extra": 4,
+            "rejected": 0
+          },
+          "sentence_aligned_8": {
+            "requests": 8,
+            "exact": 0,
+            "missed": 33,
+            "extra": 4,
+            "rejected": 0
+          },
+          "comma_compound": {
+            "requests": 10,
+            "exact": 0,
+            "missed": 20,
+            "extra": 7,
+            "rejected": 0
+          },
+          "single_with_connector": {
+            "requests": 2,
+            "exact": 2,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 0
+          },
+          "reference_only": {
+            "requests": 1,
+            "exact": 1,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 0
+          },
+          "reference_unclosed": {
+            "requests": 1,
+            "exact": 0,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 1
+          }
+        },
+        "three_variant_families": 0,
+        "all_variants_correct": 0
+      }
+    },
+    "local_spans": {
+      "new_comma_panel": {
+        "by_kind": {
+          "two_tasks": {
+            "requests": 8,
+            "exact": 0,
+            "missed": 10,
+            "extra": 0,
+            "rejected": 0
+          },
+          "one_with_constraint": {
+            "requests": 8,
+            "exact": 1,
+            "missed": 7,
+            "extra": 5,
+            "rejected": 0
+          },
+          "trailing_old_instruction": {
+            "requests": 8,
+            "exact": 5,
+            "missed": 3,
+            "extra": 1,
+            "rejected": 0
+          }
+        },
+        "three_variant_families": 8,
+        "all_variants_correct": 0
+      },
+      "previous_panel": {
+        "by_kind": {
+          "sentence_aligned_2": {
+            "requests": 8,
+            "exact": 4,
+            "missed": 0,
+            "extra": 4,
+            "rejected": 0
+          },
+          "sentence_aligned_4": {
+            "requests": 8,
+            "exact": 5,
+            "missed": 0,
+            "extra": 3,
+            "rejected": 0
+          },
+          "sentence_aligned_8": {
+            "requests": 8,
+            "exact": 6,
+            "missed": 16,
+            "extra": 0,
+            "rejected": 2
+          },
+          "comma_compound": {
+            "requests": 10,
+            "exact": 7,
+            "missed": 3,
+            "extra": 0,
+            "rejected": 0
+          },
+          "single_with_connector": {
+            "requests": 2,
+            "exact": 0,
+            "missed": 2,
+            "extra": 2,
+            "rejected": 0
+          },
+          "reference_only": {
+            "requests": 1,
+            "exact": 1,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 0
+          },
+          "reference_unclosed": {
+            "requests": 1,
+            "exact": 0,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 1
+          }
+        },
+        "three_variant_families": 0,
+        "all_variants_correct": 0
+      }
+    },
+    "spans_with_context": {
+      "new_comma_panel": {
+        "by_kind": {
+          "two_tasks": {
+            "requests": 8,
+            "exact": 2,
+            "missed": 7,
+            "extra": 0,
+            "rejected": 0
+          },
+          "one_with_constraint": {
+            "requests": 8,
+            "exact": 1,
+            "missed": 7,
+            "extra": 5,
+            "rejected": 0
+          },
+          "trailing_old_instruction": {
+            "requests": 8,
+            "exact": 5,
+            "missed": 3,
+            "extra": 2,
+            "rejected": 0
+          }
+        },
+        "three_variant_families": 8,
+        "all_variants_correct": 0
+      },
+      "previous_panel": {
+        "by_kind": {
+          "sentence_aligned_2": {
+            "requests": 8,
+            "exact": 4,
+            "missed": 1,
+            "extra": 3,
+            "rejected": 0
+          },
+          "sentence_aligned_4": {
+            "requests": 8,
+            "exact": 5,
+            "missed": 0,
+            "extra": 3,
+            "rejected": 0
+          },
+          "sentence_aligned_8": {
+            "requests": 8,
+            "exact": 3,
+            "missed": 26,
+            "extra": 1,
+            "rejected": 3
+          },
+          "comma_compound": {
+            "requests": 10,
+            "exact": 5,
+            "missed": 5,
+            "extra": 0,
+            "rejected": 0
+          },
+          "single_with_connector": {
+            "requests": 2,
+            "exact": 0,
+            "missed": 2,
+            "extra": 2,
+            "rejected": 0
+          },
+          "reference_only": {
+            "requests": 1,
+            "exact": 1,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 0
+          },
+          "reference_unclosed": {
+            "requests": 1,
+            "exact": 0,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 1
+          }
+        },
+        "three_variant_families": 0,
+        "all_variants_correct": 0
+      }
+    },
+    "structured_spans_with_context": {
+      "new_comma_panel": {
+        "by_kind": {
+          "two_tasks": {
+            "requests": 8,
+            "exact": 2,
+            "missed": 7,
+            "extra": 0,
+            "rejected": 0
+          },
+          "one_with_constraint": {
+            "requests": 8,
+            "exact": 3,
+            "missed": 5,
+            "extra": 1,
+            "rejected": 0
+          },
+          "trailing_old_instruction": {
+            "requests": 8,
+            "exact": 5,
+            "missed": 3,
+            "extra": 1,
+            "rejected": 0
+          }
+        },
+        "three_variant_families": 8,
+        "all_variants_correct": 0
+      },
+      "previous_panel": {
+        "by_kind": {
+          "sentence_aligned_2": {
+            "requests": 8,
+            "exact": 7,
+            "missed": 1,
+            "extra": 0,
+            "rejected": 0
+          },
+          "sentence_aligned_4": {
+            "requests": 8,
+            "exact": 7,
+            "missed": 0,
+            "extra": 1,
+            "rejected": 0
+          },
+          "sentence_aligned_8": {
+            "requests": 8,
+            "exact": 4,
+            "missed": 11,
+            "extra": 1,
+            "rejected": 1
+          },
+          "comma_compound": {
+            "requests": 10,
+            "exact": 5,
+            "missed": 5,
+            "extra": 0,
+            "rejected": 0
+          },
+          "single_with_connector": {
+            "requests": 2,
+            "exact": 0,
+            "missed": 2,
+            "extra": 2,
+            "rejected": 0
+          },
+          "reference_only": {
+            "requests": 1,
+            "exact": 1,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 0
+          },
+          "reference_unclosed": {
+            "requests": 1,
+            "exact": 0,
+            "missed": 0,
+            "extra": 0,
+            "rejected": 1
+          }
+        },
+        "three_variant_families": 0,
+        "all_variants_correct": 0
+      }
+    }
+  },
+  "structured_training": {
+    "epochs": 12,
+    "updates": 15,
+    "step": 0.1,
+    "shuffle_seed": 73
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "study": "long-source",
+  "start": "2026-12-12T15:06:37.432+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_long_source.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/long-source-2026-12-12/results.json"
+  ],
+  "cwd": "project root",
+  "environment": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "runner_sha256": "1600e22a05669bdaaf0db75231db4d8c09cbcc2c71d1d3ca9e03aad8bfdcc7f6",
+  "code_sha256": "5ba9e5026f7ffb26b3a40d9fc4c19f8b2c6f50141e8cfce2fe63513ba8f338e9",
+  "plan_sha256": "65eadea0f99c510588be67f05e15fa309739eb3664b9cd7135eb2e1b1260e537",
+  "os": "Darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "python": "3.13.2",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.17.0",
+    "numpy": "2.5.3",
+    "laya": "0.3.21",
+    "tokenizers": "0.23.2"
+  },
+  "mps_available": true,
+  "returncode": 0,
+  "stdout": "A 143 11 Counter({'retrieve': 123, 'clarify': 102})\nB 156 6 Counter({'retrieve': 100, 'clarify': 53})\nC 158 10 Counter({'retrieve': 113, 'clarify': 87})\nD 123 8 Counter()\nE 121 8 Counter({'retrieve': 126, 'clarify': 121})\nF 131 8 Counter()\nG 121 8 Counter({'retrieve': 126, 'clarify': 116})\nH 122 9 Counter({'retrieve': 125, 'clarify': 121})\n",
+  "stderr": "\nLoading weights:   0%|          | 0/199 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 199/199 [00:00<00:00, 17253.37it/s]\n",
+  "result_sha256": "fd79e4f7fdc7bdd1b201dc12f61d00d6b5cf35c50cb5e7375ba8dbbfccfc07a3",
+  "finish": "2026-12-12T15:07:34.567+08:00",
+  "process_seconds": 56.48614208300023
+}

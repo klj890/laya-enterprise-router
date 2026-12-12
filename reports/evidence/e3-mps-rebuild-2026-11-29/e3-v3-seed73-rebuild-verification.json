@@ -1,0 +1,52 @@
+{
+  "experiment": "E3",
+  "candidate": "/private/tmp/laya-e3-rebuild.2c1Box/e3-v3-seed73-rebuild",
+  "source": "/private/tmp/laya-e3-rebuild.2c1Box/e1-v3-seed42-rebuild",
+  "data_scope": "data-v3 validation only; calibration/test/challenge not read",
+  "device": "mps",
+  "precision": "fp32",
+  "validation_rows": 240,
+  "recomputed_validation_nll": 0.4470974802970886,
+  "metadata_best_validation_nll": 0.4470974802970886,
+  "validation_accuracy": 0.8791666626930237,
+  "confusion_actual_rows_predicted_columns": [
+    [
+      78,
+      2,
+      0
+    ],
+    [
+      0,
+      69,
+      11
+    ],
+    [
+      0,
+      16,
+      64
+    ]
+  ],
+  "per_class_recall": {
+    "retrieve": 0.9750000238418579,
+    "skip": 0.862500011920929,
+    "clarify": 0.800000011920929
+  },
+  "target_encoder_tensors": 6,
+  "target_encoder_tensors_changed": 6,
+  "frozen_tensors": 132,
+  "frozen_tensors_changed": 0,
+  "decision_tensors": 32,
+  "decision_tensors_changed": 31,
+  "reload_logits_finite": true,
+  "forward_batches": 60,
+  "deployment_blocked": true,
+  "best_epoch": 9,
+  "epochs_executed": 12,
+  "optimizer_steps": 900,
+  "run_wall_seconds": 736.4108153749839,
+  "mps_allocated_peak_mb": 1489.384765625,
+  "mps_driver_peak_mb": 5577.046875,
+  "calibration_used": false,
+  "test_used": false,
+  "challenge_used": false
+}

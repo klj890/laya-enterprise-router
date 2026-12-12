@@ -1,0 +1,226 @@
+{
+  "broad": "时间|时段|时区|日期|周期|起止|窗口|期间|截止|何时|几点|哪天|多久",
+  "code_sha256": "b92fdca9345c52ad6db43c9ef3d2ee23c1052c6e89c15a51397494c315fce0f5",
+  "inputs": {
+    "binding": "0e4b86e77de2cc57ce8c087eccf3c52cd78c1fb4372b3e8735c55d53b854c459",
+    "contexts": "28515bcd7b4b97d7c3306dac81435759e8fb895f5b508254f0f0f6a7c820f6a8",
+    "coverage": "18c50e7b6a1bfca33b698994000454943bade7cfcbd1b2e36b4b26e1889c0e22",
+    "data": "f6c73ee1b0523beb0bcfb4c784d4c65471f366d172e8d41a5dc3084cf043b8dc",
+    "data-v2": "8f62bcef000b4c59aa7fff9d7a0ddd2b02fe4b19d62f68c30307a01b3be13c87",
+    "data-v3": "54a84295a62c226387ffa568a1fc124fcfbc6c4adc2422d00faebc1ee09cdbae",
+    "data-v3-long": "172af7dded22d91d377ea3f5e6376779a61b63687814b33d731f352d7d77da04"
+  },
+  "narrow": "起止|开始时间|结束时间|查询时段|时间区间|时间段|统计期间|时间范围|对比.{0,8}周期|查询周期|维护窗口",
+  "plan_sha256": "6b227c3940da186fdead6d4a4563bc377a6325a27fd674a48a324c4808d8ffc2",
+  "results": {
+    "binding": {
+      "broad_by_kind": {
+        "unselected_object": 36
+      },
+      "broad_by_term": {
+        "周期": 4,
+        "哪天": 4,
+        "多久": 16,
+        "时段": 8,
+        "时间": 4
+      },
+      "broad_rows": 36,
+      "clarify": 128,
+      "groups": 32,
+      "kinds": {
+        "unselected_object": 128
+      },
+      "narrow_matches": [],
+      "narrow_rows": 0,
+      "total": 384
+    },
+    "contexts": {
+      "broad_by_kind": {
+        "pair": 1
+      },
+      "broad_by_term": {
+        "时间": 1
+      },
+      "broad_rows": 1,
+      "clarify": 36,
+      "groups": 36,
+      "kinds": {
+        "pair": 12,
+        "triplet": 24
+      },
+      "narrow_matches": [
+        {
+          "group": "context-train-reservation",
+          "id": "context-train-reservation-context-1",
+          "kind": "pair",
+          "question": "查查这间会议室下一段空档的开始时间。"
+        }
+      ],
+      "narrow_rows": 1,
+      "total": 108
+    },
+    "coverage": {
+      "broad_by_kind": {
+        "coverage-clarify-2": 8
+      },
+      "broad_by_term": {
+        "周期": 8
+      },
+      "broad_rows": 8,
+      "clarify": 48,
+      "groups": 6,
+      "kinds": {
+        "coverage-clarify-1": 8,
+        "coverage-clarify-2": 8,
+        "coverage-clarify-3": 8,
+        "coverage-clarify-4": 8,
+        "coverage-clarify-5": 8,
+        "coverage-clarify-6": 8
+      },
+      "narrow_matches": [
+        {
+          "group": "coverage-clarify-2",
+          "id": "coverage-clarify-2-0",
+          "kind": "coverage-clarify-2",
+          "question": "背景材料指定共享租户为银砂组0。\n请用图片质检统计报表做对比。但未指定参与对比的第二个周期，也未给默认选择。"
+        },
+        {
+          "group": "coverage-clarify-2",
+          "id": "coverage-clarify-2-1",
+          "kind": "coverage-clarify-2",
+          "question": "请用发票整理统计报表做对比。但未指定参与对比的第二个周期，也未给默认选择。"
+        },
+        {
+          "group": "coverage-clarify-2",
+          "id": "coverage-clarify-2-2",
+          "kind": "coverage-clarify-2",
+          "question": "背景材料指定共享租户为银砂组2。\n请用编译产物统计报表做对比。但未指定参与对比的第二个周期，也未给默认选择。"
+        },
+        {
+          "group": "coverage-clarify-2",
+          "id": "coverage-clarify-2-3",
+          "kind": "coverage-clarify-2",
+          "question": "请用消息连接统计报表做对比。但未指定参与对比的第二个周期，也未给默认选择。"
+        },
+        {
+          "group": "coverage-clarify-2",
+          "id": "coverage-clarify-2-4",
+          "kind": "coverage-clarify-2",
+          "question": "背景材料指定共享租户为银砂组4。\n请用表单迁移统计报表做对比。但未指定参与对比的第二个周期，也未给默认选择。"
+        },
+        {
+          "group": "coverage-clarify-2",
+          "id": "coverage-clarify-2-5",
+          "kind": "coverage-clarify-2",
+          "question": "请用构件核验统计报表做对比。但未指定参与对比的第二个周期，也未给默认选择。"
+        },
+        {
+          "group": "coverage-clarify-2",
+          "id": "coverage-clarify-2-6",
+          "kind": "coverage-clarify-2",
+          "question": "背景材料指定共享租户为银砂组6。\n请用缓存缓存项统计报表做对比。但未指定参与对比的第二个周期，也未给默认选择。"
+        },
+        {
+          "group": "coverage-clarify-2",
+          "id": "coverage-clarify-2-7",
+          "kind": "coverage-clarify-2",
+          "question": "请用版本归档统计报表做对比。但未指定参与对比的第二个周期，也未给默认选择。"
+        }
+      ],
+      "narrow_rows": 8,
+      "total": 192
+    },
+    "data": {
+      "broad_by_kind": {},
+      "broad_by_term": {},
+      "broad_rows": 0,
+      "clarify": 80,
+      "groups": 4,
+      "kinds": {
+        "business-clarify-02": 20,
+        "general-clarify-03": 20,
+        "operations-clarify-00": 20,
+        "technical-clarify-01": 20
+      },
+      "narrow_matches": [],
+      "narrow_rows": 0,
+      "total": 720
+    },
+    "data-v2": {
+      "broad_by_kind": {
+        "asset": 1,
+        "selection": 3
+      },
+      "broad_by_term": {
+        "哪天": 1,
+        "时间": 3,
+        "窗口": 1
+      },
+      "broad_rows": 4,
+      "clarify": 100,
+      "groups": 100,
+      "kinds": {
+        "asset": 25,
+        "referent": 27,
+        "selection": 28,
+        "task": 20
+      },
+      "narrow_matches": [
+        {
+          "group": "v2-train-operations-clarify-20",
+          "id": "v2-train-operations-clarify-20",
+          "kind": "selection",
+          "question": "几个维护窗口都还在候选中，按他选择的时间执行。"
+        }
+      ],
+      "narrow_rows": 1,
+      "total": 300
+    },
+    "data-v3": {
+      "broad_by_kind": {
+        "ambiguous-file": 2,
+        "ambiguous-object": 11,
+        "missing-object-target": 10,
+        "missing-policy-attachment": 11,
+        "nonunique-instance": 1
+      },
+      "broad_by_term": {
+        "日期": 10,
+        "时间": 11,
+        "窗口": 14
+      },
+      "broad_rows": 35,
+      "clarify": 400,
+      "groups": 400,
+      "kinds": {
+        "ambiguous-file": 68,
+        "ambiguous-object": 68,
+        "missing-object-target": 64,
+        "missing-policy-attachment": 68,
+        "nonunique-instance": 64,
+        "unspecified-action": 68
+      },
+      "narrow_matches": [],
+      "narrow_rows": 0,
+      "total": 1200
+    },
+    "data-v3-long": {
+      "broad_by_kind": {
+        "ambiguous-object": 17
+      },
+      "broad_by_term": {
+        "窗口": 17
+      },
+      "broad_rows": 17,
+      "clarify": 312,
+      "groups": 144,
+      "kinds": {
+        "ambiguous-object": 312
+      },
+      "narrow_matches": [],
+      "narrow_rows": 0,
+      "total": 930
+    }
+  },
+  "scope": "Train only. Keyword retrieval is not an exhaustive semantic judgment."
+}

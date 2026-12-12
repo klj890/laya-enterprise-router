@@ -1,0 +1,5716 @@
+{
+  "data_sha256": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9",
+  "data_split": "validation",
+  "rows": 80,
+  "smoke": false,
+  "checkpoint": "/var/folders/3m/m20pblsj6jj6761b003d0hh40000gn/T/laya-long-only.TMT5r1/long-only-seed73",
+  "device": "mps",
+  "precision": "fp32",
+  "warmup_per_mode": 2,
+  "policy": "raw",
+  "model_load_seconds": 3.024683208030183,
+  "runs": {
+    "8": {
+      "request_summary_metrics": {
+        "retrieve_recall": {
+          "numerator": 56,
+          "denominator": 58,
+          "estimate": 0.9655172413793104,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 0,
+          "denominator": 8,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 6,
+          "denominator": 8,
+          "estimate": 0.75,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 2,
+          "denominator": 8,
+          "estimate": 0.25,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 7,
+          "denominator": 14,
+          "estimate": 0.5,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 2,
+          "denominator": 14,
+          "estimate": 0.14285714285714285,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 8,
+          "denominator": 22,
+          "estimate": 0.36363636363636365,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 80,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 80,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "latency": {
+        "p50_ms": 183.24870901415125,
+        "p95_ms": 335.07529203779995
+      },
+      "requests": [
+        {
+          "id": "v3-long-validation-000",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-000",
+          "token_bucket": 1024,
+          "gold_action": "skip",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 67.23450002027676,
+          "timing": {
+            "encode_ms": 0.567540992051363,
+            "encoded_rows": 2,
+            "encoded_tokens": 415,
+            "truncated_rows": 0,
+            "padded_tokens": 424,
+            "forward_ms": 63.20099998265505,
+            "forward_batches": 1,
+            "split_ms": 0.6127080414444208,
+            "total_ms": 67.21329101128504
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-001",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-001",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 199.01654199929908,
+          "timing": {
+            "encode_ms": 0.9145410149358213,
+            "encoded_rows": 4,
+            "encoded_tokens": 835,
+            "truncated_rows": 0,
+            "padded_tokens": 856,
+            "forward_ms": 184.3814579769969,
+            "forward_batches": 1,
+            "split_ms": 0.7346249767579138,
+            "total_ms": 198.9584579714574
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": true,
+          "offline_dispatches": 4,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed",
+            "subtask-3": "completed",
+            "subtask-4": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-002",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-002",
+          "token_bucket": 1024,
+          "gold_action": "clarify",
+          "final_action": "clarify",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 293.7092910287902,
+          "timing": {
+            "encode_ms": 1.8092909594997764,
+            "encoded_rows": 8,
+            "encoded_tokens": 1585,
+            "truncated_rows": 0,
+            "padded_tokens": 1632,
+            "forward_ms": 280.9107499779202,
+            "forward_batches": 1,
+            "split_ms": 1.2039999710395932,
+            "total_ms": 293.67599997203797
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "awaiting_input",
+            "subtask-3": "awaiting_input",
+            "subtask-4": "dependency_blocked",
+            "subtask-5": "awaiting_input",
+            "subtask-6": "awaiting_input",
+            "subtask-7": "awaiting_input",
+            "subtask-8": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-003",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-003",
+          "token_bucket": 4096,
+          "gold_action": "clarify",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 105.91591702541336,
+          "timing": {
+            "encode_ms": 0.5771249998360872,
+            "encoded_rows": 2,
+            "encoded_tokens": 399,
+            "truncated_rows": 0,
+            "padded_tokens": 406,
+            "forward_ms": 101.08712496003136,
+            "forward_batches": 1,
+            "split_ms": 1.5753749758005142,
+            "total_ms": 105.89341598097235
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "awaiting_input"
+          }
+        },
+        {
+          "id": "v3-long-validation-004",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-004",
+          "token_bucket": 4096,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 161.7217079619877,
+          "timing": {
+            "encode_ms": 0.929832982365042,
+            "encoded_rows": 4,
+            "encoded_tokens": 812,
+            "truncated_rows": 0,
+            "padded_tokens": 832,
+            "forward_ms": 156.20858303736895,
+            "forward_batches": 1,
+            "split_ms": 1.6507499967701733,
+            "total_ms": 161.6970410104841
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "awaiting_input",
+            "subtask-2": "completed",
+            "subtask-3": "completed",
+            "subtask-4": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-005",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-005",
+          "token_bucket": 4096,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 285.47508298652247,
+          "timing": {
+            "encode_ms": 1.7221670132130384,
+            "encoded_rows": 8,
+            "encoded_tokens": 1641,
+            "truncated_rows": 0,
+            "padded_tokens": 1736,
+            "forward_ms": 278.65824999753386,
+            "forward_batches": 1,
+            "split_ms": 1.882958982605487,
+            "total_ms": 285.4399170028046
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "awaiting_input",
+            "subtask-2": "handoff",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked",
+            "subtask-5": "completed",
+            "subtask-6": "completed",
+            "subtask-7": "awaiting_input",
+            "subtask-8": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-006",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-006",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 96.1970419739373,
+          "timing": {
+            "encode_ms": 0.5791670409962535,
+            "encoded_rows": 2,
+            "encoded_tokens": 405,
+            "truncated_rows": 0,
+            "padded_tokens": 416,
+            "forward_ms": 92.06270897993818,
+            "forward_batches": 1,
+            "split_ms": 0.5127500044181943,
+            "total_ms": 96.17287502624094
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": true,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "awaiting_input",
+            "subtask-2": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-007",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-007",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 188.2676250534132,
+          "timing": {
+            "encode_ms": 0.9708330035209656,
+            "encoded_rows": 4,
+            "encoded_tokens": 822,
+            "truncated_rows": 0,
+            "padded_tokens": 860,
+            "forward_ms": 183.34325001342222,
+            "forward_batches": 1,
+            "split_ms": 0.6557910237461329,
+            "total_ms": 188.23800003156066
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed",
+            "subtask-3": "awaiting_input",
+            "subtask-4": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-008",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-008",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 293.40541700366884,
+          "timing": {
+            "encode_ms": 1.750459021423012,
+            "encoded_rows": 8,
+            "encoded_tokens": 1637,
+            "truncated_rows": 0,
+            "padded_tokens": 1712,
+            "forward_ms": 286.6334590362385,
+            "forward_batches": 1,
+            "split_ms": 0.8667079964652658,
+            "total_ms": 293.36504195816815
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "handoff",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked",
+            "subtask-5": "handoff",
+            "subtask-6": "handoff",
+            "subtask-7": "completed",
+            "subtask-8": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-009",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-009",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 131.55108399223536,
+          "timing": {
+            "encode_ms": 0.6521660252474248,
+            "encoded_rows": 2,
+            "encoded_tokens": 410,
+            "truncated_rows": 0,
+            "padded_tokens": 412,
+            "forward_ms": 125.83500001346692,
+            "forward_batches": 1,
+            "split_ms": 1.4704999630339444,
+            "total_ms": 131.51949999155477
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-010",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-010",
+          "token_bucket": 1024,
+          "gold_action": "skip",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 179.88637497182935,
+          "timing": {
+            "encode_ms": 1.3611250324174762,
+            "encoded_rows": 4,
+            "encoded_tokens": 829,
+            "truncated_rows": 0,
+            "padded_tokens": 848,
+            "forward_ms": 172.88404202554375,
+            "forward_batches": 1,
+            "split_ms": 1.4342920039780438,
+            "total_ms": 179.8483330057934
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 3,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed",
+            "subtask-3": "completed",
+            "subtask-4": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-011",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-011",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 304.6940410276875,
+          "timing": {
+            "encode_ms": 2.0784169901162386,
+            "encoded_rows": 8,
+            "encoded_tokens": 1672,
+            "truncated_rows": 0,
+            "padded_tokens": 1720,
+            "forward_ms": 296.65579105494544,
+            "forward_batches": 1,
+            "split_ms": 1.1645409977063537,
+            "total_ms": 304.61104097776115
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 5,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "handoff",
+            "subtask-3": "completed",
+            "subtask-4": "handoff",
+            "subtask-5": "completed",
+            "subtask-6": "completed",
+            "subtask-7": "completed",
+            "subtask-8": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-012",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-012",
+          "token_bucket": 4096,
+          "gold_action": "clarify",
+          "final_action": "clarify",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 135.60345803853124,
+          "timing": {
+            "encode_ms": 1.232417009305209,
+            "encoded_rows": 2,
+            "encoded_tokens": 393,
+            "truncated_rows": 0,
+            "padded_tokens": 394,
+            "forward_ms": 125.80424995394424,
+            "forward_batches": 1,
+            "split_ms": 3.6863329587504268,
+            "total_ms": 135.544958000537
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": true,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "awaiting_input",
+            "subtask-2": "awaiting_input"
+          }
+        },
+        {
+          "id": "v3-long-validation-013",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-013",
+          "token_bucket": 4096,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 143.05787498597056,
+          "timing": {
+            "encode_ms": 2.5019999593496323,
+            "encoded_rows": 4,
+            "encoded_tokens": 810,
+            "truncated_rows": 0,
+            "padded_tokens": 832,
+            "forward_ms": 130.963416013401,
+            "forward_batches": 1,
+            "split_ms": 4.148542007897049,
+            "total_ms": 143.00537499366328
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "completed",
+            "subtask-3": "completed",
+            "subtask-4": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-014",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-014",
+          "token_bucket": 4096,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 279.4787499587983,
+          "timing": {
+            "encode_ms": 4.35354100773111,
+            "encoded_rows": 8,
+            "encoded_tokens": 1632,
+            "truncated_rows": 0,
+            "padded_tokens": 1712,
+            "forward_ms": 265.01554204151034,
+            "forward_batches": 1,
+            "split_ms": 4.339999984949827,
+            "total_ms": 279.357582970988
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 4,
+          "offline_task_status": {
+            "subtask-1": "awaiting_input",
+            "subtask-2": "completed",
+            "subtask-3": "completed",
+            "subtask-4": "handoff",
+            "subtask-5": "completed",
+            "subtask-6": "completed",
+            "subtask-7": "awaiting_input",
+            "subtask-8": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-015",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-015",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "clarify",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 161.74749995116144,
+          "timing": {
+            "encode_ms": 0.7275840034708381,
+            "encoded_rows": 2,
+            "encoded_tokens": 413,
+            "truncated_rows": 0,
+            "padded_tokens": 432,
+            "forward_ms": 155.7750000501983,
+            "forward_batches": 1,
+            "split_ms": 1.0021670022979379,
+            "total_ms": 161.70554200652987
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "awaiting_input",
+            "subtask-2": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-016",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-016",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 144.37195798382163,
+          "timing": {
+            "encode_ms": 1.1010419693775475,
+            "encoded_rows": 4,
+            "encoded_tokens": 822,
+            "truncated_rows": 0,
+            "padded_tokens": 860,
+            "forward_ms": 138.03291699150577,
+            "forward_batches": 1,
+            "split_ms": 0.6785829900763929,
+            "total_ms": 144.314042001497
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed",
+            "subtask-3": "awaiting_input",
+            "subtask-4": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-017",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-017",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 264.3690840341151,
+          "timing": {
+            "encode_ms": 4.897874954622239,
+            "encoded_rows": 8,
+            "encoded_tokens": 1638,
+            "truncated_rows": 0,
+            "padded_tokens": 1712,
+            "forward_ms": 250.91783300740644,
+            "forward_batches": 1,
+            "split_ms": 1.7595830140635371,
+            "total_ms": 264.2556669889018
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 4,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed",
+            "subtask-3": "awaiting_input",
+            "subtask-4": "dependency_blocked",
+            "subtask-5": "completed",
+            "subtask-6": "awaiting_input",
+            "subtask-7": "completed",
+            "subtask-8": "awaiting_input"
+          }
+        },
+        {
+          "id": "v3-long-validation-018",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-018",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 89.37358297407627,
+          "timing": {
+            "encode_ms": 0.6957080331631005,
+            "encoded_rows": 2,
+            "encoded_tokens": 412,
+            "truncated_rows": 0,
+            "padded_tokens": 416,
+            "forward_ms": 76.30745903588831,
+            "forward_batches": 1,
+            "split_ms": 1.407667004968971,
+            "total_ms": 89.29979195818305
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-019",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-019",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 230.51283397944644,
+          "timing": {
+            "encode_ms": 2.6493750046938658,
+            "encoded_rows": 4,
+            "encoded_tokens": 817,
+            "truncated_rows": 0,
+            "padded_tokens": 840,
+            "forward_ms": 217.23033400485292,
+            "forward_batches": 1,
+            "split_ms": 1.5620000194758177,
+            "total_ms": 230.44474999187514
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 3,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "awaiting_input",
+            "subtask-3": "completed",
+            "subtask-4": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-020",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-020",
+          "token_bucket": 1024,
+          "gold_action": "skip",
+          "final_action": "clarify",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 360.1392079726793,
+          "timing": {
+            "encode_ms": 2.1095420233905315,
+            "encoded_rows": 8,
+            "encoded_tokens": 1658,
+            "truncated_rows": 0,
+            "padded_tokens": 1704,
+            "forward_ms": 347.6789169944823,
+            "forward_batches": 1,
+            "split_ms": 3.4991250140592456,
+            "total_ms": 360.07766699185595
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "awaiting_input",
+            "subtask-2": "handoff",
+            "subtask-3": "awaiting_input",
+            "subtask-4": "dependency_blocked",
+            "subtask-5": "awaiting_input",
+            "subtask-6": "awaiting_input",
+            "subtask-7": "awaiting_input",
+            "subtask-8": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-021",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-021",
+          "token_bucket": 4096,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 102.38212498370558,
+          "timing": {
+            "encode_ms": 0.7087909616529942,
+            "encoded_rows": 2,
+            "encoded_tokens": 416,
+            "truncated_rows": 0,
+            "padded_tokens": 416,
+            "forward_ms": 86.39699994819239,
+            "forward_batches": 1,
+            "split_ms": 1.8942910246551037,
+            "total_ms": 102.3232500301674
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": true,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-022",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-022",
+          "token_bucket": 4096,
+          "gold_action": "clarify",
+          "final_action": "clarify",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 236.78458301583305,
+          "timing": {
+            "encode_ms": 2.8647080180235207,
+            "encoded_rows": 4,
+            "encoded_tokens": 796,
+            "truncated_rows": 0,
+            "padded_tokens": 820,
+            "forward_ms": 216.9700000085868,
+            "forward_batches": 1,
+            "split_ms": 4.110832989681512,
+            "total_ms": 236.72787501709536
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "awaiting_input",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-023",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-023",
+          "token_bucket": 4096,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 371.2914999923669,
+          "timing": {
+            "encode_ms": 5.660584021825343,
+            "encoded_rows": 8,
+            "encoded_tokens": 1641,
+            "truncated_rows": 0,
+            "padded_tokens": 1728,
+            "forward_ms": 314.1327499761246,
+            "forward_batches": 1,
+            "split_ms": 7.770500029437244,
+            "total_ms": 371.22387503040954
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "completed",
+            "subtask-3": "awaiting_input",
+            "subtask-4": "dependency_blocked",
+            "subtask-5": "completed",
+            "subtask-6": "awaiting_input",
+            "subtask-7": "handoff",
+            "subtask-8": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-024",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-024",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 222.23833302268758,
+          "timing": {
+            "encode_ms": 0.7445839582942426,
+            "encoded_rows": 2,
+            "encoded_tokens": 406,
+            "truncated_rows": 0,
+            "padded_tokens": 418,
+            "forward_ms": 171.81587498635054,
+            "forward_batches": 1,
+            "split_ms": 0.6925420020706952,
+            "total_ms": 222.18545904615894
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-025",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-025",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 207.54812500672415,
+          "timing": {
+            "encode_ms": 5.001458048354834,
+            "encoded_rows": 4,
+            "encoded_tokens": 836,
+            "truncated_rows": 0,
+            "padded_tokens": 860,
+            "forward_ms": 168.4350420255214,
+            "forward_batches": 1,
+            "split_ms": 2.3112499620765448,
+            "total_ms": 207.4521670001559
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "awaiting_input",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-026",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-026",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 290.5391669482924,
+          "timing": {
+            "encode_ms": 6.229499995242804,
+            "encoded_rows": 8,
+            "encoded_tokens": 1646,
+            "truncated_rows": 0,
+            "padded_tokens": 1712,
+            "forward_ms": 274.60612496361136,
+            "forward_batches": 1,
+            "split_ms": 1.7450000159442425,
+            "total_ms": 290.45070899883285
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "handoff",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked",
+            "subtask-5": "awaiting_input",
+            "subtask-6": "awaiting_input",
+            "subtask-7": "handoff",
+            "subtask-8": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-027",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-027",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 113.10262500774115,
+          "timing": {
+            "encode_ms": 1.5178750036284328,
+            "encoded_rows": 2,
+            "encoded_tokens": 413,
+            "truncated_rows": 0,
+            "padded_tokens": 418,
+            "forward_ms": 84.03120801085606,
+            "forward_batches": 1,
+            "split_ms": 1.5399170224554837,
+            "total_ms": 113.04412502795458
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-028",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-028",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 294.27004198078066,
+          "timing": {
+            "encode_ms": 2.5949589908123016,
+            "encoded_rows": 4,
+            "encoded_tokens": 821,
+            "truncated_rows": 0,
+            "padded_tokens": 844,
+            "forward_ms": 224.204792000819,
+            "forward_batches": 1,
+            "split_ms": 1.6620829701423645,
+            "total_ms": 294.1329159657471
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "awaiting_input",
+            "subtask-2": "handoff",
+            "subtask-3": "completed",
+            "subtask-4": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-029",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-029",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 342.7583330194466,
+          "timing": {
+            "encode_ms": 6.040458043571562,
+            "encoded_rows": 8,
+            "encoded_tokens": 1634,
+            "truncated_rows": 0,
+            "padded_tokens": 1688,
+            "forward_ms": 326.4603749848902,
+            "forward_batches": 1,
+            "split_ms": 3.107041004113853,
+            "total_ms": 342.66674995888025
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "awaiting_input",
+            "subtask-3": "completed",
+            "subtask-4": "handoff",
+            "subtask-5": "handoff",
+            "subtask-6": "handoff",
+            "subtask-7": "handoff",
+            "subtask-8": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-030",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-030",
+          "token_bucket": 4096,
+          "gold_action": "skip",
+          "final_action": "clarify",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 145.37070802180097,
+          "timing": {
+            "encode_ms": 0.7175420178100467,
+            "encoded_rows": 2,
+            "encoded_tokens": 418,
+            "truncated_rows": 0,
+            "padded_tokens": 426,
+            "forward_ms": 137.8695000312291,
+            "forward_batches": 1,
+            "split_ms": 2.1973749971948564,
+            "total_ms": 145.29545803088695
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "awaiting_input",
+            "subtask-2": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-031",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-031",
+          "token_bucket": 4096,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 211.98300004471093,
+          "timing": {
+            "encode_ms": 2.9754999559372663,
+            "encoded_rows": 4,
+            "encoded_tokens": 840,
+            "truncated_rows": 0,
+            "padded_tokens": 864,
+            "forward_ms": 187.0019169873558,
+            "forward_batches": 1,
+            "split_ms": 3.9421250112354755,
+            "total_ms": 211.9327920372598
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 3,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed",
+            "subtask-3": "completed",
+            "subtask-4": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-032",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-032",
+          "token_bucket": 4096,
+          "gold_action": "clarify",
+          "final_action": "skip",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 335.07529203779995,
+          "timing": {
+            "encode_ms": 4.832374979741871,
+            "encoded_rows": 8,
+            "encoded_tokens": 1595,
+            "truncated_rows": 0,
+            "padded_tokens": 1640,
+            "forward_ms": 289.01850001420826,
+            "forward_batches": 1,
+            "split_ms": 5.081999988760799,
+            "total_ms": 334.96733399806544
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "handoff",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked",
+            "subtask-5": "handoff",
+            "subtask-6": "handoff",
+            "subtask-7": "handoff",
+            "subtask-8": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-033",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-033",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 85.57424996979535,
+          "timing": {
+            "encode_ms": 1.4646659838035703,
+            "encoded_rows": 2,
+            "encoded_tokens": 406,
+            "truncated_rows": 0,
+            "padded_tokens": 418,
+            "forward_ms": 76.31087495246902,
+            "forward_batches": 1,
+            "split_ms": 1.0680830455385149,
+            "total_ms": 85.52008302649483
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-034",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-034",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 153.58724998077378,
+          "timing": {
+            "encode_ms": 2.8236249927431345,
+            "encoded_rows": 4,
+            "encoded_tokens": 825,
+            "truncated_rows": 0,
+            "padded_tokens": 860,
+            "forward_ms": 141.73929201206192,
+            "forward_batches": 1,
+            "split_ms": 1.3742499868385494,
+            "total_ms": 153.52400002302602
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "handoff",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-035",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-035",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 268.92816700274125,
+          "timing": {
+            "encode_ms": 4.663541039917618,
+            "encoded_rows": 8,
+            "encoded_tokens": 1655,
+            "truncated_rows": 0,
+            "padded_tokens": 1728,
+            "forward_ms": 255.8917910209857,
+            "forward_batches": 1,
+            "split_ms": 1.708832976873964,
+            "total_ms": 268.8292079837993
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 3,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked",
+            "subtask-5": "awaiting_input",
+            "subtask-6": "handoff",
+            "subtask-7": "completed",
+            "subtask-8": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-036",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-036",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 121.43620796268806,
+          "timing": {
+            "encode_ms": 1.611792016774416,
+            "encoded_rows": 2,
+            "encoded_tokens": 412,
+            "truncated_rows": 0,
+            "padded_tokens": 416,
+            "forward_ms": 86.07920800568536,
+            "forward_batches": 1,
+            "split_ms": 1.4657080173492432,
+            "total_ms": 121.3836669921875
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "awaiting_input"
+          }
+        },
+        {
+          "id": "v3-long-validation-037",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-037",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 189.54804202076048,
+          "timing": {
+            "encode_ms": 1.3494999730028212,
+            "encoded_rows": 4,
+            "encoded_tokens": 822,
+            "truncated_rows": 0,
+            "padded_tokens": 844,
+            "forward_ms": 154.05125002143905,
+            "forward_batches": 1,
+            "split_ms": 1.4625000185333192,
+            "total_ms": 189.49474999681115
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "awaiting_input",
+            "subtask-2": "handoff",
+            "subtask-3": "completed",
+            "subtask-4": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-038",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-038",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 254.16379200760275,
+          "timing": {
+            "encode_ms": 4.446082981303334,
+            "encoded_rows": 8,
+            "encoded_tokens": 1636,
+            "truncated_rows": 0,
+            "padded_tokens": 1688,
+            "forward_ms": 240.60374998953193,
+            "forward_batches": 1,
+            "split_ms": 2.031542011536658,
+            "total_ms": 254.06258302973583
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "awaiting_input",
+            "subtask-2": "handoff",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked",
+            "subtask-5": "handoff",
+            "subtask-6": "completed",
+            "subtask-7": "awaiting_input",
+            "subtask-8": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-039",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-039",
+          "token_bucket": 4096,
+          "gold_action": "clarify",
+          "final_action": "skip",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 151.64204098982736,
+          "timing": {
+            "encode_ms": 1.7335830489173532,
+            "encoded_rows": 2,
+            "encoded_tokens": 402,
+            "truncated_rows": 0,
+            "padded_tokens": 410,
+            "forward_ms": 122.87808302789927,
+            "forward_batches": 1,
+            "split_ms": 3.906958969309926,
+            "total_ms": 151.5523749985732
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-040",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-040",
+          "token_bucket": 4096,
+          "gold_action": "skip",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 269.32245900388807,
+          "timing": {
+            "encode_ms": 1.3202079571783543,
+            "encoded_rows": 4,
+            "encoded_tokens": 832,
+            "truncated_rows": 0,
+            "padded_tokens": 852,
+            "forward_ms": 231.1585409916006,
+            "forward_batches": 1,
+            "split_ms": 4.289957985747606,
+            "total_ms": 269.2759159835987
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 4,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed",
+            "subtask-3": "completed",
+            "subtask-4": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-041",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-041",
+          "token_bucket": 4096,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 274.96704197255895,
+          "timing": {
+            "encode_ms": 2.409582957625389,
+            "encoded_rows": 8,
+            "encoded_tokens": 1681,
+            "truncated_rows": 0,
+            "padded_tokens": 1720,
+            "forward_ms": 248.6514580086805,
+            "forward_batches": 1,
+            "split_ms": 2.7857079985551536,
+            "total_ms": 274.8408329789527
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": true,
+          "offline_dispatches": 8,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed",
+            "subtask-3": "completed",
+            "subtask-4": "completed",
+            "subtask-5": "completed",
+            "subtask-6": "completed",
+            "subtask-7": "completed",
+            "subtask-8": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-042",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-042",
+          "token_bucket": 512,
+          "gold_action": "clarify",
+          "final_action": "clarify",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 124.13783301599324,
+          "timing": {
+            "encode_ms": 2.1558330045081675,
+            "encoded_rows": 2,
+            "encoded_tokens": 394,
+            "truncated_rows": 0,
+            "padded_tokens": 394,
+            "forward_ms": 74.00129199959338,
+            "forward_batches": 1,
+            "split_ms": 2.469124970957637,
+            "total_ms": 124.07487496966496
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "awaiting_input"
+          }
+        },
+        {
+          "id": "v3-long-validation-043",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-043",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 150.4605840309523,
+          "timing": {
+            "encode_ms": 2.5527080288156867,
+            "encoded_rows": 4,
+            "encoded_tokens": 826,
+            "truncated_rows": 0,
+            "padded_tokens": 864,
+            "forward_ms": 137.71087495842949,
+            "forward_batches": 1,
+            "split_ms": 1.5584999928250909,
+            "total_ms": 150.2318339771591
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-044",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-044",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 273.9166659885086,
+          "timing": {
+            "encode_ms": 5.528082954697311,
+            "encoded_rows": 8,
+            "encoded_tokens": 1648,
+            "truncated_rows": 0,
+            "padded_tokens": 1728,
+            "forward_ms": 252.8043330530636,
+            "forward_batches": 1,
+            "split_ms": 2.1328330039978027,
+            "total_ms": 273.8187910290435
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 3,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed",
+            "subtask-3": "awaiting_input",
+            "subtask-4": "dependency_blocked",
+            "subtask-5": "awaiting_input",
+            "subtask-6": "awaiting_input",
+            "subtask-7": "completed",
+            "subtask-8": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-045",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-045",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 162.20770898507908,
+          "timing": {
+            "encode_ms": 1.552750007249415,
+            "encoded_rows": 2,
+            "encoded_tokens": 423,
+            "truncated_rows": 0,
+            "padded_tokens": 428,
+            "forward_ms": 130.67849999060854,
+            "forward_batches": 1,
+            "split_ms": 1.4880839735269547,
+            "total_ms": 162.16191701823846
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-046",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-046",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 227.84720797790214,
+          "timing": {
+            "encode_ms": 1.2977919541299343,
+            "encoded_rows": 4,
+            "encoded_tokens": 821,
+            "truncated_rows": 0,
+            "padded_tokens": 840,
+            "forward_ms": 167.4013749579899,
+            "forward_batches": 1,
+            "split_ms": 1.3816250138916075,
+            "total_ms": 227.767166972626
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": true,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "awaiting_input",
+            "subtask-3": "completed",
+            "subtask-4": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-047",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-047",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 406.6632079775445,
+          "timing": {
+            "encode_ms": 4.564250004477799,
+            "encoded_rows": 8,
+            "encoded_tokens": 1635,
+            "truncated_rows": 0,
+            "padded_tokens": 1696,
+            "forward_ms": 360.49749999074265,
+            "forward_batches": 1,
+            "split_ms": 1.7690419917926192,
+            "total_ms": 406.5962499589659
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "awaiting_input",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked",
+            "subtask-5": "awaiting_input",
+            "subtask-6": "completed",
+            "subtask-7": "handoff",
+            "subtask-8": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-048",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-048",
+          "token_bucket": 4096,
+          "gold_action": "clarify",
+          "final_action": "clarify",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 164.40770798362792,
+          "timing": {
+            "encode_ms": 1.5178340254351497,
+            "encoded_rows": 2,
+            "encoded_tokens": 401,
+            "truncated_rows": 0,
+            "padded_tokens": 408,
+            "forward_ms": 151.29416598938406,
+            "forward_batches": 1,
+            "split_ms": 3.6263750516809523,
+            "total_ms": 164.36145803891122
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "awaiting_input",
+            "subtask-2": "awaiting_input"
+          }
+        },
+        {
+          "id": "v3-long-validation-049",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-049",
+          "token_bucket": 4096,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 217.44716604007408,
+          "timing": {
+            "encode_ms": 1.1863749823532999,
+            "encoded_rows": 4,
+            "encoded_tokens": 815,
+            "truncated_rows": 0,
+            "padded_tokens": 836,
+            "forward_ms": 192.33041699044406,
+            "forward_batches": 1,
+            "split_ms": 2.7814999921247363,
+            "total_ms": 217.39579195855185
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "awaiting_input",
+            "subtask-2": "completed",
+            "subtask-3": "completed",
+            "subtask-4": "awaiting_input"
+          }
+        },
+        {
+          "id": "v3-long-validation-050",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-050",
+          "token_bucket": 4096,
+          "gold_action": "skip",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 284.3467919738032,
+          "timing": {
+            "encode_ms": 4.5075000380165875,
+            "encoded_rows": 8,
+            "encoded_tokens": 1657,
+            "truncated_rows": 0,
+            "padded_tokens": 1704,
+            "forward_ms": 247.23070801701397,
+            "forward_batches": 1,
+            "split_ms": 4.5624999911524355,
+            "total_ms": 284.2787079862319
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 7,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed",
+            "subtask-3": "completed",
+            "subtask-4": "completed",
+            "subtask-5": "completed",
+            "subtask-6": "completed",
+            "subtask-7": "completed",
+            "subtask-8": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-051",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-051",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 74.11708298604935,
+          "timing": {
+            "encode_ms": 0.89441699674353,
+            "encoded_rows": 2,
+            "encoded_tokens": 416,
+            "truncated_rows": 0,
+            "padded_tokens": 416,
+            "forward_ms": 67.61012499919161,
+            "forward_batches": 1,
+            "split_ms": 0.6523329648189247,
+            "total_ms": 74.06949996948242
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": true,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-052",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-052",
+          "token_bucket": 512,
+          "gold_action": "clarify",
+          "final_action": "clarify",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 152.77566597796977,
+          "timing": {
+            "encode_ms": 2.389749977737665,
+            "encoded_rows": 4,
+            "encoded_tokens": 798,
+            "truncated_rows": 0,
+            "padded_tokens": 820,
+            "forward_ms": 140.05020796321332,
+            "forward_batches": 1,
+            "split_ms": 1.2418340193107724,
+            "total_ms": 152.7254999964498
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "awaiting_input",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-053",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-053",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 274.5600830530748,
+          "timing": {
+            "encode_ms": 5.819000012706965,
+            "encoded_rows": 8,
+            "encoded_tokens": 1648,
+            "truncated_rows": 0,
+            "padded_tokens": 1720,
+            "forward_ms": 255.93608303461224,
+            "forward_batches": 1,
+            "split_ms": 2.53895903006196,
+            "total_ms": 274.47479200782254
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 5,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed",
+            "subtask-3": "awaiting_input",
+            "subtask-4": "dependency_blocked",
+            "subtask-5": "completed",
+            "subtask-6": "handoff",
+            "subtask-7": "completed",
+            "subtask-8": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-054",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-054",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 97.61879197321832,
+          "timing": {
+            "encode_ms": 1.5357909724116325,
+            "encoded_rows": 2,
+            "encoded_tokens": 413,
+            "truncated_rows": 0,
+            "padded_tokens": 418,
+            "forward_ms": 89.06554098939523,
+            "forward_batches": 1,
+            "split_ms": 1.421457971446216,
+            "total_ms": 97.5660829572007
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-055",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-055",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 140.3725830023177,
+          "timing": {
+            "encode_ms": 2.493958978448063,
+            "encoded_rows": 4,
+            "encoded_tokens": 830,
+            "truncated_rows": 0,
+            "padded_tokens": 848,
+            "forward_ms": 130.41062495904043,
+            "forward_batches": 1,
+            "split_ms": 1.5997080481611192,
+            "total_ms": 140.29991603456438
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "handoff",
+            "subtask-3": "completed",
+            "subtask-4": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-056",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-056",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 279.44904199102893,
+          "timing": {
+            "encode_ms": 4.780874995049089,
+            "encoded_rows": 8,
+            "encoded_tokens": 1635,
+            "truncated_rows": 0,
+            "padded_tokens": 1696,
+            "forward_ms": 264.71612497698516,
+            "forward_batches": 1,
+            "split_ms": 2.280541055370122,
+            "total_ms": 279.38391600036994
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 4,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "awaiting_input",
+            "subtask-3": "completed",
+            "subtask-4": "completed",
+            "subtask-5": "awaiting_input",
+            "subtask-6": "completed",
+            "subtask-7": "handoff",
+            "subtask-8": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-057",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-057",
+          "token_bucket": 4096,
+          "gold_action": "clarify",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 90.38783301366493,
+          "timing": {
+            "encode_ms": 1.600957999471575,
+            "encoded_rows": 2,
+            "encoded_tokens": 402,
+            "truncated_rows": 0,
+            "padded_tokens": 408,
+            "forward_ms": 79.53225000528619,
+            "forward_batches": 1,
+            "split_ms": 3.881499986164272,
+            "total_ms": 90.32787499018013
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-058",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-058",
+          "token_bucket": 4096,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 153.2685419660993,
+          "timing": {
+            "encode_ms": 2.688958018552512,
+            "encoded_rows": 4,
+            "encoded_tokens": 815,
+            "truncated_rows": 0,
+            "padded_tokens": 836,
+            "forward_ms": 140.7565830159001,
+            "forward_batches": 1,
+            "split_ms": 4.010667034890503,
+            "total_ms": 153.21987500647083
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "completed",
+            "subtask-3": "completed",
+            "subtask-4": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-059",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-059",
+          "token_bucket": 4096,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 276.7598330392502,
+          "timing": {
+            "encode_ms": 4.388165951240808,
+            "encoded_rows": 8,
+            "encoded_tokens": 1640,
+            "truncated_rows": 0,
+            "padded_tokens": 1728,
+            "forward_ms": 258.03183298557997,
+            "forward_batches": 1,
+            "split_ms": 4.2369170114398,
+            "total_ms": 276.6360840178095
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 3,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "completed",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked",
+            "subtask-5": "completed",
+            "subtask-6": "completed",
+            "subtask-7": "handoff",
+            "subtask-8": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-060",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-060",
+          "token_bucket": 512,
+          "gold_action": "skip",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 104.45937502663583,
+          "timing": {
+            "encode_ms": 1.1015830095857382,
+            "encoded_rows": 2,
+            "encoded_tokens": 419,
+            "truncated_rows": 0,
+            "padded_tokens": 428,
+            "forward_ms": 70.2613330213353,
+            "forward_batches": 1,
+            "split_ms": 1.1128340265713632,
+            "total_ms": 104.3862919905223
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-061",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-061",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 152.75750000728294,
+          "timing": {
+            "encode_ms": 2.749707957264036,
+            "encoded_rows": 4,
+            "encoded_tokens": 843,
+            "truncated_rows": 0,
+            "padded_tokens": 864,
+            "forward_ms": 142.24316604668275,
+            "forward_batches": 1,
+            "split_ms": 1.5930840163491666,
+            "total_ms": 152.70762500585988
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": true,
+          "offline_dispatches": 4,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed",
+            "subtask-3": "completed",
+            "subtask-4": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-062",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-062",
+          "token_bucket": 512,
+          "gold_action": "clarify",
+          "final_action": "clarify",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 326.6665830160491,
+          "timing": {
+            "encode_ms": 2.1898329723626375,
+            "encoded_rows": 8,
+            "encoded_tokens": 1601,
+            "truncated_rows": 0,
+            "padded_tokens": 1648,
+            "forward_ms": 316.3142909761518,
+            "forward_batches": 1,
+            "split_ms": 0.9785839938558638,
+            "total_ms": 326.57466700766236
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "handoff",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked",
+            "subtask-5": "awaiting_input",
+            "subtask-6": "handoff",
+            "subtask-7": "handoff",
+            "subtask-8": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-063",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-063",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 87.09012495819479,
+          "timing": {
+            "encode_ms": 1.496249984484166,
+            "encoded_rows": 2,
+            "encoded_tokens": 414,
+            "truncated_rows": 0,
+            "padded_tokens": 418,
+            "forward_ms": 78.54466699063778,
+            "forward_batches": 1,
+            "split_ms": 1.447417016606778,
+            "total_ms": 87.04458398278803
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-064",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-064",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 146.47762500680983,
+          "timing": {
+            "encode_ms": 2.726542006712407,
+            "encoded_rows": 4,
+            "encoded_tokens": 827,
+            "truncated_rows": 0,
+            "padded_tokens": 852,
+            "forward_ms": 136.02145900949836,
+            "forward_batches": 1,
+            "split_ms": 1.6062079812400043,
+            "total_ms": 146.40245796181262
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "handoff",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-065",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-065",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 265.8780839992687,
+          "timing": {
+            "encode_ms": 4.376917029730976,
+            "encoded_rows": 8,
+            "encoded_tokens": 1655,
+            "truncated_rows": 0,
+            "padded_tokens": 1696,
+            "forward_ms": 253.94970801426098,
+            "forward_batches": 1,
+            "split_ms": 1.980624976567924,
+            "total_ms": 265.8085829461925
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "handoff",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked",
+            "subtask-5": "handoff",
+            "subtask-6": "handoff",
+            "subtask-7": "completed",
+            "subtask-8": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-066",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-066",
+          "token_bucket": 4096,
+          "gold_action": "clarify",
+          "final_action": "skip",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 91.8193330289796,
+          "timing": {
+            "encode_ms": 1.5460840077139437,
+            "encoded_rows": 2,
+            "encoded_tokens": 405,
+            "truncated_rows": 0,
+            "padded_tokens": 412,
+            "forward_ms": 80.35958395339549,
+            "forward_batches": 1,
+            "split_ms": 3.9212089614011347,
+            "total_ms": 91.77199995610863
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-067",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-067",
+          "token_bucket": 4096,
+          "gold_action": "retrieve",
+          "final_action": "skip",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 151.75929199904203,
+          "timing": {
+            "encode_ms": 2.7636250015348196,
+            "encoded_rows": 4,
+            "encoded_tokens": 818,
+            "truncated_rows": 0,
+            "padded_tokens": 836,
+            "forward_ms": 138.94174998858944,
+            "forward_batches": 1,
+            "split_ms": 4.154207999818027,
+            "total_ms": 151.71233302680776
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "handoff",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-068",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-068",
+          "token_bucket": 4096,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 271.0088749881834,
+          "timing": {
+            "encode_ms": 4.2258750181645155,
+            "encoded_rows": 8,
+            "encoded_tokens": 1646,
+            "truncated_rows": 0,
+            "padded_tokens": 1728,
+            "forward_ms": 256.39716698788106,
+            "forward_batches": 1,
+            "split_ms": 4.255332984030247,
+            "total_ms": 270.9557079942897
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "handoff",
+            "subtask-3": "completed",
+            "subtask-4": "handoff",
+            "subtask-5": "handoff",
+            "subtask-6": "handoff",
+            "subtask-7": "handoff",
+            "subtask-8": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-069",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-069",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 143.1582919904031,
+          "timing": {
+            "encode_ms": 1.5109580126591027,
+            "encoded_rows": 2,
+            "encoded_tokens": 408,
+            "truncated_rows": 0,
+            "padded_tokens": 420,
+            "forward_ms": 135.17104100901634,
+            "forward_batches": 1,
+            "split_ms": 1.0498340125195682,
+            "total_ms": 143.1262920377776
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-070",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-070",
+          "token_bucket": 512,
+          "gold_action": "skip",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 154.1243750252761,
+          "timing": {
+            "encode_ms": 2.6442910311743617,
+            "encoded_rows": 4,
+            "encoded_tokens": 837,
+            "truncated_rows": 0,
+            "padded_tokens": 856,
+            "forward_ms": 130.85537496954203,
+            "forward_batches": 1,
+            "split_ms": 1.2837920221500099,
+            "total_ms": 154.0669590467587
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-071",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-071",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 331.56929101096466,
+          "timing": {
+            "encode_ms": 5.9679169789887965,
+            "encoded_rows": 8,
+            "encoded_tokens": 1688,
+            "truncated_rows": 0,
+            "padded_tokens": 1736,
+            "forward_ms": 266.2246670224704,
+            "forward_batches": 1,
+            "split_ms": 1.7417079652659595,
+            "total_ms": 331.50008297525346
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 5,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "handoff",
+            "subtask-3": "completed",
+            "subtask-4": "handoff",
+            "subtask-5": "completed",
+            "subtask-6": "completed",
+            "subtask-7": "completed",
+            "subtask-8": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-072",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-072",
+          "token_bucket": 1024,
+          "gold_action": "clarify",
+          "final_action": "skip",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 238.80858399206772,
+          "timing": {
+            "encode_ms": 2.5880829780362546,
+            "encoded_rows": 2,
+            "encoded_tokens": 397,
+            "truncated_rows": 0,
+            "padded_tokens": 398,
+            "forward_ms": 177.53587500192225,
+            "forward_batches": 1,
+            "split_ms": 1.5239999629557133,
+            "total_ms": 238.7695839861408
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-073",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-073",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 183.24870901415125,
+          "timing": {
+            "encode_ms": 2.773500047624111,
+            "encoded_rows": 4,
+            "encoded_tokens": 825,
+            "truncated_rows": 0,
+            "padded_tokens": 848,
+            "forward_ms": 154.99495796393603,
+            "forward_batches": 1,
+            "split_ms": 1.689292024821043,
+            "total_ms": 183.19958401843905
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "handoff",
+            "subtask-3": "completed",
+            "subtask-4": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-074",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-074",
+          "token_bucket": 1024,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 255.49549999414012,
+          "timing": {
+            "encode_ms": 4.414957948029041,
+            "encoded_rows": 8,
+            "encoded_tokens": 1645,
+            "truncated_rows": 0,
+            "padded_tokens": 1696,
+            "forward_ms": 241.49062496144325,
+            "forward_batches": 1,
+            "split_ms": 2.0575830130837858,
+            "total_ms": 255.43554202886298
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 4,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "handoff",
+            "subtask-3": "completed",
+            "subtask-4": "handoff",
+            "subtask-5": "handoff",
+            "subtask-6": "completed",
+            "subtask-7": "completed",
+            "subtask-8": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-075",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-075",
+          "token_bucket": 4096,
+          "gold_action": "clarify",
+          "final_action": "skip",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 188.42837499687448,
+          "timing": {
+            "encode_ms": 0.7806660141795874,
+            "encoded_rows": 2,
+            "encoded_tokens": 412,
+            "truncated_rows": 0,
+            "padded_tokens": 414,
+            "forward_ms": 179.61008299607784,
+            "forward_batches": 1,
+            "split_ms": 2.171000000089407,
+            "total_ms": 188.34483297541738
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 0,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-076",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-076",
+          "token_bucket": 4096,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 171.16095800884068,
+          "timing": {
+            "encode_ms": 2.9409999842755497,
+            "encoded_rows": 4,
+            "encoded_tokens": 819,
+            "truncated_rows": 0,
+            "padded_tokens": 836,
+            "forward_ms": 142.59349997155368,
+            "forward_batches": 1,
+            "split_ms": 4.303749999962747,
+            "total_ms": 171.1060839588754
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "awaiting_input",
+            "subtask-2": "completed",
+            "subtask-3": "completed",
+            "subtask-4": "handoff"
+          }
+        },
+        {
+          "id": "v3-long-validation-077",
+          "task_count": 8,
+          "scenario_family_id": "v3-long-validation-077",
+          "token_bucket": 4096,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 329.92412499152124,
+          "timing": {
+            "encode_ms": 6.554207997396588,
+            "encoded_rows": 8,
+            "encoded_tokens": 1647,
+            "truncated_rows": 0,
+            "padded_tokens": 1728,
+            "forward_ms": 275.6178340059705,
+            "forward_batches": 1,
+            "split_ms": 5.344333010725677,
+            "total_ms": 329.85216699307784
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-5",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-6",
+              "gold_action": "skip",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-7",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-8",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "handoff",
+            "subtask-2": "handoff",
+            "subtask-3": "completed",
+            "subtask-4": "handoff",
+            "subtask-5": "completed",
+            "subtask-6": "handoff",
+            "subtask-7": "handoff",
+            "subtask-8": "dependency_blocked"
+          }
+        },
+        {
+          "id": "v3-long-validation-078",
+          "task_count": 2,
+          "scenario_family_id": "v3-long-validation-078",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 139.50291700894013,
+          "timing": {
+            "encode_ms": 1.5425829915329814,
+            "encoded_rows": 2,
+            "encoded_tokens": 409,
+            "truncated_rows": 0,
+            "padded_tokens": 420,
+            "forward_ms": 110.49308301880956,
+            "forward_batches": 1,
+            "split_ms": 1.292166009079665,
+            "total_ms": 139.45066602900624
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "clarify",
+              "final_action": "clarify",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": true,
+          "offline_dispatches": 1,
+          "offline_task_status": {
+            "subtask-1": "awaiting_input",
+            "subtask-2": "completed"
+          }
+        },
+        {
+          "id": "v3-long-validation-079",
+          "task_count": 4,
+          "scenario_family_id": "v3-long-validation-079",
+          "token_bucket": 512,
+          "gold_action": "retrieve",
+          "final_action": "retrieve",
+          "status": "classified_structural_only",
+          "reason": null,
+          "elapsed_ms": 158.00462500192225,
+          "timing": {
+            "encode_ms": 1.5853330260142684,
+            "encoded_rows": 4,
+            "encoded_tokens": 829,
+            "truncated_rows": 0,
+            "padded_tokens": 864,
+            "forward_ms": 135.82012499682605,
+            "forward_batches": 1,
+            "split_ms": 1.4824580284766853,
+            "total_ms": 157.95104199787602
+          },
+          "tasks": [
+            {
+              "subtask_id": "subtask-1",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-2",
+              "gold_action": "skip",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-3",
+              "gold_action": "clarify",
+              "final_action": "skip",
+              "structure_matched": true,
+              "fallback_used": false
+            },
+            {
+              "subtask_id": "subtask-4",
+              "gold_action": "retrieve",
+              "final_action": "retrieve",
+              "structure_matched": true,
+              "fallback_used": false
+            }
+          ],
+          "extra_tasks": 0,
+          "fallback_used": false,
+          "unfinished": false,
+          "complete": false,
+          "offline_dispatches": 2,
+          "offline_task_status": {
+            "subtask-1": "completed",
+            "subtask-2": "completed",
+            "subtask-3": "handoff",
+            "subtask-4": "dependency_blocked"
+          }
+        }
+      ],
+      "subtask_metrics": {
+        "retrieve_recall": {
+          "numerator": 91,
+          "denominator": 126,
+          "estimate": 0.7222222222222222,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 44,
+          "denominator": 121,
+          "estimate": 0.36363636363636365,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 58,
+          "denominator": 121,
+          "estimate": 0.4793388429752066,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 19,
+          "denominator": 121,
+          "estimate": 0.15702479338842976,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 44,
+          "denominator": 123,
+          "estimate": 0.35772357723577236,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 0,
+          "denominator": 123,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 58,
+          "denominator": 244,
+          "estimate": 0.23770491803278687,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 370,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 370,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "subtask_gates": {
+        "retrieve_recall": {
+          "passed": false,
+          "estimate": 0.7222222222222222,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": false,
+          "estimate": 0.36363636363636365,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": false,
+          "estimate": 0.4793388429752066,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": false,
+          "estimate": 0.15702479338842976,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": false,
+          "estimate": 0.35772357723577236,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": false,
+          "estimate": 0.23770491803278687,
+          "maximum": 0.1
+        },
+        "fallback_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "unfinished_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        }
+      },
+      "complete_requests": {
+        "all": {
+          "correct": 9,
+          "total": 80,
+          "passed": false,
+          "interval": {
+            "status": "ok",
+            "clusters": 80,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 9.0,
+            "denominator": 80.0,
+            "estimate": 0.1125,
+            "lower": 0.05,
+            "upper": 0.1875,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          },
+          "p50_ms": 183.24870901415125,
+          "p95_ms": 335.07529203779995
+        },
+        "2": {
+          "correct": 5,
+          "total": 27,
+          "passed": false,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 27,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 5.0,
+            "denominator": 27.0,
+            "estimate": 0.18518518518518517,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "p50_ms": 121.43620796268806,
+          "p95_ms": 222.23833302268758
+        },
+        "4": {
+          "correct": 3,
+          "total": 27,
+          "passed": false,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 27,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 3.0,
+            "denominator": 27.0,
+            "estimate": 0.1111111111111111,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "p50_ms": 171.16095800884068,
+          "p95_ms": 269.32245900388807
+        },
+        "8": {
+          "correct": 1,
+          "total": 26,
+          "passed": false,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 26,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 1.0,
+            "denominator": 26.0,
+            "estimate": 0.038461538461538464,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "p50_ms": 284.3467919738032,
+          "p95_ms": 371.2914999923669
+        }
+      },
+      "request_budget_gates": {
+        "fallback_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "unfinished_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        }
+      },
+      "structural_misses": 0,
+      "extra_tasks": 0,
+      "offline_retrieval_dispatches": 144
+    }
+  },
+  "peak_rss_bytes": 3398926336
+}

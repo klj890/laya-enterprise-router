@@ -1,0 +1,226 @@
+{
+  "schema_version": "candidate-router-v1",
+  "catalog_version": "candidate-local-catalog-v1-draft-20260929",
+  "status": "adopted_direction_pending_model_and_data_gates",
+  "created_at": "2026-09-29T00:00:00+08:00",
+  "objective": "Collect real request-candidate outcomes on one NVIDIA A100 40GB without paid LLM APIs.",
+  "evidence_boundary": "This catalog authorizes design and local smoke preparation only. It does not claim that weights were downloaded, models were executed, outcomes exist, or training is ready.",
+  "remote_api_policy": {
+    "paid_api_calls_enabled": false,
+    "remote_candidate_outcomes_allowed": false,
+    "unexecuted_remote_candidates_are_negative_examples": false
+  },
+  "execution_policy": {
+    "allowed_request_splits": [
+      "train",
+      "validation"
+    ],
+    "prohibited_request_splits": [
+      "calibration-fit",
+      "calibration-cert",
+      "shadow-test",
+      "external-test"
+    ],
+    "pilot_request_sample": {
+      "target_total": 300,
+      "target_train": 240,
+      "target_validation": 60,
+      "group_integrity_precedes_exact_count": true,
+      "selection": "deterministic sampling by connected group after answerability, fixture, verifier, source, language, and task-family review; no candidate outcome may influence selection"
+    },
+    "candidate_ids": [
+      "l0-qwen35-4b-bf16-nonthinking",
+      "l1-qwen35-9b-bf16-nonthinking",
+      "l2-qwen35-9b-bf16-thinking",
+      "l3-gemma3-12b-bf16-default"
+    ],
+    "initial_repeat_count": 1,
+    "planned_outcome_slots": 1200,
+    "execution_order": "one resident model at a time; fixed deterministic request order per model after five unscored warmup requests",
+    "finalist_repeat_rule": "Not frozen. Repeats require a separately frozen variance slice and budget."
+  },
+  "shared_generation_policy": {
+    "input_mode": "text_only",
+    "input_overflow_action": "unsupported_no_silent_truncation",
+    "max_input_tokens": 8192,
+    "max_new_tokens_by_lane": {
+      "standard": 2048,
+      "reasoning": 8192
+    },
+    "system_prompt_version": null,
+    "random_seed_policy": "pending_runtime_smoke",
+    "tools_enabled": false,
+    "retrieval_enabled": false
+  },
+  "cost_policy": {
+    "currency": null,
+    "hourly_gpu_rental_price": null,
+    "actual_bill_scope": [
+      "download",
+      "idle",
+      "model_load",
+      "warmup",
+      "generation",
+      "evaluation",
+      "training",
+      "failed_runs"
+    ],
+    "conditional_inference_cost_formula": "exclusive_gpu_seconds * hourly_gpu_rental_price / 3600",
+    "warning": "Reduced GPU seconds do not prove a lower rental invoice. Unknown cost is null, never zero."
+  },
+  "execution_gates": {
+    "full_huggingface_revisions_frozen": false,
+    "gemma_terms_accepted_by_user": false,
+    "isolated_inference_environment_frozen": false,
+    "all_candidates_a100_smoke_passed": false,
+    "answerability_and_fixture_sidecar_frozen": false,
+    "pilot_request_ids_frozen": false,
+    "verifiers_and_human_rubric_frozen": false,
+    "gpu_hour_budget_and_stop_conditions_frozen": false,
+    "execution_ready": false
+  },
+  "candidates": [
+    {
+      "candidate_config_id": "l0-qwen35-4b-bf16-nonthinking",
+      "provider": "Qwen",
+      "model_id": "Qwen/Qwen3.5-4B",
+      "model_version": null,
+      "access_type": "local_open_weight",
+      "reasoning_effort": "disabled",
+      "deployment": {
+        "runtime": "vllm_isolated_environment_pending_smoke",
+        "precision": "bfloat16",
+        "quantization": null,
+        "target_device": "NVIDIA A100 PCIe 40GB",
+        "language_model_only": true
+      },
+      "capabilities": {
+        "experiment_input_modalities": [
+          "text"
+        ],
+        "license": "Apache-2.0",
+        "role": "small_fast_baseline",
+        "generation": {
+          "enable_thinking": false,
+          "temperature": 0.7,
+          "top_p": 0.8,
+          "top_k": 20,
+          "min_p": 0.0,
+          "presence_penalty": 1.5,
+          "repetition_penalty": 1.0
+        }
+      },
+      "pricing_version": null,
+      "input_price_per_million": null,
+      "output_price_per_million": null
+    },
+    {
+      "candidate_config_id": "l1-qwen35-9b-bf16-nonthinking",
+      "provider": "Qwen",
+      "model_id": "Qwen/Qwen3.5-9B",
+      "model_version": null,
+      "access_type": "local_open_weight",
+      "reasoning_effort": "disabled",
+      "deployment": {
+        "runtime": "vllm_isolated_environment_pending_smoke",
+        "precision": "bfloat16",
+        "quantization": null,
+        "target_device": "NVIDIA A100 PCIe 40GB",
+        "language_model_only": true
+      },
+      "capabilities": {
+        "experiment_input_modalities": [
+          "text"
+        ],
+        "license": "Apache-2.0",
+        "role": "balanced_nonthinking_candidate",
+        "generation": {
+          "enable_thinking": false,
+          "temperature": 0.7,
+          "top_p": 0.8,
+          "top_k": 20,
+          "min_p": 0.0,
+          "presence_penalty": 1.5,
+          "repetition_penalty": 1.0
+        }
+      },
+      "pricing_version": null,
+      "input_price_per_million": null,
+      "output_price_per_million": null
+    },
+    {
+      "candidate_config_id": "l2-qwen35-9b-bf16-thinking",
+      "provider": "Qwen",
+      "model_id": "Qwen/Qwen3.5-9B",
+      "model_version": null,
+      "access_type": "local_open_weight",
+      "reasoning_effort": "enabled",
+      "deployment": {
+        "runtime": "vllm_isolated_environment_pending_smoke",
+        "precision": "bfloat16",
+        "quantization": null,
+        "target_device": "NVIDIA A100 PCIe 40GB",
+        "language_model_only": true
+      },
+      "capabilities": {
+        "experiment_input_modalities": [
+          "text"
+        ],
+        "license": "Apache-2.0",
+        "role": "same_weight_thinking_configuration",
+        "generation": {
+          "enable_thinking": true,
+          "temperature": 1.0,
+          "top_p": 0.95,
+          "top_k": 20,
+          "min_p": 0.0,
+          "presence_penalty": 1.5,
+          "repetition_penalty": 1.0
+        },
+        "causal_attribution_warning": "This is a full configuration comparison. Sampling settings differ from non-thinking official recommendations, so any delta cannot be attributed only to enable_thinking."
+      },
+      "pricing_version": null,
+      "input_price_per_million": null,
+      "output_price_per_million": null
+    },
+    {
+      "candidate_config_id": "l3-gemma3-12b-bf16-default",
+      "provider": "Google",
+      "model_id": "google/gemma-3-12b-it",
+      "model_version": null,
+      "access_type": "local_open_weight",
+      "reasoning_effort": null,
+      "deployment": {
+        "runtime": "vllm_or_transformers_isolated_environment_pending_smoke",
+        "precision": "bfloat16",
+        "quantization": null,
+        "target_device": "NVIDIA A100 PCIe 40GB",
+        "language_model_only": true
+      },
+      "capabilities": {
+        "experiment_input_modalities": [
+          "text"
+        ],
+        "license": "Gemma terms; explicit user acceptance required before download",
+        "role": "cross_family_candidate",
+        "generation": {
+          "source": "checkpoint_generation_config",
+          "required_before_execution": "freeze resolved generation_config hash and effective parameters"
+        }
+      },
+      "pricing_version": null,
+      "input_price_per_million": null,
+      "output_price_per_million": null
+    }
+  ],
+  "deferred_candidates": [
+    {
+      "model_id": "openai/gpt-oss-20b",
+      "reason": "Official MXFP4 path requires Hopper or later, while BF16 is documented at about 48GB; neither is a clean fit for the A100 40GB pilot."
+    },
+    {
+      "model_id": "Qwen/Qwen3.8-27B-FP8",
+      "reason": "The checkpoint is about 30.9GB before runtime and KV cache. Defer until a separate A100 compatibility and memory smoke; do not add quantization as a pilot confounder."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "scope": "fixed raw decisions; an ideal fallback completely repairs any selected request",
+  "completion_minimum": 0.8,
+  "request_fallback_maximum": 0.1,
+  "validation_sha256": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9",
+  "results": {
+    "e3-rebuilt": {
+      "raw_complete": 19,
+      "requests": 80,
+      "max_fallback_requests": 8,
+      "max_complete_with_ideal_fallback": 27,
+      "required_complete": 64,
+      "min_fallback_requests_for_all_completion_gates": 46,
+      "min_fallback_rate_for_all_completion_gates": 0.575,
+      "all_completion_gates_possible": false,
+      "buckets": {
+        "2": {
+          "complete": 11,
+          "requests": 27,
+          "required": 22,
+          "repairs_needed": 11
+        },
+        "4": {
+          "complete": 4,
+          "requests": 27,
+          "required": 22,
+          "repairs_needed": 18
+        },
+        "8": {
+          "complete": 4,
+          "requests": 26,
+          "required": 21,
+          "repairs_needed": 17
+        }
+      },
+      "source_sha256": "8792213246b59836bf679d8765bcb70c2bfe56de7549480b3560eaa2e712597d"
+    },
+    "mixed": {
+      "raw_complete": 22,
+      "requests": 80,
+      "max_fallback_requests": 8,
+      "max_complete_with_ideal_fallback": 30,
+      "required_complete": 64,
+      "min_fallback_requests_for_all_completion_gates": 43,
+      "min_fallback_rate_for_all_completion_gates": 0.5375,
+      "all_completion_gates_possible": false,
+      "buckets": {
+        "2": {
+          "complete": 13,
+          "requests": 27,
+          "required": 22,
+          "repairs_needed": 9
+        },
+        "4": {
+          "complete": 6,
+          "requests": 27,
+          "required": 22,
+          "repairs_needed": 16
+        },
+        "8": {
+          "complete": 3,
+          "requests": 26,
+          "required": 21,
+          "repairs_needed": 18
+        }
+      },
+      "source_sha256": "ecb50eb7302800351264cc4b67d5e0ca59ca950bf8aa6ff6eaa0b2f70a49518a"
+    },
+    "coverage": {
+      "raw_complete": 21,
+      "requests": 80,
+      "max_fallback_requests": 8,
+      "max_complete_with_ideal_fallback": 29,
+      "required_complete": 64,
+      "min_fallback_requests_for_all_completion_gates": 44,
+      "min_fallback_rate_for_all_completion_gates": 0.55,
+      "all_completion_gates_possible": false,
+      "buckets": {
+        "2": {
+          "complete": 12,
+          "requests": 27,
+          "required": 22,
+          "repairs_needed": 10
+        },
+        "4": {
+          "complete": 6,
+          "requests": 27,
+          "required": 22,
+          "repairs_needed": 16
+        },
+        "8": {
+          "complete": 3,
+          "requests": 26,
+          "required": 21,
+          "repairs_needed": 18
+        }
+      },
+      "source_sha256": "c0177587a8920e02432681fe7b15592fcc394b06f4f2c65c2f714a5c49b67976"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 # API LLM 自动路由与推理预算优化计划
 
 日期：2026-09-29
-状态：设计草案，尚未开始新数据生成、外部 API 调用或训练
+状态（2026-11-29）：已构建 3,234 条请求池并完成公开开发集 4B/9B 配对推理，逐题最优为 81/120，低于本阶段的 96/120 停止门槛。新合成面板已有 240 条训练、60 条验证请求，草案矩阵实测为 0/1,200。候选路由器正式训练、校准和独立盲测尚未启动。[当前验证记录](../../reports/validation-implementation-2026-11-29.md#候选-llm-新合成开发面板)
 前置成果：企业 RAG 三路路由 v3 的 E3 seed73 仅为 validation candidate，仍未完成校准、独立验收或部署门禁。
 
 ## 1. 研究目标与任务边界
@@ -236,7 +236,8 @@ utility = business_value * P(success)
 |---|---|---|
 | train | 拟合结果预测器 | 是 |
 | validation | 架构、损失和训练轮次 | 是 |
-| calibration | 概率、质量下界和策略阈值 | 仅校准 |
+| calibration-fit | 最终方案的概率校准和策略阈值 | 仅拟合校准与阈值 |
+| calibration-cert | 可选的覆盖或风险界验证 | 否 |
 | shadow-test | 固定策略后的内部盲测 | 否 |
 | external-test | 新时间段/新业务/专家验收 | 否 |
 
@@ -314,7 +315,7 @@ utility = business_value * P(success)
 
 ### 阶段 D：独立校准和策略选择
 
-在 calibration 上校准 `P(quality_pass)` 和风险上下界，再选择不同风险/SLA 档位的门槛。测试不得参与阈值或经济权重选择。
+架构、超参和 checkpoint 规则冻结后，在 calibration-fit 上校准 `P(quality_pass)` 并拟合不同风险/SLA 档位的门槛。需要正式风险界时，仅用独立 calibration-cert 验证覆盖或风险，不能再用它调节温度、阈值或模型。测试不得参与阈值或经济权重选择。
 
 ### 阶段 E：盲测与影子流量
 
@@ -341,7 +342,7 @@ utility = business_value * P(success)
 可复用：
 
 - 完整会话输入与场景家族隔离方法；
-- validation / calibration / newtest 的角色分离；
+- validation / calibration-fit / calibration-cert / newtest 的角色分离；
 - MPS 本地训练、checkpoint 审计和不可部署标记；
 - abstain、策略版本、预测与最终动作分离；
 - Wilson 区间与按请求/家族聚类 bootstrap。
@@ -398,3 +399,9 @@ LLM 成本路由、级联和偏好路由已有较多工作，单纯“便宜模�
 6. 高风险任务是否一律固定强模型或转人工。
 
 在这些输入明确之前，可以实现本地 schema、离线评估器和合成占位测试，但不能产生真实“最佳模型路线”标签，也不能声称经济收益。
+
+## 14. 延伸设计与数据方案
+
+- 候选条件化路由器设计调研：`reports/candidate-conditioned-router-design-2026-09-29.md`
+- 数据获取与生成方案：`docs/plans/2026-09-29-candidate-router-data-acquisition.md`
+- 多方案训练与对比实验矩阵：`docs/plans/2026-09-29-candidate-router-experiment-matrix.md`

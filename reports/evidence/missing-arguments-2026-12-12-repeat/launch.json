@@ -1,0 +1,34 @@
+{
+  "study": "missing-arguments",
+  "start": "2026-12-12T15:55:28.490+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_missing_arguments.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/missing-arguments-2026-12-12-repeat/results.json"
+  ],
+  "cwd": "project root",
+  "environment": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "runner_sha256": "1600e22a05669bdaaf0db75231db4d8c09cbcc2c71d1d3ca9e03aad8bfdcc7f6",
+  "code_sha256": "c29bfd8ddebb2e4a7db081e082c624e4754dc6ee2c6b7912c4f568c35acf1cbd",
+  "plan_sha256": "6b227c3940da186fdead6d4a4563bc377a6325a27fd674a48a324c4808d8ffc2",
+  "os": "Darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "python": "3.13.2",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.17.0",
+    "numpy": "2.5.3",
+    "laya": "0.3.21",
+    "tokenizers": "0.23.2"
+  },
+  "mps_available": true
+}

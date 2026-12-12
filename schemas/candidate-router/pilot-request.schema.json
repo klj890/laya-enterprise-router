@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "request_id",
+    "family_id",
+    "conversation_id",
+    "split",
+    "lane",
+    "provenance",
+    "state",
+    "fixture_ids",
+    "rubric_id",
+    "verifier_id"
+  ],
+  "properties": {
+    "request_id": {
+      "type": "string",
+      "pattern": "^pilot-seed-v1-[a-z_]+-[0-9]{2}$"
+    },
+    "family_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "conversation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "split": {
+      "enum": [
+        "train",
+        "validation"
+      ],
+      "type": "string"
+    },
+    "lane": {
+      "enum": [
+        "self_contained",
+        "fixture_backed",
+        "clarification_expected"
+      ],
+      "type": "string"
+    },
+    "provenance": {
+      "const": "ai_synthetic"
+    },
+    "state": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "role",
+          "content"
+        ],
+        "properties": {
+          "role": {
+            "const": "user"
+          },
+          "content": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "fixture_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "maxItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "rubric_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verifier_id": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

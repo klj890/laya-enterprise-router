@@ -1,0 +1,240 @@
+{
+  "schema_version": "candidate-router-v1",
+  "catalog_version": "candidate-catalog-v1-approved-20260929",
+  "status": "superseded_for_execution_by_candidate-local-catalog-v1",
+  "superseded_by": "candidate-local-catalog-v1-draft-20260929",
+  "approved_at": "2026-09-29T00:00:00+08:00",
+  "evidence_boundary": "No model download, paid API call, candidate outcome, or training run was performed by approving this catalog.",
+  "price_version": "candidate-price-snapshot-20260929",
+  "execution_policy": {
+    "allowed_request_splits": [
+      "train",
+      "validation"
+    ],
+    "prohibited_request_splits": [
+      "calibration-fit",
+      "calibration-cert",
+      "shadow-test",
+      "external-test"
+    ],
+    "pilot_request_sample": {
+      "total": 300,
+      "train": 240,
+      "validation": 60,
+      "selection": "deterministic stratified sampling by connected group, source, language, and task family; no candidate outcomes may influence selection"
+    },
+    "core_candidate_ids": [
+      "c0-qwen35-9b-local-bf16",
+      "c1-openai-gpt6-luna-none",
+      "c2-openai-gpt6-sol-low",
+      "c3-openai-gpt6-sol-high",
+      "c4-google-gemini38-flash-medium"
+    ],
+    "benchmark_candidate_ids": [
+      "c5-anthropic-claude-sonnet5-medium",
+      "c6-openai-gpt6-astra-high"
+    ],
+    "benchmark_subset_size": 100,
+    "initial_repeat_count": 1,
+    "planned_core_outcome_count": 1500,
+    "planned_benchmark_outcome_count": 200,
+    "planned_total_outcome_count": 1700,
+    "finalist_repeat_rule": "Not frozen. Additional repeats require a separate variance-slice protocol and budget approval."
+  },
+  "execution_gates": {
+    "paid_api_authorized": false,
+    "api_credentials_verified_without_logging_secrets": false,
+    "immutable_or_resolved_api_model_versions_recordable": false,
+    "local_model_downloaded": false,
+    "local_model_revision_resolved_to_full_commit": false,
+    "local_vram_and_runtime_smoke_passed": false,
+    "system_prompt_and_generation_parameters_frozen": false,
+    "quality_rubric_and_critical_failures_frozen": false,
+    "api_and_gpu_budget_frozen": false,
+    "stop_conditions_frozen": false,
+    "execution_ready": false
+  },
+  "candidates": [
+    {
+      "candidate_config_id": "c0-qwen35-9b-local-bf16",
+      "provider": "Qwen",
+      "model_id": "Qwen/Qwen3.5-9B",
+      "model_version": "hf-short-revision:c202236",
+      "access_type": "local_open_weight",
+      "reasoning_effort": null,
+      "deployment": {
+        "runtime": "vllm",
+        "precision": "bfloat16",
+        "quantization": null,
+        "target_device": "NVIDIA A100 PCIe 40GB",
+        "status": "pending_download_and_smoke"
+      },
+      "capabilities": {
+        "experiment_input_modalities": [
+          "text"
+        ],
+        "tool_calling_status": "not_frozen",
+        "license": "Apache-2.0",
+        "role": "local_open_weight_baseline",
+        "execution_scope": "core_300"
+      },
+      "pricing_version": "candidate-price-snapshot-20260929",
+      "input_price_per_million": null,
+      "output_price_per_million": null
+    },
+    {
+      "candidate_config_id": "c1-openai-gpt6-luna-none",
+      "provider": "OpenAI",
+      "model_id": "gpt-6-luna",
+      "model_version": null,
+      "access_type": "remote_api",
+      "reasoning_effort": "none",
+      "deployment": {
+        "runtime": "openai_responses_api",
+        "precision": null,
+        "quantization": null,
+        "status": "pending_access_and_resolved_version_capture"
+      },
+      "capabilities": {
+        "experiment_input_modalities": [
+          "text"
+        ],
+        "max_context_tokens": 1050000,
+        "max_output_tokens": 128000,
+        "role": "lowest_cost_remote_baseline",
+        "execution_scope": "core_300"
+      },
+      "pricing_version": "candidate-price-snapshot-20260929",
+      "input_price_per_million": 0.1,
+      "output_price_per_million": 0.5
+    },
+    {
+      "candidate_config_id": "c2-openai-gpt6-sol-low",
+      "provider": "OpenAI",
+      "model_id": "gpt-6-sol",
+      "model_version": null,
+      "access_type": "remote_api",
+      "reasoning_effort": "low",
+      "deployment": {
+        "runtime": "openai_responses_api",
+        "precision": null,
+        "quantization": null,
+        "status": "pending_access_and_resolved_version_capture"
+      },
+      "capabilities": {
+        "experiment_input_modalities": [
+          "text"
+        ],
+        "max_context_tokens": 1050000,
+        "max_output_tokens": 128000,
+        "role": "balanced_low_reasoning",
+        "execution_scope": "core_300"
+      },
+      "pricing_version": "candidate-price-snapshot-20260929",
+      "input_price_per_million": 2.0,
+      "output_price_per_million": 10.0
+    },
+    {
+      "candidate_config_id": "c3-openai-gpt6-sol-high",
+      "provider": "OpenAI",
+      "model_id": "gpt-6-sol",
+      "model_version": null,
+      "access_type": "remote_api",
+      "reasoning_effort": "high",
+      "deployment": {
+        "runtime": "openai_responses_api",
+        "precision": null,
+        "quantization": null,
+        "status": "pending_access_and_resolved_version_capture"
+      },
+      "capabilities": {
+        "experiment_input_modalities": [
+          "text"
+        ],
+        "max_context_tokens": 1050000,
+        "max_output_tokens": 128000,
+        "role": "balanced_high_reasoning_control",
+        "execution_scope": "core_300"
+      },
+      "pricing_version": "candidate-price-snapshot-20260929",
+      "input_price_per_million": 2.0,
+      "output_price_per_million": 10.0
+    },
+    {
+      "candidate_config_id": "c4-google-gemini38-flash-medium",
+      "provider": "Google",
+      "model_id": "gemini-3.8-flash",
+      "model_version": null,
+      "access_type": "remote_api",
+      "reasoning_effort": "medium",
+      "deployment": {
+        "runtime": "gemini_interactions_api",
+        "precision": null,
+        "quantization": null,
+        "status": "pending_access_and_resolved_version_capture"
+      },
+      "capabilities": {
+        "experiment_input_modalities": [
+          "text"
+        ],
+        "max_context_tokens": 1000000,
+        "max_output_tokens": 64000,
+        "role": "cross_provider_balanced_candidate",
+        "execution_scope": "core_300"
+      },
+      "pricing_version": "candidate-price-snapshot-20260929",
+      "input_price_per_million": 0.75,
+      "output_price_per_million": 3.75
+    },
+    {
+      "candidate_config_id": "c5-anthropic-claude-sonnet5-medium",
+      "provider": "Anthropic",
+      "model_id": "claude-sonnet-5",
+      "model_version": null,
+      "access_type": "remote_api",
+      "reasoning_effort": "medium",
+      "deployment": {
+        "runtime": "claude_api",
+        "precision": null,
+        "quantization": null,
+        "status": "pending_access_parameter_check_and_resolved_version_capture"
+      },
+      "capabilities": {
+        "experiment_input_modalities": [
+          "text"
+        ],
+        "role": "cross_provider_strong_benchmark",
+        "execution_scope": "benchmark_100"
+      },
+      "pricing_version": "candidate-price-snapshot-20260929",
+      "input_price_per_million": 2.0,
+      "output_price_per_million": 10.0
+    },
+    {
+      "candidate_config_id": "c6-openai-gpt6-astra-high",
+      "provider": "OpenAI",
+      "model_id": "gpt-6-astra",
+      "model_version": null,
+      "access_type": "remote_api",
+      "reasoning_effort": "high",
+      "deployment": {
+        "runtime": "openai_responses_api",
+        "precision": null,
+        "quantization": null,
+        "status": "pending_access_and_resolved_version_capture"
+      },
+      "capabilities": {
+        "experiment_input_modalities": [
+          "text"
+        ],
+        "max_context_tokens": 1050000,
+        "max_output_tokens": 128000,
+        "role": "quality_ceiling_benchmark",
+        "execution_scope": "benchmark_100"
+      },
+      "pricing_version": "candidate-price-snapshot-20260929",
+      "input_price_per_million": 10.0,
+      "output_price_per_million": 50.0
+    }
+  ]
+}

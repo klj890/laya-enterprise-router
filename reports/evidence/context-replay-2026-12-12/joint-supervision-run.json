@@ -1,0 +1,30 @@
+{
+  "study": "joint-supervision",
+  "start": "2026-12-12T14:56:43.101+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_joint_supervision.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/context-replay-2026-12-12/joint-supervision.json"
+  ],
+  "cwd": "repository root",
+  "env": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "original_sha256": "250fc065e27eb223dff2a5b1452e747944e82da176b225162637dabd5f9a3cf5",
+  "plan_sha256": "55204688a581236c4ee19f6781cd7263bcf83b14bb517b3fff1bb450022e98da",
+  "code_sha256": "b122435da6d920653eeacb82eb144d6eb1cb97737c73e5c60550f9449ed268e2",
+  "returncode": 0,
+  "stdout": "baseline {'binding_oof': 234, 'short': 186, 'long': 143, 'free': 31, 'binding': 172, 'independent': 152}\njoint {'binding_oof': 238, 'short': 183, 'long': 130, 'free': 30, 'binding': 172, 'independent': 148}\n",
+  "stderr": "\nLoading weights:   0%|          | 0/199 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 199/199 [00:00<00:00, 27715.97it/s]\n",
+  "process_seconds": 31.705580499999996,
+  "replay_sha256": "aa3e285937bb1819feb92375da723930fff1d167e9029b28ba0017390574931b",
+  "verified_prediction_rows": 3556,
+  "matched_except_timing": true,
+  "finish": "2026-12-12T14:57:14.814+08:00"
+}

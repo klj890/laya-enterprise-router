@@ -1,0 +1,53 @@
+{
+  "schema_version": "local-hard-thinking-probe-plan-v1",
+  "run_id": "hard-seed-v1-l2-qwen35-4b-thinking-probe-v1",
+  "status": "frozen_before_execution",
+  "candidate_config_id": "l2-qwen35-4b-bf16-thinking-probe",
+  "model_id": "Qwen/Qwen3.5-4B",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "transformers_version": "5.17.0",
+  "device": "NVIDIA A100-PCIE-40GB",
+  "precision": "bfloat16",
+  "request_ids": [
+    "hard-seed-v1-inventory_event_replay-01",
+    "hard-seed-v1-tiered_integer_invoice-01",
+    "hard-seed-v1-schedule_assignment-01",
+    "hard-seed-v1-budget_subset_selection-01",
+    "hard-seed-v1-effective_policy_resolution-01",
+    "hard-seed-v1-source_priority_snapshot-01",
+    "hard-seed-v1-ledger_filtered_aggregate-01",
+    "hard-seed-v1-cross_table_join_lookup-01",
+    "hard-seed-v1-conditional_required_fields-01",
+    "hard-seed-v1-ambiguous_entity_resolution-01"
+  ],
+  "request_count": 10,
+  "repeat_count": 1,
+  "generation": {
+    "enable_thinking": true,
+    "max_input_tokens": 4096,
+    "max_new_tokens": 2048,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "seed": 20260929
+  },
+  "budget": {
+    "max_wall_seconds": 720,
+    "per_request_timeout_seconds": 60,
+    "max_requests": 10,
+    "max_truncations": 1,
+    "max_malformed_boundaries": 1,
+    "retry_count": 0,
+    "hourly_price": null,
+    "currency": null
+  },
+  "continuation_gate": {
+    "minimum_strict_passes": 6,
+    "minimum_recoveries_from_4b_nonthinking_failures": 3,
+    "minimum_valid_reasoning_boundaries": 9
+  },
+  "evidence_scope": "train-only thinking diagnostic, not router training, validation, independent test or production evidence",
+  "paid_api_calls": 0
+}

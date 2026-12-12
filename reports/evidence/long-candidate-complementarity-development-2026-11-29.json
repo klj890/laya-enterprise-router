@@ -1,0 +1,550 @@
+{
+  "batch_size": 8,
+  "comparison": {
+    "coverage": {
+      "completion": {
+        "2": {
+          "correct": 12,
+          "total": 27
+        },
+        "4": {
+          "correct": 6,
+          "total": 27
+        },
+        "8": {
+          "correct": 3,
+          "total": 26
+        },
+        "all": {
+          "correct": 21,
+          "total": 80
+        }
+      },
+      "oracle_replace_one_gold_class": {
+        "clarify": {
+          "2": {
+            "correct": 19,
+            "total": 27
+          },
+          "4": {
+            "correct": 19,
+            "total": 27
+          },
+          "8": {
+            "correct": 15,
+            "total": 26
+          },
+          "all": {
+            "correct": 53,
+            "total": 80
+          }
+        },
+        "retrieve": {
+          "2": {
+            "correct": 12,
+            "total": 27
+          },
+          "4": {
+            "correct": 6,
+            "total": 27
+          },
+          "8": {
+            "correct": 3,
+            "total": 26
+          },
+          "all": {
+            "correct": 21,
+            "total": 80
+          }
+        },
+        "skip": {
+          "2": {
+            "correct": 18,
+            "total": 27
+          },
+          "4": {
+            "correct": 11,
+            "total": 27
+          },
+          "8": {
+            "correct": 6,
+            "total": 26
+          },
+          "all": {
+            "correct": 35,
+            "total": 80
+          }
+        }
+      },
+      "request_error_classes": {
+        "clarify": 32,
+        "none": 21,
+        "skip": 14,
+        "skip+clarify": 13
+      },
+      "subtasks": {
+        "clarify": {
+          "correct": 45,
+          "total": 123
+        },
+        "retrieve": {
+          "correct": 126,
+          "total": 126
+        },
+        "skip": {
+          "correct": 83,
+          "total": 121
+        }
+      }
+    },
+    "e3": {
+      "completion": {
+        "2": {
+          "correct": 11,
+          "total": 27
+        },
+        "4": {
+          "correct": 4,
+          "total": 27
+        },
+        "8": {
+          "correct": 4,
+          "total": 26
+        },
+        "all": {
+          "correct": 19,
+          "total": 80
+        }
+      },
+      "oracle_replace_one_gold_class": {
+        "clarify": {
+          "2": {
+            "correct": 11,
+            "total": 27
+          },
+          "4": {
+            "correct": 4,
+            "total": 27
+          },
+          "8": {
+            "correct": 4,
+            "total": 26
+          },
+          "all": {
+            "correct": 19,
+            "total": 80
+          }
+        },
+        "retrieve": {
+          "2": {
+            "correct": 11,
+            "total": 27
+          },
+          "4": {
+            "correct": 5,
+            "total": 27
+          },
+          "8": {
+            "correct": 6,
+            "total": 26
+          },
+          "all": {
+            "correct": 22,
+            "total": 80
+          }
+        },
+        "skip": {
+          "2": {
+            "correct": 25,
+            "total": 27
+          },
+          "4": {
+            "correct": 21,
+            "total": 27
+          },
+          "8": {
+            "correct": 16,
+            "total": 26
+          },
+          "all": {
+            "correct": 62,
+            "total": 80
+          }
+        }
+      },
+      "request_error_classes": {
+        "none": 19,
+        "retrieve": 3,
+        "retrieve+skip": 11,
+        "retrieve+skip+clarify": 1,
+        "skip": 43,
+        "skip+clarify": 3
+      },
+      "subtasks": {
+        "clarify": {
+          "correct": 119,
+          "total": 123
+        },
+        "retrieve": {
+          "correct": 105,
+          "total": 126
+        },
+        "skip": {
+          "correct": 0,
+          "total": 121
+        }
+      }
+    },
+    "long_only": {
+      "completion": {
+        "2": {
+          "correct": 5,
+          "total": 27
+        },
+        "4": {
+          "correct": 3,
+          "total": 27
+        },
+        "8": {
+          "correct": 1,
+          "total": 26
+        },
+        "all": {
+          "correct": 9,
+          "total": 80
+        }
+      },
+      "oracle_replace_one_gold_class": {
+        "clarify": {
+          "2": {
+            "correct": 13,
+            "total": 27
+          },
+          "4": {
+            "correct": 6,
+            "total": 27
+          },
+          "8": {
+            "correct": 4,
+            "total": 26
+          },
+          "all": {
+            "correct": 23,
+            "total": 80
+          }
+        },
+        "retrieve": {
+          "2": {
+            "correct": 6,
+            "total": 27
+          },
+          "4": {
+            "correct": 4,
+            "total": 27
+          },
+          "8": {
+            "correct": 3,
+            "total": 26
+          },
+          "all": {
+            "correct": 13,
+            "total": 80
+          }
+        },
+        "skip": {
+          "2": {
+            "correct": 16,
+            "total": 27
+          },
+          "4": {
+            "correct": 8,
+            "total": 27
+          },
+          "8": {
+            "correct": 3,
+            "total": 26
+          },
+          "all": {
+            "correct": 27,
+            "total": 80
+          }
+        }
+      },
+      "request_error_classes": {
+        "clarify": 14,
+        "none": 9,
+        "retrieve": 4,
+        "retrieve+clarify": 5,
+        "retrieve+skip": 6,
+        "retrieve+skip+clarify": 11,
+        "skip": 18,
+        "skip+clarify": 13
+      },
+      "subtasks": {
+        "clarify": {
+          "correct": 44,
+          "total": 123
+        },
+        "retrieve": {
+          "correct": 91,
+          "total": 126
+        },
+        "skip": {
+          "correct": 44,
+          "total": 121
+        }
+      }
+    },
+    "mixed": {
+      "completion": {
+        "2": {
+          "correct": 13,
+          "total": 27
+        },
+        "4": {
+          "correct": 6,
+          "total": 27
+        },
+        "8": {
+          "correct": 3,
+          "total": 26
+        },
+        "all": {
+          "correct": 22,
+          "total": 80
+        }
+      },
+      "oracle_replace_one_gold_class": {
+        "clarify": {
+          "2": {
+            "correct": 13,
+            "total": 27
+          },
+          "4": {
+            "correct": 7,
+            "total": 27
+          },
+          "8": {
+            "correct": 6,
+            "total": 26
+          },
+          "all": {
+            "correct": 26,
+            "total": 80
+          }
+        },
+        "retrieve": {
+          "2": {
+            "correct": 13,
+            "total": 27
+          },
+          "4": {
+            "correct": 6,
+            "total": 27
+          },
+          "8": {
+            "correct": 3,
+            "total": 26
+          },
+          "all": {
+            "correct": 22,
+            "total": 80
+          }
+        },
+        "skip": {
+          "2": {
+            "correct": 26,
+            "total": 27
+          },
+          "4": {
+            "correct": 23,
+            "total": 27
+          },
+          "8": {
+            "correct": 11,
+            "total": 26
+          },
+          "all": {
+            "correct": 60,
+            "total": 80
+          }
+        }
+      },
+      "request_error_classes": {
+        "clarify": 4,
+        "none": 22,
+        "retrieve+skip": 1,
+        "retrieve+skip+clarify": 1,
+        "skip": 38,
+        "skip+clarify": 14
+      },
+      "subtasks": {
+        "clarify": {
+          "correct": 100,
+          "total": 123
+        },
+        "retrieve": {
+          "correct": 123,
+          "total": 126
+        },
+        "skip": {
+          "correct": 22,
+          "total": 121
+        }
+      }
+    }
+  },
+  "complete_only_by_combining_candidates_in_a_request": {
+    "2": {
+      "correct": 1,
+      "total": 27
+    },
+    "4": {
+      "correct": 12,
+      "total": 27
+    },
+    "8": {
+      "correct": 9,
+      "total": 26
+    },
+    "all": {
+      "correct": 22,
+      "total": 80
+    }
+  },
+  "compute_device": "cpu",
+  "inputs": {
+    "coverage": {
+      "device": "mps",
+      "path": "reports/evidence/long-coverage-training-2026-11-29/long-validation.json",
+      "precision": "fp32",
+      "sha256": "c0177587a8920e02432681fe7b15592fcc394b06f4f2c65c2f714a5c49b67976"
+    },
+    "e3": {
+      "device": "mps",
+      "path": "reports/evidence/e3-mps-rebuild-2026-11-29/long-validation-comparison.json",
+      "precision": "fp32",
+      "sha256": "8792213246b59836bf679d8765bcb70c2bfe56de7549480b3560eaa2e712597d"
+    },
+    "long_only": {
+      "device": "mps",
+      "path": "reports/evidence/long-only-training-2026-11-29/long-validation.json",
+      "precision": "fp32",
+      "sha256": "0f0334d458994436086621873447513f04ce046939023d9d635721c765630c87"
+    },
+    "mixed": {
+      "device": "mps",
+      "path": "reports/evidence/long-mixed-training-2026-11-29/long-validation.json",
+      "precision": "fp32",
+      "sha256": "ecb50eb7302800351264cc4b67d5e0ca59ca950bf8aa6ff6eaa0b2f70a49518a"
+    }
+  },
+  "oracle_choose_candidate_per_subtask": {
+    "completion": {
+      "2": {
+        "correct": 21,
+        "total": 27
+      },
+      "4": {
+        "correct": 23,
+        "total": 27
+      },
+      "8": {
+        "correct": 15,
+        "total": 26
+      },
+      "all": {
+        "correct": 59,
+        "total": 80
+      }
+    },
+    "overall_interval": {
+      "clusters": 80,
+      "denominator": 80.0,
+      "estimate": 0.7375,
+      "iterations": 10000,
+      "lower": 0.6375,
+      "method": "scenario_family_cluster_bootstrap_linear",
+      "numerator": 59.0,
+      "seed": 20260928,
+      "status": "ok",
+      "upper": 0.825,
+      "valid_iterations": 10000
+    },
+    "remaining_request_error_classes": {
+      "clarify": 2,
+      "none": 59,
+      "skip": 17,
+      "skip+clarify": 2
+    },
+    "subtasks": {
+      "clarify": {
+        "correct": 119,
+        "total": 123
+      },
+      "retrieve": {
+        "correct": 126,
+        "total": 126
+      },
+      "skip": {
+        "correct": 95,
+        "total": 121
+      }
+    },
+    "target_shortfall": {
+      "additional_completions_by_bucket": {
+        "2": 1,
+        "4": 0,
+        "8": 6,
+        "all": 5
+      },
+      "minimum_additional_completions_for_all_buckets_and_overall": 7,
+      "research_target": 0.8
+    }
+  },
+  "oracle_one_candidate_per_request": {
+    "completion": {
+      "2": {
+        "correct": 20,
+        "total": 27
+      },
+      "4": {
+        "correct": 11,
+        "total": 27
+      },
+      "8": {
+        "correct": 6,
+        "total": 26
+      },
+      "all": {
+        "correct": 37,
+        "total": 80
+      }
+    },
+    "overall_interval": {
+      "clusters": 80,
+      "denominator": 80.0,
+      "estimate": 0.4625,
+      "iterations": 10000,
+      "lower": 0.35,
+      "method": "scenario_family_cluster_bootstrap_linear",
+      "numerator": 37.0,
+      "seed": 20260928,
+      "status": "ok",
+      "upper": 0.575,
+      "valid_iterations": 10000
+    },
+    "target_shortfall": {
+      "additional_completions_by_bucket": {
+        "2": 2,
+        "4": 11,
+        "8": 15,
+        "all": 27
+      },
+      "minimum_additional_completions_for_all_buckets_and_overall": 28,
+      "research_target": 0.8
+    }
+  },
+  "scope": "reference-only action repair bounds on synthetic long validation; no new inference",
+  "validation_sha256": "c59fce57dbab147032be9f9a619772bd08e108a7ac7f9ce08ba73f72bf0a26a9"
+}

@@ -1,0 +1,838 @@
+{
+  "scope": "synthetic development only",
+  "synthetic_policy": {
+    "arm_policy_sha256": {
+      "selected": "015a99fbc41418ba1c88838b998de0f0c17c3f62689f2dff636413a66c2631fc",
+      "fixed": "78e8c0c0ca0ec46f9e9533a7f5814f596fe58b1f0fb44493e914a11647f67864"
+    },
+    "rubric_sha256": "1ff770a07c32e14713a54c89cc5f936e4d7e21d9b8f13f7757598d949b6023d7",
+    "price_version": "synthetic-v1",
+    "currency": "USD",
+    "deadline_ms": 100,
+    "deadline_violation_max": 0.05,
+    "quality_min": 0.9,
+    "noninferiority_margin": 0.08,
+    "critical_failure_max": 0.05,
+    "minimum_cost_saving": 0.2
+  },
+  "scenarios": {
+    "complete": {
+      "requests": 64,
+      "clusters": 32,
+      "currency": "USD",
+      "request_set_sha256": "4519d6a3eac653bab2ea53fde975b601da1699905d0f9710b71ec7d3bde3fc3b",
+      "comparison_policy_sha256": "aa64c4567cb1c083fe5db66400a90cedb068e28b4be1a1037d2e90fc47a58e01",
+      "arms": {
+        "selected": {
+          "recorded": 64,
+          "completed": 64,
+          "abstained": 0,
+          "quality": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 63.0,
+            "denominator": 64.0,
+            "estimate": 0.984375,
+            "lower": 0.953125,
+            "upper": 1.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "critical_failure": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "deadline_violations": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "mean_cost": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 1.92,
+            "denominator": 64.0,
+            "estimate": 0.03,
+            "lower": 0.03,
+            "upper": 0.03,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "p95_latency_ms": 80
+        },
+        "fixed": {
+          "recorded": 64,
+          "completed": 64,
+          "abstained": 0,
+          "quality": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 64.0,
+            "denominator": 64.0,
+            "estimate": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "critical_failure": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "deadline_violations": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "mean_cost": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 3.2,
+            "denominator": 64.0,
+            "estimate": 0.05,
+            "lower": 0.05,
+            "upper": 0.05,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "p95_latency_ms": 75
+        }
+      },
+      "paired_quality_delta": {
+        "status": "ok",
+        "clusters": 32,
+        "iterations": 10000,
+        "valid_iterations": 10000,
+        "numerator": -1.0,
+        "denominator": 64.0,
+        "estimate": -0.015625,
+        "lower": -0.046875,
+        "upper": 0.0,
+        "method": "scenario_family_cluster_bootstrap_linear",
+        "seed": 20260928,
+        "observed_requests": 64,
+        "requests": 64
+      },
+      "all_request_quality_delta_bounds": [
+        -0.015625,
+        -0.015625
+      ],
+      "paired_cost_saving_fraction": {
+        "status": "ok",
+        "clusters": 32,
+        "iterations": 10000,
+        "valid_iterations": 10000,
+        "numerator": 1.2800000000000002,
+        "denominator": 3.2,
+        "estimate": 0.4000000000000001,
+        "lower": 0.4000000000000001,
+        "upper": 0.4000000000000001,
+        "method": "scenario_family_cluster_bootstrap_linear",
+        "seed": 20260928,
+        "observed_requests": 64,
+        "requests": 64
+      },
+      "economic_replay_gate": {
+        "status": "passed",
+        "tests": {
+          "quality_noninferiority": {
+            "value": -0.046875,
+            "threshold": -0.08,
+            "field": "lower",
+            "passed": true
+          },
+          "minimum_savings": {
+            "value": 0.4000000000000001,
+            "threshold": 0.2,
+            "field": "lower",
+            "passed": true
+          },
+          "absolute_quality": {
+            "value": 0.984375,
+            "threshold": 0.9,
+            "field": "estimate",
+            "passed": true
+          },
+          "critical_failure": {
+            "value": 0.0,
+            "threshold": 0.05,
+            "field": "estimate",
+            "passed": true
+          },
+          "deadline": {
+            "value": 0.0,
+            "threshold": 0.05,
+            "field": "estimate",
+            "passed": true
+          }
+        }
+      },
+      "source_sha256": {
+        "requests": "faeb28259d55eb2430a11a7cc381b65c1378b22496e5d902167bfd5cf1cdac69",
+        "receipts": "27c885fe89e31b258569d4a6a04329cd6016f1f371c312d779b701aa92ec97b9",
+        "policy": "d129a50cbd53442c7cc7c68d28f02af384e83a343cc2d718ecc2a1321aca4e24"
+      }
+    },
+    "missing_quality_and_verification_cost": {
+      "requests": 64,
+      "clusters": 32,
+      "currency": "USD",
+      "request_set_sha256": "4519d6a3eac653bab2ea53fde975b601da1699905d0f9710b71ec7d3bde3fc3b",
+      "comparison_policy_sha256": "aa64c4567cb1c083fe5db66400a90cedb068e28b4be1a1037d2e90fc47a58e01",
+      "arms": {
+        "selected": {
+          "recorded": 64,
+          "completed": 63,
+          "abstained": 0,
+          "quality": {
+            "status": "incomplete",
+            "observed_requests": 63,
+            "requests": 64,
+            "estimate": null,
+            "lower": null,
+            "upper": null
+          },
+          "critical_failure": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "deadline_violations": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 1.0,
+            "denominator": 64.0,
+            "estimate": 0.015625,
+            "lower": 0.0,
+            "upper": 0.046875,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "mean_cost": {
+            "status": "incomplete",
+            "observed_requests": 63,
+            "requests": 64,
+            "estimate": null,
+            "lower": null,
+            "upper": null
+          },
+          "p95_latency_ms": 80
+        },
+        "fixed": {
+          "recorded": 64,
+          "completed": 64,
+          "abstained": 0,
+          "quality": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 64.0,
+            "denominator": 64.0,
+            "estimate": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "critical_failure": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "deadline_violations": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "mean_cost": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 3.2,
+            "denominator": 64.0,
+            "estimate": 0.05,
+            "lower": 0.05,
+            "upper": 0.05,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "p95_latency_ms": 75
+        }
+      },
+      "paired_quality_delta": {
+        "status": "incomplete",
+        "observed_requests": 63,
+        "requests": 64,
+        "estimate": null,
+        "lower": null,
+        "upper": null
+      },
+      "all_request_quality_delta_bounds": [
+        -0.015625,
+        0.0
+      ],
+      "paired_cost_saving_fraction": {
+        "status": "incomplete",
+        "observed_requests": 63,
+        "requests": 64,
+        "estimate": null,
+        "lower": null,
+        "upper": null
+      },
+      "economic_replay_gate": {
+        "status": "insufficient_evidence",
+        "tests": {
+          "quality_noninferiority": {
+            "value": null,
+            "threshold": -0.08,
+            "field": "lower",
+            "passed": null
+          },
+          "minimum_savings": {
+            "value": null,
+            "threshold": 0.2,
+            "field": "lower",
+            "passed": null
+          },
+          "absolute_quality": {
+            "value": null,
+            "threshold": 0.9,
+            "field": "estimate",
+            "passed": null
+          },
+          "critical_failure": {
+            "value": 0.0,
+            "threshold": 0.05,
+            "field": "estimate",
+            "passed": true
+          },
+          "deadline": {
+            "value": 0.015625,
+            "threshold": 0.05,
+            "field": "estimate",
+            "passed": true
+          }
+        }
+      },
+      "source_sha256": {
+        "requests": "faeb28259d55eb2430a11a7cc381b65c1378b22496e5d902167bfd5cf1cdac69",
+        "receipts": "9075b4061a97b0656396bcf578af0bda90d5dc75d3e97b2a67f19967d423596f",
+        "policy": "d129a50cbd53442c7cc7c68d28f02af384e83a343cc2d718ecc2a1321aca4e24"
+      }
+    },
+    "over_budget_and_critical": {
+      "requests": 64,
+      "clusters": 32,
+      "currency": "USD",
+      "request_set_sha256": "4519d6a3eac653bab2ea53fde975b601da1699905d0f9710b71ec7d3bde3fc3b",
+      "comparison_policy_sha256": "aa64c4567cb1c083fe5db66400a90cedb068e28b4be1a1037d2e90fc47a58e01",
+      "arms": {
+        "selected": {
+          "recorded": 64,
+          "completed": 64,
+          "abstained": 0,
+          "quality": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 63.0,
+            "denominator": 64.0,
+            "estimate": 0.984375,
+            "lower": 0.953125,
+            "upper": 1.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "critical_failure": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 4.0,
+            "denominator": 64.0,
+            "estimate": 0.0625,
+            "lower": 0.0,
+            "upper": 0.15625,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "deadline_violations": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "mean_cost": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 3.52,
+            "denominator": 64.0,
+            "estimate": 0.055,
+            "lower": 0.055,
+            "upper": 0.055,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "p95_latency_ms": 80
+        },
+        "fixed": {
+          "recorded": 64,
+          "completed": 64,
+          "abstained": 0,
+          "quality": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 64.0,
+            "denominator": 64.0,
+            "estimate": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "critical_failure": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "deadline_violations": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "mean_cost": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 3.2,
+            "denominator": 64.0,
+            "estimate": 0.05,
+            "lower": 0.05,
+            "upper": 0.05,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "p95_latency_ms": 75
+        }
+      },
+      "paired_quality_delta": {
+        "status": "ok",
+        "clusters": 32,
+        "iterations": 10000,
+        "valid_iterations": 10000,
+        "numerator": -1.0,
+        "denominator": 64.0,
+        "estimate": -0.015625,
+        "lower": -0.046875,
+        "upper": 0.0,
+        "method": "scenario_family_cluster_bootstrap_linear",
+        "seed": 20260928,
+        "observed_requests": 64,
+        "requests": 64
+      },
+      "all_request_quality_delta_bounds": [
+        -0.015625,
+        -0.015625
+      ],
+      "paired_cost_saving_fraction": {
+        "status": "ok",
+        "clusters": 32,
+        "iterations": 10000,
+        "valid_iterations": 10000,
+        "numerator": -0.31999999999999984,
+        "denominator": 3.2,
+        "estimate": -0.09999999999999995,
+        "lower": -0.09999999999999995,
+        "upper": -0.09999999999999995,
+        "method": "scenario_family_cluster_bootstrap_linear",
+        "seed": 20260928,
+        "observed_requests": 64,
+        "requests": 64
+      },
+      "economic_replay_gate": {
+        "status": "failed",
+        "tests": {
+          "quality_noninferiority": {
+            "value": -0.046875,
+            "threshold": -0.08,
+            "field": "lower",
+            "passed": true
+          },
+          "minimum_savings": {
+            "value": -0.09999999999999995,
+            "threshold": 0.2,
+            "field": "lower",
+            "passed": false
+          },
+          "absolute_quality": {
+            "value": 0.984375,
+            "threshold": 0.9,
+            "field": "estimate",
+            "passed": true
+          },
+          "critical_failure": {
+            "value": 0.0625,
+            "threshold": 0.05,
+            "field": "estimate",
+            "passed": false
+          },
+          "deadline": {
+            "value": 0.0,
+            "threshold": 0.05,
+            "field": "estimate",
+            "passed": true
+          }
+        }
+      },
+      "source_sha256": {
+        "requests": "faeb28259d55eb2430a11a7cc381b65c1378b22496e5d902167bfd5cf1cdac69",
+        "receipts": "290d028e97ac349a4d489297b33c641f98efd0e7dfe04764aae3df1f18f3fcbf",
+        "policy": "d129a50cbd53442c7cc7c68d28f02af384e83a343cc2d718ecc2a1321aca4e24"
+      }
+    },
+    "stale_price_snapshot": {
+      "requests": 64,
+      "clusters": 32,
+      "currency": "USD",
+      "request_set_sha256": "4519d6a3eac653bab2ea53fde975b601da1699905d0f9710b71ec7d3bde3fc3b",
+      "comparison_policy_sha256": "aa64c4567cb1c083fe5db66400a90cedb068e28b4be1a1037d2e90fc47a58e01",
+      "arms": {
+        "selected": {
+          "recorded": 64,
+          "completed": 64,
+          "abstained": 0,
+          "quality": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 63.0,
+            "denominator": 64.0,
+            "estimate": 0.984375,
+            "lower": 0.953125,
+            "upper": 1.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "critical_failure": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "deadline_violations": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "mean_cost": {
+            "status": "incomplete",
+            "observed_requests": 63,
+            "requests": 64,
+            "estimate": null,
+            "lower": null,
+            "upper": null
+          },
+          "p95_latency_ms": 80
+        },
+        "fixed": {
+          "recorded": 64,
+          "completed": 64,
+          "abstained": 0,
+          "quality": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 64.0,
+            "denominator": 64.0,
+            "estimate": 1.0,
+            "lower": 1.0,
+            "upper": 1.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "critical_failure": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "deadline_violations": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "mean_cost": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 3.2,
+            "denominator": 64.0,
+            "estimate": 0.05,
+            "lower": 0.05,
+            "upper": 0.05,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928,
+            "observed_requests": 64,
+            "requests": 64
+          },
+          "p95_latency_ms": 75
+        }
+      },
+      "paired_quality_delta": {
+        "status": "ok",
+        "clusters": 32,
+        "iterations": 10000,
+        "valid_iterations": 10000,
+        "numerator": -1.0,
+        "denominator": 64.0,
+        "estimate": -0.015625,
+        "lower": -0.046875,
+        "upper": 0.0,
+        "method": "scenario_family_cluster_bootstrap_linear",
+        "seed": 20260928,
+        "observed_requests": 64,
+        "requests": 64
+      },
+      "all_request_quality_delta_bounds": [
+        -0.015625,
+        -0.015625
+      ],
+      "paired_cost_saving_fraction": {
+        "status": "incomplete",
+        "observed_requests": 63,
+        "requests": 64,
+        "estimate": null,
+        "lower": null,
+        "upper": null
+      },
+      "economic_replay_gate": {
+        "status": "insufficient_evidence",
+        "tests": {
+          "quality_noninferiority": {
+            "value": -0.046875,
+            "threshold": -0.08,
+            "field": "lower",
+            "passed": true
+          },
+          "minimum_savings": {
+            "value": null,
+            "threshold": 0.2,
+            "field": "lower",
+            "passed": null
+          },
+          "absolute_quality": {
+            "value": 0.984375,
+            "threshold": 0.9,
+            "field": "estimate",
+            "passed": true
+          },
+          "critical_failure": {
+            "value": 0.0,
+            "threshold": 0.05,
+            "field": "estimate",
+            "passed": true
+          },
+          "deadline": {
+            "value": 0.0,
+            "threshold": 0.05,
+            "field": "estimate",
+            "passed": true
+          }
+        }
+      },
+      "source_sha256": {
+        "requests": "faeb28259d55eb2430a11a7cc381b65c1378b22496e5d902167bfd5cf1cdac69",
+        "receipts": "fc60481342c8ab7fc9576e2e2aefffe229a3b51faaccaedfcc5b2d8d3f586d9b",
+        "policy": "d129a50cbd53442c7cc7c68d28f02af384e83a343cc2d718ecc2a1321aca4e24"
+      }
+    }
+  }
+}

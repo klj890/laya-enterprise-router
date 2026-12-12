@@ -1,0 +1,202 @@
+{
+  "checkpoint": "run-3",
+  "short": {
+    "retrieve_recall": {
+      "passed": false,
+      "estimate": 0.65,
+      "minimum": 0.95
+    },
+    "skip_correct": {
+      "passed": false,
+      "estimate": 0.35,
+      "minimum": 0.9
+    },
+    "skip_rag_misfire": {
+      "passed": false,
+      "estimate": 0.225,
+      "maximum": 0.1
+    },
+    "skip_wrong_clarify": {
+      "passed": false,
+      "estimate": 0.425,
+      "maximum": 0.1
+    },
+    "clarify_recall": {
+      "passed": false,
+      "estimate": 0.425,
+      "minimum": 0.9
+    },
+    "clarify_rag_misfire": {
+      "passed": false,
+      "estimate": 0.1875,
+      "maximum": 0.1
+    },
+    "nonrag_rag_misfire": {
+      "passed": false,
+      "estimate": 0.20625,
+      "maximum": 0.1
+    },
+    "fallback_rate": {
+      "passed": true,
+      "estimate": 0.0,
+      "maximum": 0.1
+    },
+    "unfinished_rate": {
+      "passed": true,
+      "estimate": 0.0,
+      "maximum": 0.1
+    }
+  },
+  "long": {
+    "subtask": {
+      "retrieve_recall": {
+        "passed": false,
+        "estimate": 0.5714285714285714,
+        "minimum": 0.95
+      },
+      "skip_correct": {
+        "passed": false,
+        "estimate": 0.45454545454545453,
+        "minimum": 0.9
+      },
+      "skip_rag_misfire": {
+        "passed": false,
+        "estimate": 0.4462809917355372,
+        "maximum": 0.1
+      },
+      "skip_wrong_clarify": {
+        "passed": true,
+        "estimate": 0.09917355371900827,
+        "maximum": 0.1
+      },
+      "clarify_recall": {
+        "passed": false,
+        "estimate": 0.3089430894308943,
+        "minimum": 0.9
+      },
+      "clarify_rag_misfire": {
+        "passed": true,
+        "estimate": 0.0,
+        "maximum": 0.1
+      },
+      "nonrag_rag_misfire": {
+        "passed": false,
+        "estimate": 0.22131147540983606,
+        "maximum": 0.1
+      },
+      "fallback_rate": {
+        "passed": true,
+        "estimate": 0.0,
+        "maximum": 0.1
+      },
+      "unfinished_rate": {
+        "passed": true,
+        "estimate": 0.0,
+        "maximum": 0.1
+      }
+    },
+    "request_budget": {
+      "fallback_rate": {
+        "passed": true,
+        "estimate": 0.0,
+        "maximum": 0.1
+      },
+      "unfinished_rate": {
+        "passed": true,
+        "estimate": 0.0,
+        "maximum": 0.1
+      }
+    },
+    "completion": {
+      "all": {
+        "passed": false,
+        "estimate": 0.0375,
+        "minimum": 0.8
+      },
+      "2": {
+        "passed": false,
+        "estimate": 0.07407407407407407,
+        "minimum": 0.8
+      },
+      "4": {
+        "passed": false,
+        "estimate": 0.037037037037037035,
+        "minimum": 0.8
+      },
+      "8": {
+        "passed": false,
+        "estimate": 0.0,
+        "minimum": 0.8
+      }
+    }
+  },
+  "long_batch8_p95": {
+    "2": {
+      "p95_ms": 102.71929204463959,
+      "budget_ms": 125,
+      "within_recorded_budget": true
+    },
+    "4": {
+      "p95_ms": 156.58116701524705,
+      "budget_ms": 245,
+      "within_recorded_budget": true
+    },
+    "8": {
+      "p95_ms": 274.3777090217918,
+      "budget_ms": 760,
+      "within_recorded_budget": true
+    }
+  },
+  "failed_quality_gates": [
+    "short:retrieve_recall",
+    "short:skip_correct",
+    "short:skip_rag_misfire",
+    "short:skip_wrong_clarify",
+    "short:clarify_recall",
+    "short:clarify_rag_misfire",
+    "short:nonrag_rag_misfire",
+    "long:subtask:retrieve_recall",
+    "long:subtask:skip_correct",
+    "long:subtask:skip_rag_misfire",
+    "long:subtask:clarify_recall",
+    "long:subtask:nonrag_rag_misfire",
+    "long:completion:all",
+    "long:completion:2",
+    "long:completion:4",
+    "long:completion:8"
+  ],
+  "raw_validation_quality_passed": false,
+  "checkpoint_identity": {
+    "status": "hashes_match",
+    "sha256": {
+      "model.safetensors": "bcef88d944f676adfe4f53b1d4d570142c36887954466cd3a6bfc94d4bf880d9",
+      "schema.json": "7dcf45a71655f0e2a6b336cf88d701aab79bb7b51090cf05333f27a37950e4ea",
+      "rl_agent_config.json": "01b0d6eaa128129adfb4ec242c2302e9b870103d4e32bdcad0d2c4e4befcf408",
+      "encoder/config.json": "83f6916d13ef0f556ac461f28308dc2bffa7ebeadee8ec9e2db5812020ea5bb4",
+      "tokenizer/tokenizer.json": "609d8f4c067cd3950f88594c5a802616cea245823836ef5848ee4fc40aab5b6f",
+      "tokenizer/tokenizer_config.json": "6c6b2d8e3c84ce0e671c129cd6b374b235d6f9863042a5836358d00a89bbb5a1"
+    }
+  },
+  "short_truncated_rows": 0,
+  "evaluation_runtime": {
+    "short": {
+      "device": "mps",
+      "precision": "fp32",
+      "cold_load_seconds": 3.54246870795032,
+      "warmup_batches": 1,
+      "warm_forward_total_seconds": 7.345771714055445
+    },
+    "long": {
+      "device": "mps",
+      "precision": "fp32",
+      "cold_load_seconds": 3.407975957961753,
+      "warmup_requests": 2
+    }
+  },
+  "raw_quality_and_artifact_identity_passed": false,
+  "scope": "frozen development metrics; semantic, calibration and independent acceptance remain separate",
+  "evidence_sha256": {
+    "short": "c8e9b4415c4c1e600720851a6dc6586e80373f187c248dfe52e2c5dfda170cc8",
+    "long": "208bbc281a40c8330276543fae70f8bc0c905a18c7f12f271b327e6c1c0c080c"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "study": "note-control",
+  "start": "2026-12-12T14:57:14.816+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_note_control.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/context-replay-2026-12-12/note-control.json"
+  ],
+  "cwd": "repository root",
+  "env": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "original_sha256": "c4c3f083c1e577273996ec152f594ed4a3047b5700d444d9d45d832ac27a6fa4",
+  "plan_sha256": "646ba8b00de5a4b0350fd71d544228adc4a3c7de7badaff027ef812ccd756492",
+  "code_sha256": "f9b603261e05640bc68abfbf2f341f37c0ce7bd0b4ac41e50326716d8efa36f7",
+  "returncode": 0,
+  "stdout": "baseline [Counter({'total': 64, 'correct': 1}), Counter({'total': 64, 'correct': 0})]\njoint [Counter({'total': 64, 'correct': 1}), Counter({'total': 64, 'correct': 0})]\nabsent [Counter({'total': 64, 'correct': 1}), Counter({'total': 64, 'correct': 0})]\npresent [Counter({'total': 64, 'correct': 0}), Counter({'total': 64, 'correct': 0})]\nmixed [Counter({'total': 64, 'correct': 1}), Counter({'total': 64, 'correct': 0})]\ninvariant [Counter({'total': 64, 'correct': 0}), Counter({'total': 64, 'correct': 0})]\n",
+  "stderr": "\nLoading weights:   0%|          | 0/199 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 199/199 [00:00<00:00, 12224.35it/s]\n",
+  "process_seconds": 40.857177292000415,
+  "replay_sha256": "33c71bc38d63e79d1c9521ad54e14846a65621049500b06170303ed9d639ea80",
+  "verified_prediction_rows": 10668,
+  "matched_except_timing": true,
+  "finish": "2026-12-12T14:57:55.691+08:00"
+}

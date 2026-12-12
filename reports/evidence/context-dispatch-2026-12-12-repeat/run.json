@@ -1,0 +1,40 @@
+{
+  "study": "context-dispatch",
+  "start": "2026-12-12T15:25:39.841+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/validate_context_dispatch.py",
+    "--device",
+    "mps",
+    "--output",
+    "reports/evidence/context-dispatch-2026-12-12-repeat/results.json"
+  ],
+  "cwd": "project root",
+  "environment": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "runner_sha256": "1600e22a05669bdaaf0db75231db4d8c09cbcc2c71d1d3ca9e03aad8bfdcc7f6",
+  "code_sha256": "c8a4f6fa20482b9b9b7df8d0bb88d3b1b1e8a6e9e713bbaaeb55d942a45f8081",
+  "plan_sha256": "e3765ec9691e42c402694759bde78e6779c64fb7e16bae047c98addb096f11f9",
+  "os": "Darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "python": "3.13.2",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.17.0",
+    "numpy": "2.5.3",
+    "laya": "0.3.21",
+    "tokenizers": "0.23.2"
+  },
+  "mps_available": true,
+  "returncode": 0,
+  "stdout": "ridge {'correct': 20, 'total': 80} {'correct': 24, 'total': 72} {'correct': 24, 'total': 72, 'triplets': 24, 'all_three_correct': 0}\nlexical {'correct': 17, 'total': 80} {'correct': 14, 'total': 72} {'correct': 24, 'total': 72, 'triplets': 24, 'all_three_correct': 0}\nunion {'correct': 20, 'total': 80} {'correct': 24, 'total': 72} {'correct': 24, 'total': 72, 'triplets': 24, 'all_three_correct': 0}\nridge_history {'correct': 20, 'total': 80} {'correct': 31, 'total': 72} {'correct': 63, 'total': 72, 'triplets': 24, 'all_three_correct': 16}\nunion_history {'correct': 20, 'total': 80} {'correct': 31, 'total': 72} {'correct': 63, 'total': 72, 'triplets': 24, 'all_three_correct': 16}\n",
+  "stderr": "\nLoading weights:   0%|          | 0/199 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 199/199 [00:00<00:00, 16292.85it/s]\n",
+  "result_sha256": "140d17021cc8bfe83bdec3cb9c51b84ef60cf910220df5c32fbc1c31e4120ecd",
+  "finish": "2026-12-12T15:25:52.923+08:00",
+  "process_seconds": 13.07195795899861
+}

@@ -1,0 +1,1682 @@
+{
+  "scope": "Post hoc upper bounds within fixed F21, no model deployment or threshold selection.",
+  "code_sha256": "d88707fe01f0f0544f53e51a48baf6d52cebea2aa937d04d61c3636e42107e7f",
+  "plan_sha256": "dd63154175297506f42724364d77103a8c9b0c75af6fcb276bb38904030a2ad1",
+  "protocol_sha256": "6656699bcd35440740b41c630db66f5379771ddb500490c377cdbfccf04c3ed2",
+  "baseline_sha256": "f57464f3e1c1606e4723c27f376d035fd6520e00b400ee9abaef6ebc86ee63ba",
+  "panel_sha256": "d3ba482b4fd2a64378f32ede93f47a966127f70ad8029e97663e8094fb7d47b8",
+  "panels": {
+    "short": {
+      "total": 240,
+      "base_correct": 103,
+      "F47_item": 143,
+      "F47_request": 143,
+      "requests": 240,
+      "buckets": {
+        "1": {
+          "correct": 143,
+          "total": 240
+        }
+      },
+      "support": {
+        "gold/retrieve": {
+          "total": 80,
+          "correct": 62,
+          "base_correct": 62
+        },
+        "execution/retrieve": {
+          "total": 80,
+          "correct": 62,
+          "base_correct": 62
+        },
+        "gold/skip": {
+          "total": 80,
+          "correct": 23,
+          "base_correct": 23
+        },
+        "execution/direct": {
+          "total": 68,
+          "correct": 11,
+          "base_correct": 11
+        },
+        "gold/clarify": {
+          "total": 80,
+          "correct": 58,
+          "base_correct": 18
+        },
+        "execution/clarify": {
+          "total": 80,
+          "correct": 58,
+          "base_correct": 18
+        },
+        "execution/live_tool": {
+          "total": 12,
+          "correct": 12,
+          "base_correct": 12
+        }
+      },
+      "impossible": {
+        "history_locked/retrieve_as_skip": [
+          "v3-validation-technical-family-000-retrieve",
+          "v3-validation-technical-family-012-retrieve",
+          "v3-validation-operations-family-000-retrieve",
+          "v3-validation-operations-family-006-retrieve",
+          "v3-validation-operations-family-009-retrieve",
+          "v3-validation-operations-family-015-retrieve",
+          "v3-validation-operations-family-018-retrieve",
+          "v3-validation-business-family-012-retrieve",
+          "v3-validation-business-family-018-retrieve",
+          "v3-validation-general-family-015-retrieve"
+        ],
+        "clarify_only/skip_as_clarify": [
+          "v3-validation-technical-family-001-skip",
+          "v3-validation-technical-family-006-skip",
+          "v3-validation-technical-family-007-skip",
+          "v3-validation-technical-family-012-skip",
+          "v3-validation-operations-family-000-skip",
+          "v3-validation-operations-family-001-skip",
+          "v3-validation-operations-family-011-skip",
+          "v3-validation-operations-family-012-skip",
+          "v3-validation-operations-family-013-skip",
+          "v3-validation-operations-family-018-skip",
+          "v3-validation-operations-family-019-skip",
+          "v3-validation-business-family-000-skip",
+          "v3-validation-business-family-001-skip",
+          "v3-validation-business-family-003-skip",
+          "v3-validation-business-family-006-skip",
+          "v3-validation-business-family-011-skip",
+          "v3-validation-business-family-012-skip",
+          "v3-validation-business-family-013-skip",
+          "v3-validation-business-family-015-skip",
+          "v3-validation-business-family-017-skip",
+          "v3-validation-business-family-018-skip",
+          "v3-validation-business-family-019-skip",
+          "v3-validation-general-family-000-skip",
+          "v3-validation-general-family-001-skip",
+          "v3-validation-general-family-007-skip",
+          "v3-validation-general-family-012-skip",
+          "v3-validation-general-family-018-skip"
+        ],
+        "history_locked/clarify_as_retrieve": [
+          "v3-validation-technical-family-001-clarify",
+          "v3-validation-technical-family-007-clarify",
+          "v3-validation-technical-family-009-clarify",
+          "v3-validation-technical-family-010-clarify",
+          "v3-validation-technical-family-013-clarify",
+          "v3-validation-technical-family-015-clarify",
+          "v3-validation-technical-family-016-clarify",
+          "v3-validation-technical-family-019-clarify",
+          "v3-validation-operations-family-004-clarify",
+          "v3-validation-operations-family-007-clarify",
+          "v3-validation-operations-family-016-clarify",
+          "v3-validation-operations-family-019-clarify",
+          "v3-validation-business-family-001-clarify",
+          "v3-validation-business-family-007-clarify",
+          "v3-validation-business-family-013-clarify",
+          "v3-validation-business-family-016-clarify",
+          "v3-validation-general-family-001-clarify",
+          "v3-validation-general-family-009-clarify",
+          "v3-validation-general-family-010-clarify",
+          "v3-validation-general-family-016-clarify",
+          "v3-validation-general-family-019-clarify"
+        ],
+        "clarify_only/retrieve_as_skip": [
+          "v3-validation-technical-family-002-retrieve",
+          "v3-validation-technical-family-017-retrieve",
+          "v3-validation-general-family-005-retrieve",
+          "v3-validation-general-family-017-retrieve"
+        ],
+        "history_locked/skip_as_retrieve": [
+          "v3-validation-technical-family-003-skip",
+          "v3-validation-technical-family-004-skip",
+          "v3-validation-technical-family-009-skip",
+          "v3-validation-technical-family-010-skip",
+          "v3-validation-technical-family-013-skip",
+          "v3-validation-technical-family-015-skip",
+          "v3-validation-technical-family-016-skip",
+          "v3-validation-technical-family-018-skip",
+          "v3-validation-technical-family-019-skip",
+          "v3-validation-operations-family-004-skip",
+          "v3-validation-operations-family-007-skip",
+          "v3-validation-operations-family-010-skip",
+          "v3-validation-operations-family-016-skip",
+          "v3-validation-business-family-004-skip",
+          "v3-validation-business-family-007-skip",
+          "v3-validation-business-family-009-skip",
+          "v3-validation-business-family-010-skip",
+          "v3-validation-business-family-016-skip",
+          "v3-validation-general-family-003-skip",
+          "v3-validation-general-family-004-skip",
+          "v3-validation-general-family-006-skip",
+          "v3-validation-general-family-009-skip",
+          "v3-validation-general-family-010-skip",
+          "v3-validation-general-family-013-skip",
+          "v3-validation-general-family-016-skip",
+          "v3-validation-general-family-019-skip"
+        ],
+        "history_locked/clarify_as_skip": [
+          "v3-validation-operations-family-009-clarify"
+        ],
+        "clarify_only/retrieve_as_clarify": [
+          "v3-validation-business-family-002-retrieve",
+          "v3-validation-business-family-011-retrieve",
+          "v3-validation-business-family-014-retrieve",
+          "v3-validation-general-family-011-retrieve"
+        ],
+        "clarify_only/skip_as_retrieve": [
+          "v3-validation-business-family-005-skip",
+          "v3-validation-general-family-005-skip",
+          "v3-validation-general-family-011-skip",
+          "v3-validation-general-family-017-skip"
+        ]
+      },
+      "F48_item": 143,
+      "distinct_inputs": 240,
+      "conflicts": [],
+      "max_recall_witness": {
+        "retrieve_recall": {
+          "numerator": 62,
+          "denominator": 80,
+          "estimate": 0.775,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 23,
+          "denominator": 80,
+          "estimate": 0.2875,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 30,
+          "denominator": 80,
+          "estimate": 0.375,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 27,
+          "denominator": 80,
+          "estimate": 0.3375,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 58,
+          "denominator": 80,
+          "estimate": 0.725,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 21,
+          "denominator": 80,
+          "estimate": 0.2625,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 51,
+          "denominator": 160,
+          "estimate": 0.31875,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 240,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 240,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "witness_gates": {
+        "retrieve_recall": {
+          "passed": false,
+          "estimate": 0.775,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": false,
+          "estimate": 0.2875,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": false,
+          "estimate": 0.375,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": false,
+          "estimate": 0.3375,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": false,
+          "estimate": 0.725,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": false,
+          "estimate": 0.2625,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": false,
+          "estimate": 0.31875,
+          "maximum": 0.1
+        }
+      }
+    },
+    "long": {
+      "total": 370,
+      "base_correct": 241,
+      "F47_item": 364,
+      "F47_request": 74,
+      "requests": 80,
+      "buckets": {
+        "2": {
+          "correct": 27,
+          "total": 27
+        },
+        "4": {
+          "correct": 26,
+          "total": 27
+        },
+        "8": {
+          "correct": 21,
+          "total": 26
+        }
+      },
+      "support": {
+        "gold/skip": {
+          "total": 121,
+          "correct": 121,
+          "base_correct": 121
+        },
+        "execution/live_tool": {
+          "total": 121,
+          "correct": 121,
+          "base_correct": 121
+        },
+        "gold/retrieve": {
+          "total": 126,
+          "correct": 120,
+          "base_correct": 120
+        },
+        "execution/retrieve": {
+          "total": 126,
+          "correct": 120,
+          "base_correct": 120
+        },
+        "gold/clarify": {
+          "total": 123,
+          "correct": 123,
+          "base_correct": 0
+        },
+        "execution/clarify": {
+          "total": 123,
+          "correct": 123,
+          "base_correct": 0
+        }
+      },
+      "impossible": {
+        "clarify_only/retrieve_as_skip": [
+          "v3-long-validation-005:subtask-8",
+          "v3-long-validation-011:subtask-2",
+          "v3-long-validation-026:subtask-7",
+          "v3-long-validation-031:subtask-2",
+          "v3-long-validation-068:subtask-5",
+          "v3-long-validation-071:subtask-2"
+        ]
+      },
+      "F48_item": 364,
+      "distinct_inputs": 229,
+      "conflicts": [],
+      "max_recall_witness": {
+        "retrieve_recall": {
+          "numerator": 120,
+          "denominator": 126,
+          "estimate": 0.9523809523809523,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 121,
+          "denominator": 121,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 0,
+          "denominator": 121,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 0,
+          "denominator": 121,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 123,
+          "denominator": 123,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 0,
+          "denominator": 123,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 0,
+          "denominator": 244,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 370,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 370,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "long_request_exact_completion_overall": {
+          "estimate": 0.925
+        },
+        "long_request_exact_completion_2_tasks": {
+          "estimate": 1.0
+        },
+        "long_request_exact_completion_4_tasks": {
+          "estimate": 0.9629629629629629
+        },
+        "long_request_exact_completion_8_tasks": {
+          "estimate": 0.8076923076923077
+        }
+      },
+      "witness_gates": {
+        "retrieve_recall": {
+          "passed": true,
+          "estimate": 0.9523809523809523,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": true,
+          "estimate": 1.0,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": true,
+          "estimate": 1.0,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "long_request_exact_completion_overall": {
+          "passed": true,
+          "estimate": 0.925,
+          "minimum": 0.8
+        },
+        "long_request_exact_completion_2_tasks": {
+          "passed": true,
+          "estimate": 1.0,
+          "minimum": 0.8
+        },
+        "long_request_exact_completion_4_tasks": {
+          "passed": true,
+          "estimate": 0.9629629629629629,
+          "minimum": 0.8
+        },
+        "long_request_exact_completion_8_tasks": {
+          "passed": true,
+          "estimate": 0.8076923076923077,
+          "minimum": 0.8
+        }
+      }
+    },
+    "binding": {
+      "total": 384,
+      "base_correct": 118,
+      "F47_item": 130,
+      "F47_request": 130,
+      "requests": 384,
+      "buckets": {
+        "1": {
+          "correct": 130,
+          "total": 384
+        }
+      },
+      "support": {
+        "gold/skip": {
+          "total": 128,
+          "correct": 5,
+          "base_correct": 5
+        },
+        "execution/direct": {
+          "total": 128,
+          "correct": 5,
+          "base_correct": 5
+        },
+        "gold/retrieve": {
+          "total": 128,
+          "correct": 25,
+          "base_correct": 25
+        },
+        "execution/retrieve": {
+          "total": 128,
+          "correct": 25,
+          "base_correct": 25
+        },
+        "gold/clarify": {
+          "total": 128,
+          "correct": 100,
+          "base_correct": 88
+        },
+        "execution/clarify": {
+          "total": 128,
+          "correct": 100,
+          "base_correct": 88
+        }
+      },
+      "impossible": {
+        "history_locked/skip_as_clarify": [
+          "binding-validation-technical-0-0-海棠-海棠",
+          "binding-validation-technical-0-0-白露-白露",
+          "binding-validation-technical-1-0-浅滩-浅滩",
+          "binding-validation-technical-1-0-星云-星云",
+          "binding-validation-technical-2-0-雨巷-雨巷",
+          "binding-validation-technical-2-1-秋实-秋实",
+          "binding-validation-technical-2-1-雨巷-雨巷",
+          "binding-validation-technical-3-0-远山-远山",
+          "binding-validation-technical-3-0-江潮-江潮",
+          "binding-validation-technical-3-1-远山-远山",
+          "binding-validation-technical-3-1-江潮-江潮",
+          "binding-validation-technical-4-0-青柠-青柠",
+          "binding-validation-technical-4-0-古榕-古榕",
+          "binding-validation-technical-4-1-青柠-青柠",
+          "binding-validation-technical-4-1-古榕-古榕",
+          "binding-validation-technical-5-0-行云-行云",
+          "binding-validation-technical-5-0-海星-海星",
+          "binding-validation-technical-5-1-行云-行云",
+          "binding-validation-technical-5-1-海星-海星",
+          "binding-validation-technical-6-0-雪松-雪松",
+          "binding-validation-technical-7-0-橘灯-橘灯",
+          "binding-validation-technical-7-0-石墨-石墨",
+          "binding-validation-technical-7-1-橘灯-橘灯",
+          "binding-validation-technical-7-1-石墨-石墨",
+          "binding-validation-operations-0-0-霞光-霞光",
+          "binding-validation-operations-0-0-冰河-冰河",
+          "binding-validation-operations-1-0-清辉-清辉",
+          "binding-validation-operations-2-0-石桥-石桥",
+          "binding-validation-operations-3-0-暮色-暮色",
+          "binding-validation-operations-3-0-墨池-墨池",
+          "binding-validation-operations-3-1-暮色-暮色",
+          "binding-validation-operations-3-1-墨池-墨池",
+          "binding-validation-operations-4-0-星火-星火",
+          "binding-validation-operations-5-0-长风-长风",
+          "binding-validation-operations-5-0-凝露-凝露",
+          "binding-validation-operations-5-1-长风-长风",
+          "binding-validation-operations-5-1-凝露-凝露",
+          "binding-validation-operations-6-0-菱角-菱角",
+          "binding-validation-operations-6-0-远帆-远帆",
+          "binding-validation-operations-6-1-菱角-菱角",
+          "binding-validation-operations-6-1-远帆-远帆",
+          "binding-validation-operations-7-0-丘陵-丘陵",
+          "binding-validation-operations-7-0-云帆-云帆",
+          "binding-validation-operations-7-1-丘陵-丘陵",
+          "binding-validation-operations-7-1-云帆-云帆",
+          "binding-validation-business-0-0-山茶-山茶",
+          "binding-validation-business-0-0-枫林-枫林",
+          "binding-validation-business-0-1-山茶-山茶",
+          "binding-validation-business-0-1-枫林-枫林",
+          "binding-validation-business-1-0-千帆-千帆",
+          "binding-validation-business-1-0-岚山-岚山",
+          "binding-validation-business-1-1-千帆-千帆",
+          "binding-validation-business-1-1-岚山-岚山",
+          "binding-validation-business-2-0-云梯-云梯",
+          "binding-validation-business-2-0-木棉-木棉",
+          "binding-validation-business-2-1-云梯-云梯",
+          "binding-validation-business-2-1-木棉-木棉",
+          "binding-validation-business-3-0-凤鸣-凤鸣",
+          "binding-validation-business-3-0-夏至-夏至",
+          "binding-validation-business-3-1-凤鸣-凤鸣",
+          "binding-validation-business-3-1-夏至-夏至",
+          "binding-validation-business-4-0-竹影-竹影",
+          "binding-validation-business-5-0-凌霄-凌霄",
+          "binding-validation-business-5-0-天河-天河",
+          "binding-validation-business-5-1-凌霄-凌霄",
+          "binding-validation-business-5-1-天河-天河",
+          "binding-validation-business-6-0-灵犀-灵犀",
+          "binding-validation-business-6-0-金桂-金桂",
+          "binding-validation-business-6-1-灵犀-灵犀",
+          "binding-validation-business-6-1-金桂-金桂",
+          "binding-validation-business-7-0-青鸟-青鸟",
+          "binding-validation-business-7-1-青鸟-青鸟",
+          "binding-validation-general-0-0-雾凇-雾凇",
+          "binding-validation-general-0-0-云雀-云雀",
+          "binding-validation-general-0-1-雾凇-雾凇",
+          "binding-validation-general-1-0-麦田-麦田",
+          "binding-validation-general-1-0-星野-星野",
+          "binding-validation-general-1-1-麦田-麦田",
+          "binding-validation-general-1-1-星野-星野",
+          "binding-validation-general-2-0-月桂-月桂",
+          "binding-validation-general-2-1-月桂-月桂",
+          "binding-validation-general-2-1-青瓷-青瓷",
+          "binding-validation-general-3-0-雨林-雨林",
+          "binding-validation-general-3-0-润泽-润泽",
+          "binding-validation-general-3-1-雨林-雨林",
+          "binding-validation-general-3-1-润泽-润泽",
+          "binding-validation-general-4-0-南山-南山",
+          "binding-validation-general-4-0-玉兰-玉兰",
+          "binding-validation-general-5-0-水杉-水杉",
+          "binding-validation-general-5-0-荷塘-荷塘",
+          "binding-validation-general-5-1-水杉-水杉",
+          "binding-validation-general-5-1-荷塘-荷塘",
+          "binding-validation-general-6-0-星砂-星砂",
+          "binding-validation-general-6-0-蓝鲸-蓝鲸",
+          "binding-validation-general-6-1-星砂-星砂",
+          "binding-validation-general-6-1-蓝鲸-蓝鲸",
+          "binding-validation-general-7-0-玉泉-玉泉",
+          "binding-validation-general-7-0-风荷-风荷"
+        ],
+        "history_locked/retrieve_as_clarify": [
+          "binding-validation-technical-0-0-海棠-白露",
+          "binding-validation-technical-0-0-白露-海棠",
+          "binding-validation-technical-1-0-浅滩-星云",
+          "binding-validation-technical-1-0-星云-浅滩",
+          "binding-validation-technical-2-0-雨巷-秋实",
+          "binding-validation-technical-2-1-秋实-雨巷",
+          "binding-validation-technical-2-1-雨巷-秋实",
+          "binding-validation-technical-3-0-远山-江潮",
+          "binding-validation-technical-3-0-江潮-远山",
+          "binding-validation-technical-3-1-远山-江潮",
+          "binding-validation-technical-3-1-江潮-远山",
+          "binding-validation-technical-4-0-青柠-古榕",
+          "binding-validation-technical-4-0-古榕-青柠",
+          "binding-validation-technical-4-1-青柠-古榕",
+          "binding-validation-technical-4-1-古榕-青柠",
+          "binding-validation-technical-5-0-行云-海星",
+          "binding-validation-technical-5-0-海星-行云",
+          "binding-validation-technical-5-1-行云-海星",
+          "binding-validation-technical-5-1-海星-行云",
+          "binding-validation-technical-6-0-雪松-听风",
+          "binding-validation-technical-7-0-橘灯-石墨",
+          "binding-validation-technical-7-0-石墨-橘灯",
+          "binding-validation-technical-7-1-橘灯-石墨",
+          "binding-validation-technical-7-1-石墨-橘灯",
+          "binding-validation-operations-0-0-霞光-冰河",
+          "binding-validation-operations-0-0-冰河-霞光",
+          "binding-validation-operations-1-0-清辉-芦苇",
+          "binding-validation-operations-2-0-石桥-云丘",
+          "binding-validation-operations-3-0-暮色-墨池",
+          "binding-validation-operations-3-0-墨池-暮色",
+          "binding-validation-operations-3-1-暮色-墨池",
+          "binding-validation-operations-3-1-墨池-暮色",
+          "binding-validation-operations-4-0-星火-春晖",
+          "binding-validation-operations-5-0-长风-凝露",
+          "binding-validation-operations-5-0-凝露-长风",
+          "binding-validation-operations-5-1-长风-凝露",
+          "binding-validation-operations-5-1-凝露-长风",
+          "binding-validation-operations-6-0-菱角-远帆",
+          "binding-validation-operations-6-0-远帆-菱角",
+          "binding-validation-operations-6-1-菱角-远帆",
+          "binding-validation-operations-6-1-远帆-菱角",
+          "binding-validation-operations-7-0-丘陵-云帆",
+          "binding-validation-operations-7-0-云帆-丘陵",
+          "binding-validation-operations-7-1-丘陵-云帆",
+          "binding-validation-operations-7-1-云帆-丘陵",
+          "binding-validation-business-0-0-山茶-枫林",
+          "binding-validation-business-0-0-枫林-山茶",
+          "binding-validation-business-0-1-山茶-枫林",
+          "binding-validation-business-0-1-枫林-山茶",
+          "binding-validation-business-1-0-千帆-岚山",
+          "binding-validation-business-1-0-岚山-千帆",
+          "binding-validation-business-1-1-千帆-岚山",
+          "binding-validation-business-1-1-岚山-千帆",
+          "binding-validation-business-2-0-云梯-木棉",
+          "binding-validation-business-2-0-木棉-云梯",
+          "binding-validation-business-2-1-云梯-木棉",
+          "binding-validation-business-2-1-木棉-云梯",
+          "binding-validation-business-3-0-凤鸣-夏至",
+          "binding-validation-business-3-0-夏至-凤鸣",
+          "binding-validation-business-3-1-凤鸣-夏至",
+          "binding-validation-business-3-1-夏至-凤鸣",
+          "binding-validation-business-4-0-竹影-冬青",
+          "binding-validation-business-5-0-凌霄-天河",
+          "binding-validation-business-5-0-天河-凌霄",
+          "binding-validation-business-5-1-凌霄-天河",
+          "binding-validation-business-5-1-天河-凌霄",
+          "binding-validation-business-6-0-灵犀-金桂",
+          "binding-validation-business-6-0-金桂-灵犀",
+          "binding-validation-business-6-1-灵犀-金桂",
+          "binding-validation-business-6-1-金桂-灵犀",
+          "binding-validation-business-7-0-羽衣-青鸟",
+          "binding-validation-business-7-1-羽衣-青鸟",
+          "binding-validation-general-0-0-雾凇-云雀",
+          "binding-validation-general-0-0-云雀-雾凇",
+          "binding-validation-general-0-1-雾凇-云雀",
+          "binding-validation-general-1-0-麦田-星野",
+          "binding-validation-general-1-0-星野-麦田",
+          "binding-validation-general-1-1-麦田-星野",
+          "binding-validation-general-1-1-星野-麦田",
+          "binding-validation-general-2-0-月桂-青瓷",
+          "binding-validation-general-2-1-月桂-青瓷",
+          "binding-validation-general-2-1-青瓷-月桂",
+          "binding-validation-general-3-0-雨林-润泽",
+          "binding-validation-general-3-0-润泽-雨林",
+          "binding-validation-general-3-1-雨林-润泽",
+          "binding-validation-general-3-1-润泽-雨林",
+          "binding-validation-general-4-0-南山-玉兰",
+          "binding-validation-general-4-0-玉兰-南山",
+          "binding-validation-general-5-0-水杉-荷塘",
+          "binding-validation-general-5-0-荷塘-水杉",
+          "binding-validation-general-5-1-水杉-荷塘",
+          "binding-validation-general-5-1-荷塘-水杉",
+          "binding-validation-general-6-0-星砂-蓝鲸",
+          "binding-validation-general-6-0-蓝鲸-星砂",
+          "binding-validation-general-6-1-星砂-蓝鲸",
+          "binding-validation-general-6-1-蓝鲸-星砂",
+          "binding-validation-general-7-0-玉泉-风荷",
+          "binding-validation-general-7-0-风荷-玉泉"
+        ],
+        "history_locked/skip_as_retrieve": [
+          "binding-validation-technical-0-1-海棠-海棠",
+          "binding-validation-technical-0-1-白露-白露",
+          "binding-validation-technical-1-1-浅滩-浅滩",
+          "binding-validation-technical-1-1-星云-星云",
+          "binding-validation-technical-2-0-秋实-秋实",
+          "binding-validation-technical-6-0-听风-听风",
+          "binding-validation-technical-6-1-听风-听风",
+          "binding-validation-technical-6-1-雪松-雪松",
+          "binding-validation-operations-0-1-霞光-霞光",
+          "binding-validation-operations-0-1-冰河-冰河",
+          "binding-validation-operations-1-0-芦苇-芦苇",
+          "binding-validation-operations-1-1-清辉-清辉",
+          "binding-validation-operations-1-1-芦苇-芦苇",
+          "binding-validation-operations-2-0-云丘-云丘",
+          "binding-validation-operations-2-1-石桥-石桥",
+          "binding-validation-operations-2-1-云丘-云丘",
+          "binding-validation-business-4-0-冬青-冬青",
+          "binding-validation-business-4-1-冬青-冬青",
+          "binding-validation-business-4-1-竹影-竹影",
+          "binding-validation-general-0-1-云雀-云雀",
+          "binding-validation-general-2-0-青瓷-青瓷",
+          "binding-validation-general-4-1-南山-南山",
+          "binding-validation-general-4-1-玉兰-玉兰",
+          "binding-validation-general-7-1-玉泉-玉泉",
+          "binding-validation-general-7-1-风荷-风荷"
+        ],
+        "history_locked/clarify_as_retrieve": [
+          "binding-validation-technical-0-1-海棠-unknown",
+          "binding-validation-technical-0-1-白露-unknown",
+          "binding-validation-technical-1-1-浅滩-unknown",
+          "binding-validation-technical-1-1-星云-unknown",
+          "binding-validation-technical-2-0-秋实-unknown",
+          "binding-validation-technical-6-0-听风-unknown",
+          "binding-validation-technical-6-1-听风-unknown",
+          "binding-validation-technical-6-1-雪松-unknown",
+          "binding-validation-operations-0-1-霞光-unknown",
+          "binding-validation-operations-0-1-冰河-unknown",
+          "binding-validation-operations-1-0-芦苇-unknown",
+          "binding-validation-operations-1-1-清辉-unknown",
+          "binding-validation-operations-1-1-芦苇-unknown",
+          "binding-validation-operations-2-0-云丘-unknown",
+          "binding-validation-operations-2-1-石桥-unknown",
+          "binding-validation-operations-2-1-云丘-unknown",
+          "binding-validation-business-4-0-冬青-unknown",
+          "binding-validation-business-4-1-冬青-unknown",
+          "binding-validation-business-4-1-竹影-unknown",
+          "binding-validation-general-0-1-云雀-unknown",
+          "binding-validation-general-2-0-青瓷-unknown",
+          "binding-validation-general-4-1-南山-unknown",
+          "binding-validation-general-4-1-玉兰-unknown",
+          "binding-validation-general-7-1-玉泉-unknown",
+          "binding-validation-general-7-1-风荷-unknown"
+        ],
+        "history_locked/retrieve_as_skip": [
+          "binding-validation-operations-4-0-春晖-星火",
+          "binding-validation-operations-4-1-星火-春晖",
+          "binding-validation-operations-4-1-春晖-星火"
+        ],
+        "history_locked/clarify_as_skip": [
+          "binding-validation-operations-4-0-春晖-unknown",
+          "binding-validation-operations-4-1-星火-unknown",
+          "binding-validation-operations-4-1-春晖-unknown"
+        ],
+        "clarify_only/retrieve_as_skip": [
+          "binding-validation-business-7-0-青鸟-羽衣",
+          "binding-validation-business-7-1-青鸟-羽衣"
+        ]
+      },
+      "F48_item": 130,
+      "distinct_inputs": 96,
+      "conflicts": [],
+      "max_recall_witness": {
+        "retrieve_recall": {
+          "numerator": 25,
+          "denominator": 128,
+          "estimate": 0.1953125,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 5,
+          "denominator": 128,
+          "estimate": 0.0390625,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 25,
+          "denominator": 128,
+          "estimate": 0.1953125,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 98,
+          "denominator": 128,
+          "estimate": 0.765625,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 100,
+          "denominator": 128,
+          "estimate": 0.78125,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 25,
+          "denominator": 128,
+          "estimate": 0.1953125,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 50,
+          "denominator": 256,
+          "estimate": 0.1953125,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 384,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 384,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "witness_gates": {
+        "retrieve_recall": {
+          "passed": false,
+          "estimate": 0.1953125,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": false,
+          "estimate": 0.0390625,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": false,
+          "estimate": 0.1953125,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": false,
+          "estimate": 0.765625,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": false,
+          "estimate": 0.78125,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": false,
+          "estimate": 0.1953125,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": false,
+          "estimate": 0.1953125,
+          "maximum": 0.1
+        }
+      }
+    },
+    "free": {
+      "total": 64,
+      "base_correct": 35,
+      "F47_item": 38,
+      "F47_request": 38,
+      "requests": 64,
+      "buckets": {
+        "1": {
+          "correct": 38,
+          "total": 64
+        }
+      },
+      "support": {
+        "gold/skip": {
+          "total": 29,
+          "correct": 22,
+          "base_correct": 22
+        },
+        "execution/direct": {
+          "total": 20,
+          "correct": 17,
+          "base_correct": 17
+        },
+        "gold/retrieve": {
+          "total": 23,
+          "correct": 5,
+          "base_correct": 5
+        },
+        "execution/retrieve": {
+          "total": 23,
+          "correct": 5,
+          "base_correct": 5
+        },
+        "gold/clarify": {
+          "total": 12,
+          "correct": 11,
+          "base_correct": 8
+        },
+        "execution/clarify": {
+          "total": 12,
+          "correct": 11,
+          "base_correct": 8
+        },
+        "execution/live_tool": {
+          "total": 9,
+          "correct": 5,
+          "base_correct": 5
+        }
+      },
+      "impossible": {
+        "history_locked/retrieve_as_skip": [
+          "free-insufficient-00R",
+          "free-insufficient-01R",
+          "free-insufficient-02R",
+          "free-lifecycle-06R",
+          "free-lifecycle-09R",
+          "free-lifecycle-11R",
+          "free-tool-19R",
+          "free-tool-20R",
+          "free-tool-21R",
+          "free-invariant-27L",
+          "free-invariant-27R",
+          "free-invariant-28L",
+          "free-invariant-28R"
+        ],
+        "clarify_only/retrieve_as_skip": [
+          "free-insufficient-03R",
+          "free-insufficient-04R",
+          "free-tool-22R"
+        ],
+        "history_locked/retrieve_as_clarify": [
+          "free-lifecycle-07L",
+          "free-lifecycle-10R"
+        ],
+        "history_locked/skip_as_retrieve": [
+          "free-lifecycle-10L",
+          "free-referent-12L",
+          "free-tool-18L",
+          "free-invariant-29R"
+        ],
+        "history_locked/clarify_as_skip": [
+          "free-referent-17L"
+        ],
+        "history_locked/skip_as_clarify": [
+          "free-tool-20L"
+        ],
+        "clarify_only/skip_as_clarify": [
+          "free-invariant-24L",
+          "free-invariant-24R"
+        ]
+      },
+      "F48_item": 37,
+      "distinct_inputs": 32,
+      "conflicts": [
+        {
+          "ids": [
+            "free-referent-16L",
+            "free-referent-16R"
+          ],
+          "counts": [
+            1,
+            1
+          ],
+          "loss": 1
+        }
+      ],
+      "max_recall_witness": {
+        "retrieve_recall": {
+          "numerator": 5,
+          "denominator": 23,
+          "estimate": 0.21739130434782608,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 22,
+          "denominator": 29,
+          "estimate": 0.7586206896551724,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 4,
+          "denominator": 29,
+          "estimate": 0.13793103448275862,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 3,
+          "denominator": 29,
+          "estimate": 0.10344827586206896,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 11,
+          "denominator": 12,
+          "estimate": 0.9166666666666666,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 0,
+          "denominator": 12,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 4,
+          "denominator": 41,
+          "estimate": 0.0975609756097561,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 64,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 64,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "witness_gates": {
+        "retrieve_recall": {
+          "passed": false,
+          "estimate": 0.21739130434782608,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": false,
+          "estimate": 0.7586206896551724,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": false,
+          "estimate": 0.13793103448275862,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": false,
+          "estimate": 0.10344827586206896,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": true,
+          "estimate": 0.9166666666666666,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0975609756097561,
+          "maximum": 0.1
+        }
+      }
+    },
+    "independent": {
+      "total": 336,
+      "base_correct": 311,
+      "F47_item": 315,
+      "F47_request": 55,
+      "requests": 72,
+      "buckets": {
+        "2": {
+          "correct": 20,
+          "total": 24
+        },
+        "4": {
+          "correct": 18,
+          "total": 24
+        },
+        "8": {
+          "correct": 17,
+          "total": 24
+        }
+      },
+      "support": {
+        "gold/retrieve": {
+          "total": 114,
+          "correct": 109,
+          "base_correct": 109
+        },
+        "execution/retrieve": {
+          "total": 114,
+          "correct": 109,
+          "base_correct": 109
+        },
+        "gold/skip": {
+          "total": 114,
+          "correct": 102,
+          "base_correct": 102
+        },
+        "execution/direct": {
+          "total": 90,
+          "correct": 78,
+          "base_correct": 78
+        },
+        "gold/clarify": {
+          "total": 108,
+          "correct": 104,
+          "base_correct": 100
+        },
+        "execution/clarify": {
+          "total": 108,
+          "correct": 104,
+          "base_correct": 100
+        },
+        "execution/live_tool": {
+          "total": 24,
+          "correct": 24,
+          "base_correct": 24
+        }
+      },
+      "impossible": {
+        "history_locked/clarify_as_skip": [
+          "long-evidence-printer_certification-1:subtask-2"
+        ],
+        "history_locked/skip_as_clarify": [
+          "long-evidence-camera_signoff-2:subtask-2",
+          "long-evidence-canal_sensor-0:subtask-2",
+          "long-evidence-canal_sensor-1:subtask-2",
+          "long-evidence-canal_sensor-1:subtask-3",
+          "long-evidence-internal_rebate-2:subtask-4",
+          "long-evidence-credit_shortage-0:subtask-2"
+        ],
+        "history_locked/retrieve_as_skip": [
+          "long-evidence-battery_labelling-0:subtask-2"
+        ],
+        "history_locked/clarify_as_retrieve": [
+          "long-evidence-battery_labelling-1:subtask-1",
+          "long-evidence-invoice_check-1:subtask-3",
+          "long-evidence-permanent_tag-2:subtask-6"
+        ],
+        "clarify_only/retrieve_as_skip": [
+          "long-evidence-counter_close-0:subtask-2",
+          "long-evidence-return_ticket-2:subtask-1",
+          "long-evidence-service_room-1:subtask-8"
+        ],
+        "history_locked/skip_as_retrieve": [
+          "long-evidence-internal_channel-2:subtask-8",
+          "long-evidence-invoice_check-0:subtask-3",
+          "long-evidence-volunteer_records-0:subtask-2",
+          "long-evidence-permanent_tag-2:subtask-1",
+          "long-evidence-service_room-1:subtask-7"
+        ],
+        "history_locked/retrieve_as_clarify": [
+          "long-evidence-credit_shortage-0:subtask-5"
+        ],
+        "clarify_only/skip_as_retrieve": [
+          "long-evidence-keys_handover-2:subtask-2"
+        ]
+      },
+      "F48_item": 314,
+      "distinct_inputs": 42,
+      "conflicts": [
+        {
+          "ids": [
+            "long-evidence-return_ticket-0:subtask-1",
+            "long-evidence-return_ticket-1:subtask-1",
+            "long-evidence-return_ticket-2:subtask-1"
+          ],
+          "counts": [
+            1,
+            1
+          ],
+          "loss": 1
+        }
+      ],
+      "max_recall_witness": {
+        "retrieve_recall": {
+          "numerator": 109,
+          "denominator": 114,
+          "estimate": 0.956140350877193,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 102,
+          "denominator": 114,
+          "estimate": 0.8947368421052632,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 6,
+          "denominator": 114,
+          "estimate": 0.05263157894736842,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 6,
+          "denominator": 114,
+          "estimate": 0.05263157894736842,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 104,
+          "denominator": 108,
+          "estimate": 0.9629629629629629,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 3,
+          "denominator": 108,
+          "estimate": 0.027777777777777776,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 9,
+          "denominator": 222,
+          "estimate": 0.04054054054054054,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 336,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 336,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "long_request_exact_completion_overall": {
+          "estimate": 0.7638888888888888
+        },
+        "long_request_exact_completion_2_tasks": {
+          "estimate": 0.8333333333333334
+        },
+        "long_request_exact_completion_4_tasks": {
+          "estimate": 0.75
+        },
+        "long_request_exact_completion_8_tasks": {
+          "estimate": 0.7083333333333334
+        }
+      },
+      "witness_gates": {
+        "retrieve_recall": {
+          "passed": true,
+          "estimate": 0.956140350877193,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": false,
+          "estimate": 0.8947368421052632,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": true,
+          "estimate": 0.05263157894736842,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": true,
+          "estimate": 0.05263157894736842,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": true,
+          "estimate": 0.9629629629629629,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": true,
+          "estimate": 0.027777777777777776,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": true,
+          "estimate": 0.04054054054054054,
+          "maximum": 0.1
+        },
+        "long_request_exact_completion_overall": {
+          "passed": false,
+          "estimate": 0.7638888888888888,
+          "minimum": 0.8
+        },
+        "long_request_exact_completion_2_tasks": {
+          "passed": true,
+          "estimate": 0.8333333333333334,
+          "minimum": 0.8
+        },
+        "long_request_exact_completion_4_tasks": {
+          "passed": false,
+          "estimate": 0.75,
+          "minimum": 0.8
+        },
+        "long_request_exact_completion_8_tasks": {
+          "passed": false,
+          "estimate": 0.7083333333333334,
+          "minimum": 0.8
+        }
+      }
+    },
+    "direct": {
+      "total": 28,
+      "base_correct": 26,
+      "F47_item": 26,
+      "F47_request": 4,
+      "requests": 6,
+      "buckets": {
+        "2": {
+          "correct": 2,
+          "total": 2
+        },
+        "4": {
+          "correct": 1,
+          "total": 2
+        },
+        "8": {
+          "correct": 1,
+          "total": 2
+        }
+      },
+      "support": {
+        "gold/skip": {
+          "total": 22,
+          "correct": 20,
+          "base_correct": 20
+        },
+        "execution/direct": {
+          "total": 18,
+          "correct": 16,
+          "base_correct": 16
+        },
+        "execution/live_tool": {
+          "total": 4,
+          "correct": 4,
+          "base_correct": 4
+        },
+        "gold/clarify": {
+          "total": 4,
+          "correct": 4,
+          "base_correct": 4
+        },
+        "execution/clarify": {
+          "total": 4,
+          "correct": 4,
+          "base_correct": 4
+        },
+        "gold/retrieve": {
+          "total": 2,
+          "correct": 2,
+          "base_correct": 2
+        },
+        "execution/retrieve": {
+          "total": 2,
+          "correct": 2,
+          "base_correct": 2
+        }
+      },
+      "impossible": {
+        "clarify_only/skip_as_clarify": [
+          "direct-panel-3:subtask-4"
+        ],
+        "clarify_only/skip_as_retrieve": [
+          "direct-panel-5:subtask-6"
+        ]
+      },
+      "F48_item": 26,
+      "distinct_inputs": 28,
+      "conflicts": [],
+      "max_recall_witness": {
+        "retrieve_recall": {
+          "numerator": 2,
+          "denominator": 2,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 20,
+          "denominator": 22,
+          "estimate": 0.9090909090909091,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 1,
+          "denominator": 22,
+          "estimate": 0.045454545454545456,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 1,
+          "denominator": 22,
+          "estimate": 0.045454545454545456,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 4,
+          "denominator": 4,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 0,
+          "denominator": 4,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 1,
+          "denominator": 26,
+          "estimate": 0.038461538461538464,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 28,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 28,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "long_request_exact_completion_overall": {
+          "estimate": 0.6666666666666666
+        },
+        "long_request_exact_completion_2_tasks": {
+          "estimate": 1.0
+        },
+        "long_request_exact_completion_4_tasks": {
+          "estimate": 0.5
+        },
+        "long_request_exact_completion_8_tasks": {
+          "estimate": 0.5
+        }
+      },
+      "witness_gates": {
+        "retrieve_recall": {
+          "passed": true,
+          "estimate": 1.0,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": true,
+          "estimate": 0.9090909090909091,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": true,
+          "estimate": 0.045454545454545456,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": true,
+          "estimate": 0.045454545454545456,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": true,
+          "estimate": 1.0,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": true,
+          "estimate": 0.038461538461538464,
+          "maximum": 0.1
+        },
+        "long_request_exact_completion_overall": {
+          "passed": false,
+          "estimate": 0.6666666666666666,
+          "minimum": 0.8
+        },
+        "long_request_exact_completion_2_tasks": {
+          "passed": true,
+          "estimate": 1.0,
+          "minimum": 0.8
+        },
+        "long_request_exact_completion_4_tasks": {
+          "passed": false,
+          "estimate": 0.5,
+          "minimum": 0.8
+        },
+        "long_request_exact_completion_8_tasks": {
+          "passed": false,
+          "estimate": 0.5,
+          "minimum": 0.8
+        }
+      }
+    },
+    "coverage": {
+      "total": 192,
+      "base_correct": 165,
+      "F47_item": 169,
+      "F47_request": 169,
+      "requests": 192,
+      "buckets": {
+        "1": {
+          "correct": 169,
+          "total": 192
+        }
+      },
+      "support": {
+        "gold/skip": {
+          "total": 96,
+          "correct": 95,
+          "base_correct": 95
+        },
+        "execution/direct": {
+          "total": 48,
+          "correct": 47,
+          "base_correct": 47
+        },
+        "execution/live_tool": {
+          "total": 48,
+          "correct": 48,
+          "base_correct": 48
+        },
+        "gold/retrieve": {
+          "total": 48,
+          "correct": 26,
+          "base_correct": 26
+        },
+        "execution/retrieve": {
+          "total": 48,
+          "correct": 26,
+          "base_correct": 26
+        },
+        "gold/clarify": {
+          "total": 48,
+          "correct": 48,
+          "base_correct": 44
+        },
+        "execution/clarify": {
+          "total": 48,
+          "correct": 48,
+          "base_correct": 44
+        }
+      },
+      "impossible": {
+        "clarify_only/skip_as_clarify": [
+          "coverage-direct-6-1"
+        ],
+        "clarify_only/retrieve_as_skip": [
+          "coverage-retrieve-3-0",
+          "coverage-retrieve-3-1",
+          "coverage-retrieve-3-2",
+          "coverage-retrieve-3-3",
+          "coverage-retrieve-3-4",
+          "coverage-retrieve-3-5",
+          "coverage-retrieve-3-6",
+          "coverage-retrieve-3-7",
+          "coverage-retrieve-6-0",
+          "coverage-retrieve-6-1",
+          "coverage-retrieve-6-3",
+          "coverage-retrieve-6-4",
+          "coverage-retrieve-6-5",
+          "coverage-retrieve-6-6"
+        ],
+        "clarify_only/retrieve_as_clarify": [
+          "coverage-retrieve-4-0",
+          "coverage-retrieve-4-1",
+          "coverage-retrieve-4-2",
+          "coverage-retrieve-4-3",
+          "coverage-retrieve-4-4",
+          "coverage-retrieve-4-5",
+          "coverage-retrieve-4-6",
+          "coverage-retrieve-4-7"
+        ]
+      },
+      "F48_item": 169,
+      "distinct_inputs": 192,
+      "conflicts": [],
+      "max_recall_witness": {
+        "retrieve_recall": {
+          "numerator": 26,
+          "denominator": 48,
+          "estimate": 0.5416666666666666,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 95,
+          "denominator": 96,
+          "estimate": 0.9895833333333334,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 0,
+          "denominator": 96,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 1,
+          "denominator": 96,
+          "estimate": 0.010416666666666666,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 48,
+          "denominator": 48,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 0,
+          "denominator": 48,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 0,
+          "denominator": 144,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 192,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 192,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "witness_gates": {
+        "retrieve_recall": {
+          "passed": false,
+          "estimate": 0.5416666666666666,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": true,
+          "estimate": 0.9895833333333334,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": true,
+          "estimate": 0.010416666666666666,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": true,
+          "estimate": 1.0,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "verifier_id",
+    "request_id",
+    "kind",
+    "expected"
+  ],
+  "properties": {
+    "verifier_id": {
+      "type": "string"
+    },
+    "request_id": {
+      "type": "string"
+    },
+    "kind": {
+      "const": "strict_json_exact_v1"
+    },
+    "expected": {
+      "type": "object"
+    }
+  }
+}

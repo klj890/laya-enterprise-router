@@ -1,0 +1,41 @@
+{
+  "scope": "new authored synthetic confirmation after initial diagnostic; no tuning on these cases",
+  "model_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+  "device": "mps:0",
+  "encoder_precision": "fp32",
+  "readout_device": "cpu",
+  "readout_precision": "fp64",
+  "train_rows": 2202,
+  "pair_weight": 0.05,
+  "ridge_penalty": 0.001,
+  "train_sha256": "81fd309369f068d2f0ab18c34ad206f077bebf26d78fe0d9b7af2dad6ce8e37f",
+  "cases_sha256": "640734818c54886cc9fb719bf74d64862d9a589fbfa55574aa77ee9d548400ed",
+  "evaluated_focus_pairs": 16,
+  "history_features_identical": true,
+  "results": {
+    "no_paired_loss": {
+      "changing": {
+        "pairs": 8,
+        "both_correct": 0,
+        "predicted_action_changed": 0
+      },
+      "stable": {
+        "pairs": 8,
+        "both_correct": 2,
+        "predicted_action_changed": 1
+      }
+    },
+    "paired_loss": {
+      "changing": {
+        "pairs": 8,
+        "both_correct": 3,
+        "predicted_action_changed": 3
+      },
+      "stable": {
+        "pairs": 8,
+        "both_correct": 4,
+        "predicted_action_changed": 2
+      }
+    }
+  }
+}

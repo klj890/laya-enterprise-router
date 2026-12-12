@@ -1,0 +1,219 @@
+{
+  "measured_cost": null,
+  "online_latency": null,
+  "recorded_timing_scope": "local warm-resident C=1 tokenization+vLLM completion; excludes loading, scoring, network, and model switching",
+  "replay_device": "cpu",
+  "replay_seconds": 1.5949850420001894,
+  "results": {
+    "allocations_examined": 4096,
+    "fastest_any_quality": {
+      "baseline_passes_lost": 1,
+      "input_tokens": 1334,
+      "new_passes": 1,
+      "nine_b_calls": 2,
+      "output_tokens": 2366,
+      "strict_pass": 9,
+      "total_ms_median": 4846.518133766949,
+      "total_ms_sum": 83323.96287098527,
+      "ttft_ms_median": 91.88025817275047
+    },
+    "fastest_matching_4b_pass_count": {
+      "baseline_passes_lost": 1,
+      "input_tokens": 1334,
+      "new_passes": 1,
+      "nine_b_calls": 2,
+      "output_tokens": 2366,
+      "strict_pass": 9,
+      "total_ms_median": 4846.518133766949,
+      "total_ms_sum": 83323.96287098527,
+      "ttft_ms_median": 91.88025817275047
+    },
+    "fastest_maximum_quality": {
+      "baseline_passes_lost": 0,
+      "input_tokens": 1334,
+      "new_passes": 1,
+      "nine_b_calls": 1,
+      "output_tokens": 2387,
+      "strict_pass": 10,
+      "total_ms_median": 4846.518133766949,
+      "total_ms_sum": 83841.58537723124,
+      "ttft_ms_median": 91.5225725620985
+    },
+    "fastest_preserving_4b_passes": {
+      "baseline_passes_lost": 0,
+      "input_tokens": 1334,
+      "new_passes": 1,
+      "nine_b_calls": 1,
+      "output_tokens": 2387,
+      "strict_pass": 10,
+      "total_ms_median": 4846.518133766949,
+      "total_ms_sum": 83841.58537723124,
+      "ttft_ms_median": 91.5225725620985
+    },
+    "fixed_4b": {
+      "baseline_passes_lost": 0,
+      "input_tokens": 1334,
+      "new_passes": 0,
+      "nine_b_calls": 0,
+      "output_tokens": 2400,
+      "strict_pass": 9,
+      "total_ms_median": 4846.518133766949,
+      "total_ms_sum": 84453.10940779746,
+      "ttft_ms_median": 91.5225725620985
+    },
+    "fixed_9b": {
+      "baseline_passes_lost": 2,
+      "input_tokens": 1334,
+      "new_passes": 1,
+      "nine_b_calls": 12,
+      "output_tokens": 2890,
+      "strict_pass": 8,
+      "total_ms_median": 6383.645708672702,
+      "total_ms_sum": 102978.74091938138,
+      "ttft_ms_median": 93.1877726688981
+    },
+    "latency_minimum_by_pass_count_floor": {
+      "0": {
+        "baseline_passes_lost": 1,
+        "input_tokens": 1334,
+        "new_passes": 1,
+        "nine_b_calls": 2,
+        "output_tokens": 2366,
+        "strict_pass": 9,
+        "total_ms_median": 4846.518133766949,
+        "total_ms_sum": 83323.96287098527,
+        "ttft_ms_median": 91.88025817275047
+      },
+      "1": {
+        "baseline_passes_lost": 1,
+        "input_tokens": 1334,
+        "new_passes": 1,
+        "nine_b_calls": 2,
+        "output_tokens": 2366,
+        "strict_pass": 9,
+        "total_ms_median": 4846.518133766949,
+        "total_ms_sum": 83323.96287098527,
+        "ttft_ms_median": 91.88025817275047
+      },
+      "10": {
+        "baseline_passes_lost": 0,
+        "input_tokens": 1334,
+        "new_passes": 1,
+        "nine_b_calls": 1,
+        "output_tokens": 2387,
+        "strict_pass": 10,
+        "total_ms_median": 4846.518133766949,
+        "total_ms_sum": 83841.58537723124,
+        "ttft_ms_median": 91.5225725620985
+      },
+      "2": {
+        "baseline_passes_lost": 1,
+        "input_tokens": 1334,
+        "new_passes": 1,
+        "nine_b_calls": 2,
+        "output_tokens": 2366,
+        "strict_pass": 9,
+        "total_ms_median": 4846.518133766949,
+        "total_ms_sum": 83323.96287098527,
+        "ttft_ms_median": 91.88025817275047
+      },
+      "3": {
+        "baseline_passes_lost": 1,
+        "input_tokens": 1334,
+        "new_passes": 1,
+        "nine_b_calls": 2,
+        "output_tokens": 2366,
+        "strict_pass": 9,
+        "total_ms_median": 4846.518133766949,
+        "total_ms_sum": 83323.96287098527,
+        "ttft_ms_median": 91.88025817275047
+      },
+      "4": {
+        "baseline_passes_lost": 1,
+        "input_tokens": 1334,
+        "new_passes": 1,
+        "nine_b_calls": 2,
+        "output_tokens": 2366,
+        "strict_pass": 9,
+        "total_ms_median": 4846.518133766949,
+        "total_ms_sum": 83323.96287098527,
+        "ttft_ms_median": 91.88025817275047
+      },
+      "5": {
+        "baseline_passes_lost": 1,
+        "input_tokens": 1334,
+        "new_passes": 1,
+        "nine_b_calls": 2,
+        "output_tokens": 2366,
+        "strict_pass": 9,
+        "total_ms_median": 4846.518133766949,
+        "total_ms_sum": 83323.96287098527,
+        "ttft_ms_median": 91.88025817275047
+      },
+      "6": {
+        "baseline_passes_lost": 1,
+        "input_tokens": 1334,
+        "new_passes": 1,
+        "nine_b_calls": 2,
+        "output_tokens": 2366,
+        "strict_pass": 9,
+        "total_ms_median": 4846.518133766949,
+        "total_ms_sum": 83323.96287098527,
+        "ttft_ms_median": 91.88025817275047
+      },
+      "7": {
+        "baseline_passes_lost": 1,
+        "input_tokens": 1334,
+        "new_passes": 1,
+        "nine_b_calls": 2,
+        "output_tokens": 2366,
+        "strict_pass": 9,
+        "total_ms_median": 4846.518133766949,
+        "total_ms_sum": 83323.96287098527,
+        "ttft_ms_median": 91.88025817275047
+      },
+      "8": {
+        "baseline_passes_lost": 1,
+        "input_tokens": 1334,
+        "new_passes": 1,
+        "nine_b_calls": 2,
+        "output_tokens": 2366,
+        "strict_pass": 9,
+        "total_ms_median": 4846.518133766949,
+        "total_ms_sum": 83323.96287098527,
+        "ttft_ms_median": 91.88025817275047
+      },
+      "9": {
+        "baseline_passes_lost": 1,
+        "input_tokens": 1334,
+        "new_passes": 1,
+        "nine_b_calls": 2,
+        "output_tokens": 2366,
+        "strict_pass": 9,
+        "total_ms_median": 4846.518133766949,
+        "total_ms_sum": 83323.96287098527,
+        "ttft_ms_median": 91.88025817275047
+      }
+    },
+    "maximum_quality_passes": 10,
+    "requests": 12,
+    "source_rule": {
+      "baseline_passes_lost": 1,
+      "input_tokens": 1334,
+      "new_passes": 1,
+      "nine_b_calls": 8,
+      "output_tokens": 2509,
+      "strict_pass": 9,
+      "total_ms_median": 6383.645708672702,
+      "total_ms_sum": 88525.16152337193,
+      "ttft_ms_median": 92.96439215540886
+    }
+  },
+  "scope": "retrospective oracle allocations on 12 public screening requests; no new model generation",
+  "serial_run_wall_seconds": 330.0829220470041,
+  "source_sha256": {
+    "outcomes.jsonl": "4482d9e7fb65e7db5a4e3d33fe5156e415b52372c67e80ef413238267cf4e35c",
+    "plan.json": "13ffaea9c0eb6f6ff28d3d0d3cb16cb01444b7f53236d82fbc6c5e33de771aa3",
+    "run.json": "fa229459046225485e0b8210c1486f387697373c78adb0a0a59034a807dd6203"
+  }
+}

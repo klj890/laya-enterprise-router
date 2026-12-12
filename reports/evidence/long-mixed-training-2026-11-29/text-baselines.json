@@ -1,0 +1,4443 @@
+{
+  "scope": "train-only multinomial Naive Bayes with Laplace smoothing; validation-only metrics",
+  "device": "cpu",
+  "feature": "normalized character bi- and trigrams across complete state",
+  "counts": {
+    "train": 2130,
+    "validation": 610
+  },
+  "input_sha256": {
+    "train": "26e2cbf8d763114f870320b4ebd6ac55a8622a79918361cc97194dfce8f92cf9",
+    "validation": "39b320d8137d30c87a77183d3bd132c88835652db6d8cc7347c8b46586f705f3"
+  },
+  "results": {
+    "keyword": {
+      "n": 610,
+      "accuracy": 0.3295081967213115,
+      "macro_f1": 0.1652281134401973,
+      "class_metrics": {
+        "retrieve": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 206
+        },
+        "skip": {
+          "precision": 0.3295081967213115,
+          "recall": 1.0,
+          "f1": 0.49568434032059194,
+          "support": 201
+        },
+        "clarify": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 203
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          206,
+          0
+        ],
+        [
+          0,
+          201,
+          0
+        ],
+        [
+          0,
+          203,
+          0
+        ]
+      ],
+      "confusion_order": [
+        "retrieve",
+        "skip",
+        "clarify"
+      ],
+      "confusion_rows": "actual",
+      "confusion_columns": "predicted"
+    },
+    "char_nb": {
+      "n": 610,
+      "accuracy": 0.9622950819672131,
+      "macro_f1": 0.9623365953629154,
+      "class_metrics": {
+        "retrieve": {
+          "precision": 0.9950738916256158,
+          "recall": 0.9805825242718447,
+          "f1": 0.9877750611246944,
+          "support": 206
+        },
+        "skip": {
+          "precision": 0.9009009009009009,
+          "recall": 0.9950248756218906,
+          "f1": 0.9456264775413711,
+          "support": 201
+        },
+        "clarify": {
+          "precision": 1.0,
+          "recall": 0.9113300492610837,
+          "f1": 0.9536082474226805,
+          "support": 203
+        }
+      },
+      "confusion_matrix": [
+        [
+          202,
+          4,
+          0
+        ],
+        [
+          1,
+          200,
+          0
+        ],
+        [
+          0,
+          18,
+          185
+        ]
+      ],
+      "confusion_order": [
+        "retrieve",
+        "skip",
+        "clarify"
+      ],
+      "confusion_rows": "actual",
+      "confusion_columns": "predicted"
+    },
+    "char_linear": {
+      "n": 610,
+      "accuracy": 0.460655737704918,
+      "macro_f1": 0.47090344849624355,
+      "class_metrics": {
+        "retrieve": {
+          "precision": 0.8497109826589595,
+          "recall": 0.7135922330097088,
+          "f1": 0.7757255936675461,
+          "support": 206
+        },
+        "skip": {
+          "precision": 0.32286995515695066,
+          "recall": 0.3582089552238806,
+          "f1": 0.33962264150943394,
+          "support": 201
+        },
+        "clarify": {
+          "precision": 0.2897196261682243,
+          "recall": 0.3054187192118227,
+          "f1": 0.29736211031175064,
+          "support": 203
+        }
+      },
+      "confusion_matrix": [
+        [
+          147,
+          15,
+          44
+        ],
+        [
+          21,
+          72,
+          108
+        ],
+        [
+          5,
+          136,
+          62
+        ]
+      ],
+      "confusion_order": [
+        "retrieve",
+        "skip",
+        "clarify"
+      ],
+      "confusion_rows": "actual",
+      "confusion_columns": "predicted"
+    }
+  },
+  "predictions": [
+    {
+      "id": "v3-validation-technical-family-000-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-000-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-000-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-technical-family-001-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-001-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-001-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-technical-family-002-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-002-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-002-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-technical-family-003-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-003-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-003-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-004-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-004-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-004-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-technical-family-005-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-005-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-005-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-006-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-006-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-006-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-technical-family-007-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-007-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-007-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-technical-family-008-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-008-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-technical-family-008-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-technical-family-009-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-009-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-009-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-technical-family-010-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-010-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-010-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-technical-family-011-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-011-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-011-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-technical-family-012-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-012-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-012-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-technical-family-013-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-013-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-013-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-technical-family-014-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-014-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-014-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-technical-family-015-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-015-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-015-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-016-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-016-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-016-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-technical-family-017-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-017-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-017-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-018-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-018-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-technical-family-018-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-technical-family-019-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-019-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-technical-family-019-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-operations-family-000-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-000-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-000-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-operations-family-001-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-001-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-001-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-operations-family-002-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-002-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-002-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-operations-family-003-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-003-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-003-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-004-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-004-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-004-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-operations-family-005-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-005-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-005-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-006-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-006-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-006-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-operations-family-007-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-007-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-007-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-operations-family-008-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-008-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-008-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-operations-family-009-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-009-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-009-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-010-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-010-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-010-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-operations-family-011-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-011-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-011-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-012-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-012-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-012-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-operations-family-013-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-013-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-013-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-operations-family-014-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-014-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-014-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-operations-family-015-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-015-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-015-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-operations-family-016-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-016-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-016-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-operations-family-017-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-017-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-017-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-018-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-018-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-operations-family-018-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-operations-family-019-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-019-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-operations-family-019-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-business-family-000-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-000-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-000-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-001-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-001-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-001-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-business-family-002-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-002-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-002-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-business-family-003-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-003-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-003-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-004-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-004-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-004-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-business-family-005-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-005-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-005-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-006-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-006-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-006-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-business-family-007-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-007-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-007-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-business-family-008-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-008-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-008-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-business-family-009-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-009-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-009-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-business-family-010-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-010-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-010-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-011-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-011-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-011-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-012-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-012-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-012-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-013-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-013-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-013-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-business-family-014-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-014-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-014-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-business-family-015-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-015-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-015-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-016-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-016-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-016-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-business-family-017-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-017-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-017-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-018-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-018-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-018-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-business-family-019-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-019-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-business-family-019-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-general-family-000-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-000-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-000-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-general-family-001-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-001-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-001-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-general-family-002-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-002-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-002-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-general-family-003-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-003-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-003-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-general-family-004-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-004-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-004-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-005-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-005-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-005-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-006-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-006-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-006-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-general-family-007-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-007-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-007-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-general-family-008-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-008-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-008-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-general-family-009-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-009-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-009-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-general-family-010-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-010-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-010-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-general-family-011-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-011-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-011-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-general-family-012-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-012-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-012-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-013-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-013-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-013-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-general-family-014-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-014-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-014-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-general-family-015-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-015-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-015-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-general-family-016-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-016-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-016-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-validation-general-family-017-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-017-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-017-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-018-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-018-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-018-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-validation-general-family-019-retrieve",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-019-skip",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-validation-general-family-019-clarify",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-000:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-000:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-001:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-001:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-001:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-001:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-002:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-002:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-002:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-002:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-002:subtask-5",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-002:subtask-6",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-002:subtask-7",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-002:subtask-8",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-003:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-003:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-004:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-004:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-004:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-004:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-005:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-005:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-005:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-005:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-005:subtask-5",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-005:subtask-6",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-005:subtask-7",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-005:subtask-8",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-006:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-006:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-007:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-007:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-007:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-007:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-008:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-008:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-008:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-008:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-008:subtask-5",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-008:subtask-6",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-008:subtask-7",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-008:subtask-8",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-009:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-009:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-010:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-010:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-010:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-010:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-011:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-011:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-011:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-011:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-011:subtask-5",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-011:subtask-6",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-011:subtask-7",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-011:subtask-8",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-012:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-012:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-013:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-013:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-013:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-013:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-014:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-014:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-014:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-014:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-014:subtask-5",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-014:subtask-6",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-014:subtask-7",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-014:subtask-8",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-015:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-015:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-016:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-016:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-016:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-016:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-017:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-017:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-017:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-017:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-017:subtask-5",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-017:subtask-6",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-017:subtask-7",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-017:subtask-8",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-018:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-018:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-019:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-019:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-019:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-019:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-020:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-020:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-020:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-020:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-020:subtask-5",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-020:subtask-6",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-020:subtask-7",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-020:subtask-8",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-021:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-021:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-022:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-022:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-022:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-022:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-023:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-023:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-023:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-023:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-023:subtask-5",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-023:subtask-6",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-023:subtask-7",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-023:subtask-8",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-024:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-024:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-025:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-025:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-025:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-025:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-026:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-026:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-026:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-026:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-026:subtask-5",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-026:subtask-6",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-026:subtask-7",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-026:subtask-8",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-027:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-027:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-028:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-028:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-028:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-028:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-029:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-029:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-029:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-029:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-029:subtask-5",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-029:subtask-6",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-029:subtask-7",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-029:subtask-8",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-030:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-030:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-031:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-031:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-031:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-031:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-032:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-032:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-032:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-032:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-032:subtask-5",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-032:subtask-6",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-032:subtask-7",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-032:subtask-8",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-033:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-033:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-034:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-034:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-034:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-034:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-035:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-035:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-035:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-035:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-035:subtask-5",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-035:subtask-6",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-035:subtask-7",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-035:subtask-8",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-036:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-036:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-037:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-037:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-037:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-037:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-038:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-038:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-038:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-038:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-038:subtask-5",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-038:subtask-6",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-038:subtask-7",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-038:subtask-8",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-039:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-039:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-040:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-040:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-040:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-040:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-041:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-041:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-041:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-041:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-041:subtask-5",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-041:subtask-6",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-041:subtask-7",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-041:subtask-8",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-042:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-042:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-043:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-043:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-043:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-043:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-044:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-044:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-044:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-044:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-044:subtask-5",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-044:subtask-6",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-044:subtask-7",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-044:subtask-8",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-045:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-045:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-046:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-046:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-046:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-046:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-047:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-047:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-047:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-047:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-047:subtask-5",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-047:subtask-6",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-047:subtask-7",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-047:subtask-8",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-048:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-048:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-049:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-049:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-049:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-049:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-050:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-050:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-050:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-050:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-050:subtask-5",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-050:subtask-6",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-050:subtask-7",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-050:subtask-8",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-051:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-051:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-052:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-052:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-052:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-052:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-053:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-053:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-053:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-053:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-053:subtask-5",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-053:subtask-6",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-053:subtask-7",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-053:subtask-8",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-054:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-054:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-055:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-055:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-055:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-055:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-056:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-056:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-056:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-056:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-056:subtask-5",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-056:subtask-6",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-056:subtask-7",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-056:subtask-8",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-057:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-057:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-058:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-058:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-058:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-058:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-059:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-059:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-059:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-059:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-059:subtask-5",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-059:subtask-6",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-059:subtask-7",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-059:subtask-8",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-060:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-060:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-061:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-061:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-061:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-061:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-062:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-062:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-062:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-062:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-062:subtask-5",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-062:subtask-6",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-062:subtask-7",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-062:subtask-8",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-063:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-063:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-064:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-064:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-064:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-064:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-065:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-065:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-065:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-065:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-065:subtask-5",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-065:subtask-6",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-065:subtask-7",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-065:subtask-8",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-066:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-066:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-067:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-067:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-067:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-067:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-068:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-068:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-068:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-068:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-068:subtask-5",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-068:subtask-6",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-068:subtask-7",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-068:subtask-8",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-069:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-069:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-070:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-070:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-070:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-070:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-071:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-071:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-071:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-071:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-071:subtask-5",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-071:subtask-6",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-071:subtask-7",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-071:subtask-8",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-072:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-072:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-073:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-073:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-073:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-073:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-074:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-074:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-074:subtask-3",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-074:subtask-4",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-074:subtask-5",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-074:subtask-6",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-074:subtask-7",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-074:subtask-8",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-075:subtask-1",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-075:subtask-2",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-076:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-076:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-076:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-076:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-077:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-077:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-077:subtask-3",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-077:subtask-4",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-077:subtask-5",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-077:subtask-6",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-077:subtask-7",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-077:subtask-8",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-078:subtask-1",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-078:subtask-2",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-079:subtask-1",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    },
+    {
+      "id": "v3-long-validation-079:subtask-2",
+      "gold": "skip",
+      "keyword": "skip",
+      "char_nb": "skip",
+      "char_linear": "clarify"
+    },
+    {
+      "id": "v3-long-validation-079:subtask-3",
+      "gold": "clarify",
+      "keyword": "skip",
+      "char_nb": "clarify",
+      "char_linear": "skip"
+    },
+    {
+      "id": "v3-long-validation-079:subtask-4",
+      "gold": "retrieve",
+      "keyword": "skip",
+      "char_nb": "retrieve",
+      "char_linear": "retrieve"
+    }
+  ],
+  "linear_fit": {
+    "features": 4096,
+    "idf_split": "train",
+    "seed": 42,
+    "steps": 100,
+    "learning_rate": 0.03,
+    "adamw_weight_decay": 0.01,
+    "torch_threads": 2
+  }
+}

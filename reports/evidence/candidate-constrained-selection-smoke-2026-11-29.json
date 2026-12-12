@@ -1,0 +1,41 @@
+{
+  "scope": "synthetic selector smoke; no target estimates or inference",
+  "thresholds": {
+    "quality_min": 0.9,
+    "critical_max": 0.01,
+    "latency_max_ms": 100,
+    "currency": "USD"
+  },
+  "results": {
+    "admissible_cost_order": {
+      "action": "select",
+      "candidate_config_id": "synthetic_low",
+      "eligible_count": 2,
+      "rejected": {}
+    },
+    "new_cost_quote_no_quality_change": {
+      "action": "select",
+      "candidate_config_id": "synthetic_high",
+      "eligible_count": 2,
+      "rejected": {}
+    },
+    "lower_cost_fails_quality": {
+      "action": "select",
+      "candidate_config_id": "synthetic_high",
+      "eligible_count": 1,
+      "rejected": {
+        "quality_below_minimum": 1
+      }
+    },
+    "no_measured_price": {
+      "action": "abstain",
+      "candidate_config_id": null,
+      "eligible_count": 0,
+      "rejected": {
+        "missing_estimate": 1
+      }
+    }
+  },
+  "training_ready": false,
+  "execution_authorized": false
+}

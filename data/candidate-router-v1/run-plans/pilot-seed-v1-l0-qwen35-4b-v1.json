@@ -1,0 +1,40 @@
+{
+  "schema_version": "local-candidate-run-plan-v1",
+  "run_id": "pilot-seed-v1-l0-qwen35-4b-v1",
+  "status": "frozen_before_execution",
+  "candidate_config_id": "l0-qwen35-4b-bf16-nonthinking",
+  "model_id": "Qwen/Qwen3.5-4B",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "transformers_commit": "a73a2ba70af1d0c4998555ac4e9a79a6210f1ccf",
+  "device": "NVIDIA A100-PCIE-40GB",
+  "precision": "bfloat16",
+  "request_scope": "pilot-seed-v1 train and validation, 60 requests",
+  "request_count": 60,
+  "repeat_count": 1,
+  "generation": {
+    "enable_thinking": false,
+    "max_new_tokens": 128,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "seed": 20260929
+  },
+  "budget": {
+    "max_wall_seconds": 1200,
+    "max_generated_tokens": 7680,
+    "retry_count": 0,
+    "hourly_price": null,
+    "currency": null
+  },
+  "stop_conditions": [
+    "any frozen seed audit failure",
+    "two same-class execution anomalies in the first ten requests",
+    "more than ten percent timeout, OOM, truncation or execution errors after thirty attempts",
+    "wall clock reaches 1200 seconds",
+    "any output artifact hash or request identity mismatch"
+  ],
+  "evidence_scope": "single-candidate seed feasibility, not router training or independent test",
+  "paid_api_calls": 0
+}

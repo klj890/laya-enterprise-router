@@ -1,0 +1,28 @@
+{
+  "study": "context-coverage",
+  "start": "2026-12-12T14:56:39.456+08:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/audit_context_coverage.py",
+    "--output",
+    "reports/evidence/context-replay-2026-12-12/context-coverage.json"
+  ],
+  "cwd": "repository root",
+  "env": {
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "original_sha256": "a808e7b2968229c374e37b59084f45769311a67317d149d17daab601bf11b5b5",
+  "plan_sha256": "0f9c12f2787240ea208b05808468fbae29d118b1ffb61f0ee6123ba223f71aed",
+  "code_sha256": "4cef3da4a18267ea69c782b561608375a9f474ad510e9e94a0a9d65f95d9a366",
+  "returncode": 0,
+  "stdout": "short 1200 400 [0, 264, 0, 0] {'families': 0, 'rows': 0, 'executions': Counter()}\nlong 930 200 [0, 140, 0, 0] {'families': 0, 'rows': 0, 'executions': Counter()}\ncontexts 108 42 [42, 0, 0, 0] {'families': 0, 'rows': 0, 'executions': Counter()}\nbinding 384 32 [32, 32, 32, 32] {'families': 32, 'rows': 256, 'executions': Counter({'direct': 128, 'retrieve': 128})}\n",
+  "stderr": "",
+  "process_seconds": 3.643539040998803,
+  "replay_sha256": "a808e7b2968229c374e37b59084f45769311a67317d149d17daab601bf11b5b5",
+  "verified_prediction_rows": 0,
+  "matched_except_timing": true,
+  "finish": "2026-12-12T14:56:43.101+08:00"
+}

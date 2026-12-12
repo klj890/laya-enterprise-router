@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "provenance",
+    "request_count",
+    "family_count",
+    "partition_counts",
+    "family_counts",
+    "lane_counts",
+    "partition_lane_counts",
+    "files",
+    "schemas",
+    "protocol_source_sha256",
+    "verifier_source_sha256",
+    "data_ready",
+    "execution_ready",
+    "training_ready",
+    "outcome_count",
+    "input_max_tokens_recommended",
+    "seed_max_new_tokens_recommended",
+    "standard_max_new_tokens_recommended",
+    "remaining_gates",
+    "scope",
+    "input_policy"
+  ],
+  "properties": {
+    "schemas": {
+      "type": "object",
+      "minProperties": 5,
+      "maxProperties": 5,
+      "required": ["pilot-request.schema.json", "fixture.schema.json", "rubric.schema.json", "verifier.schema.json", "pilot-manifest.schema.json"],
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "sha256", "schema_version"],
+        "properties": {
+          "path": {"type": "string", "pattern": "^schemas/candidate-router/[a-z-]+\\.schema\\.json$"},
+          "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "schema_version": {"const": "pilot-seed-v1"}
+        }
+      }
+    },
+    "schema_version": {
+      "const": "pilot-seed-v1"
+    },
+    "provenance": {
+      "const": "ai_synthetic"
+    },
+    "request_count": {
+      "const": 60
+    },
+    "family_count": {
+      "const": 15
+    },
+    "partition_counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "train",
+        "validation"
+      ],
+      "properties": {
+        "train": {
+          "const": 48
+        },
+        "validation": {
+          "const": 12
+        }
+      }
+    },
+    "family_counts": {
+      "type": "object",
+      "minProperties": 15,
+      "maxProperties": 15,
+      "additionalProperties": {
+        "const": 4
+      }
+    },
+    "lane_counts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "partition_lane_counts": {
+      "type": "object"
+    },
+    "files": {
+      "type": "object",
+      "minProperties": 5,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      }
+    },
+    "protocol_source_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "verifier_source_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "data_ready": {
+      "type": "boolean"
+    },
+    "execution_ready": {
+      "const": false
+    },
+    "training_ready": {
+      "const": false
+    },
+    "outcome_count": {
+      "const": 0
+    },
+    "input_max_tokens_recommended": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "seed_max_new_tokens_recommended": {
+      "const": 128
+    },
+    "standard_max_new_tokens_recommended": {
+      "const": 256
+    },
+    "remaining_gates": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "scope": {
+      "type": "string"
+    },
+    "input_policy": {
+      "const": "generated_in_memory_no_existing_partition_reads"
+    }
+  }
+}

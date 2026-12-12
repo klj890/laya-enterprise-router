@@ -1,0 +1,177 @@
+#!/usr/bin/env python3
+"""Execute one frozen local candidate over pilot-seed-v1 with hard stop gates."""
+from __future__ import annotations
+
+import argparse
+from collections import Counter
+import hashlib
+import json
+from pathlib import Path
+import platform
+import time
+
+import torch
+import transformers
+from transformers import AutoModelForCausalLM, AutoTokenizer
+
+from enterprise_router.pilot_protocol import audit_frozen_seed
+from enterprise_router.pilot_verifiers import verify_output
+
+
+def digest(value) -> str:
+    return hashlib.sha256(json.dumps(value, ensure_ascii=False, sort_keys=True,
+                                     separators=(",", ":")).encode()).hexdigest()
+
+
+def read_jsonl(path: Path) -> list[dict]:
+    return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+
+
+def atomic_json(path: Path, value: dict) -> None:
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    temporary.write_text(json.dumps(value, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+    temporary.replace(path)
+
+
+def args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--seed", type=Path, required=True)
+    parser.add_argument("--schemas", type=Path, required=True)
+    parser.add_argument("--run-plan", type=Path, required=True)
+    parser.add_argument("--model-path", type=Path, required=True)
+    parser.add_argument("--output", type=Path, required=True)
+    return parser.parse_args()
+
+
+def main() -> None:
+    config = args()
+    plan = json.loads(config.run_plan.read_text(encoding="utf-8"))
+    seed_manifest = audit_frozen_seed(config.seed, config.schemas)
+    if seed_manifest["request_count"] != plan["request_count"] or plan["repeat_count"] != 1:
+        raise ValueError("run plan disagrees with frozen seed")
+    if config.output.exists() and any(config.output.iterdir()):
+        raise ValueError("output directory must be empty")
+    config.output.mkdir(parents=True, exist_ok=True)
+    rows = read_jsonl(config.seed / "requests" / "train.jsonl") + read_jsonl(config.seed / "requests" / "validation.jsonl")
+    verifiers = {row["verifier_id"]: row for row in read_jsonl(config.seed / "verifiers.jsonl")}
+    generation = plan["generation"]
+    started_wall = time.time()
+    started = time.perf_counter()
+    torch.manual_seed(generation["seed"])
+    torch.cuda.manual_seed_all(generation["seed"])
+    torch.cuda.reset_peak_memory_stats()
+
+    load_started = time.perf_counter()
+    tokenizer = AutoTokenizer.from_pretrained(config.model_path, local_files_only=True)
+    model = AutoModelForCausalLM.from_pretrained(config.model_path, local_files_only=True,
+                                                  dtype=torch.bfloat16, device_map="cuda").eval()
+    torch.cuda.synchronize()
+    load_seconds = time.perf_counter() - load_started
+    metadata = {
+        "schema_version": "local-candidate-seed-run-v1",
+        "run_plan": plan,
+        "run_plan_sha256": hashlib.sha256(config.run_plan.read_bytes()).hexdigest(),
+        "seed_manifest_sha256": hashlib.sha256((config.seed / "manifest.json").read_bytes()).hexdigest(),
+        "started_unix": started_wall,
+        "runtime": {"hostname": platform.node(), "python": platform.python_version(),
+                    "torch": torch.__version__, "torch_cuda": torch.version.cuda,
+                    "transformers": transformers.__version__, "device": torch.cuda.get_device_name(0),
+                    "precision": "bfloat16", "load_seconds": load_seconds},
+        "status": "running", "attempted": 0, "completed": 0,
+    }
+    atomic_json(config.output / "run.json", metadata)
+    outcomes_path = config.output / "outcomes.jsonl"
+    anomalies = Counter()
+    status_counts = Counter()
+    verification_counts = Counter()
+
+    with outcomes_path.open("x", encoding="utf-8") as output:
+        for index, row in enumerate(rows):
+            if time.perf_counter() - started >= plan["budget"]["max_wall_seconds"]:
+                metadata["status"] = "stopped_wall_budget"
+                break
+            prompt = tokenizer.apply_chat_template(row["state"], tokenize=False,
+                                                   add_generation_prompt=True, enable_thinking=False)
+            inputs = tokenizer(prompt, return_tensors="pt", add_special_tokens=False).to("cuda")
+            torch.cuda.reset_peak_memory_stats()
+            torch.cuda.synchronize()
+            request_started = time.perf_counter()
+            execution_status, error = "succeeded", None
+            try:
+                with torch.inference_mode():
+                    generated = model.generate(
+                        **inputs,
+                        max_new_tokens=generation["max_new_tokens"],
+                        do_sample=generation["do_sample"],
+                        temperature=generation["temperature"],
+                        top_p=generation["top_p"], top_k=generation["top_k"],
+                        repetition_penalty=generation["repetition_penalty"], use_cache=True,
+                    )
+                torch.cuda.synchronize()
+                completion_ids = generated[0, inputs["input_ids"].shape[1]:]
+                output_text = tokenizer.decode(completion_ids, skip_special_tokens=True)
+                eos = tokenizer.eos_token_id
+                eos_ids = set(eos if isinstance(eos, list) else [eos])
+                truncated = len(completion_ids) >= generation["max_new_tokens"] and (
+                    not len(completion_ids) or int(completion_ids[-1]) not in eos_ids)
+                finish_reason = "length" if truncated else "stop"
+                verification = verify_output(output_text, verifiers[row["verifier_id"]], truncated=truncated)
+            except torch.cuda.OutOfMemoryError as exc:
+                torch.cuda.empty_cache()
+                execution_status, error, output_text, completion_ids = "oom", type(exc).__name__, None, []
+                truncated, finish_reason = False, "error"
+                verification = {"status": "needs_review", "reason": "execution_oom"}
+            except Exception as exc:  # retained as an observed execution result; no retry
+                execution_status, error, output_text, completion_ids = "execution_error", type(exc).__name__, None, []
+                truncated, finish_reason = False, "error"
+                verification = {"status": "needs_review", "reason": "execution_error"}
+            elapsed = time.perf_counter() - request_started
+            outcome = {
+                "sequence_index": index, "request_id": row["request_id"],
+                "request_sha256": digest(row), "split": row["split"], "lane": row["lane"],
+                "candidate_config_id": plan["candidate_config_id"], "repeat_id": 0,
+                "status": execution_status, "output": output_text,
+                "finish_reason": finish_reason, "truncated": truncated, "error_type": error,
+                "verification": verification,
+                "usage": {"input_tokens": int(inputs["input_ids"].shape[1]),
+                          "output_tokens": len(completion_ids)},
+                "timing": {"cold_start": index == 0, "time_to_first_token_ms": None,
+                           "end_to_end_ms": elapsed * 1000},
+                "max_memory_allocated_bytes": int(torch.cuda.max_memory_allocated()),
+                "max_memory_reserved_bytes": int(torch.cuda.max_memory_reserved()),
+            }
+            output.write(json.dumps(outcome, ensure_ascii=False, sort_keys=True) + "\n")
+            output.flush()
+            metadata["attempted"] += 1
+            if execution_status == "succeeded":
+                metadata["completed"] += 1
+            status_counts[execution_status] += 1
+            verification_counts[verification["status"]] += 1
+            anomaly = "truncation" if truncated else execution_status if execution_status != "succeeded" else None
+            if anomaly:
+                anomalies[anomaly] += 1
+            if index < 10 and any(count >= 2 for count in anomalies.values()):
+                metadata["status"] = "stopped_early_anomaly"
+                break
+            if index >= 29 and sum(anomalies.values()) / metadata["attempted"] > 0.10:
+                metadata["status"] = "stopped_anomaly_rate"
+                break
+            atomic_json(config.output / "run.json", metadata)
+
+    if metadata["status"] == "running":
+        metadata["status"] = "completed" if metadata["attempted"] == len(rows) else "stopped"
+    metadata.update({"ended_unix": time.time(), "wall_seconds": time.perf_counter() - started,
+                     "status_counts": dict(status_counts),
+                     "verification_counts": dict(verification_counts),
+                     "anomaly_counts": dict(anomalies),
+                     "peak_memory_allocated_bytes": int(torch.cuda.max_memory_allocated()),
+                     "peak_memory_reserved_bytes": int(torch.cuda.max_memory_reserved()),
+                     "paid_api_calls": 0})
+    atomic_json(config.output / "run.json", metadata)
+    print(json.dumps({k: metadata[k] for k in ("status", "attempted", "completed", "wall_seconds",
+                                               "status_counts", "verification_counts", "anomaly_counts")},
+                     ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

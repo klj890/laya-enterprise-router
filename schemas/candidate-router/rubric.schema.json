@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "rubric_id",
+    "request_id",
+    "expected",
+    "critical_failures",
+    "scoring"
+  ],
+  "properties": {
+    "rubric_id": {
+      "type": "string"
+    },
+    "request_id": {
+      "type": "string"
+    },
+    "expected": {
+      "type": "object"
+    },
+    "critical_failures": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "scoring": {
+      "const": "binary_exact"
+    }
+  }
+}

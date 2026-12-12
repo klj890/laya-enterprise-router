@@ -1,0 +1,354 @@
+{
+  "scope": "synthetic calibration and model-score fixtures only",
+  "frozen_policy": {
+    "policy_version": 1,
+    "deployment_ready": false,
+    "protocol": {
+      "model_sha256": "dc46b43d550c8f02d8425911ad17f1332ec420349a86c47f4ac952e217108b89",
+      "risk_max": 0.08,
+      "coverage_min": 0.55,
+      "familywise_alpha": 0.05
+    },
+    "calibrator": {
+      "mean": 1.0439166666666666,
+      "scale": 0.7581537836891815,
+      "slope": 2.25,
+      "intercept": 2.7594926215820137
+    },
+    "threshold": 0.4,
+    "fit_sha256": "abd8925fc488687217bdacec42ae6a560ec3f42f784eec50f24225590dafe55c",
+    "fit_requests": 240,
+    "fit_metrics": {
+      "raw_sigmoid": {
+        "scored": 240,
+        "nll": 0.35182909730834894,
+        "brier": 0.09974306727509354,
+        "ece_10": 0.15689497776999203
+      },
+      "calibrated": {
+        "scored": 240,
+        "nll": 0.23747566484101554,
+        "brier": 0.07541020486903185,
+        "ece_10": 0.008558875444744162
+      }
+    },
+    "fit_curve": [
+      {
+        "threshold": 0.0,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 38,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 240,
+        "known_accepted_failures": 50
+      },
+      {
+        "threshold": 0.05,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 38,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 240,
+        "known_accepted_failures": 50
+      },
+      {
+        "threshold": 0.1,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 38,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 240,
+        "known_accepted_failures": 50
+      },
+      {
+        "threshold": 0.15,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 38,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 240,
+        "known_accepted_failures": 50
+      },
+      {
+        "threshold": 0.2,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 38,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 240,
+        "known_accepted_failures": 50
+      },
+      {
+        "threshold": 0.25,
+        "groups": 120,
+        "covered_groups": 120,
+        "groups_with_failure": 38,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 240,
+        "known_accepted_failures": 50
+      },
+      {
+        "threshold": 0.3,
+        "groups": 120,
+        "covered_groups": 114,
+        "groups_with_failure": 32,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 228,
+        "known_accepted_failures": 42
+      },
+      {
+        "threshold": 0.35,
+        "groups": 120,
+        "covered_groups": 99,
+        "groups_with_failure": 17,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 198,
+        "known_accepted_failures": 22
+      },
+      {
+        "threshold": 0.4,
+        "groups": 120,
+        "covered_groups": 89,
+        "groups_with_failure": 7,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 178,
+        "known_accepted_failures": 9
+      },
+      {
+        "threshold": 0.45,
+        "groups": 120,
+        "covered_groups": 84,
+        "groups_with_failure": 2,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 168,
+        "known_accepted_failures": 2
+      },
+      {
+        "threshold": 0.5,
+        "groups": 120,
+        "covered_groups": 84,
+        "groups_with_failure": 2,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 168,
+        "known_accepted_failures": 2
+      },
+      {
+        "threshold": 0.55,
+        "groups": 120,
+        "covered_groups": 84,
+        "groups_with_failure": 2,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 168,
+        "known_accepted_failures": 2
+      },
+      {
+        "threshold": 0.6,
+        "groups": 120,
+        "covered_groups": 84,
+        "groups_with_failure": 2,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 168,
+        "known_accepted_failures": 2
+      },
+      {
+        "threshold": 0.65,
+        "groups": 120,
+        "covered_groups": 84,
+        "groups_with_failure": 2,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 168,
+        "known_accepted_failures": 2
+      },
+      {
+        "threshold": 0.7,
+        "groups": 120,
+        "covered_groups": 84,
+        "groups_with_failure": 2,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 168,
+        "known_accepted_failures": 2
+      },
+      {
+        "threshold": 0.75,
+        "groups": 120,
+        "covered_groups": 84,
+        "groups_with_failure": 2,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 168,
+        "known_accepted_failures": 2
+      },
+      {
+        "threshold": 0.8,
+        "groups": 120,
+        "covered_groups": 84,
+        "groups_with_failure": 2,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 168,
+        "known_accepted_failures": 2
+      },
+      {
+        "threshold": 0.85,
+        "groups": 120,
+        "covered_groups": 84,
+        "groups_with_failure": 2,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 168,
+        "known_accepted_failures": 2
+      },
+      {
+        "threshold": 0.9,
+        "groups": 120,
+        "covered_groups": 84,
+        "groups_with_failure": 2,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 168,
+        "known_accepted_failures": 2
+      },
+      {
+        "threshold": 0.95,
+        "groups": 120,
+        "covered_groups": 84,
+        "groups_with_failure": 2,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 168,
+        "known_accepted_failures": 2
+      },
+      {
+        "threshold": 1.0,
+        "groups": 120,
+        "covered_groups": 0,
+        "groups_with_failure": 0,
+        "groups_with_unknown_outcome": 0,
+        "accepted_requests": 0,
+        "known_accepted_failures": 0
+      }
+    ]
+  },
+  "policy_sha256": "816812b9773573abc12535046bdfd7cce5a608357830930a1e742826d7494f4c",
+  "certification": {
+    "complete_low_risk": {
+      "status": "passed",
+      "policy_sha256": "816812b9773573abc12535046bdfd7cce5a608357830930a1e742826d7494f4c",
+      "cert_sha256": "14a9bade54d46cba66eb049df69d2e75e7ec3831cd5b618414ba145fea3c90a7",
+      "threshold": 0.4,
+      "groups": 120,
+      "covered_groups": 89,
+      "groups_with_failure": 0,
+      "groups_with_unknown_outcome": 0,
+      "accepted_requests": 178,
+      "known_accepted_failures": 0,
+      "requests": 240,
+      "request_coverage": 0.7416666666666667,
+      "covered_group_risk_upper": 0.04060085754963183,
+      "group_coverage_lower": 0.6537905952887394,
+      "one_sided_alpha_per_bound": 0.025,
+      "cert_metrics": {
+        "raw_sigmoid": {
+          "scored": 240,
+          "nll": 0.3395790973083489,
+          "brier": 0.09464364546624546,
+          "ece_10": 0.13606164443665875
+        },
+        "calibrated": {
+          "scored": 240,
+          "nll": 0.21381750591575754,
+          "brier": 0.07304329730046047,
+          "ece_10": 0.03757474268184638
+        }
+      }
+    },
+    "point_below_risk_limit": {
+      "status": "failed",
+      "policy_sha256": "816812b9773573abc12535046bdfd7cce5a608357830930a1e742826d7494f4c",
+      "cert_sha256": "e881dd49dfcabd0578d3831a96a56617e803ab36e7331539d4e46ec55cc7135e",
+      "threshold": 0.4,
+      "groups": 120,
+      "covered_groups": 89,
+      "groups_with_failure": 5,
+      "groups_with_unknown_outcome": 0,
+      "accepted_requests": 178,
+      "known_accepted_failures": 7,
+      "requests": 240,
+      "request_coverage": 0.7416666666666667,
+      "covered_group_risk_upper": 0.1262527960497285,
+      "group_coverage_lower": 0.6537905952887394,
+      "one_sided_alpha_per_bound": 0.025,
+      "cert_metrics": {
+        "raw_sigmoid": {
+          "scored": 240,
+          "nll": 0.3389957639750156,
+          "brier": 0.09435198852141215,
+          "ece_10": 0.16522831110332536
+        },
+        "calibrated": {
+          "scored": 240,
+          "nll": 0.20221119144593097,
+          "brier": 0.06731552356782225,
+          "ece_10": 0.016892208778077497
+        }
+      }
+    },
+    "verified_excess_risk": {
+      "status": "failed",
+      "policy_sha256": "816812b9773573abc12535046bdfd7cce5a608357830930a1e742826d7494f4c",
+      "cert_sha256": "0c5c2cf8b41ce0764d420181f9291f82ac063b6a020dc42d9dfe9be49153562a",
+      "threshold": 0.4,
+      "groups": 120,
+      "covered_groups": 89,
+      "groups_with_failure": 17,
+      "groups_with_unknown_outcome": 0,
+      "accepted_requests": 178,
+      "known_accepted_failures": 19,
+      "requests": 240,
+      "request_coverage": 0.7416666666666667,
+      "covered_group_risk_upper": 0.2881176857362656,
+      "group_coverage_lower": 0.6537905952887394,
+      "one_sided_alpha_per_bound": 0.025,
+      "cert_metrics": {
+        "raw_sigmoid": {
+          "scored": 240,
+          "nll": 0.4157457639750156,
+          "brier": 0.12662185571072848,
+          "ece_10": 0.11522831110332539
+        },
+        "calibrated": {
+          "scored": 240,
+          "nll": 0.4130560979079076,
+          "brier": 0.11585759876998775,
+          "ece_10": 0.04675058373234178
+        }
+      }
+    },
+    "accepted_missing_outcome": {
+      "status": "insufficient_evidence",
+      "policy_sha256": "816812b9773573abc12535046bdfd7cce5a608357830930a1e742826d7494f4c",
+      "cert_sha256": "dab375b9dc6bb2d4fdf5de3049659b1f7f58121d3c6f24369ad00eacbf9d7514",
+      "threshold": 0.4,
+      "groups": 120,
+      "covered_groups": 89,
+      "groups_with_failure": 5,
+      "groups_with_unknown_outcome": 1,
+      "accepted_requests": 178,
+      "known_accepted_failures": 7,
+      "requests": 240,
+      "request_coverage": 0.7416666666666667,
+      "covered_group_risk_upper": null,
+      "group_coverage_lower": 0.6537905952887394,
+      "one_sided_alpha_per_bound": 0.025,
+      "cert_metrics": {
+        "raw_sigmoid": {
+          "scored": 239,
+          "nll": 0.3395714229122217,
+          "brier": 0.09460752373808741,
+          "ece_10": 0.16515635623845915
+        },
+        "calibrated": {
+          "scored": 239,
+          "nll": 0.20298937290183827,
+          "brier": 0.06759609460530232,
+          "ece_10": 0.01689554482353636
+        }
+      }
+    }
+  }
+}
