@@ -1,0 +1,89 @@
+{
+  "model": "laya",
+  "device": "mps",
+  "code": "c1bdebcab13d4312d15865e3cef7c49a95dc25e825206afbe8cd1a801a320d84",
+  "inputs": "a6c0f574be01133a2e2d82eb2430a825b1c8b7cceb32dffb19b1bc2bdde9f0bb",
+  "schema": "7dcf45a71655f0e2a6b336cf88d701aab79bb7b51090cf05333f27a37950e4ea",
+  "weights": "bcef88d944f676adfe4f53b1d4d570142c36887954466cd3a6bfc94d4bf880d9",
+  "python": "3.13.2",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "start": "2026-12-12T10:33:04.869941+00:00",
+  "status": "ok",
+  "warmup": [
+    {
+      "index": 0,
+      "seconds": 0.3041636660018412,
+      "p": [
+        0.2684939045611677,
+        0.48110589497650297,
+        0.25040020046232936
+      ],
+      "choice": "skip",
+      "tokens": 206,
+      "truncated": false
+    },
+    {
+      "index": 1,
+      "seconds": 0.06680220799898962,
+      "p": [
+        0.07957245528060876,
+        0.37496713362585204,
+        0.5454604110935392
+      ],
+      "choice": "clarify",
+      "tokens": 212,
+      "truncated": false
+    },
+    {
+      "index": 2,
+      "seconds": 0.06324579099964467,
+      "p": [
+        0.14644977886825142,
+        0.40951482681974255,
+        0.44403539431200606
+      ],
+      "choice": "clarify",
+      "tokens": 194,
+      "truncated": false
+    },
+    {
+      "index": 3,
+      "seconds": 0.06222529200022109,
+      "p": [
+        0.6702501970380427,
+        0.14497627943895583,
+        0.18477352352300147
+      ],
+      "choice": "retrieve",
+      "tokens": 199,
+      "truncated": false
+    },
+    {
+      "index": 4,
+      "seconds": 0.06169545800003107,
+      "p": [
+        0.07668643042533534,
+        0.4371613459510213,
+        0.4861522236236434
+      ],
+      "choice": "clarify",
+      "tokens": 197,
+      "truncated": false
+    }
+  ],
+  "completed": 1518,
+  "torch": "2.11.0",
+  "laya": "0.3.21",
+  "precision": "float32",
+  "temperature": 2.5299999713897705,
+  "import_seconds": 0.7943674999987707,
+  "load_seconds": 3.1253251250018366,
+  "sampled_peak": {
+    "rss_max_bytes": 3105488896,
+    "mps_driver": 2253701120,
+    "mps_allocated": 1287637760
+  },
+  "predictions": "6a0c6de9fa08a6565dd755731a452094c9d1839b9223aafac0ab3b4369d687b6",
+  "wall_seconds": 72.12636654199741,
+  "finish": "2026-12-12T10:34:16.996940+00:00"
+}

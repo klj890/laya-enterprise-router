@@ -20,11 +20,12 @@ PLANS = [
     ("context-residual", ("F63", "F64", "F65")),
     ("sibling-relevance", ("F66", "F67")),
     ("context-sources", ("F68", "F69")),
+    ("consumer-decisions", ("F70", "F71", "F72")),
 ]
-EDITIONS = {13: 2, 14: 3, 15: 4, 16: 6, 17: 8, 18: 9, 19: 11, 20: 12, 21: 13, 22: 14, 23: 15}
+EDITIONS = {13: 2, 14: 3, 15: 4, 16: 6, 17: 8, 18: 9, 19: 11, 20: 12, 21: 13, 22: 14, 23: 15, 24: 16}
 
 
-def render(through=23):
+def render(through=24):
     if through not in EDITIONS:
         raise ValueError("Unknown formula edition")
     tex = (ROOT / "reports/mathematical-methods.tex").read_text().rstrip()

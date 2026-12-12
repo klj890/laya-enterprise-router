@@ -1,0 +1,107 @@
+{
+  "model": "flash",
+  "device": "cuda",
+  "code": "c1bdebcab13d4312d15865e3cef7c49a95dc25e825206afbe8cd1a801a320d84",
+  "inputs": "a6c0f574be01133a2e2d82eb2430a825b1c8b7cceb32dffb19b1bc2bdde9f0bb",
+  "schema": "7dcf45a71655f0e2a6b336cf88d701aab79bb7b51090cf05333f27a37950e4ea",
+  "weights": "acfe5d1b0b3d37ca4fe1a6855418908fc55f8c4ab192fcea702799a5493d44a6",
+  "python": "3.13.18",
+  "platform": "Linux-7.0.0-1021-gcp-x86_64-with-glibc2.39",
+  "start": "2026-12-12T10:58:28.362831+00:00",
+  "status": "ok",
+  "warmup": [
+    {
+      "index": 0,
+      "seconds": 0.12153516500006845,
+      "p": [
+        0.8908083270900065,
+        0.01809157832280962,
+        0.09110009458718397
+      ],
+      "choice": "retrieve",
+      "tokens": 261,
+      "truncated": false
+    },
+    {
+      "index": 1,
+      "seconds": 0.11358807700003126,
+      "p": [
+        0.006989592502123447,
+        0.9516208673597729,
+        0.041389540138103684
+      ],
+      "choice": "skip",
+      "tokens": 267,
+      "truncated": false
+    },
+    {
+      "index": 2,
+      "seconds": 0.10068637899985333,
+      "p": [
+        0.34223697348801974,
+        0.14933384973778246,
+        0.5084291767741979
+      ],
+      "choice": "clarify",
+      "tokens": 251,
+      "truncated": false
+    },
+    {
+      "index": 3,
+      "seconds": 0.10074504399995021,
+      "p": [
+        0.9045710223849344,
+        0.007849423593136397,
+        0.08757955402192913
+      ],
+      "choice": "retrieve",
+      "tokens": 252,
+      "truncated": false
+    },
+    {
+      "index": 4,
+      "seconds": 0.10821166300002005,
+      "p": [
+        0.05789353970533072,
+        0.3806262380471078,
+        0.5614802222475616
+      ],
+      "choice": "clarify",
+      "tokens": 252,
+      "truncated": false
+    }
+  ],
+  "completed": 1518,
+  "server_sha256": "c160d7cd2210aecb1410728e1c85ec25e6ae566634fd6c394b6c8d6b96fda6f3",
+  "precision": "IQ4_XS",
+  "command": [
+    "/home/wangtao/r24/engine/bin/llama-server",
+    "-m",
+    "/home/wangtao/r24/flash/d3-flash-Artemis-IQ4_XS.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18873",
+    "-c",
+    "4096",
+    "-ub",
+    "4096",
+    "-b",
+    "4096",
+    "-ngl",
+    "99",
+    "-np",
+    "1",
+    "--cache-ram",
+    "0",
+    "--no-warmup"
+  ],
+  "import_seconds": 0,
+  "load_seconds": 3.6190372430000934,
+  "sampled_peak": {
+    "rss_max_bytes": 31682560
+  },
+  "predictions": "bb52e9069cdc61ee00cedcdf3d7132d7dcf9076a0be5ace113a71a21a13b5947",
+  "wall_seconds": 176.7570683880001,
+  "finish": "2026-12-12T11:01:25.119933+00:00"
+}

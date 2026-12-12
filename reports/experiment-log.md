@@ -1,10 +1,12 @@
 # Laya 研究实验日志
 
+[第 24 轮报告](consumer-decisions-2026-12-12.md) · [实验过程和复现](consumer-decisions-procedure-2026-12-12.md) · [逐次表格](consumer-decisions-tables-2026-12-12.md) · [论文公式 F01–F72](mathematical-methods-r24.tex)
+
 [第 23 轮报告](context-sources-2026-12-12.md) · [第 21、22 轮报告](context-residual-2026-12-12.md) · [论文公式 F01–F69](mathematical-methods-r23.tex) · [研究结论和复现说明](research-closeout-2026-12-12.md)
 
 [第 19、20 轮完整报告](record-alignment-2026-12-12.md) · [九张自动生成的数据表](record-alignment-tables-2026-12-12.md) · [完整 LaTeX 公式 F01–F62](mathematical-methods-r20.tex)
 
-[二十三轮论文证据与公式索引](paper-evidence-2026-12-12.md) · [第十八轮复判预算](historical-budget-2026-12-12.md) · [第十七轮三路决策](three-way-reopening-2026-12-12.md) · [十八轮公式](mathematical-methods-r18.tex)
+[二十四轮论文证据与公式索引](paper-evidence-2026-12-12.md) · [第十八轮复判预算](historical-budget-2026-12-12.md) · [第十七轮三路决策](three-way-reopening-2026-12-12.md) · [十八轮公式](mathematical-methods-r18.tex)
 
 [第十六轮与结构上界](clause-evidence-2026-12-12.md) · [F44–F46](../docs/plans/2026-12-12-clause-evidence.md) · [F47–F48](../docs/plans/2026-12-12-clarification-ceiling.md) · [第十六轮 LaTeX 合集](mathematical-methods-r16.tex)
 
@@ -184,3 +186,13 @@
 - 新增旧训练 96 条后，主对照 C 四格 0→2/8，N 四格在所有组合均为 0/8。自由对话增 5 失 3，独立长整题增 0 失 3。原短检索召回 62→36/80。六项判据通过四项，不启用。
 - 事后按 F27b 做[配对区间](evidence/context-uncertainty-2026-12-12.json)。独立长仅 24 家族不报区间。最终[开发回归](evidence/context-sources-checks-2026-12-12.json) 430 项中排除 27 项，执行 403 项全部通过，未发现封存路径读操作。FastAPI 测试客户端提示 httpx 弃用警告，未改变依赖。真实 run-3 [本机冒烟](evidence/research-handoff-r23-2026-12-12.json)重现检索与澄清。
 - 至此已完成本地合成研究的 23 轮记录。原计划正式准入未达标，后续校准与独立验收保持关闭，未部署。继续使用同一批开发失败选题会放大选择偏差，保留所有失败及其近似改写作为独立评价约束。
+
+## 2026-12-12　第 24 轮　消费级单卡约束下的三路决策
+
+[评分前方案与公式](../docs/plans/2026-12-12-consumer-decisions.md) · [完整执行日志与复现](consumer-decisions-procedure-2026-12-12.md) · [逐配置数据表](consumer-decisions-tables-2026-12-12.md) · [结果与错误样例](consumer-decisions-2026-12-12.md)
+
+**问题**　当模型可以在较低显存内运行时，它能否同时识别应检索、已有材料足够和需要用户澄清三种情况？采用同一份 1,518 条合成开发输入，不补训练样本，不读封存分区。固定状态、动作顺序和评价分母。F70–F72 记录覆盖、严格正确、Brier、NLL、串行延迟和显存余量。另用 F22–F28、F69 和事后 F29。
+
+**过程**　本地 MPS 两次，随后在获授权的单张 L4 上依次跑 Kev、d3、Kev、d3、run-3、run-3。d3 最初一次因缺少 CUDA 日志在预热前中止，保留失败记录，提高日志级别后确认全部层使用 GPU。八次完整运行均无截断和失败，同一配置重复的概率全部一致。云端输入无金标，只在本地评分。19:09:25 确认停机，保留磁盘。
+
+**结果**　按 Laya、Kev、d3 顺序，单卡显存采样峰值为 1.50、1.88、5.25 GiB。短 P95 为 21.68、123.69、112.71 ms，短正确 114、144、216 条，原长整题 3、15、80 道，独立长整题仅 3、5、24 道。d3 的 24 组焦点三联有 20 组始终检索，三者都未完整答对任何一组。即使逐项知道三者中谁正确，独立长也最多通过 45/72，未达标。所有结果限于当前输入和配置。保留默认 run-3，暂不部署或继续做三选一组合，后续优先验证对象唯一性和材料充分性，禁止把失败样本及改写用于训练。

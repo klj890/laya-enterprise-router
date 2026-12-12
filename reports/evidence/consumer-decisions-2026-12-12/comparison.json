@@ -1,0 +1,814 @@
+{
+  "repeats": {
+    "laya-mps": {
+      "n": 1518,
+      "changed": 0,
+      "changed_p": 0,
+      "max_abs_diff": 0.0
+    },
+    "laya-l4": {
+      "n": 1518,
+      "changed": 0,
+      "changed_p": 0,
+      "max_abs_diff": 0.0
+    },
+    "kev-l4": {
+      "n": 1518,
+      "changed": 0,
+      "changed_p": 0,
+      "max_abs_diff": 0.0
+    },
+    "flash-l4": {
+      "n": 1518,
+      "changed": 0,
+      "changed_p": 0,
+      "max_abs_diff": 0.0
+    }
+  },
+  "triples": {
+    "laya-mps": {
+      "total": 128,
+      "correct": 0,
+      "changed": 72
+    },
+    "laya-l4": {
+      "total": 128,
+      "correct": 0,
+      "changed": 72
+    },
+    "kev-l4": {
+      "total": 128,
+      "correct": 0,
+      "changed": 23
+    },
+    "flash-l4": {
+      "total": 128,
+      "correct": 0,
+      "changed": 109
+    }
+  },
+  "pairs": {
+    "laya_to_kev": {
+      "short": {
+        "correct": {
+          "total": 240,
+          "before": 114,
+          "after": 144,
+          "gained": 72,
+          "lost": 42,
+          "interval": {
+            "status": "ok",
+            "clusters": 80,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 30.0,
+            "denominator": 240.0,
+            "estimate": 0.125,
+            "lower": 0.058333333333333334,
+            "upper": 0.19166666666666668,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        },
+        "false_retrieve": {
+          "total": 160,
+          "before": 33,
+          "after": 35,
+          "gained": 25,
+          "lost": 23,
+          "interval": {
+            "status": "ok",
+            "clusters": 80,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 2.0,
+            "denominator": 160.0,
+            "estimate": 0.0125,
+            "lower": -0.08125,
+            "upper": 0.10625,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        }
+      },
+      "long": {
+        "correct": {
+          "total": 370,
+          "before": 165,
+          "after": 218,
+          "gained": 123,
+          "lost": 70,
+          "interval": {
+            "status": "ok",
+            "clusters": 80,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 53.0,
+            "denominator": 370.0,
+            "estimate": 0.14324324324324325,
+            "lower": 0.05101608439986164,
+            "upper": 0.23076923076923078,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        },
+        "whole": {
+          "total": 80,
+          "before": 3,
+          "after": 15,
+          "gained": 15,
+          "lost": 3,
+          "interval": {
+            "status": "ok",
+            "clusters": 80,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 12.0,
+            "denominator": 80.0,
+            "estimate": 0.15,
+            "lower": 0.05,
+            "upper": 0.25,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        }
+      },
+      "binding": {
+        "correct": {
+          "total": 384,
+          "before": 123,
+          "after": 122,
+          "gained": 55,
+          "lost": 56,
+          "interval": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": -1.0,
+            "denominator": 384.0,
+            "estimate": -0.0026041666666666665,
+            "lower": -0.0390625,
+            "upper": 0.036458333333333336,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        }
+      },
+      "free": {
+        "correct": {
+          "total": 64,
+          "before": 27,
+          "after": 32,
+          "gained": 12,
+          "lost": 7,
+          "interval": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 5.0,
+            "denominator": 64.0,
+            "estimate": 0.078125,
+            "lower": -0.046875,
+            "upper": 0.21875,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        }
+      },
+      "independent": {
+        "correct": {
+          "total": 336,
+          "before": 125,
+          "after": 175,
+          "gained": 123,
+          "lost": 73,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 24,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 50.0,
+            "denominator": 336.0,
+            "estimate": 0.1488095238095238,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        },
+        "whole": {
+          "total": 72,
+          "before": 3,
+          "after": 5,
+          "gained": 5,
+          "lost": 3,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 24,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 2.0,
+            "denominator": 72.0,
+            "estimate": 0.027777777777777776,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        }
+      },
+      "direct": {
+        "correct": {
+          "total": 28,
+          "before": 17,
+          "after": 17,
+          "gained": 6,
+          "lost": 6,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 6,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 0.0,
+            "denominator": 28.0,
+            "estimate": 0.0,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        },
+        "whole": {
+          "total": 6,
+          "before": 1,
+          "after": 0,
+          "gained": 0,
+          "lost": 1,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 6,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": -1.0,
+            "denominator": 6.0,
+            "estimate": -0.16666666666666666,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        }
+      },
+      "C_dev": {
+        "correct": {
+          "total": 32,
+          "before": 11,
+          "after": 14,
+          "gained": 9,
+          "lost": 6,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 3.0,
+            "denominator": 32.0,
+            "estimate": 0.09375,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        }
+      },
+      "N_dev": {
+        "correct": {
+          "total": 64,
+          "before": 27,
+          "after": 23,
+          "gained": 9,
+          "lost": 13,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": -4.0,
+            "denominator": 64.0,
+            "estimate": -0.0625,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        }
+      }
+    },
+    "laya_to_flash": {
+      "short": {
+        "correct": {
+          "total": 240,
+          "before": 114,
+          "after": 216,
+          "gained": 116,
+          "lost": 14,
+          "interval": {
+            "status": "ok",
+            "clusters": 80,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 102.0,
+            "denominator": 240.0,
+            "estimate": 0.425,
+            "lower": 0.35833333333333334,
+            "upper": 0.4875,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        },
+        "false_retrieve": {
+          "total": 160,
+          "before": 33,
+          "after": 4,
+          "gained": 4,
+          "lost": 33,
+          "interval": {
+            "status": "ok",
+            "clusters": 80,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": -29.0,
+            "denominator": 160.0,
+            "estimate": -0.18125,
+            "lower": -0.25625,
+            "upper": -0.1125,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        }
+      },
+      "long": {
+        "correct": {
+          "total": 370,
+          "before": 165,
+          "after": 370,
+          "gained": 205,
+          "lost": 0,
+          "interval": {
+            "status": "ok",
+            "clusters": 80,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 205.0,
+            "denominator": 370.0,
+            "estimate": 0.5540540540540541,
+            "lower": 0.5,
+            "upper": 0.6075276631657914,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        },
+        "whole": {
+          "total": 80,
+          "before": 3,
+          "after": 80,
+          "gained": 77,
+          "lost": 0,
+          "interval": {
+            "status": "ok",
+            "clusters": 80,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 77.0,
+            "denominator": 80.0,
+            "estimate": 0.9625,
+            "lower": 0.9125,
+            "upper": 1.0,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        }
+      },
+      "binding": {
+        "correct": {
+          "total": 384,
+          "before": 123,
+          "after": 237,
+          "gained": 132,
+          "lost": 18,
+          "interval": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 114.0,
+            "denominator": 384.0,
+            "estimate": 0.296875,
+            "lower": 0.2421875,
+            "upper": 0.3515625,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        }
+      },
+      "free": {
+        "correct": {
+          "total": 64,
+          "before": 27,
+          "after": 51,
+          "gained": 29,
+          "lost": 5,
+          "interval": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 24.0,
+            "denominator": 64.0,
+            "estimate": 0.375,
+            "lower": 0.21875,
+            "upper": 0.53125,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        }
+      },
+      "independent": {
+        "correct": {
+          "total": 336,
+          "before": 125,
+          "after": 285,
+          "gained": 178,
+          "lost": 18,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 24,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 160.0,
+            "denominator": 336.0,
+            "estimate": 0.47619047619047616,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        },
+        "whole": {
+          "total": 72,
+          "before": 3,
+          "after": 24,
+          "gained": 22,
+          "lost": 1,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 24,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 21.0,
+            "denominator": 72.0,
+            "estimate": 0.2916666666666667,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        }
+      },
+      "direct": {
+        "correct": {
+          "total": 28,
+          "before": 17,
+          "after": 27,
+          "gained": 11,
+          "lost": 1,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 6,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 10.0,
+            "denominator": 28.0,
+            "estimate": 0.35714285714285715,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        },
+        "whole": {
+          "total": 6,
+          "before": 1,
+          "after": 5,
+          "gained": 4,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 6,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 4.0,
+            "denominator": 6.0,
+            "estimate": 0.6666666666666666,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        }
+      },
+      "C_dev": {
+        "correct": {
+          "total": 32,
+          "before": 11,
+          "after": 15,
+          "gained": 10,
+          "lost": 6,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 4.0,
+            "denominator": 32.0,
+            "estimate": 0.125,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        }
+      },
+      "N_dev": {
+        "correct": {
+          "total": 64,
+          "before": 27,
+          "after": 38,
+          "gained": 17,
+          "lost": 6,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 11.0,
+            "denominator": 64.0,
+            "estimate": 0.171875,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        }
+      }
+    },
+    "kev_to_flash": {
+      "short": {
+        "correct": {
+          "total": 240,
+          "before": 144,
+          "after": 216,
+          "gained": 87,
+          "lost": 15,
+          "interval": {
+            "status": "ok",
+            "clusters": 80,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 72.0,
+            "denominator": 240.0,
+            "estimate": 0.3,
+            "lower": 0.24166666666666667,
+            "upper": 0.35833333333333334,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        },
+        "false_retrieve": {
+          "total": 160,
+          "before": 35,
+          "after": 4,
+          "gained": 4,
+          "lost": 35,
+          "interval": {
+            "status": "ok",
+            "clusters": 80,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": -31.0,
+            "denominator": 160.0,
+            "estimate": -0.19375,
+            "lower": -0.25,
+            "upper": -0.1375,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        }
+      },
+      "long": {
+        "correct": {
+          "total": 370,
+          "before": 218,
+          "after": 370,
+          "gained": 152,
+          "lost": 0,
+          "interval": {
+            "status": "ok",
+            "clusters": 80,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 152.0,
+            "denominator": 370.0,
+            "estimate": 0.41081081081081083,
+            "lower": 0.3484042553191489,
+            "upper": 0.47606699594731505,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        },
+        "whole": {
+          "total": 80,
+          "before": 15,
+          "after": 80,
+          "gained": 65,
+          "lost": 0,
+          "interval": {
+            "status": "ok",
+            "clusters": 80,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 65.0,
+            "denominator": 80.0,
+            "estimate": 0.8125,
+            "lower": 0.725,
+            "upper": 0.8875,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        }
+      },
+      "binding": {
+        "correct": {
+          "total": 384,
+          "before": 122,
+          "after": 237,
+          "gained": 120,
+          "lost": 5,
+          "interval": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 115.0,
+            "denominator": 384.0,
+            "estimate": 0.2994791666666667,
+            "lower": 0.2604166666666667,
+            "upper": 0.3359375,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        }
+      },
+      "free": {
+        "correct": {
+          "total": 64,
+          "before": 32,
+          "after": 51,
+          "gained": 24,
+          "lost": 5,
+          "interval": {
+            "status": "ok",
+            "clusters": 32,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 19.0,
+            "denominator": 64.0,
+            "estimate": 0.296875,
+            "lower": 0.15625,
+            "upper": 0.4375,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        }
+      },
+      "independent": {
+        "correct": {
+          "total": 336,
+          "before": 175,
+          "after": 285,
+          "gained": 120,
+          "lost": 10,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 24,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 110.0,
+            "denominator": 336.0,
+            "estimate": 0.3273809523809524,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        },
+        "whole": {
+          "total": 72,
+          "before": 5,
+          "after": 24,
+          "gained": 19,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 24,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 19.0,
+            "denominator": 72.0,
+            "estimate": 0.2638888888888889,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        }
+      },
+      "direct": {
+        "correct": {
+          "total": 28,
+          "before": 17,
+          "after": 27,
+          "gained": 10,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 6,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 10.0,
+            "denominator": 28.0,
+            "estimate": 0.35714285714285715,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        },
+        "whole": {
+          "total": 6,
+          "before": 0,
+          "after": 5,
+          "gained": 5,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 6,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 5.0,
+            "denominator": 6.0,
+            "estimate": 0.8333333333333334,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        }
+      },
+      "C_dev": {
+        "correct": {
+          "total": 32,
+          "before": 14,
+          "after": 15,
+          "gained": 7,
+          "lost": 6,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 1.0,
+            "denominator": 32.0,
+            "estimate": 0.03125,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        }
+      },
+      "N_dev": {
+        "correct": {
+          "total": 64,
+          "before": 23,
+          "after": 38,
+          "gained": 25,
+          "lost": 10,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 15.0,
+            "denominator": 64.0,
+            "estimate": 0.234375,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        }
+      }
+    }
+  },
+  "mps_to_cuda": {
+    "n": 1518,
+    "changed": 0,
+    "changed_p": 1518,
+    "max_abs_diff": 0.002767786165908337
+  }
+}

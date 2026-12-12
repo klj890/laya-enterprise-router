@@ -1,0 +1,11 @@
+0.00.211.839 I srv  llama_server: initializing ...
+0.00.211.865 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.212.435 W srv  llama_server: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.214.159 I srv    load_model: loading model '/home/wangtao/r24/flash/d3-flash-Artemis-IQ4_XS.gguf'
+0.03.316.428 I cmn          init: llama threadpool init, n_threads = 4
+0.03.324.077 I srv          init: decision model type: vllm-d3
+0.03.450.741 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 4096, kv_unified = 'false'
+0.03.450.835 W srv          init: --cache-idle-slots requires --cache-ram, disabling
+0.03.457.202 I srv  llama_server: model loaded
+0.03.457.215 I srv  llama_server: listening on http://127.0.0.1:18873
+0.03.624.513 I srv    operator(): operator(): cleaning up before exit...

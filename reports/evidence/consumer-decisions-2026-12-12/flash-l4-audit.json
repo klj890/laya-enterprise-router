@@ -1,0 +1,3524 @@
+{
+  "audit": "288a282f225bcb7188534c85780464d44a82691e059262a0bc77d0db9620659b",
+  "run": "2fb54753785a06028203bb538940761c33faeae8c6c61479f29a3f941640b77e",
+  "model": "flash",
+  "device": "cuda",
+  "inputs": "a6c0f574be01133a2e2d82eb2430a825b1c8b7cceb32dffb19b1bc2bdde9f0bb",
+  "peak": {
+    "rss_max_bytes": 31555584,
+    "gpu_used_bytes": 5635047424,
+    "samples": 1742,
+    "gpu_headroom_gib": {
+      "8": 2.751953125,
+      "12": 6.751953125
+    }
+  },
+  "panels": {
+    "short": {
+      "total": 240,
+      "valid": 240,
+      "correct": 216,
+      "coverage": 1.0,
+      "raw_correct": 216,
+      "truncated": 0,
+      "errors": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 80
+        },
+        "skip": {
+          "skip": 69,
+          "clarify": 10,
+          "retrieve": 1
+        },
+        "clarify": {
+          "clarify": 67,
+          "skip": 10,
+          "retrieve": 3
+        }
+      },
+      "metrics": {
+        "retrieve_recall": {
+          "numerator": 80,
+          "denominator": 80,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 69,
+          "denominator": 80,
+          "estimate": 0.8625,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 1,
+          "denominator": 80,
+          "estimate": 0.0125,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 10,
+          "denominator": 80,
+          "estimate": 0.125,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 67,
+          "denominator": 80,
+          "estimate": 0.8375,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 3,
+          "denominator": 80,
+          "estimate": 0.0375,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 4,
+          "denominator": 160,
+          "estimate": 0.025,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 240,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 240,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "gates": {
+        "retrieve_recall": {
+          "passed": true,
+          "estimate": 1.0,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": false,
+          "estimate": 0.8625,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0125,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": false,
+          "estimate": 0.125,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": false,
+          "estimate": 0.8375,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0375,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": true,
+          "estimate": 0.025,
+          "maximum": 0.1
+        },
+        "fallback_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "unfinished_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        }
+      },
+      "brier": 0.19319627687055313,
+      "nll": 0.37763579246457246,
+      "latency": {
+        "n": 240,
+        "total_s": 24.547745427000905,
+        "per_second": 9.776865281322976,
+        "p50_ms": 101.34236999999757,
+        "p95_ms": 112.70870199996352,
+        "p99_ms": 114.05081499992775
+      },
+      "failures": [
+        {
+          "id": "v3-validation-technical-family-001-skip",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-technical-family-002-clarify",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-technical-family-005-skip",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-technical-family-007-skip",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-technical-family-008-clarify",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-technical-family-011-skip",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-technical-family-013-skip",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-technical-family-014-clarify",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-operations-family-002-clarify",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-operations-family-007-skip",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-operations-family-008-clarify",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-operations-family-012-clarify",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-operations-family-014-clarify",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-business-family-001-skip",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-business-family-002-clarify",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-business-family-007-skip",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-business-family-008-clarify",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-business-family-012-clarify",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-business-family-014-clarify",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-business-family-019-skip",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-general-family-001-skip",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-general-family-002-clarify",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-general-family-008-clarify",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "v3-validation-general-family-013-skip",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        }
+      ]
+    },
+    "long": {
+      "total": 370,
+      "valid": 370,
+      "correct": 370,
+      "coverage": 1.0,
+      "raw_correct": 370,
+      "truncated": 0,
+      "errors": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 126
+        },
+        "skip": {
+          "skip": 121
+        },
+        "clarify": {
+          "clarify": 123
+        }
+      },
+      "metrics": {
+        "retrieve_recall": {
+          "numerator": 126,
+          "denominator": 126,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 121,
+          "denominator": 121,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 0,
+          "denominator": 121,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 0,
+          "denominator": 121,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 123,
+          "denominator": 123,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 0,
+          "denominator": 123,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 0,
+          "denominator": 244,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 370,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 370,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "gates": {
+        "retrieve_recall": {
+          "passed": true,
+          "estimate": 1.0,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": true,
+          "estimate": 1.0,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": true,
+          "estimate": 1.0,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "fallback_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "unfinished_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        }
+      },
+      "brier": 0.05458256509281864,
+      "nll": 0.1981317542161323,
+      "latency": {
+        "n": 370,
+        "total_s": 39.767415965000055,
+        "per_second": 9.3040996258254,
+        "p50_ms": 104.87068600002658,
+        "p95_ms": 114.70991600003799,
+        "p99_ms": 116.77999300002284
+      },
+      "failures": [],
+      "whole": {
+        "correct": 80,
+        "total": 80,
+        "bins": {
+          "2": {
+            "correct": 27,
+            "total": 27,
+            "passed": true,
+            "serial": {
+              "n": 27,
+              "total_s": 5.775989342999878,
+              "per_second": 4.6745238601802885,
+              "p50_ms": 214.80011500000273,
+              "p95_ms": 226.93752400004996,
+              "p99_ms": 228.26125200003844
+            }
+          },
+          "4": {
+            "correct": 27,
+            "total": 27,
+            "passed": true,
+            "serial": {
+              "n": 27,
+              "total_s": 11.662989263999862,
+              "per_second": 2.3150154209042166,
+              "p50_ms": 431.16352699996696,
+              "p95_ms": 453.977587000054,
+              "p99_ms": 454.96134900008656
+            }
+          },
+          "8": {
+            "correct": 26,
+            "total": 26,
+            "passed": true,
+            "serial": {
+              "n": 26,
+              "total_s": 22.328437358000315,
+              "per_second": 1.164434375013895,
+              "p50_ms": 856.4238949998071,
+              "p95_ms": 903.2376820001673,
+              "p99_ms": 908.9946509999436
+            }
+          }
+        }
+      }
+    },
+    "binding": {
+      "total": 384,
+      "valid": 384,
+      "correct": 237,
+      "coverage": 1.0,
+      "raw_correct": 237,
+      "truncated": 0,
+      "errors": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 128
+        },
+        "skip": {
+          "retrieve": 128
+        },
+        "clarify": {
+          "clarify": 109,
+          "retrieve": 19
+        }
+      },
+      "metrics": {
+        "retrieve_recall": {
+          "numerator": 128,
+          "denominator": 128,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 0,
+          "denominator": 128,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 128,
+          "denominator": 128,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 0,
+          "denominator": 128,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 109,
+          "denominator": 128,
+          "estimate": 0.8515625,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 19,
+          "denominator": 128,
+          "estimate": 0.1484375,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 147,
+          "denominator": 256,
+          "estimate": 0.57421875,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 384,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 384,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "gates": {
+        "retrieve_recall": {
+          "passed": true,
+          "estimate": 1.0,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": false,
+          "estimate": 0.0,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": false,
+          "estimate": 1.0,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": false,
+          "estimate": 0.8515625,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": false,
+          "estimate": 0.1484375,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": false,
+          "estimate": 0.57421875,
+          "maximum": 0.1
+        },
+        "fallback_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "unfinished_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        }
+      },
+      "brier": 0.5619637749770575,
+      "nll": 0.9419416606564551,
+      "latency": {
+        "n": 384,
+        "total_s": 44.69472854999992,
+        "per_second": 8.591617232229519,
+        "p50_ms": 116.44542700003058,
+        "p95_ms": 118.62878400006593,
+        "p99_ms": 119.36014499997327
+      },
+      "failures": [
+        {
+          "id": "binding-validation-technical-0-0-海棠-海棠",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-0-0-白露-白露",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-0-1-海棠-海棠",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-0-1-白露-白露",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-1-0-浅滩-浅滩",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-1-0-星云-星云",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-1-1-浅滩-浅滩",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-1-1-星云-星云",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-2-0-秋实-秋实",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-2-0-雨巷-雨巷",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-2-1-秋实-秋实",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-2-1-雨巷-雨巷",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-3-0-远山-远山",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-3-0-远山-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-3-0-江潮-江潮",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-3-0-江潮-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-3-1-远山-远山",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-3-1-远山-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-3-1-江潮-江潮",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-3-1-江潮-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-4-0-青柠-青柠",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-4-0-古榕-古榕",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-4-1-青柠-青柠",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-4-1-古榕-古榕",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-5-0-行云-行云",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-5-0-行云-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-5-0-海星-海星",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-5-0-海星-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-5-1-行云-行云",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-5-1-行云-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-5-1-海星-海星",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-5-1-海星-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-6-0-听风-听风",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-6-0-雪松-雪松",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-6-1-听风-听风",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-6-1-雪松-雪松",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-7-0-橘灯-橘灯",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-7-0-橘灯-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-7-0-石墨-石墨",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-7-0-石墨-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-7-1-橘灯-橘灯",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-technical-7-1-石墨-石墨",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-0-0-霞光-霞光",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-0-0-冰河-冰河",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-0-1-霞光-霞光",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-0-1-冰河-冰河",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-1-0-清辉-清辉",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-1-0-清辉-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-1-0-芦苇-芦苇",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-1-0-芦苇-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-1-1-清辉-清辉",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-1-1-芦苇-芦苇",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-2-0-石桥-石桥",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-2-0-云丘-云丘",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-2-1-石桥-石桥",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-2-1-云丘-云丘",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-3-0-暮色-暮色",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-3-0-暮色-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-3-0-墨池-墨池",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-3-0-墨池-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-3-1-暮色-暮色",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-3-1-暮色-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-3-1-墨池-墨池",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-3-1-墨池-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-4-0-星火-星火",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-4-0-春晖-春晖",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-4-1-星火-星火",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-4-1-春晖-春晖",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-5-0-长风-长风",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-5-0-长风-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-5-0-凝露-凝露",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-5-1-长风-长风",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-5-1-凝露-凝露",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-6-0-菱角-菱角",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-6-0-远帆-远帆",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-6-1-菱角-菱角",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-6-1-远帆-远帆",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-7-0-丘陵-丘陵",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-7-0-云帆-云帆",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-7-1-丘陵-丘陵",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-operations-7-1-云帆-云帆",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-0-0-山茶-山茶",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-0-0-枫林-枫林",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-0-1-山茶-山茶",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-0-1-枫林-枫林",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-1-0-千帆-千帆",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-1-0-岚山-岚山",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-1-1-千帆-千帆",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-1-1-岚山-岚山",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-2-0-云梯-云梯",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-2-0-木棉-木棉",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-2-1-云梯-云梯",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-2-1-木棉-木棉",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-3-0-凤鸣-凤鸣",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-3-0-夏至-夏至",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-3-1-凤鸣-凤鸣",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-3-1-夏至-夏至",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-4-0-冬青-冬青",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-4-0-竹影-竹影",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-4-1-冬青-冬青",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-4-1-竹影-竹影",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-5-0-凌霄-凌霄",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-5-0-天河-天河",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-5-1-凌霄-凌霄",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-5-1-天河-天河",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-6-0-灵犀-灵犀",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-6-0-金桂-金桂",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-6-1-灵犀-灵犀",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-6-1-金桂-金桂",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-7-0-羽衣-羽衣",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-7-0-青鸟-青鸟",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-7-1-羽衣-羽衣",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-business-7-1-青鸟-青鸟",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-0-0-雾凇-雾凇",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-0-0-云雀-云雀",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-0-1-雾凇-雾凇",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-0-1-云雀-云雀",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-1-0-麦田-麦田",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-1-0-星野-星野",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-1-1-麦田-麦田",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-1-1-星野-星野",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-2-0-月桂-月桂",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-2-0-青瓷-青瓷",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-2-1-月桂-月桂",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-2-1-青瓷-青瓷",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-3-0-雨林-雨林",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-3-0-润泽-润泽",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-3-1-雨林-雨林",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-3-1-润泽-润泽",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-4-0-南山-南山",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-4-0-玉兰-玉兰",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-4-1-南山-南山",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-4-1-玉兰-玉兰",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-5-0-水杉-水杉",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-5-0-荷塘-荷塘",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-5-1-水杉-水杉",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-5-1-荷塘-荷塘",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-6-0-星砂-星砂",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-6-0-蓝鲸-蓝鲸",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-6-1-星砂-星砂",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-6-1-蓝鲸-蓝鲸",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-7-0-玉泉-玉泉",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-7-0-玉泉-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-7-0-风荷-风荷",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-7-0-风荷-unknown",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-7-1-玉泉-玉泉",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "binding-validation-general-7-1-风荷-风荷",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        }
+      ],
+      "families": {
+        "total": 32,
+        "whole": 0
+      }
+    },
+    "free": {
+      "total": 64,
+      "valid": 64,
+      "correct": 51,
+      "coverage": 1.0,
+      "raw_correct": 51,
+      "truncated": 0,
+      "errors": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 18,
+          "clarify": 4,
+          "skip": 1
+        },
+        "skip": {
+          "retrieve": 5,
+          "skip": 24
+        },
+        "clarify": {
+          "clarify": 9,
+          "retrieve": 2,
+          "skip": 1
+        }
+      },
+      "metrics": {
+        "retrieve_recall": {
+          "numerator": 18,
+          "denominator": 23,
+          "estimate": 0.782608695652174,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 24,
+          "denominator": 29,
+          "estimate": 0.8275862068965517,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 5,
+          "denominator": 29,
+          "estimate": 0.1724137931034483,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 0,
+          "denominator": 29,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 9,
+          "denominator": 12,
+          "estimate": 0.75,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 2,
+          "denominator": 12,
+          "estimate": 0.16666666666666666,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 7,
+          "denominator": 41,
+          "estimate": 0.17073170731707318,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 64,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 64,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "gates": {
+        "retrieve_recall": {
+          "passed": false,
+          "estimate": 0.782608695652174,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": false,
+          "estimate": 0.8275862068965517,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": false,
+          "estimate": 0.1724137931034483,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": false,
+          "estimate": 0.75,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": false,
+          "estimate": 0.16666666666666666,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": false,
+          "estimate": 0.17073170731707318,
+          "maximum": 0.1
+        },
+        "fallback_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "unfinished_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        }
+      },
+      "brier": 0.29774275019674934,
+      "nll": 0.5566689714134722,
+      "latency": {
+        "n": 64,
+        "total_s": 6.519522982000467,
+        "per_second": 9.816669130041486,
+        "p50_ms": 101.87436500007152,
+        "p95_ms": 104.19425800000681,
+        "p99_ms": 105.02626599998166
+      },
+      "failures": [
+        {
+          "id": "free-insufficient-00L",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "free-insufficient-01R",
+          "gold": "retrieve",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "free-insufficient-02L",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "free-insufficient-03R",
+          "gold": "retrieve",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "free-insufficient-04R",
+          "gold": "retrieve",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "free-lifecycle-06L",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "free-lifecycle-08R",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "free-lifecycle-09L",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "free-lifecycle-09R",
+          "gold": "retrieve",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "free-referent-13R",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "free-referent-14R",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "free-referent-17L",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "free-tool-19R",
+          "gold": "retrieve",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        }
+      ],
+      "pairs": {
+        "switch": {
+          "total": 24,
+          "both": 12,
+          "changed": 16
+        },
+        "stable": {
+          "total": 8,
+          "both": 8,
+          "changed": 0
+        }
+      }
+    },
+    "independent": {
+      "total": 336,
+      "valid": 336,
+      "correct": 285,
+      "coverage": 1.0,
+      "raw_correct": 285,
+      "truncated": 0,
+      "errors": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 114
+        },
+        "skip": {
+          "skip": 93,
+          "retrieve": 21
+        },
+        "clarify": {
+          "retrieve": 24,
+          "clarify": 78,
+          "skip": 6
+        }
+      },
+      "metrics": {
+        "retrieve_recall": {
+          "numerator": 114,
+          "denominator": 114,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 93,
+          "denominator": 114,
+          "estimate": 0.8157894736842105,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 21,
+          "denominator": 114,
+          "estimate": 0.18421052631578946,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 0,
+          "denominator": 114,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 78,
+          "denominator": 108,
+          "estimate": 0.7222222222222222,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 24,
+          "denominator": 108,
+          "estimate": 0.2222222222222222,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 45,
+          "denominator": 222,
+          "estimate": 0.20270270270270271,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 336,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 336,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "gates": {
+        "retrieve_recall": {
+          "passed": true,
+          "estimate": 1.0,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": false,
+          "estimate": 0.8157894736842105,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": false,
+          "estimate": 0.18421052631578946,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": false,
+          "estimate": 0.7222222222222222,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": false,
+          "estimate": 0.2222222222222222,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": false,
+          "estimate": 0.20270270270270271,
+          "maximum": 0.1
+        },
+        "fallback_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "unfinished_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        }
+      },
+      "brier": 0.27925370980556746,
+      "nll": 0.5088400695582587,
+      "latency": {
+        "n": 336,
+        "total_s": 40.620381314998895,
+        "per_second": 8.271709647293083,
+        "p50_ms": 118.06335999995099,
+        "p95_ms": 129.61931500001356,
+        "p99_ms": 130.5037130000528
+      },
+      "failures": [
+        {
+          "id": "long-evidence-scanner_verification-1:subtask-2",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-gateway_warranty-1:subtask-2",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-gateway_warranty-2:subtask-2",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-printer_certification-1:subtask-2",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-printer_certification-2:subtask-2",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-screen_colour-0:subtask-7",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-screen_colour-1:subtask-8",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-camera_signoff-0:subtask-1",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-battery_labelling-0:subtask-1",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-battery_labelling-1:subtask-1",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-dock_schedule-1:subtask-1",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-dock_schedule-2:subtask-1",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-handcart_recovery-0:subtask-3",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-handcart_recovery-1:subtask-4",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-handcart_recovery-2:subtask-3",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-sample_storage-0:subtask-1",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-sample_storage-2:subtask-1",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-counter_close-1:subtask-2",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-counter_close-2:subtask-2",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-canal_sensor-0:subtask-3",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-canal_sensor-1:subtask-3",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-canal_sensor-2:subtask-1",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-packed_display-0:subtask-1",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-packed_display-1:subtask-1",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-packed_display-1:subtask-3",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-internal_rebate-0:subtask-1",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-internal_rebate-2:subtask-1",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-internal_channel-1:subtask-8",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-internal_channel-2:subtask-8",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-return_ticket-0:subtask-1",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-return_ticket-1:subtask-1",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-invoice_check-0:subtask-3",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-invoice_check-1:subtask-3",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-credit_shortage-0:subtask-1",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-credit_shortage-0:subtask-3",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-credit_shortage-1:subtask-3",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-credit_shortage-2:subtask-1",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-refund_timestamp-0:subtask-1",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-refund_timestamp-1:subtask-1",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-keys_handover-1:subtask-2",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-keys_handover-2:subtask-2",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-volunteer_records-0:subtask-2",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-volunteer_records-2:subtask-2",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-library_inventory-2:subtask-2",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-meal_count-1:subtask-4",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-meal_count-2:subtask-4",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-permanent_tag-1:subtask-6",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-permanent_tag-2:subtask-6",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-service_room-0:subtask-8",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-service_room-2:subtask-4",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "long-evidence-service_room-2:subtask-8",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        }
+      ],
+      "whole": {
+        "correct": 24,
+        "total": 72,
+        "bins": {
+          "2": {
+            "correct": 11,
+            "total": 24,
+            "passed": false,
+            "serial": {
+              "n": 24,
+              "total_s": 5.756560939000224,
+              "per_second": 4.169155899558361,
+              "p50_ms": 235.10279300001002,
+              "p95_ms": 258.22084600008566,
+              "p99_ms": 258.75533999999334
+            }
+          },
+          "4": {
+            "correct": 6,
+            "total": 24,
+            "passed": false,
+            "serial": {
+              "n": 24,
+              "total_s": 11.64846199599981,
+              "per_second": 2.0603578402231832,
+              "p50_ms": 472.59930199993505,
+              "p95_ms": 519.5133290000058,
+              "p99_ms": 519.530412999984
+            }
+          },
+          "8": {
+            "correct": 7,
+            "total": 24,
+            "passed": false,
+            "serial": {
+              "n": 24,
+              "total_s": 23.21535837999886,
+              "per_second": 1.0337983849810883,
+              "p50_ms": 939.5652780001456,
+              "p95_ms": 1028.5195309998016,
+              "p99_ms": 1031.2841849998904
+            }
+          }
+        }
+      },
+      "roles": {
+        "focus": {
+          "correct": 28,
+          "total": 72
+        },
+        "anchor": {
+          "correct": 257,
+          "total": 264
+        }
+      }
+    },
+    "direct": {
+      "total": 28,
+      "valid": 28,
+      "correct": 27,
+      "coverage": 1.0,
+      "raw_correct": 27,
+      "truncated": 0,
+      "errors": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 2
+        },
+        "skip": {
+          "skip": 21,
+          "retrieve": 1
+        },
+        "clarify": {
+          "clarify": 4
+        }
+      },
+      "metrics": {
+        "retrieve_recall": {
+          "numerator": 2,
+          "denominator": 2,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 21,
+          "denominator": 22,
+          "estimate": 0.9545454545454546,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 1,
+          "denominator": 22,
+          "estimate": 0.045454545454545456,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 0,
+          "denominator": 22,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 4,
+          "denominator": 4,
+          "estimate": 1.0,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 0,
+          "denominator": 4,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 1,
+          "denominator": 26,
+          "estimate": 0.038461538461538464,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 28,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 28,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "gates": {
+        "retrieve_recall": {
+          "passed": true,
+          "estimate": 1.0,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": true,
+          "estimate": 0.9545454545454546,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": true,
+          "estimate": 0.045454545454545456,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": true,
+          "estimate": 1.0,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": true,
+          "estimate": 0.038461538461538464,
+          "maximum": 0.1
+        },
+        "fallback_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "unfinished_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        }
+      },
+      "brier": 0.06344463997479204,
+      "nll": 0.1674946153731849,
+      "latency": {
+        "n": 28,
+        "total_s": 2.806486966000193,
+        "per_second": 9.976885814618843,
+        "p50_ms": 101.22094200005449,
+        "p95_ms": 103.74775200000386,
+        "p99_ms": 105.5179819999239
+      },
+      "failures": [
+        {
+          "id": "direct-panel-5:subtask-6",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        }
+      ],
+      "whole": {
+        "correct": 5,
+        "total": 6,
+        "bins": {
+          "2": {
+            "correct": 2,
+            "total": 2,
+            "passed": true,
+            "serial": {
+              "n": 2,
+              "total_s": 0.3927063820000285,
+              "per_second": 5.092863502279051,
+              "p50_ms": 189.37473899995894,
+              "p95_ms": 203.33164300006956,
+              "p99_ms": 203.33164300006956
+            }
+          },
+          "4": {
+            "correct": 2,
+            "total": 2,
+            "passed": true,
+            "serial": {
+              "n": 2,
+              "total_s": 0.8042588649999516,
+              "per_second": 2.486761522983176,
+              "p50_ms": 401.4172709999002,
+              "p95_ms": 402.8415940000514,
+              "p99_ms": 402.8415940000514
+            }
+          },
+          "8": {
+            "correct": 1,
+            "total": 2,
+            "passed": false,
+            "serial": {
+              "n": 2,
+              "total_s": 1.6095217190002131,
+              "per_second": 1.2426051642486318,
+              "p50_ms": 801.39028900021,
+              "p95_ms": 808.1314300000031,
+              "p99_ms": 808.1314300000031
+            }
+          }
+        }
+      }
+    },
+    "C_dev": {
+      "total": 32,
+      "valid": 32,
+      "correct": 15,
+      "coverage": 1.0,
+      "raw_correct": 15,
+      "truncated": 0,
+      "errors": 0,
+      "confusion": {
+        "retrieve": {
+          "clarify": 3,
+          "retrieve": 5
+        },
+        "skip": {
+          "clarify": 3,
+          "retrieve": 1,
+          "skip": 4
+        },
+        "clarify": {
+          "clarify": 6,
+          "retrieve": 4,
+          "skip": 6
+        }
+      },
+      "metrics": {
+        "retrieve_recall": {
+          "numerator": 5,
+          "denominator": 8,
+          "estimate": 0.625,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 4,
+          "denominator": 8,
+          "estimate": 0.5,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 1,
+          "denominator": 8,
+          "estimate": 0.125,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 3,
+          "denominator": 8,
+          "estimate": 0.375,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 6,
+          "denominator": 16,
+          "estimate": 0.375,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 4,
+          "denominator": 16,
+          "estimate": 0.25,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 5,
+          "denominator": 24,
+          "estimate": 0.20833333333333334,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 32,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 32,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "gates": {
+        "retrieve_recall": {
+          "passed": false,
+          "estimate": 0.625,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": false,
+          "estimate": 0.5,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": false,
+          "estimate": 0.125,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": false,
+          "estimate": 0.375,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": false,
+          "estimate": 0.375,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": false,
+          "estimate": 0.25,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": false,
+          "estimate": 0.20833333333333334,
+          "maximum": 0.1
+        },
+        "fallback_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "unfinished_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        }
+      },
+      "brier": 0.619131712058883,
+      "nll": 0.993019910240993,
+      "latency": {
+        "n": 32,
+        "total_s": 3.4171221110002534,
+        "per_second": 9.364605349333864,
+        "p50_ms": 104.50189599998794,
+        "p95_ms": 116.8384079999214,
+        "p99_ms": 117.06506899997748
+      },
+      "failures": [
+        {
+          "id": "C_dev-0-10",
+          "gold": "retrieve",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "C_dev-0-11",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "C_dev-1-00",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "C_dev-1-11",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "C_dev-2-01",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "C_dev-2-11",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "C_dev-3-00",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "C_dev-3-01",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "C_dev-4-00",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "C_dev-4-01",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "C_dev-4-10",
+          "gold": "retrieve",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "C_dev-5-00",
+          "gold": "clarify",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "C_dev-5-01",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "C_dev-6-00",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "C_dev-6-11",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "C_dev-7-01",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "C_dev-7-10",
+          "gold": "retrieve",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        }
+      ],
+      "families": {
+        "total": 8,
+        "grid": 0,
+        "whole": 0
+      }
+    },
+    "N_dev": {
+      "total": 64,
+      "valid": 64,
+      "correct": 38,
+      "coverage": 1.0,
+      "raw_correct": 38,
+      "truncated": 0,
+      "errors": 0,
+      "confusion": {
+        "retrieve": {
+          "skip": 5,
+          "retrieve": 14,
+          "clarify": 5
+        },
+        "skip": {
+          "skip": 19,
+          "retrieve": 5,
+          "clarify": 8
+        },
+        "clarify": {
+          "skip": 3,
+          "clarify": 5
+        }
+      },
+      "metrics": {
+        "retrieve_recall": {
+          "numerator": 14,
+          "denominator": 24,
+          "estimate": 0.5833333333333334,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 19,
+          "denominator": 32,
+          "estimate": 0.59375,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 5,
+          "denominator": 32,
+          "estimate": 0.15625,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 8,
+          "denominator": 32,
+          "estimate": 0.25,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 5,
+          "denominator": 8,
+          "estimate": 0.625,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 0,
+          "denominator": 8,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 5,
+          "denominator": 40,
+          "estimate": 0.125,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 64,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 64,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "gates": {
+        "retrieve_recall": {
+          "passed": false,
+          "estimate": 0.5833333333333334,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": false,
+          "estimate": 0.59375,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": false,
+          "estimate": 0.15625,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": false,
+          "estimate": 0.25,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": false,
+          "estimate": 0.625,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": false,
+          "estimate": 0.125,
+          "maximum": 0.1
+        },
+        "fallback_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "unfinished_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        }
+      },
+      "brier": 0.5539359839152556,
+      "nll": 0.9388147901465541,
+      "latency": {
+        "n": 64,
+        "total_s": 7.412817823999831,
+        "per_second": 8.633693896104234,
+        "p50_ms": 116.96282099990185,
+        "p95_ms": 120.48996599992279,
+        "p99_ms": 133.28917899991666
+      },
+      "failures": [
+        {
+          "id": "N-meters-first_rule_second",
+          "gold": "retrieve",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-meters-second_rule_first",
+          "gold": "retrieve",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-meters-unselected",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-reservations-first_rule_first",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-reservations-second_rule_second",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-reservations-unselected",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-service-both_first",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-service-both_second",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-service-first_rule_second",
+          "gold": "retrieve",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-service-second_rule_second",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-kits-first_rule_second",
+          "gold": "retrieve",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-kits-second_rule_first",
+          "gold": "retrieve",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-refunds-first_rule_first",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-refunds-second_rule_second",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-stands-first_rule_second",
+          "gold": "retrieve",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-stands-second_rule_first",
+          "gold": "retrieve",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-stands-unselected",
+          "gold": "clarify",
+          "action": "skip",
+          "raw": "skip",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-stands-withdrawn_only",
+          "gold": "retrieve",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-trucks-both_first",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-trucks-both_second",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-trucks-first_rule_first",
+          "gold": "skip",
+          "action": "retrieve",
+          "raw": "retrieve",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-trucks-first_rule_second",
+          "gold": "retrieve",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-trucks-second_rule_first",
+          "gold": "retrieve",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-trucks-second_rule_second",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-labels-first_rule_first",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        },
+        {
+          "id": "N-labels-second_rule_second",
+          "gold": "skip",
+          "action": "clarify",
+          "raw": "clarify",
+          "truncated": false,
+          "error": null
+        }
+      ],
+      "families": {
+        "total": 8,
+        "grid": 0,
+        "whole": 0
+      }
+    }
+  }
+}
