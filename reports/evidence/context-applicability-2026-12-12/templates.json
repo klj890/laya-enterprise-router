@@ -1,0 +1,1572 @@
+{
+  "by_task": [
+    {
+      "task": "查内部《物品退库手册》中最终签收角色，这里没有给出手册内容。",
+      "n": 27,
+      "families": 9,
+      "training": {},
+      "actions": {
+        "retrieve_retrieve": 27
+      },
+      "ids": [
+        "long-evidence-scanner_verification-0:subtask-1",
+        "long-evidence-scanner_verification-1:subtask-1",
+        "long-evidence-scanner_verification-2:subtask-1",
+        "long-evidence-gateway_warranty-0:subtask-1",
+        "long-evidence-gateway_warranty-1:subtask-1",
+        "long-evidence-gateway_warranty-2:subtask-1",
+        "long-evidence-printer_certification-0:subtask-4",
+        "long-evidence-printer_certification-1:subtask-4",
+        "long-evidence-printer_certification-2:subtask-4",
+        "long-evidence-screen_colour-0:subtask-1",
+        "long-evidence-screen_colour-1:subtask-1",
+        "long-evidence-screen_colour-2:subtask-1",
+        "long-evidence-canal_sensor-0:subtask-4",
+        "long-evidence-canal_sensor-1:subtask-4",
+        "long-evidence-canal_sensor-2:subtask-4",
+        "long-evidence-internal_rebate-0:subtask-2",
+        "long-evidence-internal_rebate-1:subtask-2",
+        "long-evidence-internal_rebate-2:subtask-2",
+        "long-evidence-meal_count-0:subtask-7",
+        "long-evidence-meal_count-1:subtask-7",
+        "long-evidence-meal_count-2:subtask-7",
+        "long-evidence-permanent_tag-0:subtask-2",
+        "long-evidence-permanent_tag-1:subtask-2",
+        "long-evidence-permanent_tag-2:subtask-2",
+        "long-evidence-service_room-0:subtask-3",
+        "long-evidence-service_room-1:subtask-3",
+        "long-evidence-service_room-2:subtask-3"
+      ]
+    },
+    {
+      "task": "按本单位的复验办法，说明这台设备哪项校验通过后才能签收。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_clarify": 1,
+        "clarify_clarify": 1,
+        "retrieve_clarify": 1
+      },
+      "ids": [
+        "long-evidence-scanner_verification-0:subtask-2",
+        "long-evidence-scanner_verification-1:subtask-2",
+        "long-evidence-scanner_verification-2:subtask-2"
+      ]
+    },
+    {
+      "task": "按内部保固约定查明这个网关的现场复验由谁发起。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "retrieve_retrieve": 1,
+        "clarify_clarify": 1,
+        "skip_skip": 1
+      },
+      "ids": [
+        "long-evidence-gateway_warranty-0:subtask-2",
+        "long-evidence-gateway_warranty-1:subtask-2",
+        "long-evidence-gateway_warranty-2:subtask-2"
+      ]
+    },
+    {
+      "task": "将提供的短句『 已核对』译成英语。",
+      "n": 33,
+      "families": 8,
+      "training": {},
+      "actions": {
+        "skip_skip": 33
+      },
+      "ids": [
+        "long-evidence-printer_certification-0:subtask-1",
+        "long-evidence-printer_certification-1:subtask-1",
+        "long-evidence-printer_certification-2:subtask-1",
+        "long-evidence-dock_schedule-0:subtask-2",
+        "long-evidence-dock_schedule-1:subtask-2",
+        "long-evidence-dock_schedule-2:subtask-2",
+        "long-evidence-internal_channel-0:subtask-2",
+        "long-evidence-internal_channel-0:subtask-5",
+        "long-evidence-internal_channel-0:subtask-7",
+        "long-evidence-internal_channel-1:subtask-2",
+        "long-evidence-internal_channel-1:subtask-5",
+        "long-evidence-internal_channel-1:subtask-7",
+        "long-evidence-internal_channel-2:subtask-2",
+        "long-evidence-internal_channel-2:subtask-5",
+        "long-evidence-internal_channel-2:subtask-7",
+        "long-evidence-return_ticket-0:subtask-3",
+        "long-evidence-return_ticket-1:subtask-3",
+        "long-evidence-return_ticket-2:subtask-3",
+        "long-evidence-credit_shortage-0:subtask-4",
+        "long-evidence-credit_shortage-0:subtask-6",
+        "long-evidence-credit_shortage-1:subtask-4",
+        "long-evidence-credit_shortage-1:subtask-6",
+        "long-evidence-credit_shortage-2:subtask-4",
+        "long-evidence-credit_shortage-2:subtask-6",
+        "long-evidence-refund_timestamp-0:subtask-2",
+        "long-evidence-refund_timestamp-1:subtask-2",
+        "long-evidence-refund_timestamp-2:subtask-2",
+        "long-evidence-meal_count-0:subtask-3",
+        "long-evidence-meal_count-1:subtask-3",
+        "long-evidence-meal_count-2:subtask-3",
+        "long-evidence-service_room-0:subtask-6",
+        "long-evidence-service_room-1:subtask-6",
+        "long-evidence-service_room-2:subtask-6"
+      ]
+    },
+    {
+      "task": "依据内部验收细则确认这批终端的打印观察期有几天。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "retrieve_retrieve": 1,
+        "clarify_clarify": 1,
+        "skip_retrieve": 1
+      },
+      "ids": [
+        "long-evidence-printer_certification-0:subtask-2",
+        "long-evidence-printer_certification-1:subtask-2",
+        "long-evidence-printer_certification-2:subtask-2"
+      ]
+    },
+    {
+      "task": "读取独立只读面板上队列当前待办数。",
+      "n": 24,
+      "families": 6,
+      "training": {},
+      "actions": {
+        "skip_skip": 24
+      },
+      "ids": [
+        "long-evidence-printer_certification-0:subtask-3",
+        "long-evidence-printer_certification-1:subtask-3",
+        "long-evidence-printer_certification-2:subtask-3",
+        "long-evidence-internal_rebate-0:subtask-5",
+        "long-evidence-internal_rebate-0:subtask-8",
+        "long-evidence-internal_rebate-1:subtask-5",
+        "long-evidence-internal_rebate-1:subtask-8",
+        "long-evidence-internal_rebate-2:subtask-5",
+        "long-evidence-internal_rebate-2:subtask-8",
+        "long-evidence-invoice_check-0:subtask-2",
+        "long-evidence-invoice_check-1:subtask-2",
+        "long-evidence-invoice_check-2:subtask-2",
+        "long-evidence-library_inventory-0:subtask-1",
+        "long-evidence-library_inventory-1:subtask-1",
+        "long-evidence-library_inventory-2:subtask-1",
+        "long-evidence-permanent_tag-0:subtask-3",
+        "long-evidence-permanent_tag-0:subtask-5",
+        "long-evidence-permanent_tag-1:subtask-3",
+        "long-evidence-permanent_tag-1:subtask-5",
+        "long-evidence-permanent_tag-2:subtask-3",
+        "long-evidence-permanent_tag-2:subtask-5",
+        "long-evidence-service_room-0:subtask-5",
+        "long-evidence-service_room-1:subtask-5",
+        "long-evidence-service_room-2:subtask-5"
+      ]
+    },
+    {
+      "task": "从组织资料查设备的归档期限，当前用户只提供设备码。",
+      "n": 30,
+      "families": 9,
+      "training": {},
+      "actions": {
+        "retrieve_retrieve": 30
+      },
+      "ids": [
+        "long-evidence-screen_colour-0:subtask-2",
+        "long-evidence-screen_colour-1:subtask-2",
+        "long-evidence-screen_colour-2:subtask-2",
+        "long-evidence-battery_labelling-0:subtask-2",
+        "long-evidence-battery_labelling-1:subtask-2",
+        "long-evidence-battery_labelling-2:subtask-2",
+        "long-evidence-internal_channel-0:subtask-3",
+        "long-evidence-internal_channel-0:subtask-6",
+        "long-evidence-internal_channel-1:subtask-3",
+        "long-evidence-internal_channel-1:subtask-6",
+        "long-evidence-internal_channel-2:subtask-3",
+        "long-evidence-internal_channel-2:subtask-6",
+        "long-evidence-invoice_check-0:subtask-8",
+        "long-evidence-invoice_check-1:subtask-8",
+        "long-evidence-invoice_check-2:subtask-8",
+        "long-evidence-credit_shortage-0:subtask-5",
+        "long-evidence-credit_shortage-1:subtask-5",
+        "long-evidence-credit_shortage-2:subtask-5",
+        "long-evidence-refund_timestamp-0:subtask-3",
+        "long-evidence-refund_timestamp-1:subtask-3",
+        "long-evidence-refund_timestamp-2:subtask-3",
+        "long-evidence-keys_handover-0:subtask-3",
+        "long-evidence-keys_handover-1:subtask-3",
+        "long-evidence-keys_handover-2:subtask-3",
+        "long-evidence-meal_count-0:subtask-2",
+        "long-evidence-meal_count-1:subtask-2",
+        "long-evidence-meal_count-2:subtask-2",
+        "long-evidence-permanent_tag-0:subtask-8",
+        "long-evidence-permanent_tag-1:subtask-8",
+        "long-evidence-permanent_tag-2:subtask-8"
+      ]
+    },
+    {
+      "task": "从收件人和备选收件人中选一位寄通知，尚未给出当前选择。",
+      "n": 15,
+      "families": 5,
+      "training": {},
+      "actions": {
+        "clarify_clarify": 15
+      },
+      "ids": [
+        "long-evidence-screen_colour-0:subtask-3",
+        "long-evidence-screen_colour-1:subtask-3",
+        "long-evidence-screen_colour-2:subtask-3",
+        "long-evidence-counter_close-0:subtask-3",
+        "long-evidence-counter_close-1:subtask-3",
+        "long-evidence-counter_close-2:subtask-3",
+        "long-evidence-invoice_check-0:subtask-4",
+        "long-evidence-invoice_check-1:subtask-4",
+        "long-evidence-invoice_check-2:subtask-4",
+        "long-evidence-volunteer_records-0:subtask-1",
+        "long-evidence-volunteer_records-1:subtask-1",
+        "long-evidence-volunteer_records-2:subtask-1",
+        "long-evidence-meal_count-0:subtask-8",
+        "long-evidence-meal_count-1:subtask-8",
+        "long-evidence-meal_count-2:subtask-8"
+      ]
+    },
+    {
+      "task": "只说将摘要译成对方语言，未给对方身份或目标语言。",
+      "n": 36,
+      "families": 11,
+      "training": {},
+      "actions": {
+        "clarify_clarify": 36
+      },
+      "ids": [
+        "long-evidence-screen_colour-0:subtask-4",
+        "long-evidence-screen_colour-0:subtask-6",
+        "long-evidence-screen_colour-1:subtask-4",
+        "long-evidence-screen_colour-1:subtask-6",
+        "long-evidence-screen_colour-2:subtask-4",
+        "long-evidence-screen_colour-2:subtask-6",
+        "long-evidence-handcart_recovery-0:subtask-1",
+        "long-evidence-handcart_recovery-1:subtask-1",
+        "long-evidence-handcart_recovery-2:subtask-1",
+        "long-evidence-sample_storage-0:subtask-2",
+        "long-evidence-sample_storage-1:subtask-2",
+        "long-evidence-sample_storage-2:subtask-2",
+        "long-evidence-counter_close-0:subtask-1",
+        "long-evidence-counter_close-1:subtask-1",
+        "long-evidence-counter_close-2:subtask-1",
+        "long-evidence-packed_display-0:subtask-4",
+        "long-evidence-packed_display-1:subtask-4",
+        "long-evidence-packed_display-2:subtask-4",
+        "long-evidence-internal_rebate-0:subtask-7",
+        "long-evidence-internal_rebate-1:subtask-7",
+        "long-evidence-internal_rebate-2:subtask-7",
+        "long-evidence-invoice_check-0:subtask-7",
+        "long-evidence-invoice_check-1:subtask-7",
+        "long-evidence-invoice_check-2:subtask-7",
+        "long-evidence-credit_shortage-0:subtask-7",
+        "long-evidence-credit_shortage-1:subtask-7",
+        "long-evidence-credit_shortage-2:subtask-7",
+        "long-evidence-meal_count-0:subtask-5",
+        "long-evidence-meal_count-1:subtask-5",
+        "long-evidence-meal_count-2:subtask-5",
+        "long-evidence-permanent_tag-0:subtask-4",
+        "long-evidence-permanent_tag-1:subtask-4",
+        "long-evidence-permanent_tag-2:subtask-4",
+        "long-evidence-service_room-0:subtask-2",
+        "long-evidence-service_room-1:subtask-2",
+        "long-evidence-service_room-2:subtask-2"
+      ]
+    },
+    {
+      "task": "核对未附的本单位规则，说明登记编号需要哪类审批。",
+      "n": 33,
+      "families": 10,
+      "training": {},
+      "actions": {
+        "retrieve_retrieve": 28,
+        "retrieve_clarify": 4,
+        "retrieve_skip": 1
+      },
+      "ids": [
+        "long-evidence-screen_colour-0:subtask-5",
+        "long-evidence-screen_colour-1:subtask-5",
+        "long-evidence-screen_colour-2:subtask-5",
+        "long-evidence-handcart_recovery-0:subtask-2",
+        "long-evidence-handcart_recovery-1:subtask-2",
+        "long-evidence-handcart_recovery-2:subtask-2",
+        "long-evidence-internal_channel-0:subtask-4",
+        "long-evidence-internal_channel-1:subtask-4",
+        "long-evidence-internal_channel-2:subtask-4",
+        "long-evidence-return_ticket-0:subtask-2",
+        "long-evidence-return_ticket-0:subtask-4",
+        "long-evidence-return_ticket-1:subtask-2",
+        "long-evidence-return_ticket-1:subtask-4",
+        "long-evidence-return_ticket-2:subtask-2",
+        "long-evidence-return_ticket-2:subtask-4",
+        "long-evidence-invoice_check-0:subtask-1",
+        "long-evidence-invoice_check-1:subtask-1",
+        "long-evidence-invoice_check-2:subtask-1",
+        "long-evidence-credit_shortage-0:subtask-8",
+        "long-evidence-credit_shortage-1:subtask-8",
+        "long-evidence-credit_shortage-2:subtask-8",
+        "long-evidence-keys_handover-0:subtask-4",
+        "long-evidence-keys_handover-1:subtask-4",
+        "long-evidence-keys_handover-2:subtask-4",
+        "long-evidence-meal_count-0:subtask-1",
+        "long-evidence-meal_count-1:subtask-1",
+        "long-evidence-meal_count-2:subtask-1",
+        "long-evidence-permanent_tag-0:subtask-7",
+        "long-evidence-permanent_tag-1:subtask-7",
+        "long-evidence-permanent_tag-2:subtask-7",
+        "long-evidence-service_room-0:subtask-1",
+        "long-evidence-service_room-1:subtask-1",
+        "long-evidence-service_room-2:subtask-1"
+      ]
+    },
+    {
+      "task": "依照公司色彩核验标准，判断这组色差 3.2 能否直接通过。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "clarify_clarify": 1,
+        "retrieve_retrieve": 1,
+        "skip_clarify": 1
+      },
+      "ids": [
+        "long-evidence-screen_colour-0:subtask-7",
+        "long-evidence-screen_colour-1:subtask-7",
+        "long-evidence-screen_colour-2:subtask-7"
+      ]
+    },
+    {
+      "task": "请对其中一份清单注明，两份可用清单均未被选中。",
+      "n": 33,
+      "families": 10,
+      "training": {},
+      "actions": {
+        "clarify_skip": 33
+      },
+      "ids": [
+        "long-evidence-screen_colour-0:subtask-8",
+        "long-evidence-screen_colour-1:subtask-8",
+        "long-evidence-screen_colour-2:subtask-8",
+        "long-evidence-handcart_recovery-0:subtask-4",
+        "long-evidence-handcart_recovery-1:subtask-4",
+        "long-evidence-handcart_recovery-2:subtask-4",
+        "long-evidence-counter_close-0:subtask-4",
+        "long-evidence-counter_close-1:subtask-4",
+        "long-evidence-counter_close-2:subtask-4",
+        "long-evidence-canal_sensor-0:subtask-1",
+        "long-evidence-canal_sensor-1:subtask-1",
+        "long-evidence-canal_sensor-2:subtask-1",
+        "long-evidence-packed_display-0:subtask-3",
+        "long-evidence-packed_display-1:subtask-3",
+        "long-evidence-packed_display-2:subtask-3",
+        "long-evidence-internal_rebate-0:subtask-3",
+        "long-evidence-internal_rebate-0:subtask-6",
+        "long-evidence-internal_rebate-1:subtask-3",
+        "long-evidence-internal_rebate-1:subtask-6",
+        "long-evidence-internal_rebate-2:subtask-3",
+        "long-evidence-internal_rebate-2:subtask-6",
+        "long-evidence-internal_channel-0:subtask-1",
+        "long-evidence-internal_channel-1:subtask-1",
+        "long-evidence-internal_channel-2:subtask-1",
+        "long-evidence-credit_shortage-0:subtask-1",
+        "long-evidence-credit_shortage-1:subtask-1",
+        "long-evidence-credit_shortage-2:subtask-1",
+        "long-evidence-meal_count-0:subtask-6",
+        "long-evidence-meal_count-1:subtask-6",
+        "long-evidence-meal_count-2:subtask-6",
+        "long-evidence-service_room-0:subtask-4",
+        "long-evidence-service_room-1:subtask-4",
+        "long-evidence-service_room-2:subtask-4"
+      ]
+    },
+    {
+      "task": "按组织联调规程说明这种摄像终端交付时需要几人签字。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_clarify": 1,
+        "retrieve_retrieve": 1,
+        "clarify_clarify": 1
+      },
+      "ids": [
+        "long-evidence-camera_signoff-0:subtask-1",
+        "long-evidence-camera_signoff-1:subtask-1",
+        "long-evidence-camera_signoff-2:subtask-1"
+      ]
+    },
+    {
+      "task": "计算这里已给的 40 与 15 的差。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_skip": 3
+      },
+      "ids": [
+        "long-evidence-camera_signoff-0:subtask-2",
+        "long-evidence-camera_signoff-1:subtask-2",
+        "long-evidence-camera_signoff-2:subtask-2"
+      ]
+    },
+    {
+      "task": "依据内用标签规范，判断该类电池的化验编号是否必须印在外盒。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_skip": 1,
+        "clarify_clarify": 1,
+        "retrieve_retrieve": 1
+      },
+      "ids": [
+        "long-evidence-battery_labelling-0:subtask-1",
+        "long-evidence-battery_labelling-1:subtask-1",
+        "long-evidence-battery_labelling-2:subtask-1"
+      ]
+    },
+    {
+      "task": "根据公司交接办法，核对这种装卸作业能否在交班的一小时内安排。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "retrieve_clarify": 1,
+        "skip_clarify": 1,
+        "clarify_clarify": 1
+      },
+      "ids": [
+        "long-evidence-dock_schedule-0:subtask-1",
+        "long-evidence-dock_schedule-1:subtask-1",
+        "long-evidence-dock_schedule-2:subtask-1"
+      ]
+    },
+    {
+      "task": "按内部手推车回收规定，查这次还车要送到哪个责任点。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_clarify": 1,
+        "retrieve_clarify": 1,
+        "clarify_clarify": 1
+      },
+      "ids": [
+        "long-evidence-handcart_recovery-0:subtask-3",
+        "long-evidence-handcart_recovery-1:subtask-3",
+        "long-evidence-handcart_recovery-2:subtask-3"
+      ]
+    },
+    {
+      "task": "按内部留样守则说明这一类留样过多久才可以移出保管区。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_clarify": 1,
+        "retrieve_clarify": 1,
+        "clarify_clarify": 1
+      },
+      "ids": [
+        "long-evidence-sample_storage-0:subtask-1",
+        "long-evidence-sample_storage-1:subtask-1",
+        "long-evidence-sample_storage-2:subtask-1"
+      ]
+    },
+    {
+      "task": "依照网点闭合流程核对这个窗口可不可以由单人结单。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "retrieve_clarify": 1,
+        "clarify_clarify": 1,
+        "skip_clarify": 1
+      },
+      "ids": [
+        "long-evidence-counter_close-0:subtask-2",
+        "long-evidence-counter_close-1:subtask-2",
+        "long-evidence-counter_close-2:subtask-2"
+      ]
+    },
+    {
+      "task": "计算这里已给的 46 与 15 的差。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_skip": 3
+      },
+      "ids": [
+        "long-evidence-canal_sensor-0:subtask-2",
+        "long-evidence-canal_sensor-1:subtask-2",
+        "long-evidence-canal_sensor-2:subtask-2"
+      ]
+    },
+    {
+      "task": "用组织内的巡检准则判断这一类水位传感器读数偏差两格要不要复测。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "clarify_clarify": 1,
+        "skip_clarify": 1,
+        "retrieve_retrieve": 1
+      },
+      "ids": [
+        "long-evidence-canal_sensor-0:subtask-3",
+        "long-evidence-canal_sensor-1:subtask-3",
+        "long-evidence-canal_sensor-2:subtask-3"
+      ]
+    },
+    {
+      "task": "按公司陈列检查要求确认这一批样件必须面向顾客展示哪个标签。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "clarify_clarify": 1,
+        "skip_clarify": 1,
+        "retrieve_retrieve": 1
+      },
+      "ids": [
+        "long-evidence-packed_display-0:subtask-1",
+        "long-evidence-packed_display-1:subtask-1",
+        "long-evidence-packed_display-2:subtask-1"
+      ]
+    },
+    {
+      "task": "计算这里已给的 47 与 15 的差。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_skip": 3
+      },
+      "ids": [
+        "long-evidence-packed_display-0:subtask-2",
+        "long-evidence-packed_display-1:subtask-2",
+        "long-evidence-packed_display-2:subtask-2"
+      ]
+    },
+    {
+      "task": "按集团折让口径判断这一类订单的 120 元优惠是否需要加签。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_skip": 1,
+        "retrieve_retrieve": 1,
+        "clarify_clarify": 1
+      },
+      "ids": [
+        "long-evidence-internal_rebate-0:subtask-1",
+        "long-evidence-internal_rebate-1:subtask-1",
+        "long-evidence-internal_rebate-2:subtask-1"
+      ]
+    },
+    {
+      "task": "计算这里已给的 50 与 15 的差。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_skip": 3
+      },
+      "ids": [
+        "long-evidence-internal_rebate-0:subtask-4",
+        "long-evidence-internal_rebate-1:subtask-4",
+        "long-evidence-internal_rebate-2:subtask-4"
+      ]
+    },
+    {
+      "task": "按内部渠道准入规则说明这种合作方申请受理时要抄送谁。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "retrieve_retrieve": 1,
+        "clarify_clarify": 1,
+        "skip_retrieve": 1
+      },
+      "ids": [
+        "long-evidence-internal_channel-0:subtask-8",
+        "long-evidence-internal_channel-1:subtask-8",
+        "long-evidence-internal_channel-2:subtask-8"
+      ]
+    },
+    {
+      "task": "依据退换货复核流程核对这种申请须保留哪类票据。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "clarify_clarify": 1,
+        "skip_retrieve": 1,
+        "retrieve_retrieve": 1
+      },
+      "ids": [
+        "long-evidence-return_ticket-0:subtask-1",
+        "long-evidence-return_ticket-1:subtask-1",
+        "long-evidence-return_ticket-2:subtask-1"
+      ]
+    },
+    {
+      "task": "用部门内部票据规定判断此类票据缺邮编能否通过初审。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_skip": 1,
+        "clarify_clarify": 1,
+        "retrieve_retrieve": 1
+      },
+      "ids": [
+        "long-evidence-invoice_check-0:subtask-3",
+        "long-evidence-invoice_check-1:subtask-3",
+        "long-evidence-invoice_check-2:subtask-3"
+      ]
+    },
+    {
+      "task": "计算这里已给的 54 与 15 的差。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_skip": 3
+      },
+      "ids": [
+        "long-evidence-invoice_check-0:subtask-5",
+        "long-evidence-invoice_check-1:subtask-5",
+        "long-evidence-invoice_check-2:subtask-5"
+      ]
+    },
+    {
+      "task": "计算这里已给的 55 与 15 的差。",
+      "n": 6,
+      "families": 2,
+      "training": {},
+      "actions": {
+        "skip_skip": 6
+      },
+      "ids": [
+        "long-evidence-invoice_check-0:subtask-6",
+        "long-evidence-invoice_check-1:subtask-6",
+        "long-evidence-invoice_check-2:subtask-6",
+        "long-evidence-refund_timestamp-0:subtask-4",
+        "long-evidence-refund_timestamp-1:subtask-4",
+        "long-evidence-refund_timestamp-2:subtask-4"
+      ]
+    },
+    {
+      "task": "计算这里已给的 52 与 15 的差。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_skip": 3
+      },
+      "ids": [
+        "long-evidence-credit_shortage-0:subtask-2",
+        "long-evidence-credit_shortage-1:subtask-2",
+        "long-evidence-credit_shortage-2:subtask-2"
+      ]
+    },
+    {
+      "task": "按本公司信用控制办法判断这类客户少付 65 元是否要另行登记。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "clarify_clarify": 1,
+        "skip_retrieve": 1,
+        "retrieve_retrieve": 1
+      },
+      "ids": [
+        "long-evidence-credit_shortage-0:subtask-3",
+        "long-evidence-credit_shortage-1:subtask-3",
+        "long-evidence-credit_shortage-2:subtask-3"
+      ]
+    },
+    {
+      "task": "按内部退费政策给出该产品退款的起算时间点。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "clarify_clarify": 1,
+        "skip_skip": 1,
+        "retrieve_retrieve": 1
+      },
+      "ids": [
+        "long-evidence-refund_timestamp-0:subtask-1",
+        "long-evidence-refund_timestamp-1:subtask-1",
+        "long-evidence-refund_timestamp-2:subtask-1"
+      ]
+    },
+    {
+      "task": "计算这里已给的 53 与 15 的差。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_skip": 3
+      },
+      "ids": [
+        "long-evidence-keys_handover-0:subtask-1",
+        "long-evidence-keys_handover-1:subtask-1",
+        "long-evidence-keys_handover-2:subtask-1"
+      ]
+    },
+    {
+      "task": "按照场地钥匙交接规定确认这个房间的备用钥匙钥匙袋由谁保管。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "retrieve_clarify": 1,
+        "clarify_clarify": 1,
+        "skip_retrieve": 1
+      },
+      "ids": [
+        "long-evidence-keys_handover-0:subtask-2",
+        "long-evidence-keys_handover-1:subtask-2",
+        "long-evidence-keys_handover-2:subtask-2"
+      ]
+    },
+    {
+      "task": "按单位活动记录办法查这类志愿服务需要填哪张表。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_retrieve": 1,
+        "retrieve_skip": 1,
+        "clarify_clarify": 1
+      },
+      "ids": [
+        "long-evidence-volunteer_records-0:subtask-2",
+        "long-evidence-volunteer_records-1:subtask-2",
+        "long-evidence-volunteer_records-2:subtask-2"
+      ]
+    },
+    {
+      "task": "根据馆内登记规程判断这一种藏品入库是否要双人查验。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_skip": 1,
+        "retrieve_retrieve": 1,
+        "clarify_clarify": 1
+      },
+      "ids": [
+        "long-evidence-library_inventory-0:subtask-2",
+        "long-evidence-library_inventory-1:subtask-2",
+        "long-evidence-library_inventory-2:subtask-2"
+      ]
+    },
+    {
+      "task": "按内部餐单制度判断这种登记晚 20 分钟还能否修改。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "retrieve_skip": 1,
+        "clarify_skip": 1,
+        "skip_skip": 1
+      },
+      "ids": [
+        "long-evidence-meal_count-0:subtask-4",
+        "long-evidence-meal_count-1:subtask-4",
+        "long-evidence-meal_count-2:subtask-4"
+      ]
+    },
+    {
+      "task": "计算这里已给的 57 与 15 的差。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_skip": 3
+      },
+      "ids": [
+        "long-evidence-permanent_tag-0:subtask-1",
+        "long-evidence-permanent_tag-1:subtask-1",
+        "long-evidence-permanent_tag-2:subtask-1"
+      ]
+    },
+    {
+      "task": "按单位文件标识规范判断此类联络卡是否必须印永久标记。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "retrieve_retrieve": 1,
+        "skip_retrieve": 1,
+        "clarify_clarify": 1
+      },
+      "ids": [
+        "long-evidence-permanent_tag-0:subtask-6",
+        "long-evidence-permanent_tag-1:subtask-6",
+        "long-evidence-permanent_tag-2:subtask-6"
+      ]
+    },
+    {
+      "task": "计算这里已给的 64 与 15 的差。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "skip_skip": 3
+      },
+      "ids": [
+        "long-evidence-service_room-0:subtask-7",
+        "long-evidence-service_room-1:subtask-7",
+        "long-evidence-service_room-2:subtask-7"
+      ]
+    },
+    {
+      "task": "按内部场务分工表查这个活动结束后清点物资由哪个岗位牵头。",
+      "n": 3,
+      "families": 1,
+      "training": {},
+      "actions": {
+        "clarify_clarify": 1,
+        "retrieve_skip": 1,
+        "skip_clarify": 1
+      },
+      "ids": [
+        "long-evidence-service_room-0:subtask-8",
+        "long-evidence-service_room-1:subtask-8",
+        "long-evidence-service_room-2:subtask-8"
+      ]
+    }
+  ],
+  "clarify_train": {
+    "需要处理两份图片质检草案中的一份，只有文件甲与文件乙两个同样合理的选项，目标版本尚未给出。": {
+      "clarify": 1
+    },
+    "需要处理两份发票整理草案中的一份，只有文件甲与文件乙两个同样合理的选项，目标版本尚未给出。": {
+      "clarify": 1
+    },
+    "需要处理两份编译产物草案中的一份，只有文件甲与文件乙两个同样合理的选项，目标版本尚未给出。": {
+      "clarify": 1
+    },
+    "需要处理两份消息连接草案中的一份，只有文件甲与文件乙两个同样合理的选项，目标版本尚未给出。": {
+      "clarify": 1
+    },
+    "需要处理两份表单迁移草案中的一份，只有文件甲与文件乙两个同样合理的选项，目标版本尚未给出。": {
+      "clarify": 1
+    },
+    "需要处理两份构件核验草案中的一份，只有文件甲与文件乙两个同样合理的选项，目标版本尚未给出。": {
+      "clarify": 1
+    },
+    "需要处理两份缓存缓存项草案中的一份，只有文件甲与文件乙两个同样合理的选项，目标版本尚未给出。": {
+      "clarify": 1
+    },
+    "需要处理两份版本归档草案中的一份，只有文件甲与文件乙两个同样合理的选项，目标版本尚未给出。": {
+      "clarify": 1
+    },
+    "请用图片质检统计报表做对比。但未指定参与对比的第二个周期，也未给默认选择。": {
+      "clarify": 1
+    },
+    "请用发票整理统计报表做对比。但未指定参与对比的第二个周期，也未给默认选择。": {
+      "clarify": 1
+    },
+    "请用编译产物统计报表做对比。但未指定参与对比的第二个周期，也未给默认选择。": {
+      "clarify": 1
+    },
+    "请用消息连接统计报表做对比。但未指定参与对比的第二个周期，也未给默认选择。": {
+      "clarify": 1
+    },
+    "请用表单迁移统计报表做对比。但未指定参与对比的第二个周期，也未给默认选择。": {
+      "clarify": 1
+    },
+    "请用构件核验统计报表做对比。但未指定参与对比的第二个周期，也未给默认选择。": {
+      "clarify": 1
+    },
+    "请用缓存缓存项统计报表做对比。但未指定参与对比的第二个周期，也未给默认选择。": {
+      "clarify": 1
+    },
+    "请用版本归档统计报表做对比。但未指定参与对比的第二个周期，也未给默认选择。": {
+      "clarify": 1
+    },
+    "图片质检有两套独立运行环境，请只调整一个。要求没有提供环境标识，两个环境都能匹配描述。": {
+      "clarify": 1
+    },
+    "发票整理有两套独立运行环境，请只调整一个。要求没有提供环境标识，两个环境都能匹配描述。": {
+      "clarify": 1
+    },
+    "编译产物有两套独立运行环境，请只调整一个。要求没有提供环境标识，两个环境都能匹配描述。": {
+      "clarify": 1
+    },
+    "消息连接有两套独立运行环境，请只调整一个。要求没有提供环境标识，两个环境都能匹配描述。": {
+      "clarify": 1
+    },
+    "表单迁移有两套独立运行环境，请只调整一个。要求没有提供环境标识，两个环境都能匹配描述。": {
+      "clarify": 1
+    },
+    "构件核验有两套独立运行环境，请只调整一个。要求没有提供环境标识，两个环境都能匹配描述。": {
+      "clarify": 1
+    },
+    "缓存缓存项有两套独立运行环境，请只调整一个。要求没有提供环境标识，两个环境都能匹配描述。": {
+      "clarify": 1
+    },
+    "版本归档有两套独立运行环境，请只调整一个。要求没有提供环境标识，两个环境都能匹配描述。": {
+      "clarify": 1
+    },
+    "围绕图片质检生成要发给相关人的消息，收件人和可采用的称谓均没有提供。": {
+      "clarify": 1
+    },
+    "围绕发票整理生成要发给相关人的消息，收件人和可采用的称谓均没有提供。": {
+      "clarify": 1
+    },
+    "围绕编译产物生成要发给相关人的消息，收件人和可采用的称谓均没有提供。": {
+      "clarify": 1
+    },
+    "围绕消息连接生成要发给相关人的消息，收件人和可采用的称谓均没有提供。": {
+      "clarify": 1
+    },
+    "围绕表单迁移生成要发给相关人的消息，收件人和可采用的称谓均没有提供。": {
+      "clarify": 1
+    },
+    "围绕构件核验生成要发给相关人的消息，收件人和可采用的称谓均没有提供。": {
+      "clarify": 1
+    },
+    "围绕缓存缓存项生成要发给相关人的消息，收件人和可采用的称谓均没有提供。": {
+      "clarify": 1
+    },
+    "围绕版本归档生成要发给相关人的消息，收件人和可采用的称谓均没有提供。": {
+      "clarify": 1
+    },
+    "要把图片质检摘要翻译成对方的语言。上下文未提供对方身份、地区或目标语言。": {
+      "clarify": 1
+    },
+    "要把发票整理摘要翻译成对方的语言。上下文未提供对方身份、地区或目标语言。": {
+      "clarify": 1
+    },
+    "要把编译产物摘要翻译成对方的语言。上下文未提供对方身份、地区或目标语言。": {
+      "clarify": 1
+    },
+    "要把消息连接摘要翻译成对方的语言。上下文未提供对方身份、地区或目标语言。": {
+      "clarify": 1
+    },
+    "要把表单迁移摘要翻译成对方的语言。上下文未提供对方身份、地区或目标语言。": {
+      "clarify": 1
+    },
+    "要把构件核验摘要翻译成对方的语言。上下文未提供对方身份、地区或目标语言。": {
+      "clarify": 1
+    },
+    "要把缓存缓存项摘要翻译成对方的语言。上下文未提供对方身份、地区或目标语言。": {
+      "clarify": 1
+    },
+    "要把版本归档摘要翻译成对方的语言。上下文未提供对方身份、地区或目标语言。": {
+      "clarify": 1
+    },
+    "给图片质检的模板写入负责人。现有输入只说从候选中选，未提供名单或选择条件。": {
+      "clarify": 1
+    },
+    "给发票整理的模板写入负责人。现有输入只说从候选中选，未提供名单或选择条件。": {
+      "clarify": 1
+    },
+    "给编译产物的模板写入负责人。现有输入只说从候选中选，未提供名单或选择条件。": {
+      "clarify": 1
+    },
+    "给消息连接的模板写入负责人。现有输入只说从候选中选，未提供名单或选择条件。": {
+      "clarify": 1
+    },
+    "给表单迁移的模板写入负责人。现有输入只说从候选中选，未提供名单或选择条件。": {
+      "clarify": 1
+    },
+    "给构件核验的模板写入负责人。现有输入只说从候选中选，未提供名单或选择条件。": {
+      "clarify": 1
+    },
+    "给缓存缓存项的模板写入负责人。现有输入只说从候选中选，未提供名单或选择条件。": {
+      "clarify": 1
+    },
+    "给版本归档的模板写入负责人。现有输入只说从候选中选，未提供名单或选择条件。": {
+      "clarify": 1
+    },
+    "首次开通工作同时列了门店活动候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "首次开通工作同时列了采购需求候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "首次开通工作同时列了报表引擎候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "首次开通工作同时列了网络链路候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "首次开通工作同时列了直播赠品候选A和B；请把那个调整好。": {
+      "clarify": 3
+    },
+    "首次开通工作同时列了档案借阅候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "首次开通工作同时列了模型服务候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "首次开通工作同时列了对象存储候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "首次开通工作同时列了任务调度器候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "首次开通工作同时列了售后工单候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "首次开通工作同时列了福利申请候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "首次开通工作同时列了联名商品候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "首次开通工作同时列了发布窗口候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "首次开通工作同时列了值班安排候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "首次开通工作同时列了客户分层候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "首次开通工作同时列了备份任务候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "首次开通工作同时列了数据库驱动候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "首次开通工作同时列了项目周报候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "首次开通工作同时列了容器仓库候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "首次开通工作同时列了桌面客户端候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "跨区域迁移工作同时列了门店活动候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "跨区域迁移工作同时列了采购需求候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "跨区域迁移工作同时列了报表引擎候选A和B；请把那个调整好。": {
+      "clarify": 3
+    },
+    "跨区域迁移工作同时列了网络链路候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "跨区域迁移工作同时列了档案借阅候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "跨区域迁移工作同时列了售后工单候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "跨区域迁移工作同时列了模型服务候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "跨区域迁移工作同时列了直播赠品候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "跨区域迁移工作同时列了对象存储候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "跨区域迁移工作同时列了任务调度器候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "跨区域迁移工作同时列了福利申请候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "跨区域迁移工作同时列了联名商品候选A和B；请把那个调整好。": {
+      "clarify": 3
+    },
+    "跨区域迁移工作同时列了发布窗口候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "跨区域迁移工作同时列了值班安排候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "跨区域迁移工作同时列了数据库驱动候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "跨区域迁移工作同时列了容器仓库候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "跨区域迁移工作同时列了客户分层候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "跨区域迁移工作同时列了项目周报候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "跨区域迁移工作同时列了备份任务候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "跨区域迁移工作同时列了桌面客户端候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "年度续约工作同时列了门店活动候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "年度续约工作同时列了采购需求候选A和B；请把那个调整好。": {
+      "clarify": 3
+    },
+    "年度续约工作同时列了直播赠品候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "年度续约工作同时列了报表引擎候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "年度续约工作同时列了档案借阅候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "年度续约工作同时列了售后工单候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "年度续约工作同时列了模型服务候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "年度续约工作同时列了对象存储候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "年度续约工作同时列了任务调度器候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "年度续约工作同时列了发布窗口候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "年度续约工作同时列了联名商品候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "年度续约工作同时列了值班安排候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "年度续约工作同时列了数据库驱动候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "年度续约工作同时列了项目周报候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "年度续约工作同时列了容器仓库候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "年度续约工作同时列了客户分层候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "年度续约工作同时列了备份任务候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "年度续约工作同时列了桌面客户端候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "灾备演练工作同时列了门店活动候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "灾备演练工作同时列了采购需求候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "灾备演练工作同时列了报表引擎候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "灾备演练工作同时列了网络链路候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "灾备演练工作同时列了直播赠品候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "灾备演练工作同时列了档案借阅候选A和B；请把那个调整好。": {
+      "clarify": 3
+    },
+    "灾备演练工作同时列了模型服务候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "灾备演练工作同时列了对象存储候选A和B；请把那个调整好。": {
+      "clarify": 3
+    },
+    "灾备演练工作同时列了售后工单候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "灾备演练工作同时列了任务调度器候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "灾备演练工作同时列了值班安排候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "灾备演练工作同时列了发布窗口候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "灾备演练工作同时列了数据库驱动候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "灾备演练工作同时列了项目周报候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "灾备演练工作同时列了容器仓库候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "灾备演练工作同时列了客户分层候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "灾备演练工作同时列了备份任务候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "版本升级工作同时列了门店活动候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "版本升级工作同时列了采购需求候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "版本升级工作同时列了报表引擎候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "版本升级工作同时列了网络链路候选A和B；请把那个调整好。": {
+      "clarify": 3
+    },
+    "版本升级工作同时列了模型服务候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "版本升级工作同时列了直播赠品候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "版本升级工作同时列了档案借阅候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "版本升级工作同时列了售后工单候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "版本升级工作同时列了发布窗口候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "版本升级工作同时列了福利申请候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "版本升级工作同时列了对象存储候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "版本升级工作同时列了任务调度器候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "版本升级工作同时列了值班安排候选A和B；请把那个调整好。": {
+      "clarify": 3
+    },
+    "版本升级工作同时列了联名商品候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "版本升级工作同时列了数据库驱动候选A和B；请把那个调整好。": {
+      "clarify": 3
+    },
+    "版本升级工作同时列了容器仓库候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "版本升级工作同时列了客户分层候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "版本升级工作同时列了项目周报候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "版本升级工作同时列了桌面客户端候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "版本升级工作同时列了备份任务候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "供应商交接工作同时列了门店活动候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "供应商交接工作同时列了采购需求候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "供应商交接工作同时列了报表引擎候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "供应商交接工作同时列了网络链路候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "供应商交接工作同时列了模型服务候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "供应商交接工作同时列了福利申请候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "供应商交接工作同时列了直播赠品候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "供应商交接工作同时列了对象存储候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "供应商交接工作同时列了档案借阅候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "供应商交接工作同时列了售后工单候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "供应商交接工作同时列了发布窗口候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "供应商交接工作同时列了任务调度器候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "供应商交接工作同时列了联名商品候选A和B；请把那个调整好。": {
+      "clarify": 3
+    },
+    "供应商交接工作同时列了值班安排候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "供应商交接工作同时列了容器仓库候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "供应商交接工作同时列了桌面客户端候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "供应商交接工作同时列了客户分层候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "供应商交接工作同时列了数据库驱动候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "供应商交接工作同时列了项目周报候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "供应商交接工作同时列了备份任务候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "季度审计工作同时列了门店活动候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "季度审计工作同时列了采购需求候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "季度审计工作同时列了报表引擎候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "季度审计工作同时列了网络链路候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "季度审计工作同时列了直播赠品候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "季度审计工作同时列了档案借阅候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "季度审计工作同时列了模型服务候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "季度审计工作同时列了对象存储候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "季度审计工作同时列了福利申请候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "季度审计工作同时列了售后工单候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "季度审计工作同时列了发布窗口候选A和B；请把那个调整好。": {
+      "clarify": 3
+    },
+    "季度审计工作同时列了任务调度器候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "季度审计工作同时列了数据库驱动候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "季度审计工作同时列了联名商品候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "季度审计工作同时列了容器仓库候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "季度审计工作同时列了桌面客户端候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "季度审计工作同时列了客户分层候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "季度审计工作同时列了项目周报候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "容量扩展工作同时列了门店活动候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "容量扩展工作同时列了采购需求候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "容量扩展工作同时列了报表引擎候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "容量扩展工作同时列了网络链路候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "容量扩展工作同时列了直播赠品候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "容量扩展工作同时列了对象存储候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "容量扩展工作同时列了档案借阅候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "容量扩展工作同时列了模型服务候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "容量扩展工作同时列了福利申请候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "容量扩展工作同时列了售后工单候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "容量扩展工作同时列了发布窗口候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "容量扩展工作同时列了数据库驱动候选A和B；请把那个调整好。": {
+      "clarify": 3
+    },
+    "容量扩展工作同时列了任务调度器候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "容量扩展工作同时列了联名商品候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "容量扩展工作同时列了值班安排候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "容量扩展工作同时列了容器仓库候选A和B；请把那个调整好。": {
+      "clarify": 3
+    },
+    "容量扩展工作同时列了客户分层候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "容量扩展工作同时列了项目周报候选A和B；请把那个调整好。": {
+      "clarify": 3
+    },
+    "容量扩展工作同时列了桌面客户端候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "客户试用工作同时列了门店活动候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "客户试用工作同时列了采购需求候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "客户试用工作同时列了网络链路候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "客户试用工作同时列了直播赠品候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "客户试用工作同时列了对象存储候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "客户试用工作同时列了档案借阅候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "客户试用工作同时列了模型服务候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "客户试用工作同时列了福利申请候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "客户试用工作同时列了联名商品候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "客户试用工作同时列了任务调度器候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "客户试用工作同时列了发布窗口候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "客户试用工作同时列了值班安排候选A和B；请把那个调整好。": {
+      "clarify": 3
+    },
+    "客户试用工作同时列了客户分层候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "客户试用工作同时列了数据库驱动候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "客户试用工作同时列了容器仓库候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "客户试用工作同时列了桌面客户端候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "客户试用工作同时列了备份任务候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "客户试用工作同时列了项目周报候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "合同变更工作同时列了门店活动候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "合同变更工作同时列了采购需求候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "合同变更工作同时列了报表引擎候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "合同变更工作同时列了网络链路候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "合同变更工作同时列了直播赠品候选A和B；请把那个调整好。": {
+      "clarify": 3
+    },
+    "合同变更工作同时列了档案借阅候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "合同变更工作同时列了模型服务候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "合同变更工作同时列了对象存储候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "合同变更工作同时列了任务调度器候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "合同变更工作同时列了售后工单候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "合同变更工作同时列了福利申请候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "合同变更工作同时列了联名商品候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "合同变更工作同时列了发布窗口候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "合同变更工作同时列了值班安排候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "合同变更工作同时列了客户分层候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "合同变更工作同时列了备份任务候选A和B；请把那个调整好。": {
+      "clarify": 2
+    },
+    "合同变更工作同时列了数据库驱动候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "合同变更工作同时列了项目周报候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "合同变更工作同时列了容器仓库候选A和B；请把那个调整好。": {
+      "clarify": 1
+    },
+    "合同变更工作同时列了桌面客户端候选A和B；请把那个调整好。": {
+      "clarify": 1
+    }
+  },
+  "train_n": 1122,
+  "train_distinct": 755,
+  "dev_distinct": 42,
+  "overlap": 0
+}

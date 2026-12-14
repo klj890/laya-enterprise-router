@@ -1,0 +1,122 @@
+{
+  "raw_predictions": 269696,
+  "calibration_predictions": 122880,
+  "primary_counts": {
+    "B-linear-8-42": 49,
+    "B-linear-8-17": 51,
+    "B-linear-8-73": 48,
+    "B-ind-8-42": 60,
+    "B-ind-8-17": 54,
+    "B-ind-8-73": 56,
+    "B-chain-2-42": 42,
+    "B-chain-2-17": 44,
+    "B-chain-2-73": 49,
+    "B-chain-4-42": 50,
+    "B-chain-4-17": 48,
+    "B-chain-4-73": 46,
+    "B-chain-8-42": 51,
+    "B-chain-8-17": 52,
+    "B-chain-8-73": 45,
+    "B-ttt-8-0": 55,
+    "V-linear-8-42": 29,
+    "V-linear-8-17": 23,
+    "V-linear-8-73": 29,
+    "V-ind-8-42": 33,
+    "V-ind-8-17": 38,
+    "V-ind-8-73": 34,
+    "V-chain-2-42": 32,
+    "V-chain-2-17": 29,
+    "V-chain-2-73": 24,
+    "V-chain-4-42": 32,
+    "V-chain-4-17": 36,
+    "V-chain-4-73": 34,
+    "V-chain-8-42": 29,
+    "V-chain-8-17": 36,
+    "V-chain-8-73": 26,
+    "V-ttt-8-0": 69
+  },
+  "traces": {
+    "timing-B-0.json": 64,
+    "timing-V-0.json": 64,
+    "timing-V-1.json": 64,
+    "timing-B-1.json": 64,
+    "timing-BV-2.json": 64,
+    "timing-BV-1.json": 64,
+    "timing-V-2.json": 64,
+    "timing-B-2.json": 64,
+    "timing-BV-0.json": 64
+  },
+  "r47": 240,
+  "groups": [
+    64,
+    24,
+    40
+  ],
+  "posthoc_ceilings": {
+    "2": {
+      "heads": [
+        "B-chain-8-42",
+        "V-chain-8-42"
+      ],
+      "items": 406,
+      "exact": 4,
+      "missed": {
+        "ambiguous": 17,
+        "tool": 15,
+        "invalid": 2,
+        "missing": 1,
+        "valid": 53,
+        "transform": 18
+      }
+    },
+    "4": {
+      "heads": [
+        "B-chain-8-42",
+        "V-chain-8-42",
+        "B-ttt-8-0",
+        "V-ttt-8-0"
+      ],
+      "items": 440,
+      "exact": 20,
+      "missed": {
+        "ambiguous": 14,
+        "tool": 8,
+        "invalid": 0,
+        "missing": 0,
+        "valid": 36,
+        "transform": 14
+      }
+    }
+  },
+  "files": {
+    "B-North-p.npz": "9cd693fa5cb149a2d72902acdad6e820c2d63b37d498e62ec6d0332408f0f6c5",
+    "B-South-p.npz": "6e9bf7da4757cdd6aa1f0ea049647b177f32960121043c65c420bbc62eb5969f",
+    "B-cal.npz": "594bed05c62483a7162517d0effaa862bf01b350e279959ccc3dc78368b17d6c",
+    "B-confirm.json": "8b5c4c5ea3f0da4d3e1dfb45d82f94578b3b315fdf5c171f23b50db38aa70307",
+    "B-dev-p.npz": "9ba7afe44d301263b23e82ee5a9f6bc0d572b46d3036ccaffcf1c5a5f59f0d82",
+    "B-fit.json": "756a07333d24ecc17708015273b441f9372176e349b972906204e530042677cc",
+    "B-lang-p.npz": "6e64637223ca75e5af7b69707547e7d9f29aa60022255cc351d710aeedbf40a3",
+    "B-train.json": "e76d5e2cdaa7b4e87bec99a78dd1cd29d9dda9d938a64470ee484ac191b937cf",
+    "V-North-p.npz": "735901edcb9a137af14b9a992ad7feb59e167753b0563fd29cf8371839267b14",
+    "V-South-p.npz": "ffbdf0c74c96225a12c1427b11e8f76de763dcecc418bde2851ecc06a73b342c",
+    "V-cal.npz": "6b394f17b8b81e0803993f5d074e83249a91dfa1840b940102ceea2bbeb7b99e",
+    "V-confirm.json": "4cfbbd0c997aeaebec732baeb86bd54a0d44c2c9f8e80469e394beb6c272339f",
+    "V-dev-p.npz": "05126a003c27d38d0792d534a3b1ca86f4fa2b452339acd8486e9567adb33745",
+    "V-fit.json": "ffa761388773ed71fec8c9da61c043269816eeda06e12a69a054e78314b0e8b1",
+    "V-lang-p.npz": "8c4d4991c023af7c9322949b61edc3d81f73423c13633de7223ade746e610067",
+    "V-train.json": "0b732579a73a6ef02827e5830d21834eda336c617ae5ba269ccfc38a18e6a871",
+    "gpu.txt": "63ca5db8ab624e702d227228799fbfd5af3b24c253d48926ea275160c4a65687",
+    "heads.sha256": "1bf412e56a587e21251b9569fe07b10e315d2f899a80f027c22c144221d8106d",
+    "overlay.txt": "ca235dfc264816c36462f4f5faec19b75a8fe93fbdb5408e2e24006f4bf07490",
+    "packages.txt": "9cff1ee4e7f6685cb669cf962db3324e1fd335f4d93340bc01ab3dc4f86a8f6b",
+    "timing-B-0.json": "1a5417e377a6b562f86b5a04b841034c5dc7a9c69c45d10481f475222dc25aa0",
+    "timing-B-1.json": "303e44a2b9540c0911d1cfe8a33722c2b199e0dcd42a57600b752d79c0e8999a",
+    "timing-B-2.json": "477a102d03ec9fc978f665c017ef21ad43bcc89257c0f74503e89bbf20e86c0e",
+    "timing-BV-0.json": "b386ef8ebfe85f9cd011f6bd9c6126408bb9533f9e58a34f91987ae84c0b3137",
+    "timing-BV-1.json": "1f5bb0555eb915ba721fc5ebf7ebe1fe5aac597950563833e79cd70499fc64a7",
+    "timing-BV-2.json": "2d64794ebb10cb2c64f5f2b47e7815a59ad308ff51fde51de9b223138a51811a",
+    "timing-V-0.json": "ff030fa8ac2fde20f84e877ce4d1bbf35e95f8659d8c155478b4606dfa9fd408",
+    "timing-V-1.json": "190d5d791982ad0da8c575f2997eefb006346bed77dc0fdbca18267dccc2e2f5",
+    "timing-V-2.json": "0e792331f39bd831bad862c696410f28548c1b490a5de783a1d1bd47b0e0bd3e"
+  }
+}

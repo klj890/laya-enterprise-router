@@ -1,0 +1,130 @@
+{
+  "long_action_bounds": {
+    "independent": {
+      "correct": {
+        "2": 15,
+        "4": 18,
+        "8": 13
+      },
+      "counts": {
+        "2": 24,
+        "4": 24,
+        "8": 24
+      },
+      "deficits": {
+        "2": 5,
+        "4": 2,
+        "8": 7
+      },
+      "fallback_budget": 7,
+      "min_first_pass_net_gain": 7,
+      "required": 14,
+      "target": {
+        "2": 20,
+        "4": 20,
+        "8": 20
+      }
+    },
+    "long": {
+      "correct": {
+        "2": 8,
+        "4": 3,
+        "8": 2
+      },
+      "counts": {
+        "2": 27,
+        "4": 27,
+        "8": 26
+      },
+      "deficits": {
+        "2": 14,
+        "4": 19,
+        "8": 19
+      },
+      "fallback_budget": 8,
+      "min_first_pass_net_gain": 44,
+      "required": 52,
+      "target": {
+        "2": 22,
+        "4": 22,
+        "8": 21
+      }
+    }
+  },
+  "long_projection_timing": [
+    {
+      "eager": {
+        "p95_ms": {
+          "2": 90.96250000220607,
+          "4": 126.24108400268597,
+          "8": 214.4738339993637
+        },
+        "requests_per_s": 8.56647866934981,
+        "sequences": 672,
+        "worst_budget_ratio": 0.7277000000176486
+      },
+      "lazy": {
+        "p95_ms": {
+          "2": 174.7421670006588,
+          "4": 190.16595799985225,
+          "8": 177.5205839985574
+        },
+        "requests_per_s": 10.20944221488969,
+        "sequences": 477,
+        "worst_budget_ratio": 1.3979373360052705
+      },
+      "size_replay_only": {
+        "p95_ms": {
+          "2": 90.96250000220607,
+          "4": 126.24108400268597,
+          "8": 177.5205839985574
+        },
+        "requests_per_s": 10.268574018640912,
+        "sequences": 549,
+        "worst_budget_ratio": 0.7277000000176486
+      }
+    },
+    {
+      "eager": {
+        "p95_ms": {
+          "2": 82.28225000129896,
+          "4": 130.57295800172142,
+          "8": 207.67095799965318
+        },
+        "requests_per_s": 8.669104218014098,
+        "sequences": 672,
+        "worst_budget_ratio": 0.6582580000103917
+      },
+      "lazy": {
+        "p95_ms": {
+          "2": 108.36558300070465,
+          "4": 135.70166700083064,
+          "8": 143.13462499922025
+        },
+        "requests_per_s": 11.272459408451951,
+        "sequences": 477,
+        "worst_budget_ratio": 0.8669246640056372
+      },
+      "size_replay_only": {
+        "p95_ms": {
+          "2": 82.28225000129896,
+          "4": 130.57295800172142,
+          "8": 143.13462499922025
+        },
+        "requests_per_s": 10.721057758178913,
+        "sequences": 549,
+        "worst_budget_ratio": 0.6582580000103917
+      }
+    }
+  ],
+  "scope": "Historical W action replay. Mixed timings are estimates only.",
+  "sources": {
+    "reports/evaluation-protocol-v3.json": "6656699bcd35440740b41c630db66f5379771ddb500490c377cdbfccf04c3ed2",
+    "reports/evidence/consumer-decisions-2026-12-12/local-labels.json": "2cd16bf8fd3f0a9d3e51024b39a9756c5f1456d28b370ca5522c5ba30a27b6d1",
+    "reports/evidence/semantic-recovery-2026-12-12/results.json": "6705356e229db2faaed3d6b9f2aa3177375f20ff12558b54e8f955369caa47e0",
+    "reports/evidence/weight-language-2026-12-12/eager-0.json": "953a0c6fad545f4eb3fecc27f8d821eae88f3219d1083558664cb82232cc8d5d",
+    "reports/evidence/weight-language-2026-12-12/eager-1.json": "859d5b361dd3acc26d7d60bcb274adfb065b7d03e19098d5e1d29e4772278f40",
+    "reports/evidence/weight-language-2026-12-12/lazy-0.json": "8baa240ef9c1dcaee669d06041dd1094d1a7bf073b1200bb9514bb50aef86962",
+    "reports/evidence/weight-language-2026-12-12/lazy-1.json": "adc60f51750f6fa187f10b5caa1d6c7f290399d458aed593c753a67bb4e27f27"
+  }
+}

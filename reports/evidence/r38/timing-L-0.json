@@ -1,0 +1,2921 @@
+{
+  "start": "2026-12-13T00:43:47.705215+00:00",
+  "key": "L",
+  "rep": 0,
+  "code": "652701162a93fba374ccb4e1b2eb8396c1e0f4eda405c4a5ffb2a998b7bacf78",
+  "lock": "6dd48a68e8f286d8756225ce99bc2bc26de931036b19fbad2fe22351ab302185",
+  "load_s": 1.9492822909960523,
+  "cold": {
+    "id": "r37-val-short-01-1",
+    "n": 1,
+    "ms": 103.68566699617077,
+    "split_ms": 0.4855839943047613,
+    "actions": [
+      "skip"
+    ],
+    "merged": "skip",
+    "reason": null,
+    "aligned": true,
+    "batches": [
+      [
+        2,
+        74,
+        100
+      ]
+    ],
+    "driver": 1351876608,
+    "spans": []
+  },
+  "warm": [
+    {
+      "id": "r37-val-short-02-1",
+      "n": 1,
+      "ms": 45.807083006366156,
+      "split_ms": 0.1545410050312057,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          80,
+          108
+        ]
+      ],
+      "driver": 1352499200,
+      "spans": []
+    },
+    {
+      "id": "r37-val-short-03-1",
+      "n": 1,
+      "ms": 54.57491600100184,
+      "split_ms": 0.16604099801043049,
+      "actions": [
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          101,
+          142
+        ]
+      ],
+      "driver": 1361920000,
+      "spans": []
+    },
+    {
+      "id": "r37-val-short-04-1",
+      "n": 1,
+      "ms": 47.988708000048064,
+      "split_ms": 0.13937499898020178,
+      "actions": [
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          87,
+          114
+        ]
+      ],
+      "driver": 1362608128,
+      "spans": []
+    },
+    {
+      "id": "r37-val-short-05-1",
+      "n": 1,
+      "ms": 46.47258300246904,
+      "split_ms": 0.14062500122236088,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          71,
+          98
+        ]
+      ],
+      "driver": 1363132416,
+      "spans": []
+    }
+  ],
+  "hot": [
+    {
+      "id": "r37-val-4-14-1",
+      "n": 4,
+      "ms": 71.16141699953005,
+      "split_ms": 0.4470839994610287,
+      "actions": [
+        "skip",
+        "retrieve",
+        "skip",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          6,
+          221,
+          342
+        ]
+      ],
+      "driver": 1365082112,
+      "spans": [
+        [
+          0,
+          18
+        ],
+        [
+          19,
+          41
+        ],
+        [
+          42,
+          58
+        ],
+        [
+          59,
+          76
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-2-11-1",
+      "n": 2,
+      "ms": 63.4543339983793,
+      "split_ms": 0.265041999227833,
+      "actions": [
+        "retrieve",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          4,
+          159,
+          224
+        ]
+      ],
+      "driver": 1366376448,
+      "spans": [
+        [
+          0,
+          20
+        ],
+        [
+          21,
+          37
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-8-06-1",
+      "n": 8,
+      "ms": 102.66533299727598,
+      "split_ms": 0.6709169974783435,
+      "actions": [
+        "skip",
+        "skip",
+        "retrieve",
+        "retrieve",
+        "retrieve",
+        "skip",
+        "retrieve",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          12,
+          414,
+          636
+        ]
+      ],
+      "driver": 1403273216,
+      "spans": [
+        [
+          0,
+          18
+        ],
+        [
+          19,
+          37
+        ],
+        [
+          38,
+          59
+        ],
+        [
+          60,
+          78
+        ],
+        [
+          79,
+          95
+        ],
+        [
+          96,
+          113
+        ],
+        [
+          114,
+          130
+        ],
+        [
+          131,
+          149
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-8-09-1",
+      "n": 8,
+      "ms": 90.8308749931166,
+      "split_ms": 0.6682499952148646,
+      "actions": [
+        "retrieve",
+        "skip",
+        "skip",
+        "skip",
+        "retrieve",
+        "clarify",
+        "skip",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          11,
+          349,
+          583
+        ]
+      ],
+      "driver": 1406320640,
+      "spans": [
+        [
+          0,
+          21
+        ],
+        [
+          22,
+          40
+        ],
+        [
+          41,
+          61
+        ],
+        [
+          62,
+          85
+        ],
+        [
+          86,
+          103
+        ],
+        [
+          104,
+          121
+        ],
+        [
+          122,
+          158
+        ],
+        [
+          159,
+          179
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-22-1",
+      "n": 1,
+      "ms": 39.46741700201528,
+      "split_ms": 0.13449999823933467,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          78,
+          106
+        ]
+      ],
+      "driver": 1406910464,
+      "spans": []
+    },
+    {
+      "id": "r37-val-8-03-1",
+      "n": 8,
+      "ms": 92.2893329989165,
+      "split_ms": 0.5473749988595955,
+      "actions": [
+        "skip",
+        "skip",
+        "skip",
+        "retrieve",
+        "skip",
+        "retrieve",
+        "retrieve",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          12,
+          415,
+          648
+        ]
+      ],
+      "driver": 1410334720,
+      "spans": [
+        [
+          0,
+          19
+        ],
+        [
+          20,
+          37
+        ],
+        [
+          38,
+          56
+        ],
+        [
+          57,
+          77
+        ],
+        [
+          78,
+          94
+        ],
+        [
+          95,
+          114
+        ],
+        [
+          115,
+          129
+        ],
+        [
+          130,
+          146
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-24-1",
+      "n": 1,
+      "ms": 42.178415998932905,
+      "split_ms": 0.13341600424610078,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          82,
+          112
+        ]
+      ],
+      "driver": 1410990080,
+      "spans": []
+    },
+    {
+      "id": "r37-val-4-11-1",
+      "n": 4,
+      "ms": 62.43345899565611,
+      "split_ms": 0.35637499968288466,
+      "actions": [
+        "skip",
+        "skip",
+        "retrieve",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          6,
+          217,
+          324
+        ]
+      ],
+      "driver": 1421115392,
+      "spans": [
+        [
+          0,
+          25
+        ],
+        [
+          26,
+          45
+        ],
+        [
+          46,
+          62
+        ],
+        [
+          63,
+          80
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-2-15-1",
+      "n": 2,
+      "ms": 33.85975000128383,
+      "split_ms": 0.24641700292704627,
+      "actions": [
+        "retrieve",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          4,
+          166,
+          224
+        ]
+      ],
+      "driver": 1421099008,
+      "spans": [
+        [
+          0,
+          17
+        ],
+        [
+          18,
+          37
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-2-13-1",
+      "n": 2,
+      "ms": 51.130416002706625,
+      "split_ms": 0.2238750021206215,
+      "actions": [
+        "skip",
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          4,
+          151,
+          216
+        ]
+      ],
+      "driver": 1422262272,
+      "spans": [
+        [
+          0,
+          18
+        ],
+        [
+          19,
+          34
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-28-1",
+      "n": 1,
+      "ms": 47.73958399891853,
+      "split_ms": 0.10350000229664147,
+      "actions": [
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          86,
+          118
+        ]
+      ],
+      "driver": 1422999552,
+      "spans": []
+    },
+    {
+      "id": "r37-val-short-26-1",
+      "n": 1,
+      "ms": 22.758874998544343,
+      "split_ms": 0.11787500261561945,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          78,
+          106
+        ]
+      ],
+      "driver": 1422999552,
+      "spans": []
+    },
+    {
+      "id": "r37-val-8-01-1",
+      "n": 8,
+      "ms": 93.9888329958194,
+      "split_ms": 0.6553329949383624,
+      "actions": [
+        "retrieve",
+        "skip",
+        "skip",
+        "skip",
+        "skip",
+        "retrieve",
+        "skip",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          12,
+          395,
+          588
+        ]
+      ],
+      "driver": 1425833984,
+      "spans": [
+        [
+          0,
+          26
+        ],
+        [
+          27,
+          57
+        ],
+        [
+          58,
+          76
+        ],
+        [
+          77,
+          98
+        ],
+        [
+          99,
+          126
+        ],
+        [
+          127,
+          161
+        ],
+        [
+          162,
+          182
+        ],
+        [
+          183,
+          210
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-8-16-1",
+      "n": 8,
+      "ms": 109.09883299609646,
+      "split_ms": 0.6483329998445697,
+      "actions": [
+        "skip",
+        "clarify",
+        "retrieve",
+        "retrieve",
+        "retrieve",
+        "retrieve",
+        "retrieve",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          12,
+          430,
+          660
+        ]
+      ],
+      "driver": 1429405696,
+      "spans": [
+        [
+          0,
+          17
+        ],
+        [
+          18,
+          35
+        ],
+        [
+          36,
+          57
+        ],
+        [
+          58,
+          78
+        ],
+        [
+          79,
+          98
+        ],
+        [
+          99,
+          119
+        ],
+        [
+          120,
+          139
+        ],
+        [
+          140,
+          160
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-16-1",
+      "n": 1,
+      "ms": 69.63483300205553,
+      "split_ms": 0.16612499894108623,
+      "actions": [
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          85,
+          116
+        ]
+      ],
+      "driver": 1430110208,
+      "spans": []
+    },
+    {
+      "id": "r37-val-4-09-1",
+      "n": 4,
+      "ms": 62.10041699523572,
+      "split_ms": 0.4268339980626479,
+      "actions": [
+        "skip",
+        "skip",
+        "retrieve",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          6,
+          208,
+          318
+        ]
+      ],
+      "driver": 1431781376,
+      "spans": [
+        [
+          0,
+          29
+        ],
+        [
+          30,
+          47
+        ],
+        [
+          48,
+          69
+        ],
+        [
+          70,
+          99
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-8-08-1",
+      "n": 8,
+      "ms": 116.72175000421703,
+      "split_ms": 0.6234579996089451,
+      "actions": [
+        "skip",
+        "skip",
+        "skip",
+        "skip",
+        "skip",
+        "retrieve",
+        "clarify",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          11,
+          386,
+          737
+        ]
+      ],
+      "driver": 1474363392,
+      "spans": [
+        [
+          0,
+          17
+        ],
+        [
+          18,
+          37
+        ],
+        [
+          38,
+          56
+        ],
+        [
+          57,
+          76
+        ],
+        [
+          77,
+          94
+        ],
+        [
+          95,
+          117
+        ],
+        [
+          118,
+          135
+        ],
+        [
+          136,
+          152
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-05-1",
+      "n": 1,
+      "ms": 25.249416001315694,
+      "split_ms": 0.12900000001536682,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          71,
+          98
+        ]
+      ],
+      "driver": 1474363392,
+      "spans": []
+    },
+    {
+      "id": "r37-val-short-15-1",
+      "n": 1,
+      "ms": 50.2952080059913,
+      "split_ms": 0.12854200031142682,
+      "actions": [
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          1,
+          26,
+          26
+        ]
+      ],
+      "driver": 1475543040,
+      "spans": []
+    },
+    {
+      "id": "r37-val-short-02-1",
+      "n": 1,
+      "ms": 25.642249995144084,
+      "split_ms": 0.13870799739379436,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          80,
+          108
+        ]
+      ],
+      "driver": 1475543040,
+      "spans": []
+    },
+    {
+      "id": "r37-val-2-05-1",
+      "n": 2,
+      "ms": 61.44604099972639,
+      "split_ms": 0.49791600031312555,
+      "actions": [
+        "retrieve",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          4,
+          153,
+          204
+        ]
+      ],
+      "driver": 1476608000,
+      "spans": [
+        [
+          0,
+          15
+        ],
+        [
+          16,
+          33
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-4-06-1",
+      "n": 4,
+      "ms": 62.553582996770274,
+      "split_ms": 0.3637919944594614,
+      "actions": [
+        "skip",
+        "retrieve",
+        "skip",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          6,
+          217,
+          330
+        ]
+      ],
+      "driver": 1478410240,
+      "spans": [
+        [
+          0,
+          21
+        ],
+        [
+          22,
+          39
+        ],
+        [
+          40,
+          58
+        ],
+        [
+          59,
+          77
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-2-09-1",
+      "n": 2,
+      "ms": 60.67183399864007,
+      "split_ms": 0.2503750001778826,
+      "actions": [
+        "retrieve",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          4,
+          167,
+          252
+        ]
+      ],
+      "driver": 1479999488,
+      "spans": [
+        [
+          0,
+          25
+        ],
+        [
+          26,
+          44
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-4-12-1",
+      "n": 4,
+      "ms": 49.95625000447035,
+      "split_ms": 0.3430420038057491,
+      "actions": [
+        "retrieve",
+        "retrieve",
+        "skip",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          6,
+          217,
+          342
+        ]
+      ],
+      "driver": 1479999488,
+      "spans": [
+        [
+          0,
+          18
+        ],
+        [
+          19,
+          40
+        ],
+        [
+          41,
+          60
+        ],
+        [
+          61,
+          75
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-8-04-1",
+      "n": 8,
+      "ms": 86.83287500025472,
+      "split_ms": 0.567374998354353,
+      "actions": [
+        "retrieve",
+        "skip",
+        "skip",
+        "retrieve",
+        "retrieve",
+        "skip",
+        "retrieve",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          10,
+          317,
+          550
+        ]
+      ],
+      "driver": 1482981376,
+      "spans": [
+        [
+          0,
+          20
+        ],
+        [
+          21,
+          38
+        ],
+        [
+          39,
+          57
+        ],
+        [
+          58,
+          79
+        ],
+        [
+          80,
+          99
+        ],
+        [
+          100,
+          120
+        ],
+        [
+          121,
+          140
+        ],
+        [
+          141,
+          158
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-4-08-1",
+      "n": 4,
+      "ms": 47.42433299543336,
+      "split_ms": 0.32066599669633433,
+      "actions": [
+        "retrieve",
+        "skip",
+        "retrieve",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          6,
+          210,
+          330
+        ]
+      ],
+      "driver": 1482981376,
+      "spans": [
+        [
+          0,
+          17
+        ],
+        [
+          18,
+          33
+        ],
+        [
+          34,
+          50
+        ],
+        [
+          51,
+          71
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-2-16-1",
+      "n": 2,
+      "ms": 52.480457998171914,
+      "split_ms": 0.2381250014877878,
+      "actions": [
+        "retrieve",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          4,
+          163,
+          232
+        ]
+      ],
+      "driver": 1484324864,
+      "spans": [
+        [
+          0,
+          19
+        ],
+        [
+          20,
+          34
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-4-10-1",
+      "n": 4,
+      "ms": 61.897708001197316,
+      "split_ms": 0.3181249994668178,
+      "actions": [
+        "skip",
+        "skip",
+        "retrieve",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          6,
+          217,
+          336
+        ]
+      ],
+      "driver": 1494581248,
+      "spans": [
+        [
+          0,
+          19
+        ],
+        [
+          20,
+          42
+        ],
+        [
+          43,
+          60
+        ],
+        [
+          61,
+          76
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-10-1",
+      "n": 1,
+      "ms": 24.433042002783623,
+      "split_ms": 0.12720900122076273,
+      "actions": [
+        "clarify"
+      ],
+      "merged": "clarify",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          87,
+          116
+        ]
+      ],
+      "driver": 1494581248,
+      "spans": []
+    },
+    {
+      "id": "r37-val-4-05-1",
+      "n": 4,
+      "ms": 59.30950000038138,
+      "split_ms": 0.3366250020917505,
+      "actions": [
+        "skip",
+        "skip",
+        "skip",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          6,
+          201,
+          300
+        ]
+      ],
+      "driver": 1496072192,
+      "spans": [
+        [
+          0,
+          22
+        ],
+        [
+          23,
+          45
+        ],
+        [
+          46,
+          66
+        ],
+        [
+          67,
+          94
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-8-11-1",
+      "n": 8,
+      "ms": 88.10545800224645,
+      "split_ms": 0.5578330019488931,
+      "actions": [
+        "retrieve",
+        "skip",
+        "skip",
+        "retrieve",
+        "retrieve",
+        "retrieve",
+        "skip",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          11,
+          366,
+          605
+        ]
+      ],
+      "driver": 1499332608,
+      "spans": [
+        [
+          0,
+          17
+        ],
+        [
+          18,
+          36
+        ],
+        [
+          37,
+          60
+        ],
+        [
+          61,
+          82
+        ],
+        [
+          83,
+          99
+        ],
+        [
+          100,
+          118
+        ],
+        [
+          119,
+          135
+        ],
+        [
+          136,
+          151
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-18-1",
+      "n": 1,
+      "ms": 48.902916998486035,
+      "split_ms": 0.11620800069067627,
+      "actions": [
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          88,
+          120
+        ]
+      ],
+      "driver": 1500086272,
+      "spans": []
+    },
+    {
+      "id": "r37-val-8-12-1",
+      "n": 8,
+      "ms": 71.43683399772272,
+      "split_ms": 0.5766249960288405,
+      "actions": [
+        "retrieve",
+        "retrieve",
+        "skip",
+        "skip",
+        "clarify",
+        "retrieve",
+        "retrieve",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          11,
+          374,
+          605
+        ]
+      ],
+      "driver": 1500086272,
+      "spans": [
+        [
+          0,
+          22
+        ],
+        [
+          23,
+          39
+        ],
+        [
+          40,
+          57
+        ],
+        [
+          58,
+          78
+        ],
+        [
+          79,
+          96
+        ],
+        [
+          97,
+          117
+        ],
+        [
+          118,
+          140
+        ],
+        [
+          141,
+          160
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-29-1",
+      "n": 1,
+      "ms": 41.5320000029169,
+      "split_ms": 0.09975000284612179,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          76,
+          102
+        ]
+      ],
+      "driver": 1500626944,
+      "spans": []
+    },
+    {
+      "id": "r37-val-8-07-1",
+      "n": 8,
+      "ms": 91.57241700449958,
+      "split_ms": 0.5187089991522953,
+      "actions": [
+        "skip",
+        "skip",
+        "retrieve",
+        "skip",
+        "skip",
+        "retrieve",
+        "retrieve",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          11,
+          375,
+          660
+        ]
+      ],
+      "driver": 1504493568,
+      "spans": [
+        [
+          0,
+          12
+        ],
+        [
+          13,
+          29
+        ],
+        [
+          30,
+          49
+        ],
+        [
+          50,
+          67
+        ],
+        [
+          68,
+          84
+        ],
+        [
+          85,
+          104
+        ],
+        [
+          105,
+          123
+        ],
+        [
+          124,
+          140
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-17-1",
+      "n": 1,
+      "ms": 46.533749999071006,
+      "split_ms": 0.13666699669556692,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          68,
+          92
+        ]
+      ],
+      "driver": 1504968704,
+      "spans": []
+    },
+    {
+      "id": "r37-val-2-14-1",
+      "n": 2,
+      "ms": 49.19470800086856,
+      "split_ms": 0.23837500339141116,
+      "actions": [
+        "skip",
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          4,
+          156,
+          220
+        ]
+      ],
+      "driver": 1506181120,
+      "spans": [
+        [
+          0,
+          16
+        ],
+        [
+          17,
+          32
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-2-02-1",
+      "n": 2,
+      "ms": 58.97533299867064,
+      "split_ms": 0.2525000018067658,
+      "actions": [
+        "skip",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          3,
+          99,
+          144
+        ]
+      ],
+      "driver": 1506918400,
+      "spans": [
+        [
+          0,
+          25
+        ],
+        [
+          26,
+          47
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-8-14-1",
+      "n": 8,
+      "ms": 89.19029100070475,
+      "split_ms": 0.5961659990134649,
+      "actions": [
+        "skip",
+        "retrieve",
+        "clarify",
+        "retrieve",
+        "retrieve",
+        "skip",
+        "skip",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          11,
+          383,
+          627
+        ]
+      ],
+      "driver": 1510424576,
+      "spans": [
+        [
+          0,
+          22
+        ],
+        [
+          23,
+          43
+        ],
+        [
+          44,
+          61
+        ],
+        [
+          62,
+          80
+        ],
+        [
+          81,
+          99
+        ],
+        [
+          100,
+          119
+        ],
+        [
+          120,
+          136
+        ],
+        [
+          137,
+          158
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-32-1",
+      "n": 1,
+      "ms": 26.851875001739245,
+      "split_ms": 0.1082500020856969,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          86,
+          118
+        ]
+      ],
+      "driver": 1510424576,
+      "spans": []
+    },
+    {
+      "id": "r37-val-short-08-1",
+      "n": 1,
+      "ms": 49.5546660022228,
+      "split_ms": 0.12366600276436657,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          101,
+          144
+        ]
+      ],
+      "driver": 1511489536,
+      "spans": []
+    },
+    {
+      "id": "r37-val-short-04-1",
+      "n": 1,
+      "ms": 25.501208001514897,
+      "split_ms": 0.12629200500668958,
+      "actions": [
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          87,
+          114
+        ]
+      ],
+      "driver": 1511489536,
+      "spans": []
+    },
+    {
+      "id": "r37-val-short-07-1",
+      "n": 1,
+      "ms": 23.954042000696063,
+      "split_ms": 0.13704199955100194,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          74,
+          98
+        ]
+      ],
+      "driver": 1511489536,
+      "spans": []
+    },
+    {
+      "id": "r37-val-short-09-1",
+      "n": 1,
+      "ms": 26.2817080001696,
+      "split_ms": 0.12220800272189081,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          86,
+          116
+        ]
+      ],
+      "driver": 1511489536,
+      "spans": []
+    },
+    {
+      "id": "r37-val-2-10-1",
+      "n": 2,
+      "ms": 33.9905840010033,
+      "split_ms": 0.2208340010838583,
+      "actions": [
+        "skip",
+        "clarify"
+      ],
+      "merged": "clarify",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          4,
+          166,
+          220
+        ]
+      ],
+      "driver": 1511489536,
+      "spans": [
+        [
+          0,
+          17
+        ],
+        [
+          18,
+          39
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-11-1",
+      "n": 1,
+      "ms": 26.46887499577133,
+      "split_ms": 0.112749999971129,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          83,
+          112
+        ]
+      ],
+      "driver": 1511489536,
+      "spans": []
+    },
+    {
+      "id": "r37-val-short-06-1",
+      "n": 1,
+      "ms": 23.891708995506633,
+      "split_ms": 0.12991699622943997,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          86,
+          116
+        ]
+      ],
+      "driver": 1511489536,
+      "spans": []
+    },
+    {
+      "id": "r37-val-4-16-1",
+      "n": 4,
+      "ms": 65.59962500614347,
+      "split_ms": 0.28079200274078175,
+      "actions": [
+        "skip",
+        "retrieve",
+        "skip",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          6,
+          218,
+          354
+        ]
+      ],
+      "driver": 1513553920,
+      "spans": [
+        [
+          0,
+          17
+        ],
+        [
+          18,
+          35
+        ],
+        [
+          36,
+          51
+        ],
+        [
+          52,
+          74
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-12-1",
+      "n": 1,
+      "ms": 40.027916998951696,
+      "split_ms": 0.11641700257314369,
+      "actions": [
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          83,
+          110
+        ]
+      ],
+      "driver": 1514176512,
+      "spans": []
+    },
+    {
+      "id": "r37-val-4-01-1",
+      "n": 4,
+      "ms": 50.571292005770374,
+      "split_ms": 0.36883300344925374,
+      "actions": [
+        "retrieve",
+        "skip",
+        "skip",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          6,
+          202,
+          324
+        ]
+      ],
+      "driver": 1514176512,
+      "spans": [
+        [
+          0,
+          31
+        ],
+        [
+          32,
+          60
+        ],
+        [
+          61,
+          78
+        ],
+        [
+          79,
+          96
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-8-05-1",
+      "n": 8,
+      "ms": 101.91662499710219,
+      "split_ms": 0.6138340031611733,
+      "actions": [
+        "skip",
+        "skip",
+        "skip",
+        "skip",
+        "skip",
+        "retrieve",
+        "clarify",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          12,
+          414,
+          684
+        ]
+      ],
+      "driver": 1517993984,
+      "spans": [
+        [
+          0,
+          42
+        ],
+        [
+          43,
+          65
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          86,
+          105
+        ],
+        [
+          106,
+          128
+        ],
+        [
+          129,
+          168
+        ],
+        [
+          169,
+          184
+        ],
+        [
+          185,
+          204
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-4-13-1",
+      "n": 4,
+      "ms": 71.10924999869894,
+      "split_ms": 0.476166998851113,
+      "actions": [
+        "retrieve",
+        "retrieve",
+        "skip",
+        "clarify"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          6,
+          213,
+          312
+        ]
+      ],
+      "driver": 1519616000,
+      "spans": [
+        [
+          0,
+          21
+        ],
+        [
+          22,
+          39
+        ],
+        [
+          40,
+          72
+        ],
+        [
+          73,
+          94
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-4-15-1",
+      "n": 4,
+      "ms": 75.01216599484906,
+      "split_ms": 0.43391600047471,
+      "actions": [
+        "skip",
+        "retrieve",
+        "skip",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          6,
+          228,
+          384
+        ]
+      ],
+      "driver": 1522057216,
+      "spans": [
+        [
+          0,
+          16
+        ],
+        [
+          17,
+          37
+        ],
+        [
+          38,
+          59
+        ],
+        [
+          60,
+          82
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-4-03-1",
+      "n": 4,
+      "ms": 74.65979199332651,
+      "split_ms": 0.3892919994541444,
+      "actions": [
+        "retrieve",
+        "skip",
+        "skip",
+        "clarify"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          6,
+          234,
+          372
+        ]
+      ],
+      "driver": 1524350976,
+      "spans": [
+        [
+          0,
+          26
+        ],
+        [
+          27,
+          48
+        ],
+        [
+          49,
+          63
+        ],
+        [
+          64,
+          85
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-4-04-1",
+      "n": 4,
+      "ms": 74.33270799810998,
+      "split_ms": 0.3816249954979867,
+      "actions": [
+        "skip",
+        "retrieve",
+        "skip",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          6,
+          227,
+          366
+        ]
+      ],
+      "driver": 1526562816,
+      "spans": [
+        [
+          0,
+          22
+        ],
+        [
+          23,
+          43
+        ],
+        [
+          44,
+          62
+        ],
+        [
+          63,
+          84
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-19-1",
+      "n": 1,
+      "ms": 27.489499996590894,
+      "split_ms": 0.1426250018994324,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          87,
+          118
+        ]
+      ],
+      "driver": 1526562816,
+      "spans": []
+    },
+    {
+      "id": "r37-val-short-27-1",
+      "n": 1,
+      "ms": 23.39883300010115,
+      "split_ms": 0.12812500062864274,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          86,
+          114
+        ]
+      ],
+      "driver": 1526562816,
+      "spans": []
+    },
+    {
+      "id": "r37-val-2-12-1",
+      "n": 2,
+      "ms": 62.81045800278662,
+      "split_ms": 0.24895800015656278,
+      "actions": [
+        "skip",
+        "clarify"
+      ],
+      "merged": "clarify",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          4,
+          175,
+          260
+        ]
+      ],
+      "driver": 1528250368,
+      "spans": [
+        [
+          0,
+          18
+        ],
+        [
+          19,
+          39
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-31-1",
+      "n": 1,
+      "ms": 24.407791999692563,
+      "split_ms": 0.1257499970961362,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          90,
+          118
+        ]
+      ],
+      "driver": 1528250368,
+      "spans": []
+    },
+    {
+      "id": "r37-val-2-04-1",
+      "n": 2,
+      "ms": 40.362500003539026,
+      "split_ms": 0.23012500605545938,
+      "actions": [
+        "skip",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          4,
+          172,
+          232
+        ]
+      ],
+      "driver": 1528250368,
+      "spans": [
+        [
+          0,
+          16
+        ],
+        [
+          17,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-2-07-1",
+      "n": 2,
+      "ms": 34.68087499641115,
+      "split_ms": 0.22895899746799842,
+      "actions": [
+        "skip",
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          4,
+          159,
+          216
+        ]
+      ],
+      "driver": 1528250368,
+      "spans": [
+        [
+          0,
+          18
+        ],
+        [
+          19,
+          35
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-30-1",
+      "n": 1,
+      "ms": 25.10979200451402,
+      "split_ms": 0.1291250009671785,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          89,
+          120
+        ]
+      ],
+      "driver": 1528250368,
+      "spans": []
+    },
+    {
+      "id": "r37-val-2-03-1",
+      "n": 2,
+      "ms": 48.22845799935749,
+      "split_ms": 0.21187500533415005,
+      "actions": [
+        "retrieve",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          3,
+          106,
+          165
+        ]
+      ],
+      "driver": 1529167872,
+      "spans": [
+        [
+          0,
+          16
+        ],
+        [
+          17,
+          33
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-2-06-1",
+      "n": 2,
+      "ms": 50.70241700013867,
+      "split_ms": 0.24200000189011917,
+      "actions": [
+        "skip",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          4,
+          164,
+          228
+        ]
+      ],
+      "driver": 1530462208,
+      "spans": [
+        [
+          0,
+          16
+        ],
+        [
+          17,
+          34
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-25-1",
+      "n": 1,
+      "ms": 40.73370900005102,
+      "split_ms": 0.17741700139595196,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          87,
+          122
+        ]
+      ],
+      "driver": 1531215872,
+      "spans": []
+    },
+    {
+      "id": "r37-val-short-23-1",
+      "n": 1,
+      "ms": 25.525667006149888,
+      "split_ms": 0.1253750015166588,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          82,
+          116
+        ]
+      ],
+      "driver": 1531215872,
+      "spans": []
+    },
+    {
+      "id": "r37-val-4-02-1",
+      "n": 4,
+      "ms": 74.95804099744419,
+      "split_ms": 0.32966599974315614,
+      "actions": [
+        "retrieve",
+        "retrieve",
+        "skip",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          7,
+          278,
+          406
+        ]
+      ],
+      "driver": 1533558784,
+      "spans": [
+        [
+          0,
+          18
+        ],
+        [
+          19,
+          39
+        ],
+        [
+          40,
+          55
+        ],
+        [
+          56,
+          75
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-2-01-1",
+      "n": 2,
+      "ms": 35.70412500266684,
+      "split_ms": 0.22812500537838787,
+      "actions": [
+        "skip",
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          4,
+          160,
+          228
+        ]
+      ],
+      "driver": 1533558784,
+      "spans": [
+        [
+          0,
+          14
+        ],
+        [
+          15,
+          33
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-2-08-1",
+      "n": 2,
+      "ms": 32.64720900187967,
+      "split_ms": 0.18708399875322357,
+      "actions": [
+        "retrieve",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          4,
+          160,
+          216
+        ]
+      ],
+      "driver": 1533558784,
+      "spans": [
+        [
+          0,
+          17
+        ],
+        [
+          18,
+          34
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-13-1",
+      "n": 1,
+      "ms": 26.824624997971114,
+      "split_ms": 0.11966699821641669,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          74,
+          98
+        ]
+      ],
+      "driver": 1533558784,
+      "spans": []
+    },
+    {
+      "id": "r37-val-8-13-1",
+      "n": 8,
+      "ms": 111.74770800425904,
+      "split_ms": 0.5739160042139702,
+      "actions": [
+        "retrieve",
+        "retrieve",
+        "skip",
+        "skip",
+        "retrieve",
+        "retrieve",
+        "skip",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          14,
+          496,
+          770
+        ]
+      ],
+      "driver": 1537720320,
+      "spans": [
+        [
+          0,
+          28
+        ],
+        [
+          29,
+          52
+        ],
+        [
+          53,
+          68
+        ],
+        [
+          69,
+          87
+        ],
+        [
+          88,
+          117
+        ],
+        [
+          118,
+          148
+        ],
+        [
+          149,
+          168
+        ],
+        [
+          169,
+          193
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-8-02-1",
+      "n": 8,
+      "ms": 92.89437499683117,
+      "split_ms": 0.5643749973387457,
+      "actions": [
+        "retrieve",
+        "clarify",
+        "skip",
+        "skip",
+        "skip",
+        "retrieve",
+        "retrieve",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          11,
+          383,
+          616
+        ]
+      ],
+      "driver": 1541095424,
+      "spans": [
+        [
+          0,
+          19
+        ],
+        [
+          20,
+          36
+        ],
+        [
+          37,
+          58
+        ],
+        [
+          59,
+          76
+        ],
+        [
+          77,
+          95
+        ],
+        [
+          96,
+          112
+        ],
+        [
+          113,
+          133
+        ],
+        [
+          134,
+          150
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-01-1",
+      "n": 1,
+      "ms": 26.71941700100433,
+      "split_ms": 0.13775000115856528,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          74,
+          100
+        ]
+      ],
+      "driver": 1541095424,
+      "spans": []
+    },
+    {
+      "id": "r37-val-short-21-1",
+      "n": 1,
+      "ms": 27.276792003249284,
+      "split_ms": 0.15241700020851567,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          77,
+          106
+        ]
+      ],
+      "driver": 1541095424,
+      "spans": []
+    },
+    {
+      "id": "r37-val-short-03-1",
+      "n": 1,
+      "ms": 30.955415997595992,
+      "split_ms": 0.11999999696854502,
+      "actions": [
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          101,
+          142
+        ]
+      ],
+      "driver": 1541095424,
+      "spans": []
+    },
+    {
+      "id": "r37-val-short-20-1",
+      "n": 1,
+      "ms": 33.06454200355802,
+      "split_ms": 0.11291700502624735,
+      "actions": [
+        "clarify"
+      ],
+      "merged": "clarify",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          1,
+          25,
+          25
+        ]
+      ],
+      "driver": 1541210112,
+      "spans": []
+    },
+    {
+      "id": "r37-val-4-07-1",
+      "n": 4,
+      "ms": 69.97004200093215,
+      "split_ms": 0.3833330047200434,
+      "actions": [
+        "skip",
+        "skip",
+        "skip",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          6,
+          231,
+          390
+        ]
+      ],
+      "driver": 1543700480,
+      "spans": [
+        [
+          0,
+          20
+        ],
+        [
+          21,
+          41
+        ],
+        [
+          42,
+          65
+        ],
+        [
+          66,
+          85
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-short-14-1",
+      "n": 1,
+      "ms": 26.410875005240086,
+      "split_ms": 0.12770800094585866,
+      "actions": [
+        "skip"
+      ],
+      "merged": "skip",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          2,
+          84,
+          112
+        ]
+      ],
+      "driver": 1543700480,
+      "spans": []
+    },
+    {
+      "id": "r37-val-8-10-1",
+      "n": 8,
+      "ms": 72.95449999946868,
+      "split_ms": 0.5110420024720952,
+      "actions": [
+        "skip",
+        "skip",
+        "retrieve",
+        "retrieve",
+        "retrieve",
+        "skip",
+        "retrieve",
+        "skip"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          11,
+          376,
+          605
+        ]
+      ],
+      "driver": 1543700480,
+      "spans": [
+        [
+          0,
+          19
+        ],
+        [
+          20,
+          39
+        ],
+        [
+          40,
+          58
+        ],
+        [
+          59,
+          77
+        ],
+        [
+          78,
+          97
+        ],
+        [
+          98,
+          119
+        ],
+        [
+          120,
+          139
+        ],
+        [
+          140,
+          155
+        ]
+      ]
+    },
+    {
+      "id": "r37-val-8-15-1",
+      "n": 8,
+      "ms": 82.52550000179326,
+      "split_ms": 0.49395899986848235,
+      "actions": [
+        "retrieve",
+        "skip",
+        "skip",
+        "skip",
+        "skip",
+        "retrieve",
+        "retrieve",
+        "retrieve"
+      ],
+      "merged": "retrieve",
+      "reason": null,
+      "aligned": true,
+      "batches": [
+        [
+          12,
+          424,
+          648
+        ]
+      ],
+      "driver": 1543700480,
+      "spans": [
+        [
+          0,
+          16
+        ],
+        [
+          17,
+          39
+        ],
+        [
+          40,
+          56
+        ],
+        [
+          57,
+          74
+        ],
+        [
+          75,
+          93
+        ],
+        [
+          94,
+          113
+        ],
+        [
+          114,
+          133
+        ],
+        [
+          134,
+          152
+        ]
+      ]
+    }
+  ],
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "device": "MPS FP32, CPU FP32",
+  "threads": 2,
+  "rss": 3403988992
+}

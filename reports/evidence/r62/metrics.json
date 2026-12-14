@@ -1,0 +1,8492 @@
+{
+  "J-ttt": {
+    "primary": 12,
+    "valid": 15,
+    "alone": 18,
+    "front": 13,
+    "middle": 13,
+    "end": 13,
+    "delete": 78,
+    "replace": 83,
+    "near": 23,
+    "neutral": 16,
+    "item": 45.75,
+    "exact": 0,
+    "tool": 44.0,
+    "invalid": 86.0,
+    "missing": 78.0,
+    "ambiguous": 20.0,
+    "transform": 17.0,
+    "mis_skip": 6.666666666666666,
+    "recovered": 25,
+    "recovered_pair": 6,
+    "sham": 78.25,
+    "reverse": 76.25,
+    "both": 10,
+    "match": 20,
+    "mismatch": 53,
+    "four": 6,
+    "sham_pair": 12,
+    "axes": {
+      "object": 4,
+      "field": 4,
+      "scope": 0,
+      "time": 2
+    },
+    "factor": {
+      "ambiguous": [
+        40,
+        192
+      ],
+      "invalid": [
+        172,
+        192
+      ],
+      "transform": [
+        17,
+        96
+      ],
+      "missing": [
+        78,
+        96
+      ],
+      "tool": [
+        44,
+        96
+      ],
+      "valid": [
+        15,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>retrieve": 129,
+      "retrieve>retrieve": 250,
+      "direct>direct": 32,
+      "retrieve>clarify": 18,
+      "live_tool>live_tool": 44,
+      "clarify>clarify": 40,
+      "direct>retrieve": 133,
+      "live_tool>retrieve": 49,
+      "retrieve>direct": 7,
+      "clarify>live_tool": 19,
+      "direct>live_tool": 10,
+      "clarify>direct": 4,
+      "retrieve>live_tool": 13,
+      "live_tool>clarify": 3,
+      "direct>clarify": 17
+    },
+    "prob": {
+      "nll": 1.4490428486048395,
+      "brier": 0.7526982644526568,
+      "ece": 0.2929362677580987,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          10,
+          0.3791579186916351,
+          0.2
+        ],
+        [
+          35,
+          0.46064106481415884,
+          0.42857142857142855
+        ],
+        [
+          105,
+          0.5501983057884943,
+          0.4095238095238095
+        ],
+        [
+          102,
+          0.6534529754928514,
+          0.4019607843137255
+        ],
+        [
+          115,
+          0.7518293572508771,
+          0.48695652173913045
+        ],
+        [
+          138,
+          0.8519554099311,
+          0.5144927536231884
+        ],
+        [
+          263,
+          0.9604858894311883,
+          0.5627376425855514
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 408,
+        "items": 408,
+        "route_exact": 417,
+        "wrong": {
+          "1": 360,
+          "0": 408
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 83,
+        "items": 378,
+        "route_exact": 88,
+        "wrong": {
+          "1": 212,
+          "2": 89,
+          "0": 83
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 9,
+        "items": 372,
+        "route_exact": 9,
+        "wrong": {
+          "2": 77,
+          "3": 47,
+          "0": 9,
+          "4": 14,
+          "1": 45
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 366,
+        "route_exact": 0,
+        "wrong": {
+          "3": 17,
+          "4": 30,
+          "5": 37,
+          "6": 5,
+          "1": 3,
+          "2": 3,
+          "7": 1
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 12,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 9,
+      "Peak": 1
+    }
+  },
+  "J-lin-42": {
+    "primary": 7,
+    "valid": 12,
+    "alone": 27,
+    "front": 13,
+    "middle": 12,
+    "end": 9,
+    "delete": 74,
+    "replace": 77,
+    "near": 30,
+    "neutral": 14,
+    "item": 47.375,
+    "exact": 0,
+    "tool": 65.0,
+    "invalid": 75.5,
+    "missing": 71.0,
+    "ambiguous": 27.5,
+    "transform": 25.0,
+    "mis_skip": 15.666666666666666,
+    "recovered": 18,
+    "recovered_pair": 6,
+    "sham": 74.625,
+    "reverse": 73.625,
+    "both": 8,
+    "match": 16,
+    "mismatch": 45,
+    "four": 3,
+    "sham_pair": 12,
+    "axes": {
+      "object": 3,
+      "field": 2,
+      "scope": 2,
+      "time": 1
+    },
+    "factor": {
+      "ambiguous": [
+        55,
+        192
+      ],
+      "invalid": [
+        151,
+        192
+      ],
+      "transform": [
+        25,
+        96
+      ],
+      "missing": [
+        71,
+        96
+      ],
+      "tool": [
+        65,
+        96
+      ],
+      "valid": [
+        12,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 55,
+      "retrieve>retrieve": 222,
+      "direct>direct": 37,
+      "retrieve>live_tool": 32,
+      "live_tool>live_tool": 65,
+      "direct>retrieve": 101,
+      "retrieve>direct": 15,
+      "direct>clarify": 20,
+      "retrieve>clarify": 19,
+      "clarify>direct": 4,
+      "clarify>live_tool": 40,
+      "clarify>retrieve": 93,
+      "direct>live_tool": 34,
+      "live_tool>retrieve": 30,
+      "live_tool>clarify": 1
+    },
+    "prob": {
+      "nll": 1.1190455829915475,
+      "brier": 0.6386096839131118,
+      "ece": 0.18561841326300055,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          12,
+          0.373892975350221,
+          0.4166666666666667
+        ],
+        [
+          91,
+          0.4633343239406963,
+          0.3626373626373626
+        ],
+        [
+          130,
+          0.5485509459788983,
+          0.5384615384615384
+        ],
+        [
+          111,
+          0.6504139835770065,
+          0.3963963963963964
+        ],
+        [
+          135,
+          0.7484087979352033,
+          0.5481481481481482
+        ],
+        [
+          118,
+          0.8504667221489599,
+          0.5423728813559322
+        ],
+        [
+          171,
+          0.9531017398973655,
+          0.7192982456140351
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 428,
+        "items": 428,
+        "route_exact": 464,
+        "wrong": {
+          "0": 428,
+          "1": 340
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 99,
+        "items": 416,
+        "route_exact": 119,
+        "wrong": {
+          "0": 99,
+          "1": 218,
+          "2": 67
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 14,
+        "items": 399,
+        "route_exact": 19,
+        "wrong": {
+          "2": 67,
+          "3": 38,
+          "1": 57,
+          "4": 16,
+          "0": 14
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 379,
+        "route_exact": 1,
+        "wrong": {
+          "2": 9,
+          "4": 34,
+          "5": 24,
+          "3": 15,
+          "6": 10,
+          "1": 3,
+          "7": 1
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 7,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 8,
+      "Peak": 0
+    }
+  },
+  "J-lin-17": {
+    "primary": 8,
+    "valid": 14,
+    "alone": 25,
+    "front": 11,
+    "middle": 11,
+    "end": 13,
+    "delete": 66,
+    "replace": 71,
+    "near": 30,
+    "neutral": 19,
+    "item": 46.625,
+    "exact": 0,
+    "tool": 63.0,
+    "invalid": 76.0,
+    "missing": 65.0,
+    "ambiguous": 27.0,
+    "transform": 25.0,
+    "mis_skip": 16.333333333333332,
+    "recovered": 17,
+    "recovered_pair": 4,
+    "sham": 76.125,
+    "reverse": 73.625,
+    "both": 9,
+    "match": 19,
+    "mismatch": 42,
+    "four": 3,
+    "sham_pair": 14,
+    "axes": {
+      "object": 4,
+      "field": 2,
+      "scope": 3,
+      "time": 0
+    },
+    "factor": {
+      "ambiguous": [
+        54,
+        192
+      ],
+      "invalid": [
+        152,
+        192
+      ],
+      "transform": [
+        25,
+        96
+      ],
+      "missing": [
+        65,
+        96
+      ],
+      "tool": [
+        63,
+        96
+      ],
+      "valid": [
+        14,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 54,
+      "retrieve>retrieve": 217,
+      "direct>direct": 39,
+      "retrieve>direct": 17,
+      "live_tool>live_tool": 63,
+      "clarify>retrieve": 94,
+      "direct>retrieve": 106,
+      "live_tool>retrieve": 31,
+      "retrieve>clarify": 22,
+      "retrieve>live_tool": 32,
+      "clarify>direct": 5,
+      "clarify>live_tool": 39,
+      "direct>live_tool": 33,
+      "direct>clarify": 14,
+      "live_tool>clarify": 2
+    },
+    "prob": {
+      "nll": 1.1217617197507845,
+      "brier": 0.6368454420058219,
+      "ece": 0.20404944448576615,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          7,
+          0.3793754662786211,
+          0.14285714285714285
+        ],
+        [
+          68,
+          0.4637066279264057,
+          0.36764705882352944
+        ],
+        [
+          131,
+          0.5448657260596297,
+          0.3969465648854962
+        ],
+        [
+          126,
+          0.6523788699081966,
+          0.47619047619047616
+        ],
+        [
+          143,
+          0.7518772174428393,
+          0.5034965034965035
+        ],
+        [
+          112,
+          0.8469599565224988,
+          0.5892857142857143
+        ],
+        [
+          181,
+          0.9534098864918914,
+          0.7182320441988951
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 411,
+        "items": 411,
+        "route_exact": 452,
+        "wrong": {
+          "0": 411,
+          "1": 357
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 98,
+        "items": 400,
+        "route_exact": 116,
+        "wrong": {
+          "0": 98,
+          "1": 204,
+          "2": 82
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 14,
+        "items": 388,
+        "route_exact": 20,
+        "wrong": {
+          "1": 47,
+          "2": 75,
+          "0": 14,
+          "3": 41,
+          "4": 15
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 373,
+        "route_exact": 1,
+        "wrong": {
+          "3": 15,
+          "5": 30,
+          "6": 8,
+          "4": 33,
+          "1": 5,
+          "2": 4,
+          "7": 1
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 8,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 9,
+      "Peak": 0
+    }
+  },
+  "J-lin-73": {
+    "primary": 8,
+    "valid": 12,
+    "alone": 20,
+    "front": 13,
+    "middle": 11,
+    "end": 8,
+    "delete": 72,
+    "replace": 75,
+    "near": 31,
+    "neutral": 20,
+    "item": 46.25,
+    "exact": 0,
+    "tool": 63.0,
+    "invalid": 76.0,
+    "missing": 65.0,
+    "ambiguous": 26.5,
+    "transform": 25.0,
+    "mis_skip": 16.333333333333332,
+    "recovered": 17,
+    "recovered_pair": 5,
+    "sham": 74.25,
+    "reverse": 72.625,
+    "both": 5,
+    "match": 14,
+    "mismatch": 45,
+    "four": 3,
+    "sham_pair": 12,
+    "axes": {
+      "object": 3,
+      "field": 2,
+      "scope": 0,
+      "time": 0
+    },
+    "factor": {
+      "ambiguous": [
+        53,
+        192
+      ],
+      "invalid": [
+        152,
+        192
+      ],
+      "transform": [
+        25,
+        96
+      ],
+      "missing": [
+        65,
+        96
+      ],
+      "tool": [
+        63,
+        96
+      ],
+      "valid": [
+        12,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>retrieve": 100,
+      "retrieve>retrieve": 217,
+      "direct>direct": 37,
+      "retrieve>live_tool": 34,
+      "live_tool>live_tool": 63,
+      "direct>retrieve": 103,
+      "live_tool>retrieve": 31,
+      "retrieve>direct": 15,
+      "direct>live_tool": 36,
+      "retrieve>clarify": 22,
+      "clarify>clarify": 53,
+      "clarify>direct": 3,
+      "clarify>live_tool": 36,
+      "direct>clarify": 16,
+      "live_tool>clarify": 2
+    },
+    "prob": {
+      "nll": 1.1307071824777288,
+      "brier": 0.6430230808697113,
+      "ece": 0.20463941017321,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          8,
+          0.3770761750638485,
+          0.375
+        ],
+        [
+          74,
+          0.4622003838822648,
+          0.2972972972972973
+        ],
+        [
+          134,
+          0.5499676417058973,
+          0.4701492537313433
+        ],
+        [
+          121,
+          0.6479056246024518,
+          0.4380165289256198
+        ],
+        [
+          117,
+          0.7542335859730712,
+          0.5470085470085471
+        ],
+        [
+          134,
+          0.8486279969784751,
+          0.5447761194029851
+        ],
+        [
+          180,
+          0.9549439082543055,
+          0.7111111111111111
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 404,
+        "items": 404,
+        "route_exact": 459,
+        "wrong": {
+          "0": 404,
+          "1": 364
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 97,
+        "items": 407,
+        "route_exact": 123,
+        "wrong": {
+          "0": 97,
+          "1": 213,
+          "2": 74
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 18,
+        "items": 389,
+        "route_exact": 21,
+        "wrong": {
+          "1": 48,
+          "3": 41,
+          "0": 18,
+          "4": 19,
+          "2": 66
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 370,
+        "route_exact": 0,
+        "wrong": {
+          "4": 37,
+          "6": 15,
+          "5": 21,
+          "3": 13,
+          "1": 4,
+          "2": 6
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 8,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 5,
+      "Peak": 0
+    }
+  },
+  "J-pca-42": {
+    "primary": 8,
+    "valid": 14,
+    "alone": 19,
+    "front": 16,
+    "middle": 13,
+    "end": 15,
+    "delete": 76,
+    "replace": 73,
+    "near": 28,
+    "neutral": 16,
+    "item": 43.125,
+    "exact": 0,
+    "tool": 46.0,
+    "invalid": 77.0,
+    "missing": 72.0,
+    "ambiguous": 21.5,
+    "transform": 16.0,
+    "mis_skip": 13.0,
+    "recovered": 21,
+    "recovered_pair": 3,
+    "sham": 76.125,
+    "reverse": 71.25,
+    "both": 7,
+    "match": 20,
+    "mismatch": 47,
+    "four": 5,
+    "sham_pair": 14,
+    "axes": {
+      "object": 5,
+      "field": 2,
+      "scope": 0,
+      "time": 0
+    },
+    "factor": {
+      "ambiguous": [
+        43,
+        192
+      ],
+      "invalid": [
+        154,
+        192
+      ],
+      "transform": [
+        16,
+        96
+      ],
+      "missing": [
+        72,
+        96
+      ],
+      "tool": [
+        46,
+        96
+      ],
+      "valid": [
+        14,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>retrieve": 110,
+      "retrieve>direct": 19,
+      "direct>direct": 30,
+      "retrieve>clarify": 23,
+      "live_tool>live_tool": 46,
+      "clarify>clarify": 43,
+      "direct>retrieve": 118,
+      "retrieve>retrieve": 226,
+      "live_tool>retrieve": 45,
+      "direct>clarify": 24,
+      "retrieve>live_tool": 20,
+      "clarify>live_tool": 31,
+      "direct>live_tool": 20,
+      "clarify>direct": 8,
+      "live_tool>direct": 1,
+      "live_tool>clarify": 4
+    },
+    "prob": {
+      "nll": 1.0889125801974586,
+      "brier": 0.6509544190127432,
+      "ece": 0.13952504226472232,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          48,
+          0.37841542189319927,
+          0.2708333333333333
+        ],
+        [
+          166,
+          0.45277352990156194,
+          0.4036144578313253
+        ],
+        [
+          173,
+          0.546344417712592,
+          0.4393063583815029
+        ],
+        [
+          146,
+          0.6514179086031979,
+          0.5205479452054794
+        ],
+        [
+          117,
+          0.7475137919442266,
+          0.48717948717948717
+        ],
+        [
+          87,
+          0.8473214479698532,
+          0.5747126436781609
+        ],
+        [
+          31,
+          0.9364583126960262,
+          0.8709677419354839
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 377,
+        "items": 377,
+        "route_exact": 405,
+        "wrong": {
+          "0": 377,
+          "1": 391
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 75,
+        "items": 349,
+        "route_exact": 90,
+        "wrong": {
+          "1": 199,
+          "0": 75,
+          "2": 110
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 5,
+        "items": 345,
+        "route_exact": 9,
+        "wrong": {
+          "2": 71,
+          "3": 60,
+          "1": 41,
+          "4": 15,
+          "0": 5
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 345,
+        "route_exact": 0,
+        "wrong": {
+          "4": 29,
+          "3": 13,
+          "8": 1,
+          "6": 9,
+          "5": 38,
+          "2": 4,
+          "1": 1,
+          "7": 1
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 8,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 7,
+      "Peak": 0
+    }
+  },
+  "J-pca-17": {
+    "primary": 12,
+    "valid": 21,
+    "alone": 23,
+    "front": 26,
+    "middle": 19,
+    "end": 21,
+    "delete": 60,
+    "replace": 67,
+    "near": 44,
+    "neutral": 24,
+    "item": 44.125,
+    "exact": 0,
+    "tool": 56.0,
+    "invalid": 68.5,
+    "missing": 52.0,
+    "ambiguous": 30.5,
+    "transform": 26.0,
+    "mis_skip": 21.333333333333332,
+    "recovered": 24,
+    "recovered_pair": 6,
+    "sham": 72.75,
+    "reverse": 69.75,
+    "both": 8,
+    "match": 21,
+    "mismatch": 37,
+    "four": 4,
+    "sham_pair": 17,
+    "axes": {
+      "object": 6,
+      "field": 1,
+      "scope": 0,
+      "time": 1
+    },
+    "factor": {
+      "ambiguous": [
+        61,
+        192
+      ],
+      "invalid": [
+        137,
+        192
+      ],
+      "transform": [
+        26,
+        96
+      ],
+      "missing": [
+        52,
+        96
+      ],
+      "tool": [
+        56,
+        96
+      ],
+      "valid": [
+        21,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>retrieve": 81,
+      "retrieve>retrieve": 189,
+      "direct>direct": 47,
+      "retrieve>clarify": 35,
+      "live_tool>live_tool": 56,
+      "clarify>clarify": 61,
+      "direct>retrieve": 93,
+      "live_tool>retrieve": 29,
+      "retrieve>direct": 26,
+      "retrieve>live_tool": 38,
+      "clarify>direct": 14,
+      "clarify>live_tool": 36,
+      "direct>live_tool": 26,
+      "direct>clarify": 26,
+      "live_tool>clarify": 9,
+      "live_tool>direct": 2
+    },
+    "prob": {
+      "nll": 1.024587172775136,
+      "brier": 0.6155467870646949,
+      "ece": 0.09975454754506548,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          30,
+          0.3777222394943237,
+          0.43333333333333335
+        ],
+        [
+          212,
+          0.4542286008034112,
+          0.42924528301886794
+        ],
+        [
+          216,
+          0.5505629355708758,
+          0.42592592592592593
+        ],
+        [
+          137,
+          0.648496997617457,
+          0.5547445255474452
+        ],
+        [
+          96,
+          0.7481934366126856,
+          0.5416666666666666
+        ],
+        [
+          55,
+          0.8477579853751442,
+          0.6727272727272727
+        ],
+        [
+          22,
+          0.928534293716604,
+          0.9090909090909091
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 382,
+        "items": 382,
+        "route_exact": 416,
+        "wrong": {
+          "1": 386,
+          "0": 382
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 82,
+        "items": 348,
+        "route_exact": 99,
+        "wrong": {
+          "1": 184,
+          "0": 82,
+          "2": 118
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 13,
+        "items": 345,
+        "route_exact": 17,
+        "wrong": {
+          "3": 55,
+          "2": 68,
+          "0": 13,
+          "4": 22,
+          "1": 34
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 353,
+        "route_exact": 0,
+        "wrong": {
+          "3": 22,
+          "4": 28,
+          "6": 9,
+          "5": 30,
+          "7": 4,
+          "2": 2,
+          "1": 1
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 11,
+      "Peak": 1
+    },
+    "both_sources": {
+      "Coast": 7,
+      "Peak": 1
+    }
+  },
+  "J-pca-73": {
+    "primary": 12,
+    "valid": 21,
+    "alone": 30,
+    "front": 23,
+    "middle": 18,
+    "end": 19,
+    "delete": 63,
+    "replace": 75,
+    "near": 37,
+    "neutral": 29,
+    "item": 43.0,
+    "exact": 0,
+    "tool": 50.0,
+    "invalid": 71.0,
+    "missing": 61.0,
+    "ambiguous": 23.0,
+    "transform": 24.0,
+    "mis_skip": 20.666666666666664,
+    "recovered": 20,
+    "recovered_pair": 4,
+    "sham": 74.25,
+    "reverse": 72.375,
+    "both": 8,
+    "match": 25,
+    "mismatch": 43,
+    "four": 4,
+    "sham_pair": 17,
+    "axes": {
+      "object": 5,
+      "field": 2,
+      "scope": 0,
+      "time": 1
+    },
+    "factor": {
+      "ambiguous": [
+        46,
+        192
+      ],
+      "invalid": [
+        142,
+        192
+      ],
+      "transform": [
+        24,
+        96
+      ],
+      "missing": [
+        61,
+        96
+      ],
+      "tool": [
+        50,
+        96
+      ],
+      "valid": [
+        21,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>retrieve": 92,
+      "retrieve>direct": 25,
+      "direct>direct": 45,
+      "retrieve>clarify": 23,
+      "live_tool>live_tool": 50,
+      "clarify>clarify": 46,
+      "direct>live_tool": 30,
+      "retrieve>retrieve": 203,
+      "live_tool>retrieve": 39,
+      "retrieve>live_tool": 37,
+      "clarify>live_tool": 42,
+      "direct>clarify": 13,
+      "direct>retrieve": 104,
+      "clarify>direct": 12,
+      "live_tool>direct": 2,
+      "live_tool>clarify": 5
+    },
+    "prob": {
+      "nll": 1.0408370391049035,
+      "brier": 0.6246931931040712,
+      "ece": 0.13051757197051003,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          28,
+          0.37487049400806427,
+          0.5357142857142857
+        ],
+        [
+          182,
+          0.458084924699186,
+          0.38461538461538464
+        ],
+        [
+          196,
+          0.5458920962956487,
+          0.39285714285714285
+        ],
+        [
+          160,
+          0.6494443256407976,
+          0.54375
+        ],
+        [
+          105,
+          0.7465229380698432,
+          0.5428571428571428
+        ],
+        [
+          70,
+          0.8390427972589221,
+          0.6571428571428571
+        ],
+        [
+          27,
+          0.9384653899404738,
+          0.8888888888888888
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 394,
+        "items": 394,
+        "route_exact": 416,
+        "wrong": {
+          "1": 374,
+          "0": 394
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 75,
+        "items": 357,
+        "route_exact": 92,
+        "wrong": {
+          "1": 207,
+          "0": 75,
+          "2": 102
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 4,
+        "items": 342,
+        "route_exact": 9,
+        "wrong": {
+          "3": 53,
+          "2": 78,
+          "1": 39,
+          "4": 18,
+          "0": 4
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 344,
+        "route_exact": 0,
+        "wrong": {
+          "4": 27,
+          "5": 35,
+          "7": 5,
+          "6": 8,
+          "3": 17,
+          "1": 1,
+          "2": 3
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 11,
+      "Peak": 1
+    },
+    "both_sources": {
+      "Coast": 7,
+      "Peak": 1
+    }
+  },
+  "X-ttt": {
+    "primary": 20,
+    "valid": 21,
+    "alone": 31,
+    "front": 14,
+    "middle": 20,
+    "end": 18,
+    "delete": 93,
+    "replace": 93,
+    "near": 34,
+    "neutral": 18,
+    "item": 46.875,
+    "exact": 0,
+    "tool": 17.0,
+    "invalid": 86.0,
+    "missing": 92.0,
+    "ambiguous": 19.5,
+    "transform": 34.0,
+    "mis_skip": 8.0,
+    "recovered": 31,
+    "recovered_pair": 7,
+    "sham": 84.875,
+    "reverse": 85.625,
+    "both": 11,
+    "match": 16,
+    "mismatch": 57,
+    "four": 7,
+    "sham_pair": 10,
+    "axes": {
+      "object": 3,
+      "field": 2,
+      "scope": 5,
+      "time": 1
+    },
+    "factor": {
+      "ambiguous": [
+        39,
+        192
+      ],
+      "invalid": [
+        172,
+        192
+      ],
+      "transform": [
+        34,
+        96
+      ],
+      "missing": [
+        92,
+        96
+      ],
+      "tool": [
+        17,
+        96
+      ],
+      "valid": [
+        21,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>direct": 16,
+      "retrieve>retrieve": 264,
+      "direct>direct": 55,
+      "live_tool>retrieve": 76,
+      "clarify>clarify": 39,
+      "retrieve>direct": 24,
+      "direct>retrieve": 129,
+      "live_tool>live_tool": 17,
+      "clarify>retrieve": 136,
+      "live_tool>direct": 2,
+      "direct>clarify": 7,
+      "direct>live_tool": 1,
+      "clarify>live_tool": 1,
+      "live_tool>clarify": 1
+    },
+    "prob": {
+      "nll": 1.2808787894814675,
+      "brier": 0.7260476025897562,
+      "ece": 0.29359996994026,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          6,
+          0.3748820622762044,
+          0.3333333333333333
+        ],
+        [
+          49,
+          0.46367902293497204,
+          0.3469387755102041
+        ],
+        [
+          82,
+          0.5495983173207539,
+          0.4024390243902439
+        ],
+        [
+          100,
+          0.649436410665512,
+          0.44
+        ],
+        [
+          111,
+          0.7474876728143778,
+          0.42342342342342343
+        ],
+        [
+          153,
+          0.8531973786603392,
+          0.4117647058823529
+        ],
+        [
+          267,
+          0.9550343771998802,
+          0.6441947565543071
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 415,
+        "items": 415,
+        "route_exact": 423,
+        "wrong": {
+          "0": 415,
+          "1": 353
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 99,
+        "items": 393,
+        "route_exact": 102,
+        "wrong": {
+          "1": 195,
+          "0": 99,
+          "2": 90
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 5,
+        "items": 351,
+        "route_exact": 7,
+        "wrong": {
+          "1": 44,
+          "3": 55,
+          "2": 72,
+          "4": 16,
+          "0": 5
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 375,
+        "route_exact": 0,
+        "wrong": {
+          "2": 9,
+          "3": 18,
+          "6": 4,
+          "5": 40,
+          "4": 24,
+          "1": 1
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 19,
+      "Peak": 1
+    },
+    "both_sources": {
+      "Coast": 10,
+      "Peak": 1
+    }
+  },
+  "X-lin-42": {
+    "primary": 16,
+    "valid": 22,
+    "alone": 25,
+    "front": 15,
+    "middle": 23,
+    "end": 19,
+    "delete": 80,
+    "replace": 86,
+    "near": 45,
+    "neutral": 18,
+    "item": 54.875,
+    "exact": 0,
+    "tool": 56.0,
+    "invalid": 82.0,
+    "missing": 84.0,
+    "ambiguous": 36.0,
+    "transform": 41.0,
+    "mis_skip": 11.0,
+    "recovered": 19,
+    "recovered_pair": 8,
+    "sham": 84.5,
+    "reverse": 83.875,
+    "both": 8,
+    "match": 12,
+    "mismatch": 43,
+    "four": 2,
+    "sham_pair": 10,
+    "axes": {
+      "object": 1,
+      "field": 2,
+      "scope": 4,
+      "time": 1
+    },
+    "factor": {
+      "ambiguous": [
+        72,
+        192
+      ],
+      "invalid": [
+        164,
+        192
+      ],
+      "transform": [
+        41,
+        96
+      ],
+      "missing": [
+        84,
+        96
+      ],
+      "tool": [
+        56,
+        96
+      ],
+      "valid": [
+        22,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 72,
+      "retrieve>retrieve": 248,
+      "direct>direct": 63,
+      "retrieve>live_tool": 12,
+      "live_tool>live_tool": 56,
+      "direct>retrieve": 102,
+      "live_tool>retrieve": 39,
+      "retrieve>direct": 21,
+      "retrieve>clarify": 7,
+      "direct>clarify": 18,
+      "clarify>retrieve": 100,
+      "clarify>direct": 6,
+      "direct>live_tool": 9,
+      "clarify>live_tool": 14,
+      "live_tool>clarify": 1
+    },
+    "prob": {
+      "nll": 1.1414892641158134,
+      "brier": 0.6155845807559702,
+      "ece": 0.21013354122017822,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          4,
+          0.3758065104484558,
+          0.25
+        ],
+        [
+          54,
+          0.4622326151088432,
+          0.3888888888888889
+        ],
+        [
+          85,
+          0.5473836891791399,
+          0.5058823529411764
+        ],
+        [
+          85,
+          0.6517658577245824,
+          0.43529411764705883
+        ],
+        [
+          124,
+          0.75124621871979,
+          0.5806451612903226
+        ],
+        [
+          121,
+          0.8506449155571046,
+          0.5785123966942148
+        ],
+        [
+          295,
+          0.9657915085048999,
+          0.6915254237288135
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 472,
+        "items": 472,
+        "route_exact": 504,
+        "wrong": {
+          "0": 472,
+          "1": 296
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 129,
+        "items": 458,
+        "route_exact": 142,
+        "wrong": {
+          "0": 129,
+          "2": 55,
+          "1": 200
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 21,
+        "items": 455,
+        "route_exact": 25,
+        "wrong": {
+          "1": 70,
+          "2": 68,
+          "0": 21,
+          "4": 8,
+          "3": 25
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 439,
+        "route_exact": 0,
+        "wrong": {
+          "2": 18,
+          "4": 33,
+          "3": 25,
+          "5": 14,
+          "6": 2,
+          "1": 4
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 15,
+      "Peak": 1
+    },
+    "both_sources": {
+      "Coast": 6,
+      "Peak": 2
+    }
+  },
+  "X-lin-17": {
+    "primary": 14,
+    "valid": 19,
+    "alone": 25,
+    "front": 19,
+    "middle": 19,
+    "end": 17,
+    "delete": 79,
+    "replace": 85,
+    "near": 42,
+    "neutral": 15,
+    "item": 55.75,
+    "exact": 0,
+    "tool": 55.0,
+    "invalid": 82.0,
+    "missing": 85.0,
+    "ambiguous": 41.5,
+    "transform": 40.0,
+    "mis_skip": 11.0,
+    "recovered": 19,
+    "recovered_pair": 7,
+    "sham": 85.0,
+    "reverse": 82.75,
+    "both": 10,
+    "match": 15,
+    "mismatch": 45,
+    "four": 2,
+    "sham_pair": 11,
+    "axes": {
+      "object": 1,
+      "field": 3,
+      "scope": 4,
+      "time": 2
+    },
+    "factor": {
+      "ambiguous": [
+        83,
+        192
+      ],
+      "invalid": [
+        164,
+        192
+      ],
+      "transform": [
+        40,
+        96
+      ],
+      "missing": [
+        85,
+        96
+      ],
+      "tool": [
+        55,
+        96
+      ],
+      "valid": [
+        19,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 83,
+      "retrieve>retrieve": 249,
+      "direct>live_tool": 12,
+      "retrieve>live_tool": 13,
+      "live_tool>live_tool": 55,
+      "direct>retrieve": 97,
+      "retrieve>direct": 20,
+      "direct>direct": 59,
+      "retrieve>clarify": 6,
+      "direct>clarify": 24,
+      "clarify>retrieve": 94,
+      "clarify>direct": 4,
+      "live_tool>retrieve": 38,
+      "clarify>live_tool": 11,
+      "live_tool>clarify": 3
+    },
+    "prob": {
+      "nll": 1.0739338175055189,
+      "brier": 0.5874291319118456,
+      "ece": 0.1862130063430717,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          8,
+          0.37988317385315895,
+          0.25
+        ],
+        [
+          49,
+          0.4701193346052754,
+          0.4489795918367347
+        ],
+        [
+          102,
+          0.5434416094247032,
+          0.4803921568627451
+        ],
+        [
+          93,
+          0.6458558510708553,
+          0.45161290322580644
+        ],
+        [
+          114,
+          0.7538380199357083,
+          0.5701754385964912
+        ],
+        [
+          126,
+          0.8487991179738726,
+          0.6031746031746031
+        ],
+        [
+          276,
+          0.9657783139011135,
+          0.7318840579710145
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 478,
+        "items": 478,
+        "route_exact": 515,
+        "wrong": {
+          "0": 478,
+          "1": 290
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 128,
+        "items": 458,
+        "route_exact": 151,
+        "wrong": {
+          "0": 128,
+          "2": 54,
+          "1": 202
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 24,
+        "items": 452,
+        "route_exact": 28,
+        "wrong": {
+          "1": 65,
+          "0": 24,
+          "2": 67,
+          "4": 9,
+          "3": 27
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 446,
+        "route_exact": 0,
+        "wrong": {
+          "3": 30,
+          "4": 27,
+          "6": 2,
+          "5": 14,
+          "2": 19,
+          "1": 4
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 13,
+      "Peak": 1
+    },
+    "both_sources": {
+      "Coast": 7,
+      "Peak": 3
+    }
+  },
+  "X-lin-73": {
+    "primary": 17,
+    "valid": 20,
+    "alone": 23,
+    "front": 17,
+    "middle": 19,
+    "end": 16,
+    "delete": 82,
+    "replace": 87,
+    "near": 47,
+    "neutral": 17,
+    "item": 54.75,
+    "exact": 0,
+    "tool": 56.0,
+    "invalid": 81.0,
+    "missing": 84.0,
+    "ambiguous": 37.0,
+    "transform": 42.0,
+    "mis_skip": 12.666666666666666,
+    "recovered": 23,
+    "recovered_pair": 8,
+    "sham": 83.125,
+    "reverse": 80.125,
+    "both": 5,
+    "match": 12,
+    "mismatch": 42,
+    "four": 2,
+    "sham_pair": 10,
+    "axes": {
+      "object": 1,
+      "field": 1,
+      "scope": 2,
+      "time": 1
+    },
+    "factor": {
+      "ambiguous": [
+        74,
+        192
+      ],
+      "invalid": [
+        162,
+        192
+      ],
+      "transform": [
+        42,
+        96
+      ],
+      "missing": [
+        84,
+        96
+      ],
+      "tool": [
+        56,
+        96
+      ],
+      "valid": [
+        20,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 74,
+      "retrieve>retrieve": 246,
+      "direct>live_tool": 13,
+      "retrieve>live_tool": 20,
+      "live_tool>live_tool": 56,
+      "direct>retrieve": 101,
+      "live_tool>retrieve": 39,
+      "retrieve>direct": 18,
+      "direct>direct": 62,
+      "retrieve>clarify": 4,
+      "clarify>direct": 6,
+      "clarify>retrieve": 99,
+      "clarify>live_tool": 13,
+      "direct>clarify": 16,
+      "live_tool>clarify": 1
+    },
+    "prob": {
+      "nll": 1.0865654386199408,
+      "brier": 0.5943744250609574,
+      "ece": 0.19394675933290273,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          11,
+          0.3781261227347634,
+          0.2727272727272727
+        ],
+        [
+          67,
+          0.4610577746113734,
+          0.40298507462686567
+        ],
+        [
+          86,
+          0.552946993084841,
+          0.5116279069767442
+        ],
+        [
+          88,
+          0.6526468098163605,
+          0.45454545454545453
+        ],
+        [
+          113,
+          0.751931081303453,
+          0.5309734513274337
+        ],
+        [
+          119,
+          0.8494276194011464,
+          0.6386554621848739
+        ],
+        [
+          284,
+          0.9643112442023317,
+          0.7077464788732394
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 468,
+        "items": 468,
+        "route_exact": 510,
+        "wrong": {
+          "0": 468,
+          "1": 300
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 118,
+        "items": 441,
+        "route_exact": 137,
+        "wrong": {
+          "0": 118,
+          "2": 61,
+          "1": 205
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 19,
+        "items": 434,
+        "route_exact": 25,
+        "wrong": {
+          "1": 63,
+          "2": 68,
+          "0": 19,
+          "3": 33,
+          "4": 9
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 438,
+        "route_exact": 0,
+        "wrong": {
+          "3": 32,
+          "5": 17,
+          "4": 23,
+          "2": 18,
+          "6": 3,
+          "1": 3
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 17,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 5,
+      "Peak": 0
+    }
+  },
+  "X-pca-42": {
+    "primary": 20,
+    "valid": 32,
+    "alone": 37,
+    "front": 30,
+    "middle": 32,
+    "end": 28,
+    "delete": 76,
+    "replace": 85,
+    "near": 57,
+    "neutral": 37,
+    "item": 47.75,
+    "exact": 0,
+    "tool": 52.0,
+    "invalid": 72.5,
+    "missing": 76.0,
+    "ambiguous": 9.5,
+    "transform": 58.0,
+    "mis_skip": 22.0,
+    "recovered": 34,
+    "recovered_pair": 5,
+    "sham": 79.125,
+    "reverse": 75.625,
+    "both": 8,
+    "match": 18,
+    "mismatch": 47,
+    "four": 5,
+    "sham_pair": 13,
+    "axes": {
+      "object": 2,
+      "field": 2,
+      "scope": 4,
+      "time": 0
+    },
+    "factor": {
+      "ambiguous": [
+        19,
+        192
+      ],
+      "invalid": [
+        145,
+        192
+      ],
+      "transform": [
+        58,
+        96
+      ],
+      "missing": [
+        76,
+        96
+      ],
+      "tool": [
+        52,
+        96
+      ],
+      "valid": [
+        32,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>direct": 51,
+      "retrieve>retrieve": 221,
+      "direct>direct": 90,
+      "retrieve>direct": 49,
+      "live_tool>retrieve": 41,
+      "clarify>live_tool": 48,
+      "clarify>clarify": 19,
+      "direct>retrieve": 83,
+      "retrieve>live_tool": 17,
+      "live_tool>live_tool": 52,
+      "clarify>retrieve": 74,
+      "live_tool>direct": 3,
+      "direct>live_tool": 15,
+      "retrieve>clarify": 1,
+      "direct>clarify": 4
+    },
+    "prob": {
+      "nll": 0.9524963304363312,
+      "brier": 0.5686075555846922,
+      "ece": 0.04756735327343145,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          45,
+          0.38143225842052036,
+          0.3111111111111111
+        ],
+        [
+          242,
+          0.45402308596559793,
+          0.3884297520661157
+        ],
+        [
+          233,
+          0.5454837925444345,
+          0.48497854077253216
+        ],
+        [
+          123,
+          0.6449410125492064,
+          0.6666666666666666
+        ],
+        [
+          84,
+          0.743629182378451,
+          0.7380952380952381
+        ],
+        [
+          39,
+          0.8436539325958643,
+          0.8461538461538461
+        ],
+        [
+          2,
+          0.9193190932273865,
+          1.0
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 400,
+        "items": 400,
+        "route_exact": 422,
+        "wrong": {
+          "1": 368,
+          "0": 400
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 96,
+        "items": 391,
+        "route_exact": 110,
+        "wrong": {
+          "1": 199,
+          "2": 89,
+          "0": 96
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 13,
+        "items": 388,
+        "route_exact": 16,
+        "wrong": {
+          "2": 75,
+          "3": 45,
+          "1": 47,
+          "0": 13,
+          "4": 12
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 382,
+        "route_exact": 0,
+        "wrong": {
+          "4": 38,
+          "2": 9,
+          "6": 9,
+          "3": 20,
+          "7": 1,
+          "5": 19
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 15,
+      "Peak": 5
+    },
+    "both_sources": {
+      "Coast": 7,
+      "Peak": 1
+    }
+  },
+  "X-pca-17": {
+    "primary": 19,
+    "valid": 33,
+    "alone": 41,
+    "front": 27,
+    "middle": 32,
+    "end": 29,
+    "delete": 69,
+    "replace": 81,
+    "near": 55,
+    "neutral": 34,
+    "item": 48.5,
+    "exact": 1,
+    "tool": 51.0,
+    "invalid": 69.5,
+    "missing": 73.0,
+    "ambiguous": 13.5,
+    "transform": 65.0,
+    "mis_skip": 23.666666666666664,
+    "recovered": 25,
+    "recovered_pair": 4,
+    "sham": 78.875,
+    "reverse": 76.75,
+    "both": 13,
+    "match": 20,
+    "mismatch": 49,
+    "four": 10,
+    "sham_pair": 15,
+    "axes": {
+      "object": 4,
+      "field": 5,
+      "scope": 3,
+      "time": 1
+    },
+    "factor": {
+      "ambiguous": [
+        27,
+        192
+      ],
+      "invalid": [
+        139,
+        192
+      ],
+      "transform": [
+        65,
+        96
+      ],
+      "missing": [
+        73,
+        96
+      ],
+      "tool": [
+        51,
+        96
+      ],
+      "valid": [
+        33,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 27,
+      "retrieve>retrieve": 212,
+      "direct>direct": 98,
+      "retrieve>live_tool": 24,
+      "live_tool>retrieve": 43,
+      "retrieve>direct": 47,
+      "retrieve>clarify": 5,
+      "direct>live_tool": 23,
+      "clarify>direct": 34,
+      "live_tool>live_tool": 51,
+      "clarify>retrieve": 58,
+      "clarify>live_tool": 73,
+      "direct>retrieve": 65,
+      "direct>clarify": 6,
+      "live_tool>direct": 1,
+      "live_tool>clarify": 1
+    },
+    "prob": {
+      "nll": 0.9520422993831503,
+      "brier": 0.5682514962065512,
+      "ece": 0.03926957410294563,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          46,
+          0.3741740266913953,
+          0.2608695652173913
+        ],
+        [
+          247,
+          0.45431198668383393,
+          0.41295546558704455
+        ],
+        [
+          209,
+          0.5460382229403445,
+          0.5645933014354066
+        ],
+        [
+          150,
+          0.6468031990528107,
+          0.6133333333333333
+        ],
+        [
+          73,
+          0.743620806360898,
+          0.684931506849315
+        ],
+        [
+          39,
+          0.8403525291345059,
+          0.8717948717948718
+        ],
+        [
+          4,
+          0.919273629784584,
+          1.0
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 381,
+        "items": 381,
+        "route_exact": 401,
+        "wrong": {
+          "1": 387,
+          "0": 381
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 84,
+        "items": 369,
+        "route_exact": 94,
+        "wrong": {
+          "1": 201,
+          "2": 99,
+          "0": 84
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 11,
+        "items": 363,
+        "route_exact": 13,
+        "wrong": {
+          "2": 83,
+          "3": 51,
+          "1": 34,
+          "0": 11,
+          "4": 13
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 1,
+        "items": 388,
+        "route_exact": 1,
+        "wrong": {
+          "2": 10,
+          "4": 35,
+          "6": 10,
+          "5": 21,
+          "3": 18,
+          "0": 1,
+          "1": 1
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 14,
+      "Peak": 5
+    },
+    "both_sources": {
+      "Coast": 11,
+      "Peak": 2
+    }
+  },
+  "X-pca-73": {
+    "primary": 17,
+    "valid": 25,
+    "alone": 35,
+    "front": 23,
+    "middle": 24,
+    "end": 22,
+    "delete": 74,
+    "replace": 80,
+    "near": 54,
+    "neutral": 35,
+    "item": 48.0,
+    "exact": 0,
+    "tool": 59.0,
+    "invalid": 68.0,
+    "missing": 75.0,
+    "ambiguous": 11.0,
+    "transform": 67.0,
+    "mis_skip": 24.333333333333332,
+    "recovered": 31,
+    "recovered_pair": 2,
+    "sham": 76.375,
+    "reverse": 74.375,
+    "both": 11,
+    "match": 19,
+    "mismatch": 47,
+    "four": 7,
+    "sham_pair": 15,
+    "axes": {
+      "object": 5,
+      "field": 1,
+      "scope": 5,
+      "time": 0
+    },
+    "factor": {
+      "ambiguous": [
+        22,
+        192
+      ],
+      "invalid": [
+        136,
+        192
+      ],
+      "transform": [
+        67,
+        96
+      ],
+      "missing": [
+        75,
+        96
+      ],
+      "tool": [
+        59,
+        96
+      ],
+      "valid": [
+        25,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>direct": 39,
+      "retrieve>retrieve": 211,
+      "direct>direct": 92,
+      "retrieve>direct": 49,
+      "live_tool>live_tool": 59,
+      "clarify>clarify": 22,
+      "live_tool>retrieve": 35,
+      "retrieve>clarify": 4,
+      "clarify>retrieve": 74,
+      "retrieve>live_tool": 24,
+      "direct>live_tool": 23,
+      "direct>retrieve": 71,
+      "clarify>live_tool": 57,
+      "live_tool>direct": 2,
+      "direct>clarify": 6
+    },
+    "prob": {
+      "nll": 0.9791247418344997,
+      "brier": 0.5809807126211951,
+      "ece": 0.027309557849851753,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          52,
+          0.3757851461951549,
+          0.3076923076923077
+        ],
+        [
+          243,
+          0.45517604439346876,
+          0.4567901234567901
+        ],
+        [
+          212,
+          0.5451159977687979,
+          0.4858490566037736
+        ],
+        [
+          155,
+          0.648457625988991,
+          0.632258064516129
+        ],
+        [
+          70,
+          0.7453239594187056,
+          0.7285714285714285
+        ],
+        [
+          34,
+          0.8416894341216368,
+          0.8235294117647058
+        ],
+        [
+          2,
+          0.9124749302864075,
+          1.0
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 385,
+        "items": 385,
+        "route_exact": 408,
+        "wrong": {
+          "1": 383,
+          "0": 385
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 83,
+        "items": 375,
+        "route_exact": 96,
+        "wrong": {
+          "1": 209,
+          "2": 92,
+          "0": 83
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 12,
+        "items": 370,
+        "route_exact": 13,
+        "wrong": {
+          "2": 75,
+          "1": 40,
+          "3": 52,
+          "4": 13,
+          "0": 12
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 384,
+        "route_exact": 0,
+        "wrong": {
+          "2": 6,
+          "5": 21,
+          "3": 23,
+          "6": 7,
+          "7": 1,
+          "4": 37,
+          "1": 1
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 14,
+      "Peak": 3
+    },
+    "both_sources": {
+      "Coast": 10,
+      "Peak": 1
+    }
+  },
+  "Q-8-42": {
+    "primary": 0,
+    "valid": 57,
+    "alone": 57,
+    "front": 57,
+    "middle": 57,
+    "end": 57,
+    "delete": 34,
+    "replace": 34,
+    "near": 57,
+    "neutral": 57,
+    "item": 44.75,
+    "exact": 0,
+    "tool": 28.0,
+    "invalid": 45.0,
+    "missing": 40.0,
+    "ambiguous": 26.5,
+    "transform": 90.0,
+    "mis_skip": 52.666666666666664,
+    "recovered": 41,
+    "recovered_pair": 0,
+    "sham": 96.0,
+    "reverse": 96.0,
+    "both": 0,
+    "match": 30,
+    "mismatch": 31,
+    "four": 0,
+    "sham_pair": 30,
+    "axes": {
+      "object": 0,
+      "field": 0,
+      "scope": 0,
+      "time": 0
+    },
+    "factor": {
+      "ambiguous": [
+        53,
+        192
+      ],
+      "invalid": [
+        90,
+        192
+      ],
+      "transform": [
+        90,
+        96
+      ],
+      "missing": [
+        40,
+        96
+      ],
+      "tool": [
+        28,
+        96
+      ],
+      "valid": [
+        57,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>direct": 97,
+      "retrieve>direct": 152,
+      "direct>direct": 147,
+      "retrieve>retrieve": 130,
+      "live_tool>retrieve": 36,
+      "clarify>clarify": 53,
+      "live_tool>live_tool": 28,
+      "clarify>retrieve": 38,
+      "direct>retrieve": 38,
+      "retrieve>live_tool": 6,
+      "direct>clarify": 5,
+      "live_tool>direct": 31,
+      "clarify>live_tool": 4,
+      "direct>live_tool": 2,
+      "live_tool>clarify": 1
+    },
+    "prob": {
+      "nll": 1.1352615173535892,
+      "brier": 0.6123290837206746,
+      "ece": 0.16740634016847863,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          9,
+          0.38033438391155666,
+          0.5555555555555556
+        ],
+        [
+          44,
+          0.46020386638966476,
+          0.22727272727272727
+        ],
+        [
+          241,
+          0.5464552168529558,
+          0.42323651452282157
+        ],
+        [
+          168,
+          0.6480270056497484,
+          0.44047619047619047
+        ],
+        [
+          137,
+          0.7480425760693794,
+          0.5401459854014599
+        ],
+        [
+          102,
+          0.8480361349442426,
+          0.6568627450980392
+        ],
+        [
+          67,
+          0.9432290401031722,
+          0.8805970149253731
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 358,
+        "items": 358,
+        "route_exact": 391,
+        "wrong": {
+          "1": 410,
+          "0": 358
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 85,
+        "items": 358,
+        "route_exact": 94,
+        "wrong": {
+          "2": 111,
+          "0": 85,
+          "1": 188
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 9,
+        "items": 358,
+        "route_exact": 10,
+        "wrong": {
+          "2": 71,
+          "1": 39,
+          "0": 9,
+          "3": 63,
+          "4": 10
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 358,
+        "route_exact": 0,
+        "wrong": {
+          "3": 10,
+          "4": 29,
+          "2": 10,
+          "5": 31,
+          "7": 3,
+          "6": 11,
+          "1": 2
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 0,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 0,
+      "Peak": 0
+    }
+  },
+  "Q-8-17": {
+    "primary": 0,
+    "valid": 73,
+    "alone": 73,
+    "front": 73,
+    "middle": 73,
+    "end": 73,
+    "delete": 20,
+    "replace": 20,
+    "near": 73,
+    "neutral": 73,
+    "item": 41.5,
+    "exact": 0,
+    "tool": 21.0,
+    "invalid": 29.0,
+    "missing": 34.0,
+    "ambiguous": 27.5,
+    "transform": 91.0,
+    "mis_skip": 65.0,
+    "recovered": 38,
+    "recovered_pair": 0,
+    "sham": 96.0,
+    "reverse": 96.0,
+    "both": 0,
+    "match": 37,
+    "mismatch": 24,
+    "four": 0,
+    "sham_pair": 37,
+    "axes": {
+      "object": 0,
+      "field": 0,
+      "scope": 0,
+      "time": 0
+    },
+    "factor": {
+      "ambiguous": [
+        55,
+        192
+      ],
+      "invalid": [
+        58,
+        192
+      ],
+      "transform": [
+        91,
+        96
+      ],
+      "missing": [
+        34,
+        96
+      ],
+      "tool": [
+        21,
+        96
+      ],
+      "valid": [
+        73,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>direct": 100,
+      "retrieve>direct": 188,
+      "direct>direct": 164,
+      "retrieve>live_tool": 7,
+      "live_tool>direct": 60,
+      "clarify>clarify": 55,
+      "retrieve>retrieve": 92,
+      "direct>live_tool": 3,
+      "live_tool>live_tool": 21,
+      "direct>retrieve": 21,
+      "clarify>retrieve": 34,
+      "live_tool>retrieve": 14,
+      "direct>clarify": 4,
+      "clarify>live_tool": 3,
+      "retrieve>clarify": 1,
+      "live_tool>clarify": 1
+    },
+    "prob": {
+      "nll": 1.1566195122418546,
+      "brier": 0.6297353694598278,
+      "ece": 0.186270878262197,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          4,
+          0.37969405204057693,
+          0.0
+        ],
+        [
+          51,
+          0.4686528929308349,
+          0.43137254901960786
+        ],
+        [
+          171,
+          0.5475039785368401,
+          0.47368421052631576
+        ],
+        [
+          171,
+          0.647350441642672,
+          0.391812865497076
+        ],
+        [
+          162,
+          0.7500057003380339,
+          0.4876543209876543
+        ],
+        [
+          111,
+          0.8459648087218001,
+          0.5945945945945946
+        ],
+        [
+          98,
+          0.9480901804505563,
+          0.8163265306122449
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 332,
+        "items": 332,
+        "route_exact": 395,
+        "wrong": {
+          "1": 436,
+          "0": 332
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 72,
+        "items": 332,
+        "route_exact": 93,
+        "wrong": {
+          "2": 124,
+          "1": 188,
+          "0": 72
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 7,
+        "items": 332,
+        "route_exact": 9,
+        "wrong": {
+          "3": 59,
+          "1": 33,
+          "0": 7,
+          "2": 73,
+          "4": 20
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 332,
+        "route_exact": 0,
+        "wrong": {
+          "4": 29,
+          "3": 12,
+          "5": 28,
+          "1": 2,
+          "6": 18,
+          "2": 3,
+          "7": 4
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 0,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 0,
+      "Peak": 0
+    }
+  },
+  "Q-8-73": {
+    "primary": 0,
+    "valid": 73,
+    "alone": 73,
+    "front": 73,
+    "middle": 73,
+    "end": 73,
+    "delete": 20,
+    "replace": 20,
+    "near": 73,
+    "neutral": 73,
+    "item": 46.0,
+    "exact": 0,
+    "tool": 23.0,
+    "invalid": 35.5,
+    "missing": 38.0,
+    "ambiguous": 34.0,
+    "transform": 95.0,
+    "mis_skip": 59.33333333333333,
+    "recovered": 39,
+    "recovered_pair": 0,
+    "sham": 96.0,
+    "reverse": 96.0,
+    "both": 0,
+    "match": 39,
+    "mismatch": 24,
+    "four": 0,
+    "sham_pair": 39,
+    "axes": {
+      "object": 0,
+      "field": 0,
+      "scope": 0,
+      "time": 0
+    },
+    "factor": {
+      "ambiguous": [
+        68,
+        192
+      ],
+      "invalid": [
+        71,
+        192
+      ],
+      "transform": [
+        95,
+        96
+      ],
+      "missing": [
+        38,
+        96
+      ],
+      "tool": [
+        23,
+        96
+      ],
+      "valid": [
+        73,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 68,
+      "retrieve>direct": 172,
+      "direct>direct": 168,
+      "live_tool>retrieve": 32,
+      "retrieve>retrieve": 109,
+      "live_tool>live_tool": 23,
+      "clarify>direct": 106,
+      "direct>retrieve": 20,
+      "retrieve>clarify": 1,
+      "retrieve>live_tool": 6,
+      "direct>clarify": 3,
+      "live_tool>direct": 40,
+      "clarify>retrieve": 17,
+      "direct>live_tool": 1,
+      "live_tool>clarify": 1,
+      "clarify>live_tool": 1
+    },
+    "prob": {
+      "nll": 1.1025378001368402,
+      "brier": 0.589779432176374,
+      "ece": 0.16570311047447223,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          5,
+          0.3745114624500275,
+          0.2
+        ],
+        [
+          30,
+          0.4624246964852015,
+          0.3333333333333333
+        ],
+        [
+          201,
+          0.5490571515477118,
+          0.4427860696517413
+        ],
+        [
+          173,
+          0.6482171044184294,
+          0.45664739884393063
+        ],
+        [
+          151,
+          0.7468713383800936,
+          0.543046357615894
+        ],
+        [
+          121,
+          0.8475488232187003,
+          0.5950413223140496
+        ],
+        [
+          87,
+          0.9503639587040605,
+          0.8735632183908046
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 368,
+        "items": 368,
+        "route_exact": 409,
+        "wrong": {
+          "0": 368,
+          "1": 400
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 93,
+        "items": 368,
+        "route_exact": 109,
+        "wrong": {
+          "1": 182,
+          "0": 93,
+          "2": 109
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 13,
+        "items": 368,
+        "route_exact": 15,
+        "wrong": {
+          "2": 78,
+          "1": 36,
+          "3": 52,
+          "0": 13,
+          "4": 13
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 368,
+        "route_exact": 0,
+        "wrong": {
+          "3": 19,
+          "6": 15,
+          "4": 26,
+          "1": 2,
+          "2": 9,
+          "5": 23,
+          "7": 2
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 0,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 0,
+      "Peak": 0
+    }
+  },
+  "L-8-42": {
+    "primary": 11,
+    "valid": 23,
+    "alone": 18,
+    "front": 23,
+    "middle": 23,
+    "end": 23,
+    "delete": 53,
+    "replace": 48,
+    "near": 42,
+    "neutral": 25,
+    "item": 66.625,
+    "exact": 2,
+    "tool": 87.0,
+    "invalid": 73.5,
+    "missing": 64.0,
+    "ambiguous": 61.5,
+    "transform": 89.0,
+    "mis_skip": 23.0,
+    "recovered": 23,
+    "recovered_pair": 9,
+    "sham": 90.75,
+    "reverse": 94.625,
+    "both": 4,
+    "match": 13,
+    "mismatch": 45,
+    "four": 0,
+    "sham_pair": 4,
+    "axes": {
+      "object": 0,
+      "field": 3,
+      "scope": 0,
+      "time": 1
+    },
+    "factor": {
+      "ambiguous": [
+        123,
+        192
+      ],
+      "invalid": [
+        147,
+        192
+      ],
+      "transform": [
+        89,
+        96
+      ],
+      "missing": [
+        64,
+        96
+      ],
+      "tool": [
+        87,
+        96
+      ],
+      "valid": [
+        23,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 123,
+      "retrieve>retrieve": 211,
+      "direct>direct": 112,
+      "retrieve>direct": 63,
+      "live_tool>live_tool": 87,
+      "direct>retrieve": 77,
+      "live_tool>direct": 3,
+      "clarify>retrieve": 26,
+      "clarify>direct": 42,
+      "live_tool>retrieve": 5,
+      "clarify>live_tool": 1,
+      "retrieve>live_tool": 6,
+      "retrieve>clarify": 8,
+      "direct>clarify": 2,
+      "live_tool>clarify": 1,
+      "direct>live_tool": 1
+    },
+    "prob": {
+      "nll": 0.9790738700968301,
+      "brier": 0.4571230242156445,
+      "ece": 0.15577954069400826,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          7,
+          0.38154194610459463,
+          0.2857142857142857
+        ],
+        [
+          14,
+          0.4564050201858793,
+          0.21428571428571427
+        ],
+        [
+          66,
+          0.543062762780623,
+          0.5757575757575758
+        ],
+        [
+          75,
+          0.642203582127889,
+          0.4533333333333333
+        ],
+        [
+          69,
+          0.7494036710780599,
+          0.5507246376811594
+        ],
+        [
+          128,
+          0.863542705308646,
+          0.6875
+        ],
+        [
+          409,
+          0.9706913874026907,
+          0.8166259168704156
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 540,
+        "items": 540,
+        "route_exact": 541,
+        "wrong": {
+          "0": 540,
+          "1": 228
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 190,
+        "items": 543,
+        "route_exact": 191,
+        "wrong": {
+          "0": 190,
+          "1": 163,
+          "2": 31
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 40,
+        "items": 534,
+        "route_exact": 42,
+        "wrong": {
+          "0": 40,
+          "3": 14,
+          "1": 84,
+          "2": 54
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 2,
+        "items": 533,
+        "route_exact": 3,
+        "wrong": {
+          "3": 31,
+          "1": 21,
+          "2": 26,
+          "4": 11,
+          "5": 5,
+          "0": 2
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 11,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 4,
+      "Peak": 0
+    }
+  },
+  "L-8-17": {
+    "primary": 8,
+    "valid": 34,
+    "alone": 24,
+    "front": 34,
+    "middle": 34,
+    "end": 34,
+    "delete": 24,
+    "replace": 23,
+    "near": 45,
+    "neutral": 37,
+    "item": 63.5,
+    "exact": 0,
+    "tool": 86.0,
+    "invalid": 70.5,
+    "missing": 29.0,
+    "ambiguous": 62.5,
+    "transform": 93.0,
+    "mis_skip": 38.666666666666664,
+    "recovered": 20,
+    "recovered_pair": 10,
+    "sham": 91.25,
+    "reverse": 94.875,
+    "both": 5,
+    "match": 13,
+    "mismatch": 47,
+    "four": 1,
+    "sham_pair": 6,
+    "axes": {
+      "object": 0,
+      "field": 4,
+      "scope": 0,
+      "time": 1
+    },
+    "factor": {
+      "ambiguous": [
+        125,
+        192
+      ],
+      "invalid": [
+        141,
+        192
+      ],
+      "transform": [
+        93,
+        96
+      ],
+      "missing": [
+        29,
+        96
+      ],
+      "tool": [
+        86,
+        96
+      ],
+      "valid": [
+        34,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 125,
+      "retrieve>retrieve": 170,
+      "direct>direct": 127,
+      "retrieve>direct": 109,
+      "live_tool>live_tool": 86,
+      "direct>retrieve": 63,
+      "live_tool>direct": 7,
+      "clarify>direct": 56,
+      "clarify>retrieve": 10,
+      "live_tool>retrieve": 2,
+      "retrieve>live_tool": 7,
+      "retrieve>clarify": 2,
+      "direct>clarify": 1,
+      "clarify>live_tool": 1,
+      "live_tool>clarify": 1,
+      "direct>live_tool": 1
+    },
+    "prob": {
+      "nll": 1.033794333171153,
+      "brier": 0.4892035162832,
+      "ece": 0.18775386200286448,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          2,
+          0.36856435239315033,
+          0.5
+        ],
+        [
+          9,
+          0.46795957287152606,
+          0.3333333333333333
+        ],
+        [
+          65,
+          0.5441928175779489,
+          0.47692307692307695
+        ],
+        [
+          71,
+          0.651434386280221,
+          0.36619718309859156
+        ],
+        [
+          93,
+          0.7571626549125999,
+          0.5161290322580645
+        ],
+        [
+          85,
+          0.8503176219323102,
+          0.611764705882353
+        ],
+        [
+          443,
+          0.9715642420486725,
+          0.801354401805869
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 531,
+        "items": 531,
+        "route_exact": 537,
+        "wrong": {
+          "0": 531,
+          "1": 237
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 178,
+        "items": 526,
+        "route_exact": 181,
+        "wrong": {
+          "0": 178,
+          "2": 36,
+          "1": 170
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 32,
+        "items": 514,
+        "route_exact": 36,
+        "wrong": {
+          "0": 32,
+          "2": 59,
+          "1": 84,
+          "3": 16,
+          "4": 1
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 508,
+        "route_exact": 1,
+        "wrong": {
+          "3": 27,
+          "2": 29,
+          "4": 16,
+          "1": 16,
+          "5": 7,
+          "6": 1
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 8,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 5,
+      "Peak": 0
+    }
+  },
+  "L-8-73": {
+    "primary": 7,
+    "valid": 29,
+    "alone": 25,
+    "front": 29,
+    "middle": 29,
+    "end": 29,
+    "delete": 26,
+    "replace": 25,
+    "near": 63,
+    "neutral": 32,
+    "item": 64.5,
+    "exact": 1,
+    "tool": 87.0,
+    "invalid": 71.5,
+    "missing": 41.0,
+    "ambiguous": 61.5,
+    "transform": 93.0,
+    "mis_skip": 33.0,
+    "recovered": 24,
+    "recovered_pair": 10,
+    "sham": 90.5,
+    "reverse": 94.125,
+    "both": 4,
+    "match": 16,
+    "mismatch": 44,
+    "four": 1,
+    "sham_pair": 8,
+    "axes": {
+      "object": 0,
+      "field": 3,
+      "scope": 0,
+      "time": 1
+    },
+    "factor": {
+      "ambiguous": [
+        123,
+        192
+      ],
+      "invalid": [
+        143,
+        192
+      ],
+      "transform": [
+        93,
+        96
+      ],
+      "missing": [
+        41,
+        96
+      ],
+      "tool": [
+        87,
+        96
+      ],
+      "valid": [
+        29,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 123,
+      "retrieve>retrieve": 184,
+      "direct>direct": 122,
+      "retrieve>direct": 92,
+      "live_tool>live_tool": 87,
+      "direct>retrieve": 68,
+      "live_tool>direct": 7,
+      "clarify>retrieve": 12,
+      "clarify>direct": 56,
+      "live_tool>retrieve": 2,
+      "retrieve>live_tool": 7,
+      "retrieve>clarify": 5,
+      "direct>clarify": 1,
+      "clarify>live_tool": 1,
+      "direct>live_tool": 1
+    },
+    "prob": {
+      "nll": 1.0530783824349363,
+      "brier": 0.48196375931000457,
+      "ece": 0.19881542019235596,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          1,
+          0.35868242383003235,
+          0.0
+        ],
+        [
+          13,
+          0.4783742313201611,
+          0.46153846153846156
+        ],
+        [
+          53,
+          0.5457035100684976,
+          0.4528301886792453
+        ],
+        [
+          68,
+          0.6446110702612821,
+          0.35294117647058826
+        ],
+        [
+          57,
+          0.7495116873791343,
+          0.43859649122807015
+        ],
+        [
+          61,
+          0.8565340550219427,
+          0.5573770491803278
+        ],
+        [
+          515,
+          0.975507015394933,
+          0.7980582524271844
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 542,
+        "items": 542,
+        "route_exact": 549,
+        "wrong": {
+          "0": 542,
+          "1": 226
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 187,
+        "items": 540,
+        "route_exact": 191,
+        "wrong": {
+          "0": 187,
+          "2": 31,
+          "1": 166
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 37,
+        "items": 530,
+        "route_exact": 42,
+        "wrong": {
+          "0": 37,
+          "2": 59,
+          "1": 85,
+          "3": 9,
+          "4": 2
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 1,
+        "items": 516,
+        "route_exact": 2,
+        "wrong": {
+          "3": 34,
+          "1": 15,
+          "2": 28,
+          "4": 12,
+          "5": 5,
+          "0": 1,
+          "6": 1
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 7,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 4,
+      "Peak": 0
+    }
+  },
+  "QL-8-42": {
+    "primary": 20,
+    "valid": 29,
+    "alone": 25,
+    "front": 29,
+    "middle": 29,
+    "end": 29,
+    "delete": 72,
+    "replace": 69,
+    "near": 75,
+    "neutral": 31,
+    "item": 72.125,
+    "exact": 4,
+    "tool": 83.0,
+    "invalid": 83.0,
+    "missing": 79.0,
+    "ambiguous": 70.5,
+    "transform": 79.0,
+    "mis_skip": 13.333333333333332,
+    "recovered": 25,
+    "recovered_pair": 14,
+    "sham": 92.125,
+    "reverse": 94.0,
+    "both": 7,
+    "match": 16,
+    "mismatch": 50,
+    "four": 3,
+    "sham_pair": 6,
+    "axes": {
+      "object": 1,
+      "field": 3,
+      "scope": 1,
+      "time": 2
+    },
+    "factor": {
+      "ambiguous": [
+        141,
+        192
+      ],
+      "invalid": [
+        166,
+        192
+      ],
+      "transform": [
+        79,
+        96
+      ],
+      "missing": [
+        79,
+        96
+      ],
+      "tool": [
+        83,
+        96
+      ],
+      "valid": [
+        29,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 141,
+      "retrieve>retrieve": 245,
+      "direct>direct": 108,
+      "retrieve>direct": 36,
+      "live_tool>live_tool": 83,
+      "direct>retrieve": 80,
+      "clarify>retrieve": 34,
+      "clarify>direct": 17,
+      "live_tool>retrieve": 9,
+      "live_tool>clarify": 3,
+      "retrieve>clarify": 3,
+      "direct>clarify": 4,
+      "retrieve>live_tool": 4,
+      "live_tool>direct": 1
+    },
+    "prob": {
+      "nll": 0.8408741217742857,
+      "brier": 0.3969846313456436,
+      "ece": 0.12582429735145215,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          15,
+          0.4557552436987559,
+          0.6
+        ],
+        [
+          55,
+          0.5512452873316678,
+          0.4727272727272727
+        ],
+        [
+          60,
+          0.6496324360370636,
+          0.5833333333333334
+        ],
+        [
+          71,
+          0.7518652920991602,
+          0.676056338028169
+        ],
+        [
+          103,
+          0.861891949639737,
+          0.7087378640776699
+        ],
+        [
+          464,
+          0.9741716497930987,
+          0.834051724137931
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 592,
+        "items": 592,
+        "route_exact": 593,
+        "wrong": {
+          "0": 592,
+          "1": 176
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 225,
+        "items": 589,
+        "route_exact": 226,
+        "wrong": {
+          "0": 225,
+          "2": 20,
+          "1": 139
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 56,
+        "items": 579,
+        "route_exact": 57,
+        "wrong": {
+          "0": 56,
+          "2": 37,
+          "1": 91,
+          "3": 8
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 4,
+        "items": 577,
+        "route_exact": 4,
+        "wrong": {
+          "3": 14,
+          "1": 34,
+          "5": 5,
+          "2": 33,
+          "0": 4,
+          "4": 6
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 17,
+      "Peak": 3
+    },
+    "both_sources": {
+      "Coast": 6,
+      "Peak": 1
+    }
+  },
+  "QL-8-17": {
+    "primary": 21,
+    "valid": 26,
+    "alone": 24,
+    "front": 26,
+    "middle": 26,
+    "end": 26,
+    "delete": 78,
+    "replace": 76,
+    "near": 68,
+    "neutral": 28,
+    "item": 70.5,
+    "exact": 6,
+    "tool": 73.0,
+    "invalid": 84.5,
+    "missing": 87.0,
+    "ambiguous": 68.0,
+    "transform": 73.0,
+    "mis_skip": 9.333333333333332,
+    "recovered": 25,
+    "recovered_pair": 15,
+    "sham": 91.375,
+    "reverse": 94.375,
+    "both": 6,
+    "match": 14,
+    "mismatch": 47,
+    "four": 2,
+    "sham_pair": 5,
+    "axes": {
+      "object": 0,
+      "field": 3,
+      "scope": 1,
+      "time": 2
+    },
+    "factor": {
+      "ambiguous": [
+        136,
+        192
+      ],
+      "invalid": [
+        169,
+        192
+      ],
+      "transform": [
+        73,
+        96
+      ],
+      "missing": [
+        87,
+        96
+      ],
+      "tool": [
+        73,
+        96
+      ],
+      "valid": [
+        26,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 136,
+      "retrieve>retrieve": 256,
+      "direct>direct": 99,
+      "live_tool>live_tool": 73,
+      "direct>retrieve": 88,
+      "clarify>retrieve": 35,
+      "clarify>direct": 21,
+      "retrieve>direct": 26,
+      "live_tool>retrieve": 20,
+      "retrieve>clarify": 4,
+      "direct>clarify": 4,
+      "retrieve>live_tool": 2,
+      "live_tool>clarify": 2,
+      "direct>live_tool": 1,
+      "live_tool>direct": 1
+    },
+    "prob": {
+      "nll": 0.9121690739204497,
+      "brier": 0.4151225942145875,
+      "ece": 0.12868511117994785,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          4,
+          0.377462200820446,
+          0.5
+        ],
+        [
+          18,
+          0.4740214960442649,
+          0.3888888888888889
+        ],
+        [
+          64,
+          0.5509446188807487,
+          0.5
+        ],
+        [
+          54,
+          0.6477088023115087,
+          0.5370370370370371
+        ],
+        [
+          73,
+          0.7561421459668303,
+          0.684931506849315
+        ],
+        [
+          106,
+          0.8520563199835004,
+          0.7547169811320755
+        ],
+        [
+          449,
+          0.9756226052420176,
+          0.8151447661469933
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 573,
+        "items": 573,
+        "route_exact": 574,
+        "wrong": {
+          "0": 573,
+          "1": 195
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 211,
+        "items": 570,
+        "route_exact": 211,
+        "wrong": {
+          "0": 211,
+          "1": 148,
+          "2": 25
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 52,
+        "items": 566,
+        "route_exact": 52,
+        "wrong": {
+          "0": 52,
+          "1": 88,
+          "3": 10,
+          "2": 42
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 6,
+        "items": 564,
+        "route_exact": 6,
+        "wrong": {
+          "1": 28,
+          "5": 5,
+          "2": 31,
+          "4": 11,
+          "3": 15,
+          "0": 6
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 17,
+      "Peak": 4
+    },
+    "both_sources": {
+      "Coast": 5,
+      "Peak": 1
+    }
+  },
+  "QL-8-73": {
+    "primary": 21,
+    "valid": 32,
+    "alone": 28,
+    "front": 32,
+    "middle": 32,
+    "end": 32,
+    "delete": 76,
+    "replace": 76,
+    "near": 73,
+    "neutral": 33,
+    "item": 74.0,
+    "exact": 7,
+    "tool": 81.0,
+    "invalid": 83.0,
+    "missing": 83.0,
+    "ambiguous": 73.5,
+    "transform": 83.0,
+    "mis_skip": 11.0,
+    "recovered": 20,
+    "recovered_pair": 12,
+    "sham": 92.125,
+    "reverse": 94.375,
+    "both": 8,
+    "match": 18,
+    "mismatch": 47,
+    "four": 3,
+    "sham_pair": 9,
+    "axes": {
+      "object": 1,
+      "field": 4,
+      "scope": 1,
+      "time": 2
+    },
+    "factor": {
+      "ambiguous": [
+        147,
+        192
+      ],
+      "invalid": [
+        166,
+        192
+      ],
+      "transform": [
+        83,
+        96
+      ],
+      "missing": [
+        83,
+        96
+      ],
+      "tool": [
+        81,
+        96
+      ],
+      "valid": [
+        32,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 147,
+      "retrieve>retrieve": 249,
+      "direct>direct": 115,
+      "live_tool>live_tool": 81,
+      "direct>retrieve": 77,
+      "clarify>retrieve": 25,
+      "clarify>direct": 19,
+      "retrieve>direct": 29,
+      "live_tool>retrieve": 11,
+      "retrieve>clarify": 6,
+      "retrieve>live_tool": 4,
+      "clarify>live_tool": 1,
+      "live_tool>clarify": 2,
+      "live_tool>direct": 2
+    },
+    "prob": {
+      "nll": 0.806533389383817,
+      "brier": 0.3745387054602323,
+      "ece": 0.09243558490804087,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          11,
+          0.4580589505759152,
+          0.5454545454545454
+        ],
+        [
+          61,
+          0.5464881169991415,
+          0.5573770491803278
+        ],
+        [
+          68,
+          0.6533766196054571,
+          0.5882352941176471
+        ],
+        [
+          83,
+          0.7479013872433857,
+          0.7349397590361446
+        ],
+        [
+          106,
+          0.8583434016074775,
+          0.839622641509434
+        ],
+        [
+          439,
+          0.9701027948926956,
+          0.8291571753986332
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 606,
+        "items": 606,
+        "route_exact": 607,
+        "wrong": {
+          "0": 606,
+          "1": 162
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 226,
+        "items": 594,
+        "route_exact": 228,
+        "wrong": {
+          "0": 226,
+          "1": 142,
+          "2": 16
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 58,
+        "items": 591,
+        "route_exact": 60,
+        "wrong": {
+          "0": 58,
+          "1": 98,
+          "3": 7,
+          "2": 29
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 7,
+        "items": 592,
+        "route_exact": 8,
+        "wrong": {
+          "1": 34,
+          "5": 3,
+          "2": 35,
+          "3": 11,
+          "4": 6,
+          "0": 7
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 16,
+      "Peak": 5
+    },
+    "both_sources": {
+      "Coast": 7,
+      "Peak": 1
+    }
+  },
+  "plus-2-42": {
+    "primary": 31,
+    "valid": 34,
+    "alone": 30,
+    "front": 34,
+    "middle": 34,
+    "end": 34,
+    "delete": 93,
+    "replace": 91,
+    "near": 71,
+    "neutral": 35,
+    "item": 67.375,
+    "exact": 2,
+    "tool": 81.0,
+    "invalid": 81.5,
+    "missing": 90.0,
+    "ambiguous": 50.5,
+    "transform": 70.0,
+    "mis_skip": 11.666666666666666,
+    "recovered": 24,
+    "recovered_pair": 8,
+    "sham": 91.0,
+    "reverse": 94.625,
+    "both": 8,
+    "match": 14,
+    "mismatch": 50,
+    "four": 3,
+    "sham_pair": 8,
+    "axes": {
+      "object": 0,
+      "field": 5,
+      "scope": 1,
+      "time": 2
+    },
+    "factor": {
+      "ambiguous": [
+        101,
+        192
+      ],
+      "invalid": [
+        163,
+        192
+      ],
+      "transform": [
+        70,
+        96
+      ],
+      "missing": [
+        90,
+        96
+      ],
+      "tool": [
+        81,
+        96
+      ],
+      "valid": [
+        34,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>retrieve": 73,
+      "retrieve>retrieve": 253,
+      "direct>direct": 104,
+      "retrieve>live_tool": 5,
+      "live_tool>live_tool": 81,
+      "clarify>clarify": 101,
+      "direct>retrieve": 88,
+      "retrieve>direct": 30,
+      "clarify>direct": 17,
+      "live_tool>retrieve": 14,
+      "clarify>live_tool": 1,
+      "live_tool>direct": 1
+    },
+    "prob": {
+      "nll": 1.0128906057554534,
+      "brier": 0.4738597480352495,
+      "ece": 0.15929500669396174,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          2,
+          0.39206044375896454,
+          0.5
+        ],
+        [
+          19,
+          0.47082282367505524,
+          0.3684210526315789
+        ],
+        [
+          57,
+          0.5472052065949691,
+          0.5263157894736842
+        ],
+        [
+          57,
+          0.6508510039563764,
+          0.631578947368421
+        ],
+        [
+          82,
+          0.7502654122143257,
+          0.6097560975609756
+        ],
+        [
+          122,
+          0.8557222299888486,
+          0.6147540983606558
+        ],
+        [
+          429,
+          0.9742843182214768,
+          0.7948717948717948
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 551,
+        "items": 551,
+        "route_exact": 553,
+        "wrong": {
+          "0": 551,
+          "1": 217
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 198,
+        "items": 551,
+        "route_exact": 198,
+        "wrong": {
+          "0": 198,
+          "1": 155,
+          "2": 31
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 47,
+        "items": 545,
+        "route_exact": 47,
+        "wrong": {
+          "0": 47,
+          "2": 48,
+          "1": 82,
+          "3": 15
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 2,
+        "items": 539,
+        "route_exact": 2,
+        "wrong": {
+          "4": 13,
+          "2": 36,
+          "1": 23,
+          "5": 8,
+          "3": 14,
+          "0": 2
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 23,
+      "Peak": 8
+    },
+    "both_sources": {
+      "Coast": 7,
+      "Peak": 1
+    }
+  },
+  "plus-2-17": {
+    "primary": 30,
+    "valid": 32,
+    "alone": 30,
+    "front": 32,
+    "middle": 32,
+    "end": 32,
+    "delete": 93,
+    "replace": 93,
+    "near": 75,
+    "neutral": 32,
+    "item": 62.0,
+    "exact": 2,
+    "tool": 68.0,
+    "invalid": 81.0,
+    "missing": 90.0,
+    "ambiguous": 41.5,
+    "transform": 61.0,
+    "mis_skip": 11.666666666666666,
+    "recovered": 27,
+    "recovered_pair": 7,
+    "sham": 90.625,
+    "reverse": 94.125,
+    "both": 7,
+    "match": 14,
+    "mismatch": 48,
+    "four": 1,
+    "sham_pair": 6,
+    "axes": {
+      "object": 0,
+      "field": 4,
+      "scope": 1,
+      "time": 2
+    },
+    "factor": {
+      "ambiguous": [
+        83,
+        192
+      ],
+      "invalid": [
+        162,
+        192
+      ],
+      "transform": [
+        61,
+        96
+      ],
+      "missing": [
+        90,
+        96
+      ],
+      "tool": [
+        68,
+        96
+      ],
+      "valid": [
+        32,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>retrieve": 79,
+      "retrieve>retrieve": 252,
+      "direct>direct": 93,
+      "live_tool>live_tool": 68,
+      "clarify>direct": 29,
+      "direct>retrieve": 98,
+      "clarify>clarify": 83,
+      "retrieve>direct": 32,
+      "live_tool>retrieve": 28,
+      "retrieve>live_tool": 3,
+      "clarify>live_tool": 1,
+      "direct>live_tool": 1,
+      "retrieve>clarify": 1
+    },
+    "prob": {
+      "nll": 1.0955127604492894,
+      "brier": 0.5338739579517245,
+      "ece": 0.2015671052504331,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          2,
+          0.37764908373355865,
+          0.0
+        ],
+        [
+          17,
+          0.4660893941626829,
+          0.35294117647058826
+        ],
+        [
+          81,
+          0.5479319463541479,
+          0.4074074074074074
+        ],
+        [
+          75,
+          0.6535089683532714,
+          0.5466666666666666
+        ],
+        [
+          77,
+          0.7545391615335043,
+          0.5584415584415584
+        ],
+        [
+          82,
+          0.8566374037323928,
+          0.524390243902439
+        ],
+        [
+          434,
+          0.9709338159879781,
+          0.7626728110599078
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 519,
+        "items": 519,
+        "route_exact": 519,
+        "wrong": {
+          "0": 519,
+          "1": 249
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 172,
+        "items": 509,
+        "route_exact": 172,
+        "wrong": {
+          "0": 172,
+          "1": 165,
+          "2": 47
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 37,
+        "items": 505,
+        "route_exact": 37,
+        "wrong": {
+          "0": 37,
+          "2": 61,
+          "1": 72,
+          "3": 19,
+          "4": 3
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 2,
+        "items": 496,
+        "route_exact": 2,
+        "wrong": {
+          "3": 26,
+          "1": 15,
+          "2": 24,
+          "5": 9,
+          "4": 17,
+          "0": 2,
+          "6": 3
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 24,
+      "Peak": 6
+    },
+    "both_sources": {
+      "Coast": 6,
+      "Peak": 1
+    }
+  },
+  "plus-2-73": {
+    "primary": 31,
+    "valid": 32,
+    "alone": 32,
+    "front": 32,
+    "middle": 32,
+    "end": 32,
+    "delete": 95,
+    "replace": 94,
+    "near": 72,
+    "neutral": 32,
+    "item": 62.375,
+    "exact": 2,
+    "tool": 72.0,
+    "invalid": 84.0,
+    "missing": 93.0,
+    "ambiguous": 39.0,
+    "transform": 56.0,
+    "mis_skip": 9.0,
+    "recovered": 28,
+    "recovered_pair": 7,
+    "sham": 91.25,
+    "reverse": 94.75,
+    "both": 7,
+    "match": 15,
+    "mismatch": 48,
+    "four": 1,
+    "sham_pair": 8,
+    "axes": {
+      "object": 1,
+      "field": 3,
+      "scope": 1,
+      "time": 2
+    },
+    "factor": {
+      "ambiguous": [
+        78,
+        192
+      ],
+      "invalid": [
+        168,
+        192
+      ],
+      "transform": [
+        56,
+        96
+      ],
+      "missing": [
+        93,
+        96
+      ],
+      "tool": [
+        72,
+        96
+      ],
+      "valid": [
+        32,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>retrieve": 90,
+      "retrieve>retrieve": 261,
+      "direct>direct": 88,
+      "live_tool>live_tool": 72,
+      "clarify>direct": 23,
+      "direct>retrieve": 103,
+      "clarify>clarify": 78,
+      "retrieve>direct": 24,
+      "live_tool>retrieve": 24,
+      "retrieve>live_tool": 3,
+      "clarify>live_tool": 1,
+      "direct>live_tool": 1
+    },
+    "prob": {
+      "nll": 1.1308332048817766,
+      "brier": 0.5460616731330414,
+      "ece": 0.2043726761282111,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          3,
+          0.3789214491844177,
+          0.3333333333333333
+        ],
+        [
+          16,
+          0.4750761780887842,
+          0.3125
+        ],
+        [
+          71,
+          0.5459339408807351,
+          0.49295774647887325
+        ],
+        [
+          59,
+          0.6514043626138719,
+          0.559322033898305
+        ],
+        [
+          75,
+          0.7533209300041199,
+          0.5066666666666667
+        ],
+        [
+          112,
+          0.8535076534109456,
+          0.5357142857142857
+        ],
+        [
+          432,
+          0.9697549489361269,
+          0.7592592592592593
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 528,
+        "items": 528,
+        "route_exact": 529,
+        "wrong": {
+          "0": 528,
+          "1": 240
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 173,
+        "items": 511,
+        "route_exact": 173,
+        "wrong": {
+          "0": 173,
+          "2": 46,
+          "1": 165
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 38,
+        "items": 499,
+        "route_exact": 38,
+        "wrong": {
+          "0": 38,
+          "2": 59,
+          "1": 68,
+          "3": 25,
+          "4": 2
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 2,
+        "items": 499,
+        "route_exact": 2,
+        "wrong": {
+          "3": 28,
+          "1": 14,
+          "5": 7,
+          "6": 3,
+          "4": 17,
+          "2": 25,
+          "0": 2
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 23,
+      "Peak": 8
+    },
+    "both_sources": {
+      "Coast": 6,
+      "Peak": 1
+    }
+  },
+  "plus-4-42": {
+    "primary": 27,
+    "valid": 28,
+    "alone": 24,
+    "front": 28,
+    "middle": 28,
+    "end": 28,
+    "delete": 94,
+    "replace": 94,
+    "near": 60,
+    "neutral": 28,
+    "item": 67.125,
+    "exact": 2,
+    "tool": 82.0,
+    "invalid": 84.0,
+    "missing": 92.0,
+    "ambiguous": 52.0,
+    "transform": 63.0,
+    "mis_skip": 9.333333333333332,
+    "recovered": 25,
+    "recovered_pair": 6,
+    "sham": 92.5,
+    "reverse": 95.0,
+    "both": 7,
+    "match": 15,
+    "mismatch": 51,
+    "four": 2,
+    "sham_pair": 6,
+    "axes": {
+      "object": 1,
+      "field": 3,
+      "scope": 1,
+      "time": 2
+    },
+    "factor": {
+      "ambiguous": [
+        104,
+        192
+      ],
+      "invalid": [
+        168,
+        192
+      ],
+      "transform": [
+        63,
+        96
+      ],
+      "missing": [
+        92,
+        96
+      ],
+      "tool": [
+        82,
+        96
+      ],
+      "valid": [
+        28,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>retrieve": 70,
+      "retrieve>retrieve": 260,
+      "direct>direct": 91,
+      "live_tool>live_tool": 82,
+      "clarify>clarify": 104,
+      "direct>retrieve": 101,
+      "retrieve>direct": 24,
+      "clarify>direct": 17,
+      "live_tool>retrieve": 13,
+      "retrieve>live_tool": 4,
+      "clarify>live_tool": 1,
+      "live_tool>direct": 1
+    },
+    "prob": {
+      "nll": 1.0261648019587077,
+      "brier": 0.4761382489482224,
+      "ece": 0.16906679138386005,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          2,
+          0.37866315245628357,
+          0.0
+        ],
+        [
+          18,
+          0.45862678852346206,
+          0.4444444444444444
+        ],
+        [
+          59,
+          0.5526565303236751,
+          0.5932203389830508
+        ],
+        [
+          61,
+          0.6456232285890423,
+          0.5245901639344263
+        ],
+        [
+          80,
+          0.7525214180350304,
+          0.55
+        ],
+        [
+          101,
+          0.8539303800847271,
+          0.6732673267326733
+        ],
+        [
+          447,
+          0.9745094492131432,
+          0.785234899328859
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 537,
+        "items": 537,
+        "route_exact": 538,
+        "wrong": {
+          "0": 537,
+          "1": 231
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 185,
+        "items": 536,
+        "route_exact": 185,
+        "wrong": {
+          "0": 185,
+          "2": 33,
+          "1": 166
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 42,
+        "items": 535,
+        "route_exact": 43,
+        "wrong": {
+          "0": 42,
+          "2": 58,
+          "1": 80,
+          "3": 11,
+          "4": 1
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 2,
+        "items": 537,
+        "route_exact": 2,
+        "wrong": {
+          "3": 29,
+          "1": 20,
+          "2": 30,
+          "5": 2,
+          "4": 12,
+          "0": 2,
+          "6": 1
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 20,
+      "Peak": 7
+    },
+    "both_sources": {
+      "Coast": 6,
+      "Peak": 1
+    }
+  },
+  "plus-4-17": {
+    "primary": 28,
+    "valid": 29,
+    "alone": 27,
+    "front": 29,
+    "middle": 29,
+    "end": 29,
+    "delete": 94,
+    "replace": 93,
+    "near": 65,
+    "neutral": 30,
+    "item": 65.25,
+    "exact": 1,
+    "tool": 66.0,
+    "invalid": 86.0,
+    "missing": 92.0,
+    "ambiguous": 50.0,
+    "transform": 63.0,
+    "mis_skip": 8.0,
+    "recovered": 30,
+    "recovered_pair": 8,
+    "sham": 92.625,
+    "reverse": 94.5,
+    "both": 6,
+    "match": 14,
+    "mismatch": 48,
+    "four": 1,
+    "sham_pair": 7,
+    "axes": {
+      "object": 0,
+      "field": 3,
+      "scope": 1,
+      "time": 2
+    },
+    "factor": {
+      "ambiguous": [
+        100,
+        192
+      ],
+      "invalid": [
+        172,
+        192
+      ],
+      "transform": [
+        63,
+        96
+      ],
+      "missing": [
+        92,
+        96
+      ],
+      "tool": [
+        66,
+        96
+      ],
+      "valid": [
+        29,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>retrieve": 69,
+      "retrieve>retrieve": 264,
+      "direct>direct": 92,
+      "live_tool>live_tool": 66,
+      "clarify>clarify": 100,
+      "direct>retrieve": 99,
+      "clarify>direct": 22,
+      "retrieve>direct": 21,
+      "live_tool>retrieve": 29,
+      "clarify>live_tool": 1,
+      "direct>clarify": 1,
+      "retrieve>live_tool": 3,
+      "live_tool>direct": 1
+    },
+    "prob": {
+      "nll": 1.0648909947214336,
+      "brier": 0.5039735652425883,
+      "ece": 0.18890522168173143,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          3,
+          0.37363195419311523,
+          0.0
+        ],
+        [
+          19,
+          0.4659462931909059,
+          0.7368421052631579
+        ],
+        [
+          60,
+          0.5467442731062572,
+          0.5166666666666667
+        ],
+        [
+          75,
+          0.6473616115252177,
+          0.5466666666666666
+        ],
+        [
+          76,
+          0.7568087726831436,
+          0.5789473684210527
+        ],
+        [
+          101,
+          0.8473639181344816,
+          0.5247524752475248
+        ],
+        [
+          434,
+          0.9754684199385929,
+          0.783410138248848
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 532,
+        "items": 532,
+        "route_exact": 532,
+        "wrong": {
+          "0": 532,
+          "1": 236
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 176,
+        "items": 525,
+        "route_exact": 176,
+        "wrong": {
+          "0": 176,
+          "1": 173,
+          "2": 35
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 33,
+        "items": 516,
+        "route_exact": 33,
+        "wrong": {
+          "0": 33,
+          "1": 84,
+          "3": 16,
+          "2": 58,
+          "4": 1
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 1,
+        "items": 522,
+        "route_exact": 1,
+        "wrong": {
+          "2": 34,
+          "1": 15,
+          "5": 4,
+          "4": 14,
+          "3": 27,
+          "0": 1,
+          "6": 1
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 21,
+      "Peak": 7
+    },
+    "both_sources": {
+      "Coast": 5,
+      "Peak": 1
+    }
+  },
+  "plus-4-73": {
+    "primary": 26,
+    "valid": 26,
+    "alone": 27,
+    "front": 26,
+    "middle": 26,
+    "end": 26,
+    "delete": 96,
+    "replace": 96,
+    "near": 66,
+    "neutral": 26,
+    "item": 64.625,
+    "exact": 1,
+    "tool": 72.0,
+    "invalid": 84.5,
+    "missing": 94.0,
+    "ambiguous": 47.0,
+    "transform": 62.0,
+    "mis_skip": 8.333333333333332,
+    "recovered": 25,
+    "recovered_pair": 6,
+    "sham": 92.5,
+    "reverse": 95.25,
+    "both": 7,
+    "match": 15,
+    "mismatch": 51,
+    "four": 3,
+    "sham_pair": 8,
+    "axes": {
+      "object": 1,
+      "field": 3,
+      "scope": 1,
+      "time": 2
+    },
+    "factor": {
+      "ambiguous": [
+        94,
+        192
+      ],
+      "invalid": [
+        169,
+        192
+      ],
+      "transform": [
+        62,
+        96
+      ],
+      "missing": [
+        94,
+        96
+      ],
+      "tool": [
+        72,
+        96
+      ],
+      "valid": [
+        26,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>retrieve": 81,
+      "retrieve>retrieve": 263,
+      "direct>direct": 88,
+      "live_tool>live_tool": 72,
+      "clarify>clarify": 94,
+      "direct>retrieve": 104,
+      "retrieve>direct": 21,
+      "clarify>direct": 17,
+      "live_tool>retrieve": 23,
+      "retrieve>live_tool": 4,
+      "live_tool>direct": 1
+    },
+    "prob": {
+      "nll": 1.0542677186126432,
+      "brier": 0.5065796788121387,
+      "ece": 0.19747939154816166,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          2,
+          0.38202960789203644,
+          0.0
+        ],
+        [
+          16,
+          0.4785433653742075,
+          0.75
+        ],
+        [
+          54,
+          0.5526413476025617,
+          0.48148148148148145
+        ],
+        [
+          73,
+          0.6517624863206524,
+          0.4383561643835616
+        ],
+        [
+          90,
+          0.755278225739797,
+          0.5444444444444444
+        ],
+        [
+          95,
+          0.8571190840319584,
+          0.6105263157894737
+        ],
+        [
+          438,
+          0.9719957985562276,
+          0.7785388127853882
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 526,
+        "items": 526,
+        "route_exact": 527,
+        "wrong": {
+          "0": 526,
+          "1": 242
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 172,
+        "items": 518,
+        "route_exact": 172,
+        "wrong": {
+          "0": 172,
+          "1": 174,
+          "2": 38
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 34,
+        "items": 514,
+        "route_exact": 35,
+        "wrong": {
+          "0": 34,
+          "1": 79,
+          "3": 13,
+          "2": 64,
+          "4": 2
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 1,
+        "items": 517,
+        "route_exact": 1,
+        "wrong": {
+          "3": 27,
+          "1": 16,
+          "2": 31,
+          "5": 6,
+          "4": 14,
+          "0": 1,
+          "6": 1
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 19,
+      "Peak": 7
+    },
+    "both_sources": {
+      "Coast": 6,
+      "Peak": 1
+    }
+  },
+  "plus-8-42": {
+    "primary": 26,
+    "valid": 26,
+    "alone": 24,
+    "front": 26,
+    "middle": 26,
+    "end": 26,
+    "delete": 96,
+    "replace": 95,
+    "near": 72,
+    "neutral": 27,
+    "item": 69.875,
+    "exact": 5,
+    "tool": 81.0,
+    "invalid": 83.5,
+    "missing": 92.0,
+    "ambiguous": 60.5,
+    "transform": 72.0,
+    "mis_skip": 9.666666666666666,
+    "recovered": 25,
+    "recovered_pair": 10,
+    "sham": 92.125,
+    "reverse": 94.5,
+    "both": 7,
+    "match": 14,
+    "mismatch": 52,
+    "four": 2,
+    "sham_pair": 5,
+    "axes": {
+      "object": 1,
+      "field": 3,
+      "scope": 1,
+      "time": 2
+    },
+    "factor": {
+      "ambiguous": [
+        121,
+        192
+      ],
+      "invalid": [
+        167,
+        192
+      ],
+      "transform": [
+        72,
+        96
+      ],
+      "missing": [
+        92,
+        96
+      ],
+      "tool": [
+        81,
+        96
+      ],
+      "valid": [
+        26,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 121,
+      "retrieve>retrieve": 259,
+      "direct>direct": 98,
+      "live_tool>live_tool": 81,
+      "direct>retrieve": 93,
+      "retrieve>direct": 25,
+      "clarify>retrieve": 58,
+      "clarify>direct": 12,
+      "live_tool>retrieve": 14,
+      "retrieve>live_tool": 4,
+      "clarify>live_tool": 1,
+      "live_tool>direct": 1,
+      "direct>live_tool": 1
+    },
+    "prob": {
+      "nll": 0.955968419832821,
+      "brier": 0.44426607310234134,
+      "ece": 0.15689961173726866,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          5,
+          0.37655041217803953,
+          0.8
+        ],
+        [
+          18,
+          0.4681607402033276,
+          0.5
+        ],
+        [
+          54,
+          0.5457414366580822,
+          0.6111111111111112
+        ],
+        [
+          52,
+          0.6529466280570397,
+          0.5769230769230769
+        ],
+        [
+          68,
+          0.760266858865233,
+          0.6323529411764706
+        ],
+        [
+          110,
+          0.853511080416766,
+          0.7
+        ],
+        [
+          461,
+          0.975576995381047,
+          0.7917570498915402
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 564,
+        "items": 564,
+        "route_exact": 565,
+        "wrong": {
+          "0": 564,
+          "1": 204
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 196,
+        "items": 554,
+        "route_exact": 197,
+        "wrong": {
+          "0": 196,
+          "2": 26,
+          "1": 162
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 47,
+        "items": 548,
+        "route_exact": 47,
+        "wrong": {
+          "0": 47,
+          "2": 49,
+          "1": 83,
+          "3": 13
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 5,
+        "items": 559,
+        "route_exact": 5,
+        "wrong": {
+          "2": 28,
+          "1": 27,
+          "4": 10,
+          "3": 22,
+          "5": 4,
+          "0": 5
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 20,
+      "Peak": 6
+    },
+    "both_sources": {
+      "Coast": 6,
+      "Peak": 1
+    }
+  },
+  "plus-8-17": {
+    "primary": 26,
+    "valid": 27,
+    "alone": 25,
+    "front": 27,
+    "middle": 27,
+    "end": 27,
+    "delete": 93,
+    "replace": 90,
+    "near": 70,
+    "neutral": 28,
+    "item": 67.375,
+    "exact": 3,
+    "tool": 75.0,
+    "invalid": 83.5,
+    "missing": 92.0,
+    "ambiguous": 54.5,
+    "transform": 69.0,
+    "mis_skip": 9.666666666666666,
+    "recovered": 27,
+    "recovered_pair": 10,
+    "sham": 92.0,
+    "reverse": 94.375,
+    "both": 7,
+    "match": 16,
+    "mismatch": 49,
+    "four": 2,
+    "sham_pair": 7,
+    "axes": {
+      "object": 0,
+      "field": 4,
+      "scope": 1,
+      "time": 2
+    },
+    "factor": {
+      "ambiguous": [
+        109,
+        192
+      ],
+      "invalid": [
+        167,
+        192
+      ],
+      "transform": [
+        69,
+        96
+      ],
+      "missing": [
+        92,
+        96
+      ],
+      "tool": [
+        75,
+        96
+      ],
+      "valid": [
+        27,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>direct": 22,
+      "retrieve>retrieve": 259,
+      "direct>direct": 96,
+      "live_tool>live_tool": 75,
+      "clarify>clarify": 109,
+      "direct>retrieve": 95,
+      "clarify>retrieve": 61,
+      "retrieve>direct": 24,
+      "live_tool>retrieve": 20,
+      "retrieve>live_tool": 5,
+      "live_tool>direct": 1,
+      "direct>live_tool": 1
+    },
+    "prob": {
+      "nll": 1.00345375569929,
+      "brier": 0.46911976570834274,
+      "ece": 0.16074094494494304,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          3,
+          0.37848520278930664,
+          0.3333333333333333
+        ],
+        [
+          12,
+          0.45752614736557007,
+          0.5
+        ],
+        [
+          73,
+          0.5452983175238518,
+          0.4931506849315068
+        ],
+        [
+          45,
+          0.6420359280374315,
+          0.5555555555555556
+        ],
+        [
+          89,
+          0.7542270991239655,
+          0.6629213483146067
+        ],
+        [
+          90,
+          0.8511762016349369,
+          0.6222222222222222
+        ],
+        [
+          456,
+          0.9745031578237551,
+          0.7850877192982456
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 549,
+        "items": 549,
+        "route_exact": 549,
+        "wrong": {
+          "0": 549,
+          "1": 219
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 189,
+        "items": 542,
+        "route_exact": 189,
+        "wrong": {
+          "0": 189,
+          "1": 164,
+          "2": 31
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 39,
+        "items": 531,
+        "route_exact": 40,
+        "wrong": {
+          "0": 39,
+          "1": 86,
+          "3": 15,
+          "2": 51,
+          "4": 1
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 3,
+        "items": 539,
+        "route_exact": 3,
+        "wrong": {
+          "2": 37,
+          "1": 18,
+          "5": 4,
+          "3": 23,
+          "4": 9,
+          "0": 3,
+          "6": 2
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 21,
+      "Peak": 5
+    },
+    "both_sources": {
+      "Coast": 6,
+      "Peak": 1
+    }
+  },
+  "plus-8-73": {
+    "primary": 25,
+    "valid": 25,
+    "alone": 24,
+    "front": 25,
+    "middle": 25,
+    "end": 25,
+    "delete": 96,
+    "replace": 95,
+    "near": 71,
+    "neutral": 26,
+    "item": 66.375,
+    "exact": 2,
+    "tool": 74.0,
+    "invalid": 86.5,
+    "missing": 93.0,
+    "ambiguous": 50.0,
+    "transform": 66.0,
+    "mis_skip": 7.333333333333333,
+    "recovered": 28,
+    "recovered_pair": 9,
+    "sham": 92.125,
+    "reverse": 94.875,
+    "both": 7,
+    "match": 15,
+    "mismatch": 51,
+    "four": 2,
+    "sham_pair": 8,
+    "axes": {
+      "object": 1,
+      "field": 3,
+      "scope": 1,
+      "time": 2
+    },
+    "factor": {
+      "ambiguous": [
+        100,
+        192
+      ],
+      "invalid": [
+        173,
+        192
+      ],
+      "transform": [
+        66,
+        96
+      ],
+      "missing": [
+        93,
+        96
+      ],
+      "tool": [
+        74,
+        96
+      ],
+      "valid": [
+        25,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>retrieve": 70,
+      "retrieve>retrieve": 266,
+      "direct>direct": 91,
+      "live_tool>live_tool": 74,
+      "clarify>clarify": 100,
+      "direct>retrieve": 101,
+      "clarify>direct": 21,
+      "retrieve>direct": 18,
+      "live_tool>retrieve": 22,
+      "retrieve>live_tool": 4,
+      "clarify>live_tool": 1
+    },
+    "prob": {
+      "nll": 0.9993112562626347,
+      "brier": 0.47208307564766977,
+      "ece": 0.16821765154600143,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          24,
+          0.4623604565858841,
+          0.4166666666666667
+        ],
+        [
+          66,
+          0.5459108659715364,
+          0.3787878787878788
+        ],
+        [
+          60,
+          0.6515451848506928,
+          0.5166666666666667
+        ],
+        [
+          70,
+          0.7506713134901865,
+          0.6857142857142857
+        ],
+        [
+          100,
+          0.850886059999466,
+          0.63
+        ],
+        [
+          448,
+          0.9739644625889403,
+          0.7901785714285714
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 553,
+        "items": 553,
+        "route_exact": 555,
+        "wrong": {
+          "0": 553,
+          "1": 215
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 186,
+        "items": 535,
+        "route_exact": 187,
+        "wrong": {
+          "0": 186,
+          "1": 163,
+          "2": 35
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 41,
+        "items": 528,
+        "route_exact": 41,
+        "wrong": {
+          "0": 41,
+          "1": 81,
+          "3": 17,
+          "2": 52,
+          "4": 1
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 2,
+        "items": 531,
+        "route_exact": 2,
+        "wrong": {
+          "2": 31,
+          "1": 18,
+          "5": 6,
+          "4": 10,
+          "3": 29,
+          "0": 2
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 20,
+      "Peak": 5
+    },
+    "both_sources": {
+      "Coast": 6,
+      "Peak": 1
+    }
+  },
+  "B-42": {
+    "primary": 7,
+    "valid": 9,
+    "alone": 20,
+    "front": 6,
+    "middle": 9,
+    "end": 7,
+    "delete": 74,
+    "replace": 72,
+    "near": 28,
+    "neutral": 8,
+    "item": 54.25,
+    "exact": 0,
+    "tool": 51.0,
+    "invalid": 85.5,
+    "missing": 80.0,
+    "ambiguous": 47.0,
+    "transform": 29.0,
+    "mis_skip": 8.666666666666666,
+    "recovered": 22,
+    "recovered_pair": 5,
+    "sham": 83.25,
+    "reverse": 83.0,
+    "both": 9,
+    "match": 12,
+    "mismatch": 58,
+    "four": 5,
+    "sham_pair": 9,
+    "axes": {
+      "object": 3,
+      "field": 2,
+      "scope": 3,
+      "time": 1
+    },
+    "factor": {
+      "ambiguous": [
+        94,
+        192
+      ],
+      "invalid": [
+        171,
+        192
+      ],
+      "transform": [
+        29,
+        96
+      ],
+      "missing": [
+        80,
+        96
+      ],
+      "tool": [
+        51,
+        96
+      ],
+      "valid": [
+        9,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 94,
+      "retrieve>retrieve": 251,
+      "direct>retrieve": 128,
+      "retrieve>live_tool": 20,
+      "live_tool>live_tool": 51,
+      "direct>live_tool": 9,
+      "live_tool>retrieve": 40,
+      "retrieve>direct": 6,
+      "clarify>retrieve": 93,
+      "direct>direct": 38,
+      "retrieve>clarify": 11,
+      "clarify>live_tool": 3,
+      "direct>clarify": 17,
+      "clarify>direct": 2,
+      "live_tool>clarify": 5
+    },
+    "prob": {
+      "nll": 1.1066540677335759,
+      "brier": 0.6096209704957842,
+      "ece": 0.18262638213733837,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          7,
+          0.38061310989516123,
+          0.42857142857142855
+        ],
+        [
+          41,
+          0.4607421196088558,
+          0.4634146341463415
+        ],
+        [
+          105,
+          0.5487532774607341,
+          0.42857142857142855
+        ],
+        [
+          118,
+          0.6473090295064248,
+          0.576271186440678
+        ],
+        [
+          139,
+          0.7538065408631195,
+          0.4676258992805755
+        ],
+        [
+          184,
+          0.8554598698797433,
+          0.6521739130434783
+        ],
+        [
+          174,
+          0.9461292833432384,
+          0.7068965517241379
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 488,
+        "items": 488,
+        "route_exact": 492,
+        "wrong": {
+          "0": 488,
+          "1": 280
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 119,
+        "items": 426,
+        "route_exact": 120,
+        "wrong": {
+          "1": 188,
+          "2": 77,
+          "0": 119
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 9,
+        "items": 398,
+        "route_exact": 10,
+        "wrong": {
+          "1": 55,
+          "2": 76,
+          "3": 45,
+          "0": 9,
+          "4": 7
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 434,
+        "route_exact": 1,
+        "wrong": {
+          "3": 33,
+          "4": 26,
+          "5": 17,
+          "2": 16,
+          "1": 2,
+          "6": 2
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 7,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 9,
+      "Peak": 0
+    }
+  },
+  "B-17": {
+    "primary": 9,
+    "valid": 9,
+    "alone": 24,
+    "front": 10,
+    "middle": 13,
+    "end": 8,
+    "delete": 82,
+    "replace": 73,
+    "near": 31,
+    "neutral": 13,
+    "item": 53.0,
+    "exact": 0,
+    "tool": 49.0,
+    "invalid": 85.0,
+    "missing": 86.0,
+    "ambiguous": 44.0,
+    "transform": 22.0,
+    "mis_skip": 10.0,
+    "recovered": 22,
+    "recovered_pair": 5,
+    "sham": 81.375,
+    "reverse": 84.25,
+    "both": 13,
+    "match": 15,
+    "mismatch": 58,
+    "four": 9,
+    "sham_pair": 11,
+    "axes": {
+      "object": 5,
+      "field": 4,
+      "scope": 3,
+      "time": 1
+    },
+    "factor": {
+      "ambiguous": [
+        88,
+        192
+      ],
+      "invalid": [
+        170,
+        192
+      ],
+      "transform": [
+        22,
+        96
+      ],
+      "missing": [
+        86,
+        96
+      ],
+      "tool": [
+        49,
+        96
+      ],
+      "valid": [
+        9,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 88,
+      "retrieve>retrieve": 256,
+      "direct>clarify": 23,
+      "retrieve>live_tool": 21,
+      "live_tool>live_tool": 49,
+      "direct>retrieve": 129,
+      "live_tool>retrieve": 46,
+      "retrieve>direct": 9,
+      "direct>direct": 31,
+      "direct>live_tool": 9,
+      "clarify>retrieve": 96,
+      "clarify>direct": 3,
+      "retrieve>clarify": 2,
+      "clarify>live_tool": 5,
+      "live_tool>clarify": 1
+    },
+    "prob": {
+      "nll": 1.1053130146715355,
+      "brier": 0.6099164403204027,
+      "ece": 0.20813377007531622,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          3,
+          0.3662502666314443,
+          0.6666666666666666
+        ],
+        [
+          39,
+          0.46456376023781604,
+          0.28205128205128205
+        ],
+        [
+          115,
+          0.5491492022638735,
+          0.43478260869565216
+        ],
+        [
+          104,
+          0.6508762177366477,
+          0.38461538461538464
+        ],
+        [
+          131,
+          0.7526730025997599,
+          0.5648854961832062
+        ],
+        [
+          146,
+          0.8499456260302295,
+          0.589041095890411
+        ],
+        [
+          230,
+          0.9490956083587978,
+          0.7391304347826086
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 452,
+        "items": 452,
+        "route_exact": 459,
+        "wrong": {
+          "0": 452,
+          "1": 316
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 100,
+        "items": 399,
+        "route_exact": 101,
+        "wrong": {
+          "1": 199,
+          "2": 85,
+          "0": 100
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 8,
+        "items": 391,
+        "route_exact": 10,
+        "wrong": {
+          "1": 49,
+          "2": 83,
+          "3": 46,
+          "0": 8,
+          "4": 6
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 424,
+        "route_exact": 0,
+        "wrong": {
+          "3": 29,
+          "4": 28,
+          "5": 20,
+          "2": 11,
+          "6": 3,
+          "1": 5
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 9,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 13,
+      "Peak": 0
+    }
+  },
+  "B-73": {
+    "primary": 7,
+    "valid": 10,
+    "alone": 19,
+    "front": 9,
+    "middle": 13,
+    "end": 8,
+    "delete": 69,
+    "replace": 73,
+    "near": 24,
+    "neutral": 11,
+    "item": 54.625,
+    "exact": 0,
+    "tool": 50.0,
+    "invalid": 82.5,
+    "missing": 75.0,
+    "ambiguous": 53.5,
+    "transform": 30.0,
+    "mis_skip": 10.333333333333332,
+    "recovered": 19,
+    "recovered_pair": 5,
+    "sham": 82.125,
+    "reverse": 82.25,
+    "both": 5,
+    "match": 7,
+    "mismatch": 59,
+    "four": 3,
+    "sham_pair": 5,
+    "axes": {
+      "object": 2,
+      "field": 2,
+      "scope": 1,
+      "time": 0
+    },
+    "factor": {
+      "ambiguous": [
+        107,
+        192
+      ],
+      "invalid": [
+        165,
+        192
+      ],
+      "transform": [
+        30,
+        96
+      ],
+      "missing": [
+        75,
+        96
+      ],
+      "tool": [
+        50,
+        96
+      ],
+      "valid": [
+        10,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 107,
+      "retrieve>clarify": 17,
+      "direct>clarify": 25,
+      "retrieve>live_tool": 20,
+      "live_tool>live_tool": 50,
+      "direct>retrieve": 118,
+      "retrieve>retrieve": 240,
+      "live_tool>retrieve": 39,
+      "retrieve>direct": 11,
+      "direct>live_tool": 9,
+      "clarify>retrieve": 80,
+      "direct>direct": 40,
+      "live_tool>clarify": 7,
+      "clarify>direct": 1,
+      "clarify>live_tool": 4
+    },
+    "prob": {
+      "nll": 1.0980834792369754,
+      "brier": 0.5915584784316804,
+      "ece": 0.1815732322478046,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          6,
+          0.3746513972679774,
+          0.3333333333333333
+        ],
+        [
+          48,
+          0.4663022452344497,
+          0.3958333333333333
+        ],
+        [
+          121,
+          0.5479973928987487,
+          0.4132231404958678
+        ],
+        [
+          101,
+          0.6506825626486599,
+          0.48514851485148514
+        ],
+        [
+          116,
+          0.7552944303586565,
+          0.5431034482758621
+        ],
+        [
+          164,
+          0.8537818767675539,
+          0.6585365853658537
+        ],
+        [
+          212,
+          0.9488529298665389,
+          0.7311320754716981
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 449,
+        "items": 449,
+        "route_exact": 453,
+        "wrong": {
+          "1": 319,
+          "0": 449
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 104,
+        "items": 403,
+        "route_exact": 105,
+        "wrong": {
+          "1": 195,
+          "2": 85,
+          "0": 104
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 8,
+        "items": 392,
+        "route_exact": 9,
+        "wrong": {
+          "1": 58,
+          "2": 69,
+          "3": 48,
+          "4": 9,
+          "0": 8
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 437,
+        "route_exact": 1,
+        "wrong": {
+          "4": 22,
+          "6": 5,
+          "2": 12,
+          "1": 9,
+          "5": 18,
+          "3": 30
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 7,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 5,
+      "Peak": 0
+    }
+  },
+  "pick-42": {
+    "primary": 16,
+    "valid": 20,
+    "alone": 20,
+    "front": 20,
+    "middle": 20,
+    "end": 20,
+    "delete": 80,
+    "replace": 81,
+    "near": 30,
+    "neutral": 20,
+    "item": 51.875,
+    "exact": 0,
+    "tool": 17.0,
+    "invalid": 91.5,
+    "missing": 91.0,
+    "ambiguous": 37.5,
+    "transform": 29.0,
+    "mis_skip": 3.6666666666666665,
+    "recovered": 28,
+    "recovered_pair": 7,
+    "sham": 90.125,
+    "reverse": 93.25,
+    "both": 9,
+    "match": 12,
+    "mismatch": 58,
+    "four": 5,
+    "sham_pair": 9,
+    "axes": {
+      "object": 3,
+      "field": 2,
+      "scope": 3,
+      "time": 1
+    },
+    "factor": {
+      "ambiguous": [
+        75,
+        192
+      ],
+      "invalid": [
+        183,
+        192
+      ],
+      "transform": [
+        29,
+        96
+      ],
+      "missing": [
+        91,
+        96
+      ],
+      "tool": [
+        17,
+        96
+      ],
+      "valid": [
+        20,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>retrieve": 108,
+      "retrieve>retrieve": 274,
+      "direct>direct": 49,
+      "retrieve>direct": 11,
+      "live_tool>retrieve": 77,
+      "clarify>clarify": 75,
+      "direct>retrieve": 134,
+      "live_tool>live_tool": 17,
+      "direct>clarify": 8,
+      "retrieve>clarify": 3,
+      "clarify>direct": 8,
+      "direct>live_tool": 1,
+      "live_tool>clarify": 2,
+      "clarify>live_tool": 1
+    },
+    "prob": {
+      "nll": 1.6618052570580082,
+      "brier": 0.7450782135192187,
+      "ece": 0.3244259399361908,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          1,
+          0.3590222895145416,
+          0.0
+        ],
+        [
+          14,
+          0.4712511790650232,
+          0.2857142857142857
+        ],
+        [
+          64,
+          0.5498177325353026,
+          0.484375
+        ],
+        [
+          65,
+          0.6506859788527856,
+          0.46153846153846156
+        ],
+        [
+          66,
+          0.757396961703445,
+          0.36363636363636365
+        ],
+        [
+          97,
+          0.8516896115135901,
+          0.44329896907216493
+        ],
+        [
+          461,
+          0.9720554615566891,
+          0.6160520607375272
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 489,
+        "items": 489,
+        "route_exact": 493,
+        "wrong": {
+          "0": 489,
+          "1": 279
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 135,
+        "items": 464,
+        "route_exact": 139,
+        "wrong": {
+          "0": 135,
+          "1": 194,
+          "2": 55
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 18,
+        "items": 433,
+        "route_exact": 20,
+        "wrong": {
+          "1": 63,
+          "2": 67,
+          "0": 18,
+          "3": 38,
+          "4": 6
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 415,
+        "route_exact": 0,
+        "wrong": {
+          "4": 32,
+          "1": 3,
+          "5": 20,
+          "3": 32,
+          "2": 7,
+          "6": 2
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 14,
+      "Peak": 2
+    },
+    "both_sources": {
+      "Coast": 9,
+      "Peak": 0
+    }
+  },
+  "pick-17": {
+    "primary": 21,
+    "valid": 24,
+    "alone": 24,
+    "front": 24,
+    "middle": 24,
+    "end": 24,
+    "delete": 83,
+    "replace": 85,
+    "near": 36,
+    "neutral": 24,
+    "item": 49.125,
+    "exact": 0,
+    "tool": 16.0,
+    "invalid": 89.5,
+    "missing": 88.0,
+    "ambiguous": 25.0,
+    "transform": 36.0,
+    "mis_skip": 6.333333333333333,
+    "recovered": 28,
+    "recovered_pair": 6,
+    "sham": 89.375,
+    "reverse": 93.25,
+    "both": 13,
+    "match": 15,
+    "mismatch": 58,
+    "four": 9,
+    "sham_pair": 11,
+    "axes": {
+      "object": 5,
+      "field": 4,
+      "scope": 3,
+      "time": 1
+    },
+    "factor": {
+      "ambiguous": [
+        50,
+        192
+      ],
+      "invalid": [
+        179,
+        192
+      ],
+      "transform": [
+        36,
+        96
+      ],
+      "missing": [
+        88,
+        96
+      ],
+      "tool": [
+        16,
+        96
+      ],
+      "valid": [
+        24,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>direct": 29,
+      "retrieve>retrieve": 267,
+      "direct>direct": 60,
+      "retrieve>direct": 19,
+      "live_tool>retrieve": 79,
+      "clarify>clarify": 50,
+      "direct>retrieve": 125,
+      "clarify>retrieve": 112,
+      "live_tool>live_tool": 16,
+      "direct>clarify": 4,
+      "retrieve>clarify": 2,
+      "direct>live_tool": 3,
+      "live_tool>clarify": 1,
+      "clarify>live_tool": 1
+    },
+    "prob": {
+      "nll": 1.7199106577533163,
+      "brier": 0.7923638775383312,
+      "ece": 0.3563433311646804,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          1,
+          0.3626549243927002,
+          1.0
+        ],
+        [
+          15,
+          0.4598502417405446,
+          0.2
+        ],
+        [
+          61,
+          0.5476547372145731,
+          0.45901639344262296
+        ],
+        [
+          59,
+          0.6470384840237893,
+          0.4915254237288136
+        ],
+        [
+          63,
+          0.7543012793101962,
+          0.38095238095238093
+        ],
+        [
+          101,
+          0.8550078314129669,
+          0.39603960396039606
+        ],
+        [
+          468,
+          0.9736700823419114,
+          0.5790598290598291
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 457,
+        "items": 457,
+        "route_exact": 464,
+        "wrong": {
+          "0": 457,
+          "1": 311
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 119,
+        "items": 434,
+        "route_exact": 122,
+        "wrong": {
+          "0": 119,
+          "1": 196,
+          "2": 69
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 15,
+        "items": 410,
+        "route_exact": 16,
+        "wrong": {
+          "1": 53,
+          "2": 74,
+          "3": 43,
+          "0": 15,
+          "4": 7
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 393,
+        "route_exact": 0,
+        "wrong": {
+          "4": 37,
+          "1": 2,
+          "5": 22,
+          "3": 25,
+          "2": 5,
+          "6": 5
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 18,
+      "Peak": 3
+    },
+    "both_sources": {
+      "Coast": 13,
+      "Peak": 0
+    }
+  },
+  "pick-73": {
+    "primary": 16,
+    "valid": 19,
+    "alone": 19,
+    "front": 19,
+    "middle": 19,
+    "end": 19,
+    "delete": 81,
+    "replace": 83,
+    "near": 20,
+    "neutral": 19,
+    "item": 47.25,
+    "exact": 0,
+    "tool": 20.0,
+    "invalid": 92.0,
+    "missing": 91.0,
+    "ambiguous": 19.5,
+    "transform": 25.0,
+    "mis_skip": 3.6666666666666665,
+    "recovered": 31,
+    "recovered_pair": 5,
+    "sham": 90.75,
+    "reverse": 93.875,
+    "both": 5,
+    "match": 7,
+    "mismatch": 59,
+    "four": 3,
+    "sham_pair": 5,
+    "axes": {
+      "object": 2,
+      "field": 2,
+      "scope": 1,
+      "time": 0
+    },
+    "factor": {
+      "ambiguous": [
+        39,
+        192
+      ],
+      "invalid": [
+        184,
+        192
+      ],
+      "transform": [
+        25,
+        96
+      ],
+      "missing": [
+        91,
+        96
+      ],
+      "tool": [
+        20,
+        96
+      ],
+      "valid": [
+        19,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>retrieve": 145,
+      "retrieve>retrieve": 275,
+      "direct>direct": 44,
+      "live_tool>retrieve": 73,
+      "clarify>clarify": 39,
+      "direct>retrieve": 143,
+      "retrieve>direct": 10,
+      "live_tool>live_tool": 20,
+      "clarify>direct": 7,
+      "retrieve>clarify": 2,
+      "direct>clarify": 4,
+      "direct>live_tool": 1,
+      "live_tool>clarify": 3,
+      "clarify>live_tool": 1,
+      "retrieve>live_tool": 1
+    },
+    "prob": {
+      "nll": 1.7931093200676826,
+      "brier": 0.8197335820998074,
+      "ece": 0.38984371508316445,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          1,
+          0.372136652469635,
+          0.0
+        ],
+        [
+          10,
+          0.44628200232982634,
+          0.2
+        ],
+        [
+          39,
+          0.5543507689084762,
+          0.358974358974359
+        ],
+        [
+          59,
+          0.6535763619309765,
+          0.3559322033898305
+        ],
+        [
+          74,
+          0.7534998896959666,
+          0.35135135135135137
+        ],
+        [
+          107,
+          0.8540490793290539,
+          0.3644859813084112
+        ],
+        [
+          478,
+          0.9754018574080208,
+          0.5794979079497908
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 454,
+        "items": 454,
+        "route_exact": 458,
+        "wrong": {
+          "1": 314,
+          "0": 454
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 113,
+        "items": 432,
+        "route_exact": 116,
+        "wrong": {
+          "1": 206,
+          "0": 113,
+          "2": 65
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 11,
+        "items": 397,
+        "route_exact": 12,
+        "wrong": {
+          "1": 48,
+          "2": 82,
+          "3": 45,
+          "0": 11,
+          "4": 6
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 378,
+        "route_exact": 0,
+        "wrong": {
+          "3": 15,
+          "5": 24,
+          "1": 1,
+          "2": 6,
+          "4": 44,
+          "6": 6
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 13,
+      "Peak": 3
+    },
+    "both_sources": {
+      "Coast": 5,
+      "Peak": 0
+    }
+  },
+  "oracle-42": {
+    "primary": 13,
+    "valid": 20,
+    "alone": 20,
+    "front": 20,
+    "middle": 20,
+    "end": 20,
+    "delete": 70,
+    "replace": 70,
+    "near": 20,
+    "neutral": 20,
+    "item": 61.0,
+    "exact": 3,
+    "tool": 55.0,
+    "invalid": 91.5,
+    "missing": 77.0,
+    "ambiguous": 45.0,
+    "transform": 63.0,
+    "mis_skip": 8.0,
+    "recovered": 28,
+    "recovered_pair": 6,
+    "sham": 91.625,
+    "reverse": 96.0,
+    "both": 9,
+    "match": 12,
+    "mismatch": 58,
+    "four": 5,
+    "sham_pair": 9,
+    "axes": {
+      "object": 3,
+      "field": 2,
+      "scope": 3,
+      "time": 1
+    },
+    "factor": {
+      "ambiguous": [
+        90,
+        192
+      ],
+      "invalid": [
+        183,
+        192
+      ],
+      "transform": [
+        63,
+        96
+      ],
+      "missing": [
+        77,
+        96
+      ],
+      "tool": [
+        55,
+        96
+      ],
+      "valid": [
+        20,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 90,
+      "retrieve>retrieve": 260,
+      "direct>direct": 83,
+      "retrieve>direct": 18,
+      "live_tool>retrieve": 39,
+      "direct>retrieve": 97,
+      "direct>live_tool": 4,
+      "live_tool>live_tool": 55,
+      "clarify>retrieve": 89,
+      "direct>clarify": 8,
+      "clarify>direct": 12,
+      "retrieve>live_tool": 6,
+      "clarify>live_tool": 1,
+      "retrieve>clarify": 4,
+      "live_tool>clarify": 2
+    },
+    "prob": {
+      "nll": 1.155417806956849,
+      "brier": 0.5607118358967805,
+      "ece": 0.2068661012453958,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          3,
+          0.368282417456309,
+          0.3333333333333333
+        ],
+        [
+          16,
+          0.4673400539904833,
+          0.4375
+        ],
+        [
+          72,
+          0.5535127603345447,
+          0.5277777777777778
+        ],
+        [
+          74,
+          0.6528271895808142,
+          0.5135135135135135
+        ],
+        [
+          80,
+          0.7532181598246097,
+          0.5125
+        ],
+        [
+          109,
+          0.8497369442511042,
+          0.5779816513761468
+        ],
+        [
+          414,
+          0.9692028192218375,
+          0.7342995169082126
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 488,
+        "items": 488,
+        "route_exact": 492,
+        "wrong": {
+          "0": 488,
+          "1": 280
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 148,
+        "items": 488,
+        "route_exact": 152,
+        "wrong": {
+          "0": 148,
+          "1": 192,
+          "2": 44
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 30,
+        "items": 488,
+        "route_exact": 32,
+        "wrong": {
+          "1": 71,
+          "2": 66,
+          "0": 30,
+          "3": 23,
+          "4": 2
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 3,
+        "items": 488,
+        "route_exact": 4,
+        "wrong": {
+          "3": 29,
+          "2": 24,
+          "1": 9,
+          "4": 21,
+          "0": 3,
+          "6": 2,
+          "5": 8
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 11,
+      "Peak": 2
+    },
+    "both_sources": {
+      "Coast": 9,
+      "Peak": 0
+    }
+  },
+  "oracle-17": {
+    "primary": 13,
+    "valid": 24,
+    "alone": 24,
+    "front": 24,
+    "middle": 24,
+    "end": 24,
+    "delete": 65,
+    "replace": 65,
+    "near": 24,
+    "neutral": 24,
+    "item": 56.5,
+    "exact": 0,
+    "tool": 50.0,
+    "invalid": 89.5,
+    "missing": 69.0,
+    "ambiguous": 30.0,
+    "transform": 70.0,
+    "mis_skip": 11.666666666666666,
+    "recovered": 29,
+    "recovered_pair": 7,
+    "sham": 91.0,
+    "reverse": 96.0,
+    "both": 13,
+    "match": 15,
+    "mismatch": 58,
+    "four": 9,
+    "sham_pair": 11,
+    "axes": {
+      "object": 5,
+      "field": 4,
+      "scope": 3,
+      "time": 1
+    },
+    "factor": {
+      "ambiguous": [
+        60,
+        192
+      ],
+      "invalid": [
+        179,
+        192
+      ],
+      "transform": [
+        70,
+        96
+      ],
+      "missing": [
+        69,
+        96
+      ],
+      "tool": [
+        50,
+        96
+      ],
+      "valid": [
+        24,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 60,
+      "retrieve>retrieve": 248,
+      "direct>direct": 94,
+      "retrieve>direct": 27,
+      "live_tool>retrieve": 41,
+      "direct>retrieve": 87,
+      "direct>live_tool": 4,
+      "live_tool>live_tool": 50,
+      "clarify>retrieve": 99,
+      "direct>clarify": 7,
+      "clarify>direct": 32,
+      "retrieve>clarify": 5,
+      "retrieve>live_tool": 8,
+      "clarify>live_tool": 1,
+      "live_tool>direct": 3,
+      "live_tool>clarify": 2
+    },
+    "prob": {
+      "nll": 1.2207170826341647,
+      "brier": 0.6063640360880905,
+      "ece": 0.24584845635884756,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          2,
+          0.36532166600227356,
+          0.5
+        ],
+        [
+          17,
+          0.458935434327406,
+          0.23529411764705882
+        ],
+        [
+          74,
+          0.5480321009416838,
+          0.3783783783783784
+        ],
+        [
+          83,
+          0.6528174144675932,
+          0.5301204819277109
+        ],
+        [
+          80,
+          0.7541507922112942,
+          0.5125
+        ],
+        [
+          108,
+          0.8520449521364989,
+          0.5277777777777778
+        ],
+        [
+          404,
+          0.969428753351221,
+          0.7029702970297029
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 452,
+        "items": 452,
+        "route_exact": 459,
+        "wrong": {
+          "0": 452,
+          "1": 316
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 128,
+        "items": 452,
+        "route_exact": 131,
+        "wrong": {
+          "0": 128,
+          "1": 196,
+          "2": 60
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 19,
+        "items": 452,
+        "route_exact": 20,
+        "wrong": {
+          "1": 65,
+          "2": 76,
+          "0": 19,
+          "3": 29,
+          "4": 3
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 452,
+        "route_exact": 0,
+        "wrong": {
+          "3": 35,
+          "2": 18,
+          "4": 27,
+          "5": 9,
+          "1": 4,
+          "6": 3
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 11,
+      "Peak": 2
+    },
+    "both_sources": {
+      "Coast": 13,
+      "Peak": 0
+    }
+  },
+  "oracle-73": {
+    "primary": 12,
+    "valid": 19,
+    "alone": 19,
+    "front": 19,
+    "middle": 19,
+    "end": 19,
+    "delete": 72,
+    "replace": 72,
+    "near": 19,
+    "neutral": 19,
+    "item": 56.125,
+    "exact": 0,
+    "tool": 56.0,
+    "invalid": 92.0,
+    "missing": 80.0,
+    "ambiguous": 27.0,
+    "transform": 56.0,
+    "mis_skip": 6.333333333333333,
+    "recovered": 31,
+    "recovered_pair": 7,
+    "sham": 92.125,
+    "reverse": 96.0,
+    "both": 5,
+    "match": 7,
+    "mismatch": 59,
+    "four": 3,
+    "sham_pair": 5,
+    "axes": {
+      "object": 2,
+      "field": 2,
+      "scope": 1,
+      "time": 0
+    },
+    "factor": {
+      "ambiguous": [
+        54,
+        192
+      ],
+      "invalid": [
+        184,
+        192
+      ],
+      "transform": [
+        56,
+        96
+      ],
+      "missing": [
+        80,
+        96
+      ],
+      "tool": [
+        56,
+        96
+      ],
+      "valid": [
+        19,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>retrieve": 127,
+      "retrieve>retrieve": 264,
+      "direct>direct": 75,
+      "live_tool>retrieve": 38,
+      "clarify>clarify": 54,
+      "direct>retrieve": 107,
+      "retrieve>direct": 13,
+      "direct>live_tool": 4,
+      "live_tool>live_tool": 56,
+      "direct>clarify": 6,
+      "retrieve>clarify": 5,
+      "retrieve>live_tool": 6,
+      "clarify>live_tool": 1,
+      "clarify>direct": 10,
+      "live_tool>clarify": 2
+    },
+    "prob": {
+      "nll": 1.3089013320685026,
+      "brier": 0.6377722106365236,
+      "ece": 0.2726984492813547,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          2,
+          0.38423943519592285,
+          0.5
+        ],
+        [
+          12,
+          0.46265309552351636,
+          0.16666666666666666
+        ],
+        [
+          45,
+          0.5546174671914842,
+          0.37777777777777777
+        ],
+        [
+          74,
+          0.6505415858449163,
+          0.44594594594594594
+        ],
+        [
+          96,
+          0.7489542954911789,
+          0.5208333333333334
+        ],
+        [
+          114,
+          0.8517157252420459,
+          0.5087719298245614
+        ],
+        [
+          425,
+          0.9730728996501249,
+          0.6870588235294117
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 449,
+        "items": 449,
+        "route_exact": 453,
+        "wrong": {
+          "1": 319,
+          "0": 449
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 121,
+        "items": 449,
+        "route_exact": 124,
+        "wrong": {
+          "1": 207,
+          "0": 121,
+          "2": 56
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 19,
+        "items": 449,
+        "route_exact": 20,
+        "wrong": {
+          "1": 63,
+          "2": 77,
+          "3": 30,
+          "0": 19,
+          "4": 3
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 449,
+        "route_exact": 1,
+        "wrong": {
+          "3": 32,
+          "1": 7,
+          "4": 26,
+          "2": 15,
+          "5": 14,
+          "6": 2
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 9,
+      "Peak": 3
+    },
+    "both_sources": {
+      "Coast": 5,
+      "Peak": 0
+    }
+  },
+  "none-42": {
+    "primary": 0,
+    "valid": 9,
+    "alone": 9,
+    "front": 9,
+    "middle": 9,
+    "end": 9,
+    "delete": 70,
+    "replace": 70,
+    "near": 9,
+    "neutral": 9,
+    "item": 57.75,
+    "exact": 1,
+    "tool": 57.0,
+    "invalid": 79.0,
+    "missing": 74.0,
+    "ambiguous": 45.0,
+    "transform": 74.0,
+    "mis_skip": 14.0,
+    "recovered": 19,
+    "recovered_pair": 0,
+    "sham": 96.0,
+    "reverse": 96.0,
+    "both": 0,
+    "match": 5,
+    "mismatch": 49,
+    "four": 0,
+    "sham_pair": 5,
+    "axes": {
+      "object": 0,
+      "field": 0,
+      "scope": 0,
+      "time": 0
+    },
+    "factor": {
+      "ambiguous": [
+        90,
+        192
+      ],
+      "invalid": [
+        158,
+        192
+      ],
+      "transform": [
+        74,
+        96
+      ],
+      "missing": [
+        74,
+        96
+      ],
+      "tool": [
+        57,
+        96
+      ],
+      "valid": [
+        9,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 90,
+      "retrieve>clarify": 14,
+      "direct>direct": 83,
+      "retrieve>live_tool": 20,
+      "live_tool>live_tool": 57,
+      "retrieve>retrieve": 232,
+      "live_tool>retrieve": 36,
+      "retrieve>direct": 22,
+      "direct>retrieve": 82,
+      "direct>live_tool": 9,
+      "clarify>direct": 22,
+      "direct>clarify": 18,
+      "clarify>live_tool": 5,
+      "clarify>retrieve": 75,
+      "live_tool>clarify": 3
+    },
+    "prob": {
+      "nll": 1.1340402370977323,
+      "brier": 0.570558005751571,
+      "ece": 0.18955126878184578,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          4,
+          0.3708348944783211,
+          0.5
+        ],
+        [
+          21,
+          0.4665566384792328,
+          0.3333333333333333
+        ],
+        [
+          78,
+          0.5570043057967455,
+          0.41025641025641024
+        ],
+        [
+          118,
+          0.6529855329101368,
+          0.4830508474576271
+        ],
+        [
+          109,
+          0.7497696499212072,
+          0.5779816513761468
+        ],
+        [
+          157,
+          0.8521083016304454,
+          0.5796178343949044
+        ],
+        [
+          281,
+          0.9546494685458119,
+          0.7793594306049823
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 462,
+        "items": 462,
+        "route_exact": 471,
+        "wrong": {
+          "0": 462,
+          "1": 306
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 131,
+        "items": 462,
+        "route_exact": 137,
+        "wrong": {
+          "1": 200,
+          "0": 131,
+          "2": 53
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 22,
+        "items": 462,
+        "route_exact": 24,
+        "wrong": {
+          "2": 81,
+          "0": 22,
+          "4": 5,
+          "1": 64,
+          "3": 20
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 1,
+        "items": 462,
+        "route_exact": 2,
+        "wrong": {
+          "2": 21,
+          "5": 8,
+          "1": 6,
+          "4": 28,
+          "0": 1,
+          "3": 29,
+          "7": 1,
+          "6": 2
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 0,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 0,
+      "Peak": 0
+    }
+  },
+  "none-17": {
+    "primary": 0,
+    "valid": 16,
+    "alone": 16,
+    "front": 16,
+    "middle": 16,
+    "end": 16,
+    "delete": 65,
+    "replace": 65,
+    "near": 16,
+    "neutral": 16,
+    "item": 54.625,
+    "exact": 0,
+    "tool": 53.0,
+    "invalid": 69.5,
+    "missing": 67.0,
+    "ambiguous": 41.0,
+    "transform": 80.0,
+    "mis_skip": 22.666666666666664,
+    "recovered": 24,
+    "recovered_pair": 0,
+    "sham": 96.0,
+    "reverse": 96.0,
+    "both": 0,
+    "match": 5,
+    "mismatch": 42,
+    "four": 0,
+    "sham_pair": 5,
+    "axes": {
+      "object": 0,
+      "field": 0,
+      "scope": 0,
+      "time": 0
+    },
+    "factor": {
+      "ambiguous": [
+        82,
+        192
+      ],
+      "invalid": [
+        139,
+        192
+      ],
+      "transform": [
+        80,
+        96
+      ],
+      "missing": [
+        67,
+        96
+      ],
+      "tool": [
+        53,
+        96
+      ],
+      "valid": [
+        16,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 82,
+      "retrieve>clarify": 14,
+      "direct>direct": 96,
+      "retrieve>live_tool": 27,
+      "live_tool>live_tool": 53,
+      "retrieve>retrieve": 206,
+      "live_tool>retrieve": 36,
+      "retrieve>direct": 41,
+      "direct>live_tool": 12,
+      "clarify>direct": 42,
+      "direct>retrieve": 70,
+      "direct>clarify": 14,
+      "clarify>retrieve": 64,
+      "clarify>live_tool": 4,
+      "live_tool>direct": 4,
+      "live_tool>clarify": 3
+    },
+    "prob": {
+      "nll": 1.0672526827346316,
+      "brier": 0.5704873964789504,
+      "ece": 0.1884821026663606,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          5,
+          0.3839091956615448,
+          0.2
+        ],
+        [
+          40,
+          0.46345938593149183,
+          0.375
+        ],
+        [
+          105,
+          0.5490646532603672,
+          0.38095238095238093
+        ],
+        [
+          103,
+          0.655875685145554,
+          0.5242718446601942
+        ],
+        [
+          119,
+          0.7497741645123778,
+          0.5210084033613446
+        ],
+        [
+          149,
+          0.8522228914619292,
+          0.5503355704697986
+        ],
+        [
+          247,
+          0.9550000520852896,
+          0.805668016194332
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 437,
+        "items": 437,
+        "route_exact": 453,
+        "wrong": {
+          "0": 437,
+          "1": 331
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 119,
+        "items": 437,
+        "route_exact": 129,
+        "wrong": {
+          "1": 199,
+          "0": 119,
+          "2": 66
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 16,
+        "items": 437,
+        "route_exact": 20,
+        "wrong": {
+          "2": 72,
+          "0": 16,
+          "3": 34,
+          "1": 65,
+          "4": 5
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 0,
+        "items": 437,
+        "route_exact": 0,
+        "wrong": {
+          "2": 17,
+          "4": 26,
+          "3": 28,
+          "6": 6,
+          "5": 12,
+          "1": 6,
+          "7": 1
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 0,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 0,
+      "Peak": 0
+    }
+  },
+  "none-73": {
+    "primary": 0,
+    "valid": 8,
+    "alone": 8,
+    "front": 8,
+    "middle": 8,
+    "end": 8,
+    "delete": 72,
+    "replace": 72,
+    "near": 8,
+    "neutral": 8,
+    "item": 57.0,
+    "exact": 1,
+    "tool": 58.0,
+    "invalid": 79.5,
+    "missing": 76.0,
+    "ambiguous": 43.0,
+    "transform": 69.0,
+    "mis_skip": 13.333333333333332,
+    "recovered": 24,
+    "recovered_pair": 0,
+    "sham": 96.0,
+    "reverse": 96.0,
+    "both": 0,
+    "match": 7,
+    "mismatch": 39,
+    "four": 0,
+    "sham_pair": 7,
+    "axes": {
+      "object": 0,
+      "field": 0,
+      "scope": 0,
+      "time": 0
+    },
+    "factor": {
+      "ambiguous": [
+        86,
+        192
+      ],
+      "invalid": [
+        159,
+        192
+      ],
+      "transform": [
+        69,
+        96
+      ],
+      "missing": [
+        76,
+        96
+      ],
+      "tool": [
+        58,
+        96
+      ],
+      "valid": [
+        8,
+        96
+      ]
+    },
+    "confusion": {
+      "clarify>clarify": 86,
+      "retrieve>retrieve": 235,
+      "direct>direct": 77,
+      "live_tool>live_tool": 58,
+      "live_tool>retrieve": 35,
+      "retrieve>direct": 19,
+      "direct>retrieve": 89,
+      "retrieve>clarify": 13,
+      "direct>live_tool": 10,
+      "clarify>retrieve": 81,
+      "clarify>direct": 20,
+      "direct>clarify": 16,
+      "clarify>live_tool": 5,
+      "retrieve>live_tool": 21,
+      "live_tool>clarify": 3
+    },
+    "prob": {
+      "nll": 1.1121827668572508,
+      "brier": 0.5678244435599628,
+      "ece": 0.193661194255886,
+      "bins": [
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          0,
+          null,
+          null
+        ],
+        [
+          3,
+          0.38231905301411945,
+          0.3333333333333333
+        ],
+        [
+          23,
+          0.4654208279174307,
+          0.391304347826087
+        ],
+        [
+          90,
+          0.5481564435693953,
+          0.3333333333333333
+        ],
+        [
+          90,
+          0.6499899744987487,
+          0.5111111111111111
+        ],
+        [
+          130,
+          0.7509801410711728,
+          0.5307692307692308
+        ],
+        [
+          151,
+          0.8496723471098389,
+          0.5960264900662252
+        ],
+        [
+          281,
+          0.957719005723865,
+          0.7864768683274022
+        ]
+      ]
+    },
+    "w": {
+      "1": {
+        "n": 768,
+        "exact": 456,
+        "items": 456,
+        "route_exact": 466,
+        "wrong": {
+          "0": 456,
+          "1": 312
+        }
+      },
+      "2": {
+        "n": 384,
+        "exact": 136,
+        "items": 456,
+        "route_exact": 142,
+        "wrong": {
+          "0": 136,
+          "2": 64,
+          "1": 184
+        }
+      },
+      "4": {
+        "n": 192,
+        "exact": 21,
+        "items": 456,
+        "route_exact": 24,
+        "wrong": {
+          "0": 21,
+          "4": 7,
+          "1": 69,
+          "2": 70,
+          "3": 25
+        }
+      },
+      "8": {
+        "n": 96,
+        "exact": 1,
+        "items": 456,
+        "route_exact": 2,
+        "wrong": {
+          "0": 1,
+          "5": 8,
+          "1": 7,
+          "2": 19,
+          "7": 2,
+          "4": 24,
+          "3": 31,
+          "6": 4
+        }
+      }
+    },
+    "primary_sources": {
+      "Coast": 0,
+      "Peak": 0
+    },
+    "both_sources": {
+      "Coast": 0,
+      "Peak": 0
+    }
+  }
+}

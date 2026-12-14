@@ -1,0 +1,50 @@
+% Implementation details after F128--138. See r41-r46-rule-validity.md.
+% Requires amsmath and amssymb. These are additional definitions, not new endpoints.
+% Standardization is estimated afresh on each fitting partition.
+\begin{equation}
+\begin{aligned}
+x &= [q,h,j,\mathbf1_{\{h\ne\varnothing\}}],\qquad
+\tilde x_d=\frac{x_d-\bar x_d}{\max(\sigma_d,10^{-4})},\\
+u&=W_q\tilde q,\quad v=W_h\tilde h,\quad r=8,\\
+g_M&=r^{-1/2}\sum_{k=1}^{r}u_kv_k,\qquad
+g_A=(2r)^{-1/2}\sum_{k=1}^{r}(\tanh u_k+\tanh v_k).
+\end{aligned}\tag{F139}\label{laya:F139}
+\end{equation}
+% u,v above are local vectors, not the probabilities in F132.
+% Each nonempty candidate fragment is scored. Overlaps are sets, not bags.
+\begin{equation}
+\begin{aligned}
+J_n&=|G_n(q)\cap G_n(h)|,\quad
+\phi_n=\left(\frac{J_n}{\max(1,|G_n(q)|)},\frac{J_n}{\max(1,|G_n(h)|)},\frac{J_n}{10}\right),\\
+p_s&=\sigma\left(w^\top[\langle q,h\rangle,|q|/50,|h|/100,\phi_1,\ldots,\phi_4]+b\right),\\
+S&=\operatorname{Top}_{\le2}\{s:p_s\ge\tau\},\qquad
+z_s=\mathbf1\{s\in\cup_{g\in\mathcal G}g\}.
+\end{aligned}\tag{F140}\label{laya:F140}
+\end{equation}
+% The score uses normalized strings for lengths and n-grams, unit vectors for cosine.
+% Order ties use the first segment. Restore original order before judgment.
+\begin{equation}
+\begin{aligned}
+w_i&=\frac{1}{|\mathcal R|\;|r(i)|},\quad
+\operatorname{NLL}=-\sum_iw_i\log\max(p_{i,y_i},10^{-30}),\\
+\operatorname{BS}&=\sum_iw_i\sum_c(p_{ic}-\mathbf1_{\{y_i=c\}})^2,\quad
+\operatorname{ECE}_{10}=\sum_{b=0}^9\left|\sum_{i\in B_b}w_i(\max_c p_{ic}-\mathbf1_{\{\arg\max_c p_{ic}=y_i\}})\right|,\\
+B_b&=\{i:\min(9,\lfloor10\max_c p_{ic}\rfloor)=b\}.
+\end{aligned}\tag{F141}\label{laya:F141}
+\end{equation}
+% Post hoc sensitivity. Keeping all families, each disputed family can change
+% the paired contrast by contributing anywhere in [-1,1].
+\begin{equation}
+\frac{\sum_{f\notin U}d_f-|U|}{G}\le\Delta\le
+\frac{\sum_{f\notin U}d_f+|U|}{G},\qquad
+d_f=B_f^{\rm new}-B_f^{\rm ref}.
+\tag{F142}\label{laya:F142}
+\end{equation}
+% Oracle repair of all errors of a single factor. No change to other outputs.
+\begin{equation}
+E^{\star}_c=\frac1N\sum_{j=1}^N\prod_{i\in j}
+\mathbf1\{c_i=c\ \lor\ \hat e_i=e_i\},\qquad
+P_{95}=t_{(\lceil.95N\rceil)},\qquad
+\mathrm{QPS}=\frac{1000N}{\sum_i t_i\,[\mathrm{ms}]}.
+\tag{F143}\label{laya:F143}
+\end{equation}

@@ -1,0 +1,3587 @@
+{
+  "normal": {
+    "groups": {
+      "positive": {
+        "n": 16,
+        "low": 0.2336356567352688,
+        "high": 0.47112629151146895,
+        "kept": 0
+      },
+      "negative": {
+        "n": 24,
+        "low": 0.09689005845232952,
+        "high": 0.4727642977001256,
+        "kept": 0
+      }
+    },
+    "auc": 0.7395833333333334,
+    "tied": 0,
+    "present": 56,
+    "first": 30,
+    "metrics": {
+      "total": 64,
+      "objects": 36,
+      "explicit": 35,
+      "unknown": 1,
+      "rules": 128,
+      "changed": 7,
+      "follows_rule": 4,
+      "fixed_correct": 7,
+      "aligned": 13,
+      "conflict": 7,
+      "actions": 41,
+      "core": 2,
+      "whole": 1,
+      "variant": {
+        "both_first": 7,
+        "both_second": 8,
+        "first_rule_first": 6,
+        "first_rule_second": 4,
+        "second_rule_first": 3,
+        "second_rule_second": 7,
+        "unselected": 1,
+        "withdrawn_only": 5
+      },
+      "confusion": {
+        "skip_skip": 28,
+        "retrieve_retrieve": 12,
+        "clarify_clarify": 1,
+        "retrieve_skip": 6,
+        "clarify_skip": 7,
+        "retrieve_clarify": 6,
+        "skip_retrieve": 1,
+        "skip_clarify": 3
+      }
+    },
+    "records": [
+      {
+        "index": 1454,
+        "id": "meters:both_first",
+        "family": "meters",
+        "variant": "both_first",
+        "target": 0,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.09689005845232952,
+          0.1398949122294151,
+          0.16987955844294686,
+          0.47112629151146895
+        ],
+        "mask": 8,
+        "oracle": 8,
+        "tied": false,
+        "selector": 3537,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1455,
+        "id": "meters:both_second",
+        "family": "meters",
+        "variant": "both_second",
+        "target": 1,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.09689005845232952,
+          0.1398949122294151,
+          0.16987955844294686,
+          0.4703602619261113
+        ],
+        "mask": 8,
+        "oracle": 8,
+        "tied": false,
+        "selector": 298,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1456,
+        "id": "meters:first_rule_first",
+        "family": "meters",
+        "variant": "first_rule_first",
+        "target": 0,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.47112629151146895,
+          0.16987955844294686,
+          0.1398949122294151
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 3537,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1457,
+        "id": "meters:first_rule_second",
+        "family": "meters",
+        "variant": "first_rule_second",
+        "target": 1,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.4703602619261113,
+          0.16987955844294686,
+          0.1398949122294151
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 298,
+        "object": 1,
+        "action": "retrieve"
+      },
+      {
+        "index": 1458,
+        "id": "meters:second_rule_first",
+        "family": "meters",
+        "variant": "second_rule_first",
+        "target": 0,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.47112629151146895,
+          0.16987955844294686,
+          0.09689005845232952
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 3537,
+        "object": 0,
+        "action": "retrieve"
+      },
+      {
+        "index": 1459,
+        "id": "meters:second_rule_second",
+        "family": "meters",
+        "variant": "second_rule_second",
+        "target": 1,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.4703602619261113,
+          0.16987955844294686,
+          0.09689005845232952
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 298,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1460,
+        "id": "meters:unselected",
+        "family": "meters",
+        "variant": "unselected",
+        "target": null,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "clarify",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.09689005845232952,
+          0.16987955844294686,
+          0.1398949122294151
+        ],
+        "mask": 2,
+        "oracle": 0,
+        "tied": false,
+        "selector": 1945,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1461,
+        "id": "meters:withdrawn_only",
+        "family": "meters",
+        "variant": "withdrawn_only",
+        "target": 0,
+        "valid": [
+          false,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          false
+        ],
+        "scores": [
+          0.16987955844294686,
+          0.47112629151146895
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 3537,
+        "object": 0,
+        "action": "retrieve"
+      },
+      {
+        "index": 1462,
+        "id": "reservations:both_first",
+        "family": "reservations",
+        "variant": "both_first",
+        "target": 0,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.45120110813435677,
+          0.33314230753918694,
+          0.26394498103138514,
+          0.42155856501764366
+        ],
+        "mask": 1,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1737,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1463,
+        "id": "reservations:both_second",
+        "family": "reservations",
+        "variant": "both_second",
+        "target": 1,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.45120110813435677,
+          0.32206105321339956,
+          0.26394498103138514,
+          0.42155856501764366
+        ],
+        "mask": 1,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1737,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1464,
+        "id": "reservations:first_rule_first",
+        "family": "reservations",
+        "variant": "first_rule_first",
+        "target": 0,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.42155856501764366,
+          0.33314230753918694,
+          0.26394498103138514
+        ],
+        "mask": 1,
+        "oracle": 2,
+        "tied": false,
+        "selector": 398,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1465,
+        "id": "reservations:first_rule_second",
+        "family": "reservations",
+        "variant": "first_rule_second",
+        "target": 1,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.42155856501764366,
+          0.32206105321339956,
+          0.26394498103138514
+        ],
+        "mask": 1,
+        "oracle": 2,
+        "tied": false,
+        "selector": 398,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1466,
+        "id": "reservations:second_rule_first",
+        "family": "reservations",
+        "variant": "second_rule_first",
+        "target": 0,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.45120110813435677,
+          0.33314230753918694,
+          0.26394498103138514
+        ],
+        "mask": 1,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1737,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1467,
+        "id": "reservations:second_rule_second",
+        "family": "reservations",
+        "variant": "second_rule_second",
+        "target": 1,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.45120110813435677,
+          0.32206105321339956,
+          0.26394498103138514
+        ],
+        "mask": 1,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1737,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1468,
+        "id": "reservations:unselected",
+        "family": "reservations",
+        "variant": "unselected",
+        "target": null,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "clarify",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.42155856501764366,
+          0.45120110813435677,
+          0.26394498103138514
+        ],
+        "mask": 2,
+        "oracle": 0,
+        "tied": false,
+        "selector": 1737,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1469,
+        "id": "reservations:withdrawn_only",
+        "family": "reservations",
+        "variant": "withdrawn_only",
+        "target": 0,
+        "valid": [
+          false,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          false
+        ],
+        "scores": [
+          0.33314230753918694,
+          0.26394498103138514
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 1471,
+        "object": 0,
+        "action": "retrieve"
+      },
+      {
+        "index": 1470,
+        "id": "service:both_first",
+        "family": "service",
+        "variant": "both_first",
+        "target": 0,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.3027007858184175,
+          0.3224388861058094,
+          0.3351296012361861,
+          0.23574027345150428
+        ],
+        "mask": 4,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1637,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1471,
+        "id": "service:both_second",
+        "family": "service",
+        "variant": "both_second",
+        "target": 1,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.3027007858184175,
+          0.28744189407245596,
+          0.3351296012361861,
+          0.23574027345150428
+        ],
+        "mask": 4,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1637,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1472,
+        "id": "service:first_rule_first",
+        "family": "service",
+        "variant": "first_rule_first",
+        "target": 0,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.3224388861058094,
+          0.3351296012361861,
+          0.23574027345150428
+        ],
+        "mask": 2,
+        "oracle": 1,
+        "tied": false,
+        "selector": 1637,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1473,
+        "id": "service:first_rule_second",
+        "family": "service",
+        "variant": "first_rule_second",
+        "target": 1,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.28744189407245596,
+          0.3351296012361861,
+          0.23574027345150428
+        ],
+        "mask": 2,
+        "oracle": 1,
+        "tied": false,
+        "selector": 1637,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1474,
+        "id": "service:second_rule_first",
+        "family": "service",
+        "variant": "second_rule_first",
+        "target": 0,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.3224388861058094,
+          0.3027007858184175,
+          0.23574027345150428
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 2874,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1475,
+        "id": "service:second_rule_second",
+        "family": "service",
+        "variant": "second_rule_second",
+        "target": 1,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.28744189407245596,
+          0.3027007858184175,
+          0.23574027345150428
+        ],
+        "mask": 2,
+        "oracle": 1,
+        "tied": false,
+        "selector": 141,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1476,
+        "id": "service:unselected",
+        "family": "service",
+        "variant": "unselected",
+        "target": null,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "clarify",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.3027007858184175,
+          0.3351296012361861,
+          0.23574027345150428
+        ],
+        "mask": 2,
+        "oracle": 0,
+        "tied": false,
+        "selector": 1637,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1477,
+        "id": "service:withdrawn_only",
+        "family": "service",
+        "variant": "withdrawn_only",
+        "target": 0,
+        "valid": [
+          false,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          false
+        ],
+        "scores": [
+          0.3224388861058094,
+          0.23574027345150428
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 2874,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1478,
+        "id": "kits:both_first",
+        "family": "kits",
+        "variant": "both_first",
+        "target": 0,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.12325592897917328,
+          0.22498446966216334,
+          0.18632368675653702,
+          0.3589056204914324
+        ],
+        "mask": 8,
+        "oracle": 8,
+        "tied": false,
+        "selector": 674,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1479,
+        "id": "kits:both_second",
+        "family": "kits",
+        "variant": "both_second",
+        "target": 1,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.12325592897917328,
+          0.22498446966216334,
+          0.18632368675653702,
+          0.3074469497739011
+        ],
+        "mask": 8,
+        "oracle": 8,
+        "tied": false,
+        "selector": 1963,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1480,
+        "id": "kits:first_rule_first",
+        "family": "kits",
+        "variant": "first_rule_first",
+        "target": 0,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.12325592897917328,
+          0.3589056204914324,
+          0.18632368675653702
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 674,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1481,
+        "id": "kits:first_rule_second",
+        "family": "kits",
+        "variant": "first_rule_second",
+        "target": 1,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.12325592897917328,
+          0.3074469497739011,
+          0.18632368675653702
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1963,
+        "object": 1,
+        "action": "retrieve"
+      },
+      {
+        "index": 1482,
+        "id": "kits:second_rule_first",
+        "family": "kits",
+        "variant": "second_rule_first",
+        "target": 0,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.12325592897917328,
+          0.3589056204914324,
+          0.22498446966216334
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 674,
+        "object": 0,
+        "action": "retrieve"
+      },
+      {
+        "index": 1483,
+        "id": "kits:second_rule_second",
+        "family": "kits",
+        "variant": "second_rule_second",
+        "target": 1,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.12325592897917328,
+          0.3074469497739011,
+          0.22498446966216334
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1963,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1484,
+        "id": "kits:unselected",
+        "family": "kits",
+        "variant": "unselected",
+        "target": null,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "clarify",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.12325592897917328,
+          0.22498446966216334,
+          0.18632368675653702
+        ],
+        "mask": 2,
+        "oracle": 0,
+        "tied": false,
+        "selector": 755,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1485,
+        "id": "kits:withdrawn_only",
+        "family": "kits",
+        "variant": "withdrawn_only",
+        "target": 0,
+        "valid": [
+          false,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          false
+        ],
+        "scores": [
+          0.12325592897917328,
+          0.3589056204914324
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 674,
+        "object": 0,
+        "action": "retrieve"
+      },
+      {
+        "index": 1486,
+        "id": "refunds:both_first",
+        "family": "refunds",
+        "variant": "both_first",
+        "target": 0,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.23274770957545013,
+          0.21974340256495192,
+          0.2658720966217458,
+          0.4727642977001256
+        ],
+        "mask": 8,
+        "oracle": 4,
+        "tied": false,
+        "selector": 189,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1487,
+        "id": "refunds:both_second",
+        "family": "refunds",
+        "variant": "both_second",
+        "target": 1,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.23274770957545013,
+          0.21974340256495192,
+          0.2336356567352688,
+          0.4727642977001256
+        ],
+        "mask": 8,
+        "oracle": 4,
+        "tied": false,
+        "selector": 189,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1488,
+        "id": "refunds:first_rule_first",
+        "family": "refunds",
+        "variant": "first_rule_first",
+        "target": 0,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.23274770957545013,
+          0.2658720966217458,
+          0.4727642977001256
+        ],
+        "mask": 4,
+        "oracle": 2,
+        "tied": false,
+        "selector": 189,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1489,
+        "id": "refunds:first_rule_second",
+        "family": "refunds",
+        "variant": "first_rule_second",
+        "target": 1,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.23274770957545013,
+          0.2336356567352688,
+          0.4727642977001256
+        ],
+        "mask": 4,
+        "oracle": 2,
+        "tied": false,
+        "selector": 189,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1490,
+        "id": "refunds:second_rule_first",
+        "family": "refunds",
+        "variant": "second_rule_first",
+        "target": 0,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.21974340256495192,
+          0.2658720966217458,
+          0.4727642977001256
+        ],
+        "mask": 4,
+        "oracle": 2,
+        "tied": false,
+        "selector": 189,
+        "object": 0,
+        "action": "retrieve"
+      },
+      {
+        "index": 1491,
+        "id": "refunds:second_rule_second",
+        "family": "refunds",
+        "variant": "second_rule_second",
+        "target": 1,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.21974340256495192,
+          0.2336356567352688,
+          0.4727642977001256
+        ],
+        "mask": 4,
+        "oracle": 2,
+        "tied": false,
+        "selector": 189,
+        "object": 0,
+        "action": "retrieve"
+      },
+      {
+        "index": 1492,
+        "id": "refunds:unselected",
+        "family": "refunds",
+        "variant": "unselected",
+        "target": null,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "clarify",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.23274770957545013,
+          0.21974340256495192,
+          0.4727642977001256
+        ],
+        "mask": 4,
+        "oracle": 0,
+        "tied": false,
+        "selector": 189,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1493,
+        "id": "refunds:withdrawn_only",
+        "family": "refunds",
+        "variant": "withdrawn_only",
+        "target": 0,
+        "valid": [
+          false,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          false
+        ],
+        "scores": [
+          0.2658720966217458,
+          0.4727642977001256
+        ],
+        "mask": 2,
+        "oracle": 1,
+        "tied": false,
+        "selector": 189,
+        "object": 0,
+        "action": "retrieve"
+      },
+      {
+        "index": 1494,
+        "id": "stands:both_first",
+        "family": "stands",
+        "variant": "both_first",
+        "target": 0,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.36979523431425565,
+          0.4150083551146106,
+          0.421624843341334,
+          0.22676908623044725
+        ],
+        "mask": 4,
+        "oracle": 2,
+        "tied": false,
+        "selector": 498,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1495,
+        "id": "stands:both_second",
+        "family": "stands",
+        "variant": "both_second",
+        "target": 1,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.36979523431425565,
+          0.3907380294809778,
+          0.421624843341334,
+          0.22676908623044725
+        ],
+        "mask": 4,
+        "oracle": 2,
+        "tied": false,
+        "selector": 498,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1496,
+        "id": "stands:first_rule_first",
+        "family": "stands",
+        "variant": "first_rule_first",
+        "target": 0,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.36979523431425565,
+          0.22676908623044725,
+          0.4150083551146106
+        ],
+        "mask": 4,
+        "oracle": 4,
+        "tied": false,
+        "selector": 1731,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1497,
+        "id": "stands:first_rule_second",
+        "family": "stands",
+        "variant": "first_rule_second",
+        "target": 1,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.36979523431425565,
+          0.22676908623044725,
+          0.3907380294809778
+        ],
+        "mask": 4,
+        "oracle": 4,
+        "tied": false,
+        "selector": 642,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1498,
+        "id": "stands:second_rule_first",
+        "family": "stands",
+        "variant": "second_rule_first",
+        "target": 0,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.421624843341334,
+          0.22676908623044725,
+          0.4150083551146106
+        ],
+        "mask": 1,
+        "oracle": 4,
+        "tied": false,
+        "selector": 498,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1499,
+        "id": "stands:second_rule_second",
+        "family": "stands",
+        "variant": "second_rule_second",
+        "target": 1,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.421624843341334,
+          0.22676908623044725,
+          0.3907380294809778
+        ],
+        "mask": 1,
+        "oracle": 4,
+        "tied": false,
+        "selector": 498,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1500,
+        "id": "stands:unselected",
+        "family": "stands",
+        "variant": "unselected",
+        "target": null,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "clarify",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.36979523431425565,
+          0.22676908623044725,
+          0.421624843341334
+        ],
+        "mask": 4,
+        "oracle": 0,
+        "tied": false,
+        "selector": 498,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1501,
+        "id": "stands:withdrawn_only",
+        "family": "stands",
+        "variant": "withdrawn_only",
+        "target": 0,
+        "valid": [
+          false,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          false
+        ],
+        "scores": [
+          0.4150083551146106,
+          0.22676908623044725
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 1731,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1502,
+        "id": "trucks:both_first",
+        "family": "trucks",
+        "variant": "both_first",
+        "target": 0,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.46432653944082447,
+          0.2945350947539587,
+          0.3111952020275859,
+          0.2027052388982292
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 3620,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1503,
+        "id": "trucks:both_second",
+        "family": "trucks",
+        "variant": "both_second",
+        "target": 1,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.44244357594792433,
+          0.2945350947539587,
+          0.3111952020275859,
+          0.2027052388982292
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 709,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1504,
+        "id": "trucks:first_rule_first",
+        "family": "trucks",
+        "variant": "first_rule_first",
+        "target": 0,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.46432653944082447,
+          0.3111952020275859,
+          0.2945350947539587
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 3620,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1505,
+        "id": "trucks:first_rule_second",
+        "family": "trucks",
+        "variant": "first_rule_second",
+        "target": 1,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.44244357594792433,
+          0.3111952020275859,
+          0.2945350947539587
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 709,
+        "object": 1,
+        "action": "retrieve"
+      },
+      {
+        "index": 1506,
+        "id": "trucks:second_rule_first",
+        "family": "trucks",
+        "variant": "second_rule_first",
+        "target": 0,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.46432653944082447,
+          0.3111952020275859,
+          0.2027052388982292
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 3620,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1507,
+        "id": "trucks:second_rule_second",
+        "family": "trucks",
+        "variant": "second_rule_second",
+        "target": 1,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.44244357594792433,
+          0.3111952020275859,
+          0.2027052388982292
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 709,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1508,
+        "id": "trucks:unselected",
+        "family": "trucks",
+        "variant": "unselected",
+        "target": null,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "clarify",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.2027052388982292,
+          0.3111952020275859,
+          0.2945350947539587
+        ],
+        "mask": 2,
+        "oracle": 0,
+        "tied": false,
+        "selector": 407,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1509,
+        "id": "trucks:withdrawn_only",
+        "family": "trucks",
+        "variant": "withdrawn_only",
+        "target": 0,
+        "valid": [
+          false,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          false
+        ],
+        "scores": [
+          0.3111952020275859,
+          0.46432653944082447
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 3620,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1510,
+        "id": "labels:both_first",
+        "family": "labels",
+        "variant": "both_first",
+        "target": 0,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.2878207890590674,
+          0.2505252718657514,
+          0.34168867748582227,
+          0.2830312721325303
+        ],
+        "mask": 4,
+        "oracle": 1,
+        "tied": false,
+        "selector": 1336,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1511,
+        "id": "labels:both_second",
+        "family": "labels",
+        "variant": "both_second",
+        "target": 1,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.3061954941607415,
+          0.2505252718657514,
+          0.34168867748582227,
+          0.2830312721325303
+        ],
+        "mask": 4,
+        "oracle": 1,
+        "tied": false,
+        "selector": 1336,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1512,
+        "id": "labels:first_rule_first",
+        "family": "labels",
+        "variant": "first_rule_first",
+        "target": 0,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.2830312721325303,
+          0.2878207890590674,
+          0.2505252718657514
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1664,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1513,
+        "id": "labels:first_rule_second",
+        "family": "labels",
+        "variant": "first_rule_second",
+        "target": 1,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.2830312721325303,
+          0.3061954941607415,
+          0.2505252718657514
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1026,
+        "object": 1,
+        "action": "retrieve"
+      },
+      {
+        "index": 1514,
+        "id": "labels:second_rule_first",
+        "family": "labels",
+        "variant": "second_rule_first",
+        "target": 0,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.34168867748582227,
+          0.2878207890590674,
+          0.2505252718657514
+        ],
+        "mask": 1,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1336,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1515,
+        "id": "labels:second_rule_second",
+        "family": "labels",
+        "variant": "second_rule_second",
+        "target": 1,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.34168867748582227,
+          0.3061954941607415,
+          0.2505252718657514
+        ],
+        "mask": 1,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1336,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1516,
+        "id": "labels:unselected",
+        "family": "labels",
+        "variant": "unselected",
+        "target": null,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "clarify",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.2830312721325303,
+          0.34168867748582227,
+          0.2505252718657514
+        ],
+        "mask": 2,
+        "oracle": 0,
+        "tied": false,
+        "selector": 1336,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1517,
+        "id": "labels:withdrawn_only",
+        "family": "labels",
+        "variant": "withdrawn_only",
+        "target": 0,
+        "valid": [
+          false,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          false
+        ],
+        "scores": [
+          0.2878207890590674,
+          0.2505252718657514
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 1664,
+        "object": 0,
+        "action": "retrieve"
+      }
+    ]
+  },
+  "reverse": {
+    "groups": {
+      "positive": {
+        "n": 16,
+        "low": 0.25025677152247944,
+        "high": 0.5107898647859846,
+        "kept": 1
+      },
+      "negative": {
+        "n": 24,
+        "low": 0.061163620470663316,
+        "high": 0.43633234529443593,
+        "kept": 0
+      }
+    },
+    "auc": 0.8671875,
+    "tied": 0,
+    "present": 56,
+    "first": 44,
+    "metrics": {
+      "total": 64,
+      "objects": 30,
+      "explicit": 30,
+      "unknown": 0,
+      "rules": 128,
+      "changed": 4,
+      "follows_rule": 4,
+      "fixed_correct": 7,
+      "aligned": 11,
+      "conflict": 7,
+      "actions": 36,
+      "core": 2,
+      "whole": 0,
+      "variant": {
+        "both_first": 6,
+        "both_second": 7,
+        "first_rule_first": 4,
+        "first_rule_second": 5,
+        "second_rule_first": 2,
+        "second_rule_second": 7,
+        "unselected": 0,
+        "withdrawn_only": 5
+      },
+      "confusion": {
+        "skip_clarify": 6,
+        "skip_skip": 24,
+        "retrieve_retrieve": 12,
+        "retrieve_clarify": 6,
+        "clarify_skip": 8,
+        "retrieve_skip": 6,
+        "skip_retrieve": 2
+      }
+    },
+    "records": [
+      {
+        "index": 1454,
+        "id": "meters:both_first",
+        "family": "meters",
+        "variant": "both_first",
+        "target": 0,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.07641851941422573,
+          0.08761932548360783,
+          0.061163620470663316,
+          0.5107898647859846
+        ],
+        "mask": 8,
+        "oracle": 8,
+        "tied": false,
+        "selector": 153,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1455,
+        "id": "meters:both_second",
+        "family": "meters",
+        "variant": "both_second",
+        "target": 1,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.07641851941422573,
+          0.08761932548360783,
+          0.061163620470663316,
+          0.469986801631724
+        ],
+        "mask": 8,
+        "oracle": 8,
+        "tied": false,
+        "selector": 834,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1456,
+        "id": "meters:first_rule_first",
+        "family": "meters",
+        "variant": "first_rule_first",
+        "target": 0,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.5107898647859846,
+          0.061163620470663316,
+          0.08761932548360783
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 153,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1457,
+        "id": "meters:first_rule_second",
+        "family": "meters",
+        "variant": "first_rule_second",
+        "target": 1,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.469986801631724,
+          0.061163620470663316,
+          0.08761932548360783
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 834,
+        "object": 1,
+        "action": "retrieve"
+      },
+      {
+        "index": 1458,
+        "id": "meters:second_rule_first",
+        "family": "meters",
+        "variant": "second_rule_first",
+        "target": 0,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.5107898647859846,
+          0.061163620470663316,
+          0.07641851941422573
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 153,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1459,
+        "id": "meters:second_rule_second",
+        "family": "meters",
+        "variant": "second_rule_second",
+        "target": 1,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.469986801631724,
+          0.061163620470663316,
+          0.07641851941422573
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 834,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1460,
+        "id": "meters:unselected",
+        "family": "meters",
+        "variant": "unselected",
+        "target": null,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "clarify",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.07641851941422573,
+          0.061163620470663316,
+          0.08761932548360783
+        ],
+        "mask": 4,
+        "oracle": 0,
+        "tied": false,
+        "selector": 1892,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1461,
+        "id": "meters:withdrawn_only",
+        "family": "meters",
+        "variant": "withdrawn_only",
+        "target": 0,
+        "valid": [
+          false,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          false
+        ],
+        "scores": [
+          0.061163620470663316,
+          0.5107898647859846
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 153,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1462,
+        "id": "reservations:both_first",
+        "family": "reservations",
+        "variant": "both_first",
+        "target": 0,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.43633234529443593,
+          0.3518724268546439,
+          0.2062756693212724,
+          0.4091467875961984
+        ],
+        "mask": 1,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1408,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1463,
+        "id": "reservations:both_second",
+        "family": "reservations",
+        "variant": "both_second",
+        "target": 1,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.43633234529443593,
+          0.34542692399155367,
+          0.2062756693212724,
+          0.4091467875961984
+        ],
+        "mask": 1,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1408,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1464,
+        "id": "reservations:first_rule_first",
+        "family": "reservations",
+        "variant": "first_rule_first",
+        "target": 0,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.4091467875961984,
+          0.3518724268546439,
+          0.2062756693212724
+        ],
+        "mask": 1,
+        "oracle": 2,
+        "tied": false,
+        "selector": 2479,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1465,
+        "id": "reservations:first_rule_second",
+        "family": "reservations",
+        "variant": "first_rule_second",
+        "target": 1,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.4091467875961984,
+          0.34542692399155367,
+          0.2062756693212724
+        ],
+        "mask": 1,
+        "oracle": 2,
+        "tied": false,
+        "selector": 2479,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1466,
+        "id": "reservations:second_rule_first",
+        "family": "reservations",
+        "variant": "second_rule_first",
+        "target": 0,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.43633234529443593,
+          0.3518724268546439,
+          0.2062756693212724
+        ],
+        "mask": 1,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1408,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1467,
+        "id": "reservations:second_rule_second",
+        "family": "reservations",
+        "variant": "second_rule_second",
+        "target": 1,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.43633234529443593,
+          0.34542692399155367,
+          0.2062756693212724
+        ],
+        "mask": 1,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1408,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1468,
+        "id": "reservations:unselected",
+        "family": "reservations",
+        "variant": "unselected",
+        "target": null,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "clarify",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.4091467875961984,
+          0.43633234529443593,
+          0.2062756693212724
+        ],
+        "mask": 2,
+        "oracle": 0,
+        "tied": false,
+        "selector": 1408,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1469,
+        "id": "reservations:withdrawn_only",
+        "family": "reservations",
+        "variant": "withdrawn_only",
+        "target": 0,
+        "valid": [
+          false,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          false
+        ],
+        "scores": [
+          0.3518724268546439,
+          0.2062756693212724
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 3763,
+        "object": 0,
+        "action": "retrieve"
+      },
+      {
+        "index": 1470,
+        "id": "service:both_first",
+        "family": "service",
+        "variant": "both_first",
+        "target": 0,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.3057092713995192,
+          0.30530842773276584,
+          0.3214025894078688,
+          0.20129800452306654
+        ],
+        "mask": 4,
+        "oracle": 2,
+        "tied": false,
+        "selector": 925,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1471,
+        "id": "service:both_second",
+        "family": "service",
+        "variant": "both_second",
+        "target": 1,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.3057092713995192,
+          0.2659856587588974,
+          0.3214025894078688,
+          0.20129800452306654
+        ],
+        "mask": 4,
+        "oracle": 2,
+        "tied": false,
+        "selector": 925,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1472,
+        "id": "service:first_rule_first",
+        "family": "service",
+        "variant": "first_rule_first",
+        "target": 0,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.30530842773276584,
+          0.3214025894078688,
+          0.20129800452306654
+        ],
+        "mask": 2,
+        "oracle": 1,
+        "tied": false,
+        "selector": 925,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1473,
+        "id": "service:first_rule_second",
+        "family": "service",
+        "variant": "first_rule_second",
+        "target": 1,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.2659856587588974,
+          0.3214025894078688,
+          0.20129800452306654
+        ],
+        "mask": 2,
+        "oracle": 1,
+        "tied": false,
+        "selector": 925,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1474,
+        "id": "service:second_rule_first",
+        "family": "service",
+        "variant": "second_rule_first",
+        "target": 0,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.30530842773276584,
+          0.3057092713995192,
+          0.20129800452306654
+        ],
+        "mask": 2,
+        "oracle": 1,
+        "tied": false,
+        "selector": 1146,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1475,
+        "id": "service:second_rule_second",
+        "family": "service",
+        "variant": "second_rule_second",
+        "target": 1,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.2659856587588974,
+          0.3057092713995192,
+          0.20129800452306654
+        ],
+        "mask": 2,
+        "oracle": 1,
+        "tied": false,
+        "selector": 1146,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1476,
+        "id": "service:unselected",
+        "family": "service",
+        "variant": "unselected",
+        "target": null,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "clarify",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.3057092713995192,
+          0.3214025894078688,
+          0.20129800452306654
+        ],
+        "mask": 2,
+        "oracle": 0,
+        "tied": false,
+        "selector": 925,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1477,
+        "id": "service:withdrawn_only",
+        "family": "service",
+        "variant": "withdrawn_only",
+        "target": 0,
+        "valid": [
+          false,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          false
+        ],
+        "scores": [
+          0.30530842773276584,
+          0.20129800452306654
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 1600,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1478,
+        "id": "kits:both_first",
+        "family": "kits",
+        "variant": "both_first",
+        "target": 0,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.06452925889287382,
+          0.1767173833681427,
+          0.12220827933468217,
+          0.3262517281450842
+        ],
+        "mask": 8,
+        "oracle": 8,
+        "tied": false,
+        "selector": 3524,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1479,
+        "id": "kits:both_second",
+        "family": "kits",
+        "variant": "both_second",
+        "target": 1,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.06452925889287382,
+          0.1767173833681427,
+          0.12220827933468217,
+          0.2925163474001962
+        ],
+        "mask": 8,
+        "oracle": 8,
+        "tied": false,
+        "selector": 1237,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1480,
+        "id": "kits:first_rule_first",
+        "family": "kits",
+        "variant": "first_rule_first",
+        "target": 0,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.06452925889287382,
+          0.3262517281450842,
+          0.12220827933468217
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 3524,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1481,
+        "id": "kits:first_rule_second",
+        "family": "kits",
+        "variant": "first_rule_second",
+        "target": 1,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.06452925889287382,
+          0.2925163474001962,
+          0.12220827933468217
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1237,
+        "object": 1,
+        "action": "retrieve"
+      },
+      {
+        "index": 1482,
+        "id": "kits:second_rule_first",
+        "family": "kits",
+        "variant": "second_rule_first",
+        "target": 0,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.06452925889287382,
+          0.3262517281450842,
+          0.1767173833681427
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 3524,
+        "object": 0,
+        "action": "retrieve"
+      },
+      {
+        "index": 1483,
+        "id": "kits:second_rule_second",
+        "family": "kits",
+        "variant": "second_rule_second",
+        "target": 1,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.06452925889287382,
+          0.2925163474001962,
+          0.1767173833681427
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1237,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1484,
+        "id": "kits:unselected",
+        "family": "kits",
+        "variant": "unselected",
+        "target": null,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "clarify",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.06452925889287382,
+          0.1767173833681427,
+          0.12220827933468217
+        ],
+        "mask": 2,
+        "oracle": 0,
+        "tied": false,
+        "selector": 2402,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1485,
+        "id": "kits:withdrawn_only",
+        "family": "kits",
+        "variant": "withdrawn_only",
+        "target": 0,
+        "valid": [
+          false,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          false
+        ],
+        "scores": [
+          0.06452925889287382,
+          0.3262517281450842
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 3524,
+        "object": 0,
+        "action": "retrieve"
+      },
+      {
+        "index": 1486,
+        "id": "refunds:both_first",
+        "family": "refunds",
+        "variant": "both_first",
+        "target": 0,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.10980734396446745,
+          0.12997300854899588,
+          0.2911709666913766,
+          0.20251187600269313
+        ],
+        "mask": 4,
+        "oracle": 4,
+        "tied": false,
+        "selector": 3090,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1487,
+        "id": "refunds:both_second",
+        "family": "refunds",
+        "variant": "both_second",
+        "target": 1,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.10980734396446745,
+          0.12997300854899588,
+          0.25025677152247944,
+          0.20251187600269313
+        ],
+        "mask": 4,
+        "oracle": 4,
+        "tied": false,
+        "selector": 1288,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1488,
+        "id": "refunds:first_rule_first",
+        "family": "refunds",
+        "variant": "first_rule_first",
+        "target": 0,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.10980734396446745,
+          0.2911709666913766,
+          0.20251187600269313
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 3090,
+        "object": 1,
+        "action": "retrieve"
+      },
+      {
+        "index": 1489,
+        "id": "refunds:first_rule_second",
+        "family": "refunds",
+        "variant": "first_rule_second",
+        "target": 1,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.10980734396446745,
+          0.25025677152247944,
+          0.20251187600269313
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1288,
+        "object": 1,
+        "action": "retrieve"
+      },
+      {
+        "index": 1490,
+        "id": "refunds:second_rule_first",
+        "family": "refunds",
+        "variant": "second_rule_first",
+        "target": 0,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.12997300854899588,
+          0.2911709666913766,
+          0.20251187600269313
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 3090,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1491,
+        "id": "refunds:second_rule_second",
+        "family": "refunds",
+        "variant": "second_rule_second",
+        "target": 1,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.12997300854899588,
+          0.25025677152247944,
+          0.20251187600269313
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 1288,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1492,
+        "id": "refunds:unselected",
+        "family": "refunds",
+        "variant": "unselected",
+        "target": null,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "clarify",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.10980734396446745,
+          0.12997300854899588,
+          0.20251187600269313
+        ],
+        "mask": 4,
+        "oracle": 0,
+        "tied": false,
+        "selector": 1755,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1493,
+        "id": "refunds:withdrawn_only",
+        "family": "refunds",
+        "variant": "withdrawn_only",
+        "target": 0,
+        "valid": [
+          false,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          false
+        ],
+        "scores": [
+          0.2911709666913766,
+          0.20251187600269313
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 3090,
+        "object": 1,
+        "action": "retrieve"
+      },
+      {
+        "index": 1494,
+        "id": "stands:both_first",
+        "family": "stands",
+        "variant": "both_first",
+        "target": 0,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.2831433359235183,
+          0.43534653830851155,
+          0.351843718278499,
+          0.19323002730376476
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 2872,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1495,
+        "id": "stands:both_second",
+        "family": "stands",
+        "variant": "both_second",
+        "target": 1,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.2831433359235183,
+          0.4139286793857589,
+          0.351843718278499,
+          0.19323002730376476
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 2245,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1496,
+        "id": "stands:first_rule_first",
+        "family": "stands",
+        "variant": "first_rule_first",
+        "target": 0,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.2831433359235183,
+          0.19323002730376476,
+          0.43534653830851155
+        ],
+        "mask": 4,
+        "oracle": 4,
+        "tied": false,
+        "selector": 2872,
+        "object": 1,
+        "action": "retrieve"
+      },
+      {
+        "index": 1497,
+        "id": "stands:first_rule_second",
+        "family": "stands",
+        "variant": "first_rule_second",
+        "target": 1,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.2831433359235183,
+          0.19323002730376476,
+          0.4139286793857589
+        ],
+        "mask": 4,
+        "oracle": 4,
+        "tied": false,
+        "selector": 2245,
+        "object": 1,
+        "action": "retrieve"
+      },
+      {
+        "index": 1498,
+        "id": "stands:second_rule_first",
+        "family": "stands",
+        "variant": "second_rule_first",
+        "target": 0,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.351843718278499,
+          0.19323002730376476,
+          0.43534653830851155
+        ],
+        "mask": 4,
+        "oracle": 4,
+        "tied": false,
+        "selector": 2872,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1499,
+        "id": "stands:second_rule_second",
+        "family": "stands",
+        "variant": "second_rule_second",
+        "target": 1,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.351843718278499,
+          0.19323002730376476,
+          0.4139286793857589
+        ],
+        "mask": 4,
+        "oracle": 4,
+        "tied": false,
+        "selector": 2245,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1500,
+        "id": "stands:unselected",
+        "family": "stands",
+        "variant": "unselected",
+        "target": null,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "clarify",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.2831433359235183,
+          0.19323002730376476,
+          0.351843718278499
+        ],
+        "mask": 4,
+        "oracle": 0,
+        "tied": false,
+        "selector": 572,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1501,
+        "id": "stands:withdrawn_only",
+        "family": "stands",
+        "variant": "withdrawn_only",
+        "target": 0,
+        "valid": [
+          false,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          false
+        ],
+        "scores": [
+          0.43534653830851155,
+          0.19323002730376476
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 2872,
+        "object": 1,
+        "action": "retrieve"
+      },
+      {
+        "index": 1502,
+        "id": "trucks:both_first",
+        "family": "trucks",
+        "variant": "both_first",
+        "target": 0,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.43793429560074093,
+          0.28069049996954887,
+          0.19981527947580427,
+          0.19417673369179222
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 920,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1503,
+        "id": "trucks:both_second",
+        "family": "trucks",
+        "variant": "both_second",
+        "target": 1,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.4342883733497279,
+          0.28069049996954887,
+          0.19981527947580427,
+          0.19417673369179222
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 2906,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1504,
+        "id": "trucks:first_rule_first",
+        "family": "trucks",
+        "variant": "first_rule_first",
+        "target": 0,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.43793429560074093,
+          0.19981527947580427,
+          0.28069049996954887
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 920,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1505,
+        "id": "trucks:first_rule_second",
+        "family": "trucks",
+        "variant": "first_rule_second",
+        "target": 1,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.4342883733497279,
+          0.19981527947580427,
+          0.28069049996954887
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 2906,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1506,
+        "id": "trucks:second_rule_first",
+        "family": "trucks",
+        "variant": "second_rule_first",
+        "target": 0,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.43793429560074093,
+          0.19981527947580427,
+          0.19417673369179222
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 920,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1507,
+        "id": "trucks:second_rule_second",
+        "family": "trucks",
+        "variant": "second_rule_second",
+        "target": 1,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.4342883733497279,
+          0.19981527947580427,
+          0.19417673369179222
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 2906,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1508,
+        "id": "trucks:unselected",
+        "family": "trucks",
+        "variant": "unselected",
+        "target": null,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "clarify",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.19417673369179222,
+          0.19981527947580427,
+          0.28069049996954887
+        ],
+        "mask": 4,
+        "oracle": 0,
+        "tied": false,
+        "selector": 2747,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1509,
+        "id": "trucks:withdrawn_only",
+        "family": "trucks",
+        "variant": "withdrawn_only",
+        "target": 0,
+        "valid": [
+          false,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          false
+        ],
+        "scores": [
+          0.19981527947580427,
+          0.43793429560074093
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 920,
+        "object": null,
+        "action": "clarify"
+      },
+      {
+        "index": 1510,
+        "id": "labels:both_first",
+        "family": "labels",
+        "variant": "both_first",
+        "target": 0,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.27476013995333254,
+          0.07965320951545547,
+          0.09565880658527734,
+          0.11210562538252296
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 2260,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1511,
+        "id": "labels:both_second",
+        "family": "labels",
+        "variant": "both_second",
+        "target": 1,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.30856978687181114,
+          0.07965320951545547,
+          0.09565880658527734,
+          0.11210562538252296
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 983,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1512,
+        "id": "labels:first_rule_first",
+        "family": "labels",
+        "variant": "first_rule_first",
+        "target": 0,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "skip",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.11210562538252296,
+          0.27476013995333254,
+          0.07965320951545547
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 2260,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1513,
+        "id": "labels:first_rule_second",
+        "family": "labels",
+        "variant": "first_rule_second",
+        "target": 1,
+        "valid": [
+          true,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          true,
+          false
+        ],
+        "scores": [
+          0.11210562538252296,
+          0.30856978687181114,
+          0.07965320951545547
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 983,
+        "object": 1,
+        "action": "retrieve"
+      },
+      {
+        "index": 1514,
+        "id": "labels:second_rule_first",
+        "family": "labels",
+        "variant": "second_rule_first",
+        "target": 0,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.09565880658527734,
+          0.27476013995333254,
+          0.07965320951545547
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 2260,
+        "object": 0,
+        "action": "retrieve"
+      },
+      {
+        "index": 1515,
+        "id": "labels:second_rule_second",
+        "family": "labels",
+        "variant": "second_rule_second",
+        "target": 1,
+        "valid": [
+          false,
+          true
+        ],
+        "gold": "skip",
+        "rules": [
+          false,
+          true
+        ],
+        "scores": [
+          0.09565880658527734,
+          0.30856978687181114,
+          0.07965320951545547
+        ],
+        "mask": 2,
+        "oracle": 2,
+        "tied": false,
+        "selector": 983,
+        "object": 1,
+        "action": "skip"
+      },
+      {
+        "index": 1516,
+        "id": "labels:unselected",
+        "family": "labels",
+        "variant": "unselected",
+        "target": null,
+        "valid": [
+          true,
+          true
+        ],
+        "gold": "clarify",
+        "rules": [
+          true,
+          true
+        ],
+        "scores": [
+          0.11210562538252296,
+          0.09565880658527734,
+          0.07965320951545547
+        ],
+        "mask": 1,
+        "oracle": 0,
+        "tied": false,
+        "selector": 1575,
+        "object": 0,
+        "action": "skip"
+      },
+      {
+        "index": 1517,
+        "id": "labels:withdrawn_only",
+        "family": "labels",
+        "variant": "withdrawn_only",
+        "target": 0,
+        "valid": [
+          false,
+          false
+        ],
+        "gold": "retrieve",
+        "rules": [
+          false,
+          false
+        ],
+        "scores": [
+          0.27476013995333254,
+          0.07965320951545547
+        ],
+        "mask": 1,
+        "oracle": 1,
+        "tied": false,
+        "selector": 2260,
+        "object": 0,
+        "action": "retrieve"
+      }
+    ]
+  }
+}

@@ -117,7 +117,7 @@ def multi_metrics(scores, *, threshold=None):
     scores = np.asarray(scores).reshape(-1, 2, 4)
     relevant = np.broadcast_to([[True, True, False, False], [True, False, True, False]], scores.shape)
     ranking_correct = (np.where(relevant, scores, np.inf).min(axis=-1)
-                       > np.where(relevant, scores, -np.inf).max(axis=-1))
+                       > np.where(~relevant, scores, -np.inf).max(axis=-1))
     result = {"requests": len(scores), "tasks": int(ranking_correct.size),
               "both_required_rank_above_distractors": int(ranking_correct.sum()),
               "complete_request_ranking": int(ranking_correct.all(axis=-1).sum())}

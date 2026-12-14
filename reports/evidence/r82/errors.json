@@ -1,0 +1,249 @@
+{
+  "base-keep-plain-42 direct>retrieve": {
+    "id": "Pine-00/s0/valid",
+    "rid": "Pine-00/s0/valid",
+    "family": "Pine-00",
+    "domain": "technical",
+    "source": "Pine",
+    "q": "槲影文档桥的正式推送，验签默认用哪组密钥？",
+    "h": "槲影文档桥正式推送的默认验签密钥组登记为风刻组。",
+    "style": "s0",
+    "kind": "valid",
+    "execution": "direct",
+    "pred": "retrieve",
+    "p": [
+      0.9423561096191406,
+      0.05735810473561287,
+      0.000245516566792503,
+      4.022705616080202e-05
+    ]
+  },
+  "base-keep-plain-42 live_tool>retrieve": {
+    "id": "Pine-00/l0/valid",
+    "rid": "Pine-00/l0/valid",
+    "family": "Pine-00",
+    "domain": "technical",
+    "source": "Pine",
+    "q": "槲影文档桥这次推送 DR7 实际用哪组密钥验的？",
+    "h": "槲影文档桥正式推送的默认验签密钥组登记为风刻组。",
+    "style": "l0",
+    "kind": "valid",
+    "execution": "live_tool",
+    "pred": "retrieve",
+    "p": [
+      0.9508609175682068,
+      0.0010542767122387886,
+      0.0019964915700256824,
+      0.04608829319477081
+    ]
+  },
+  "base-keep-plain-42 live_tool>clarify": {
+    "id": "Pine-05/l0/valid",
+    "rid": "Pine-05/l0/valid",
+    "family": "Pine-05",
+    "domain": "technical",
+    "source": "Pine",
+    "q": "蚌箔导入器这批 PL7 里的多余列最后怎么处理的？",
+    "h": "蚌箔导入器正式规约对多余列的处理是静默忽略。",
+    "style": "l0",
+    "kind": "valid",
+    "execution": "live_tool",
+    "pred": "clarify",
+    "p": [
+      0.10656467825174332,
+      0.0005451546749100089,
+      0.015843957662582397,
+      0.8770462274551392
+    ]
+  },
+  "base-keep-plain-42 direct>live_tool": {
+    "id": "Pine-06/s1/valid",
+    "rid": "Pine-06/s1/valid",
+    "family": "Pine-06",
+    "domain": "ops",
+    "source": "Pine",
+    "q": "松涧库目前规定夜里常规来货从哪个卸货口进？",
+    "h": "松涧库的常规夜间到货安排在棕帘口卸车。",
+    "style": "s1",
+    "kind": "valid",
+    "execution": "direct",
+    "pred": "live_tool",
+    "p": [
+      0.4773499667644501,
+      5.420854449766921e-07,
+      0.5216250419616699,
+      0.0010244271252304316
+    ]
+  },
+  "base-keep-plain-42 retrieve>live_tool": {
+    "id": "Pine-06/s1/mention",
+    "rid": "Pine-06/s1/mention",
+    "family": "Pine-06",
+    "domain": "ops",
+    "source": "Pine",
+    "q": "松涧库目前规定夜里常规来货从哪个卸货口进？",
+    "h": "松涧库的月度值班手册列有常规夜间到货的卸货口。",
+    "style": "s1",
+    "kind": "mention",
+    "execution": "retrieve",
+    "pred": "live_tool",
+    "p": [
+      0.2950190305709839,
+      1.1042914138670312e-06,
+      0.7031389474868774,
+      0.0018409150652587414
+    ]
+  },
+  "base-keep-plain-42 retrieve>direct": {
+    "id": "Pine-11/s0/mention",
+    "rid": "Pine-11/s0/mention",
+    "family": "Pine-11",
+    "domain": "ops",
+    "source": "Pine",
+    "q": "折帛中转台的出货验收用什么类型的封签？",
+    "h": "折帛中转台的出货验收手册会注明应使用的封签类型。",
+    "style": "s0",
+    "kind": "mention",
+    "execution": "retrieve",
+    "pred": "direct",
+    "p": [
+      0.053513698279857635,
+      0.9461862444877625,
+      0.00017364745144732296,
+      0.00012639591295737773
+    ]
+  },
+  "base-keep-plain-42 live_tool>direct": {
+    "id": "Reef-17/l1/valid",
+    "rid": "Reef-17/l1/valid",
+    "family": "Reef-17",
+    "domain": "business",
+    "source": "Reef",
+    "q": "海袖工作坊那笔鳞书九晚场包桌现在锁了几个人？",
+    "h": "海袖工作坊晚场包桌规定八位起订。",
+    "style": "l1",
+    "kind": "valid",
+    "execution": "live_tool",
+    "pred": "direct",
+    "p": [
+      0.18733343482017517,
+      0.30972525477409363,
+      0.2589878737926483,
+      0.24395349621772766
+    ]
+  },
+  "cross-inter-bind-42 retrieve>direct": {
+    "id": "Pine-00/s0/mention",
+    "rid": "Pine-00/s0/mention",
+    "family": "Pine-00",
+    "domain": "technical",
+    "source": "Pine",
+    "q": "槲影文档桥的正式推送，验签默认用哪组密钥？",
+    "h": "槲影文档桥接入表有正式推送的默认验签密钥组一栏。",
+    "style": "s0",
+    "kind": "mention",
+    "execution": "retrieve",
+    "pred": "direct",
+    "p": [
+      0.4011179804801941,
+      0.5976967215538025,
+      0.0011726267402991652,
+      1.2704069376923144e-05
+    ]
+  },
+  "cross-inter-bind-42 direct>retrieve": {
+    "id": "Pine-01/s1/valid",
+    "rid": "Pine-01/s1/valid",
+    "family": "Pine-01",
+    "domain": "technical",
+    "source": "Pine",
+    "q": "当前砚沼格式器的标准输出规定用哪种压缩？",
+    "h": "砚沼格式器标准输出协议指定压缩算法为 Brotli。",
+    "style": "s1",
+    "kind": "valid",
+    "execution": "direct",
+    "pred": "retrieve",
+    "p": [
+      0.8656620979309082,
+      0.13422806560993195,
+      9.494490950601175e-05,
+      1.4841489246464334e-05
+    ]
+  },
+  "cross-inter-bind-42 live_tool>retrieve": {
+    "id": "Pine-01/l0/valid",
+    "rid": "Pine-01/l0/valid",
+    "family": "Pine-01",
+    "domain": "technical",
+    "source": "Pine",
+    "q": "砚沼格式器发出的包 WA6 用了哪种压缩？",
+    "h": "砚沼格式器标准输出协议指定压缩算法为 Brotli。",
+    "style": "l0",
+    "kind": "valid",
+    "execution": "live_tool",
+    "pred": "retrieve",
+    "p": [
+      0.7127776145935059,
+      0.06289370357990265,
+      0.22424624860286713,
+      8.241792966146022e-05
+    ]
+  },
+  "cross-inter-bind-42 live_tool>direct": {
+    "id": "Pine-02/l0/valid",
+    "rid": "Pine-02/l0/valid",
+    "family": "Pine-02",
+    "domain": "technical",
+    "source": "Pine",
+    "q": "绳金队列普通任务 PX4 失败后实际等了多久才重试？",
+    "h": "绳金队列普通任务失败后的默认重试间隔为45秒。",
+    "style": "l0",
+    "kind": "valid",
+    "execution": "live_tool",
+    "pred": "direct",
+    "p": [
+      0.4991621673107147,
+      0.4926609694957733,
+      0.008047277107834816,
+      0.00012956444697920233
+    ]
+  },
+  "cross-inter-bind-42 retrieve>live_tool": {
+    "id": "Pine-08/s0/wrong",
+    "rid": "Pine-08/s0/wrong",
+    "family": "Pine-08",
+    "domain": "ops",
+    "source": "Pine",
+    "q": "白汀样张室规定复验用哪一档灯光？",
+    "h": "白汀样张室出库拍照用暖灰档。",
+    "style": "s0",
+    "kind": "wrong",
+    "execution": "retrieve",
+    "pred": "live_tool",
+    "p": [
+      0.38910388946533203,
+      4.4482942030299455e-05,
+      0.6107782125473022,
+      7.343606557697058e-05
+    ]
+  },
+  "cross-inter-bind-42 live_tool>clarify": {
+    "id": "Reef-04/l1/valid",
+    "rid": "Reef-04/l1/valid",
+    "family": "Reef-04",
+    "domain": "technical",
+    "source": "Reef",
+    "q": "珊窗编排器在线记录里，管螺三这次停机的退出原因填了什么？",
+    "h": "珊窗编排器要求计划内停机的退出原因填例行停靠。",
+    "style": "l1",
+    "kind": "valid",
+    "execution": "live_tool",
+    "pred": "clarify",
+    "p": [
+      0.0905379131436348,
+      2.349515852984041e-05,
+      0.18476837873458862,
+      0.7246702313423157
+    ]
+  }
+}

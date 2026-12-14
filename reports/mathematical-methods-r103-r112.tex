@@ -1,0 +1,87 @@
+% R103--112. Requires amsmath, amssymb. Descriptive analyses use synthetic data.
+% Labels R=retrieve, S=skip, C=clarify, D=direct, T=live tool.
+\begin{equation}
+ (p_R,p_S,p_C)=(p_R,p_D+p_T,p_C),\qquad
+ \hat a=\arg\max_{j\in(R,S,C)}p_j,\quad
+ \hat e=\begin{cases}\arg\max_{j\in(D,T)}p_j&\hat a=S\\
+ \hat a&\mathrm{otherwise}.\end{cases}
+ \tag{F205}\label{laya:F205}
+\end{equation}
+% The first three systems use only the original three-way argmax.
+% Mixed readout. Request weighting, mean-pooled unit-norm embeddings.
+\begin{equation}
+ w_i=(1400\, n_{r(i)})^{-1},\quad
+ (\hat B,\hat b)=\arg\min_{B,b}\sum_{i=1}^{2130}w_i
+ \|y_i-B^\top x_i-b\|_2^2+10^{-3}\|B\|_F^2 .
+ \tag{F206}\label{laya:F206}
+\end{equation}
+% Balanced family blocks: exactly 7 R, 5 S and 3 C per family.
+\begin{equation}
+ A_{fm}=\frac13\sum_{c\in\{R,S,C\}}\frac{1}{n_c}
+ \sum_{i\in f:y_i=c}{\bf1}[\hat a_{im}=c],\qquad
+ A_m=\frac1{48}\sum_f A_{fm},\quad(n_R,n_S,n_C)=(7,5,3).
+ \tag{F207}\label{laya:F207}
+\end{equation}
+\begin{equation}
+ H_{m,G}=\frac1{48}\sum_f\prod_{j\in G}{\bf1}[\hat a_{fjm}=y_{fj}],
+ \qquad L_{R\to S}=\frac{\sum_i{\bf1}[y_i=R,\hat a_i=S]}{336}.
+ \tag{F208}\label{laya:F208}
+\end{equation}
+% Opposite-label pairs with identical representations imply an error lower bound.
+\begin{equation}
+ U=\sum_{f=1}^{48}{\bf1}[z_{f0}=z_{f1}],\qquad
+ H_{\{0,1\}}\le 1-U/48,\quad
+ \mathrm{Acc}_{\{0,1\}}\le 1-U/96
+ \quad(y_{f0}\ne y_{f1}).
+ \tag{F209}\label{laya:F209}
+\end{equation}
+% h = last non-empty line of each constructed probe after normalization.
+\begin{equation}
+ v_j(h)=\sum_{g\in{\cal G}_{1:3}(h)}
+ {\bf1}[\mathrm{CRC32}(\mathrm{UTF8}(g))\bmod512=j],\quad
+ z^+=[z_{77},v/\max(1,\|v\|_2)] .
+ \tag{F210}\label{laya:F210}
+\end{equation}
+% 96 pairs for each binary probe, negative then positive; centered X.
+\begin{equation}
+ \hat w_\alpha=\arg\min_w
+ \frac{\|Xw-y\|^2}{192}
+ +\frac{\alpha}{96}\|\Delta Xw-2{\bf1}\|^2
+ +10^{-3}\|w\|^2,\quad
+ \alpha\in\{0,1\},\quad y_{2j-1}=-1,\ y_{2j}=1 .
+ \tag{F211}\label{laya:F211}
+\end{equation}
+% Dual solution with augmented design U and augmented target b.
+\begin{equation}
+ U=\binom{X}{\sqrt{2\alpha}\Delta X},\
+ b=\binom{y}{2\sqrt{2\alpha}{\bf1}},\
+ \hat w_\alpha=U^\top(UU^\top+0.192 I)^{-1}b .
+ \tag{F212}\label{laya:F212}
+\end{equation}
+% Family sign flips under pairwise exchangeability, identical random draws across 28 pairs.
+\begin{equation}
+ d_f=A_{fm}-A_{fn},\quad
+ p=\frac{1+\sum_{b=1}^{99999}{\bf1}\{
+ |\sum_f\epsilon_{bf}d_f|\ge|\sum_fd_f|\}}{100000},
+ \qquad {\Pr}(\epsilon_{bf}=\pm1)=1/2 .
+ \tag{F213}\label{laya:F213}
+\end{equation}
+\begin{equation}
+ p^{\rm Holm}_{(j)}=\min\{1,\max_{i\le j}(29-i)p_{(i)}\},\qquad
+ I_{mn}=[Q_{.025}(\bar d^*),Q_{.975}(\bar d^*)].
+ \tag{F214}\label{laya:F214}
+\end{equation}
+% 10000 stratified empirical bootstraps, draw six families in each of eight domains.
+% Approximate planning for a 5 pp difference and 80 percent power, two-sided Bonferroni.
+\begin{equation}
+ n_{mn}=\left\lceil (3.124+0.842)^2s_d^2/0.05^2\right\rceil,\qquad
+ s_d^2=\sum_f(d_f-\bar d)^2/47.
+ \tag{F215}\label{laya:F215}
+\end{equation}
+% Synchronized serial times, milliseconds. Pareto dominance is descriptive.
+\begin{equation}
+ L_m=Q_{.95}(t_{mi}),\qquad
+ \mathrm{RPS}_m=1000N/\sum_i t_{mi},\qquad
+ m\succ n\iff A_m\ge A_n,\ L_m\le L_n,\ (A_m,L_m)\ne(A_n,L_n).
+ \tag{F216}\label{laya:F216}
+\end{equation}

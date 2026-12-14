@@ -1,0 +1,59 @@
+% R37. Append after F115 under amsmath + amssymb.
+% s_i is a three-class logit vector and p_i its softmax. For a switch a != b.
+\begin{equation}
+\begin{aligned}
+ a&=y_i,\quad b=y_j,\quad
+ m_{ij}=(s_{i,a}-s_{i,b})+(s_{j,b}-s_{j,a}),\\
+ \ell_{ij}^{\rm switch}&=\log(1+\exp(1-m_{ij})),\\
+ \ell_{ij}^{\rm keep}&=\sum_{c=1}^3(p_{i,c}-p_{j,c})^2 .
+\end{aligned}\tag{F116}\label{laya:F116}
+\end{equation}
+% E_d includes each eligible unordered pair once; the two endpoints are trainable.
+\begin{equation}
+ L=L_{\rm CE}+
+ \frac{\alpha}{|E_1|}\sum_{(i,j)\in E_1}\ell_{ij}^{\rm switch}
+ +\frac{\beta}{|E_0|}\sum_{(i,j)\in E_0}\ell_{ij}^{\rm keep}.
+ \tag{F117}\label{laya:F117}
+\end{equation}
+% Replay uses the same coefficients and the same number of pair forwards.
+\begin{equation}
+ \ell_{ij}^{\rm replay}=-\tfrac12(\log p_{i,y_i}+\log p_{j,y_j}) .
+ \tag{F118}\label{laya:F118}
+\end{equation}
+% Anchor i is the smaller training row index. N is the number of task rows.
+\begin{equation}
+ \widehat L_B=\frac{1}{|B|}\left[
+ -\sum_{i\in B}w'_i\log p_{i,y_i}
+ +\sum_{d=0}^1\frac{N\lambda_d}{|E_d|}
+   \sum_{\substack{(i,j)\in E_d\\i\in B}}\ell_{ij}
+ \right],\qquad
+ w'_i=\frac{N}{|\mathcal R|\,|r_i|},\quad
+ (\lambda_0,\lambda_1)=(\beta,\alpha).
+ \tag{F119}\label{laya:F119}
+\end{equation}
+% Training out-of-fold paired hit rates Q_1 and Q_0 use F111.
+\begin{equation}
+ H=\begin{cases}
+ 2Q_1Q_0/(Q_1+Q_0),&Q_1+Q_0>0,\\
+ 0,&\text{otherwise},
+ \end{cases}
+ \quad(\alpha^*,\beta^*)=
+ \mathop{\rm arg\,min}_{\alpha,\beta}^{\rm lex}
+ (-H,\mathrm{NLL}_{\rm OOF},\alpha,\beta).
+ \tag{F120}\label{laya:F120}
+\end{equation}
+% J, P, K, C, R are the joint, switch, keep, baseline and replay arms.
+\begin{equation}
+ \Delta_C=\bar M_J-\bar M_C,\quad
+ \Delta_R=\bar M_J-\bar M_R,\quad
+ I=\bar M_J-\bar M_P-\bar M_K+\bar M_C .
+ \tag{F121}\label{laya:F121}
+\end{equation}
+
+% Post hoc. A is a set of gold execution types repaired by an oracle.
+\begin{equation}
+ E_{\rm oracle}(A)=\frac{1}{|\mathcal R|}
+ \sum_{r\in\mathcal R}\prod_{i\in r}
+ \mathbf{1}\{\hat y_i=y_i\ \lor\ e_i\in A\}.
+ \tag{F122}\label{laya:F122}
+\end{equation}

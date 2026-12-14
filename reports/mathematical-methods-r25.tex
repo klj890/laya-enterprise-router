@@ -1,0 +1,673 @@
+% UTF-8. Include in a XeLaTeX document with ctex and amsmath, amssymb.
+\begin{equation}
+p_{ik}(T)=\frac{\exp(z_{ik}/T)}{\sum_{j\in\{K,S,C\}}\exp(z_{ij}/T)},\qquad
+\hat y_i=\arg\max_k p_{ik}(T).
+\tag{F01}
+\label{laya:F01}
+\end{equation}
+
+\begin{equation}
+L_{\rm row}=\frac1N\sum_i c_{y_i}\ell_i,\qquad
+L_{\rm req}=\frac1R\sum_r\frac1{m_r}\sum_{i\in I_r}c_{y_i}\ell_i.
+\tag{F02}
+\label{laya:F02}
+\end{equation}
+
+\begin{equation}
+(p_{iK},p_{iS},p_{iC})=(u_iv_i,\ u_i(1-v_i),\ 1-u_i).
+\tag{F03}
+\label{laya:F03}
+\end{equation}
+
+\begin{equation}
+\begin{aligned}
+L_{\rm train}&=\frac1R\sum_r\left[
+\frac{\sum_{i\in I_r}B(b_i,u_i)}{m_r}
++\frac{\sum_{i\in J_r}B(k_i,v_i)}{\max(1,|J_r|)}\right],\\
+L_{\rm val}&=-\frac1R\sum_r\frac1{m_r}\sum_{i\in I_r}\log p_{i,y_i}.
+\end{aligned}
+\tag{F04}
+\label{laya:F04}
+\end{equation}
+
+\begin{equation}
+T^*=\arg\min_{T\in\{0.50,0.51,\ldots,5.00\}}
+-\frac1{|\mathcal D_T|}\sum_{i\in\mathcal D_T}\log p_{i,y_i}(T).
+\tag{F05}
+\label{laya:F05}
+\end{equation}
+
+\begin{equation}
+t^*=\arg\max_t |A_t|,\quad
+|A_t|\ge20,\qquad
+\frac{\sum_{i\in A_t}\mathbf1[y_i=S]}{|A_t|}\ge0.99.
+\tag{F06a}
+\label{laya:F06a}
+\end{equation}
+
+\begin{equation}
+a_i=\begin{cases}\hat y_i,&p_{i,\hat y_i}\ge t_{\hat y_i},\\
+\mathrm{abstain},&\text{otherwise}.\end{cases}
+\tag{F06b}
+\label{laya:F06b}
+\end{equation}
+
+\begin{equation}
+\bar h_i=\frac{\sum_t m_{it}H_{it}}{\sum_t m_{it}},\qquad
+x_i=\frac{\bar h_i}{\max(\|\bar h_i\|_2,\epsilon)},\qquad
+s(q,h)=E(q)^\top E(h).
+\tag{F07}
+\label{laya:F07}
+\end{equation}
+
+\begin{equation}
+b_j=|G(q)\cap G(s_j)|,\qquad J^*=\{j:b_j=\max_\ell b_\ell\}.
+\tag{F08}
+\label{laya:F08}
+\end{equation}
+
+\begin{equation}
+\min_{W,b}\ \sum_i w_i\|W^\top x_i+b-e_{y_i}\|_2^2+\lambda\|W\|_F^2,\qquad\lambda=0.001.
+\tag{F09}
+\label{laya:F09}
+\end{equation}
+
+\begin{equation}
+\begin{aligned}
+(X_c^\top D X_c+\lambda I)W&=X_c^\top D Y_c,\\
+f(x)&=W^\top(x-\mu_x)+\mu_y,\qquad
+\hat y=\arg\max_k f_k(x).
+\end{aligned}
+\tag{F10}
+\label{laya:F10}
+\end{equation}
+
+\begin{equation}
+t^*=\underset{t\in\{0,0.01,\ldots,1\},\,20FP(t)\le n_-}{\operatorname{argmax}_{\rm lex}}
+\big(TP(t),t\big).
+\tag{F11a}
+\label{laya:F11a}
+\end{equation}
+
+\begin{equation}
+a=\begin{cases}
+ C,&o\text{ 未指定},\\
+ K,&o\notin D\ \text{或}\ v_o\in M,\\
+ S,&s(q,f_o)\ge t^*,\\
+ K,&\text{其余情况}.
+\end{cases}
+\tag{F11b}
+\label{laya:F11b}
+\end{equation}
+
+\begin{equation}
+n_{ik}=\sum_{j:F(j)\ne F(i)}\mathbf1[s_j=s_i]\mathbf1[y_j=k],
+\qquad \hat y_i=\arg\max_k n_{ik}.
+\tag{F12}
+\label{laya:F12}
+\end{equation}
+
+\begin{equation}
+L_k(q)=\log\frac{N_k}{N}+
+\sum_{g\in V} c_g(q)\log\frac{N_{kg}+1}{\sum_{g'\in V}N_{kg'}+|V|},
+\qquad\hat y=\arg\max_k L_k(q).
+\tag{F13}
+\label{laya:F13}
+\end{equation}
+
+\begin{equation}
+L_{\rm pair}=\frac{\alpha}{|\mathcal P|}
+\sum_{(i,j)\in\mathcal P}\|W^\top\Delta x_{ij}-\Delta y_{ij}\|_2^2,\qquad\alpha=0.05.
+\tag{F14}
+\label{laya:F14}
+\end{equation}
+
+\begin{equation}
+\begin{aligned}
+D(z)&=\frac{z_{11}-z_{12}-z_{21}+z_{22}}2,\\
+L_{\rm cross}&=\frac{\beta}{|\mathcal G|}\sum_{g\in\mathcal G}
+\|W^\top D(x_g)-D(e_{y_g})\|_2^2,\qquad\beta=0.05.
+\end{aligned}
+\tag{F15}
+\label{laya:F15}
+\end{equation}
+
+\begin{equation}
+L_{\rm stable}=\frac{\gamma}{|\mathcal S|}\sum_{(i,j)\in\mathcal S}
+\|W^\top(x_j-x_i)\|_2^2,\qquad \gamma=0.05.
+\tag{F16a}
+\label{laya:F16a}
+\end{equation}
+
+\begin{equation}
+\left(X_c^\top D X_c+\lambda I+\sum_j\frac{\eta_j}{n_j}A_j^\top A_j\right)W
+=X_c^\top D Y_c+\sum_j\frac{\eta_j}{n_j}A_j^\top B_j.
+\tag{F16b}
+\label{laya:F16b}
+\end{equation}
+
+\begin{equation}
+c_t=\frac1{|I_t|}\sum_{i\in I_t}x_i,\qquad
+d_j=\frac1{|T_j|}\sum_{t\in T_j}c_t,\qquad
+\hat y=\arg\max_{k}\max_{u:\,a(u)=k}\frac{x^\top u}{\|x\|_2\|u\|_2}.
+\tag{F17}
+\label{laya:F17}
+\end{equation}
+
+\begin{equation}
+v=(X_c^\top D X_c+\lambda I)^{-1}X_c^\top D t,\qquad
+g(x)=v^\top(x-\mu_x),\qquad \widehat b=\mathbf1[g(x)\ge0].
+\tag{F18}
+\label{laya:F18}
+\end{equation}
+
+\begin{equation}
+\tau^*=\underset{\tau\in\mathcal T}{\operatorname{argmax}_{\rm lex}}
+\left(\sum_i\mathbf1[\mathbf1(s_i\ge\tau)=b_i],\ \tau\right),
+\qquad g_{\cos}(q,h)=s(q,h)-\tau^*.
+\tag{F19}
+\label{laya:F19}
+\end{equation}
+
+\begin{equation}
+u_i=\mathbf1[h_i\ne\varnothing]\prod_{j\in J}\mathbf1[g_j(i)\ge0],
+\qquad
+a_i=\begin{cases}a_i^h,&u_i=1,\\a_i^q,&u_i=0.\end{cases}
+\tag{F20}
+\label{laya:F20}
+\end{equation}
+
+\begin{equation}
+a_i'=\begin{cases}
+C,&u_i=0\ \land\ g_C(q_i)\ge0,\\
+a_i,&\text{其余情况}.
+\end{cases}
+\tag{F21}
+\label{laya:F21}
+\end{equation}
+
+\begin{equation}
+\begin{aligned}
+M_{kl}&=\sum_i\mathbf1[y_i=k,a_i=l],&\mathrm{Acc}&=\frac{\sum_i H_i}{N},\\
+P_k&=\frac{M_{kk}}{\hat n_k},&R_k&=\frac{M_{kk}}{n_k},\\
+F_{1,k}&=\frac{2M_{kk}}{n_k+\hat n_k},&
+F_{1,\mathrm{macro}}&=\frac13\sum_{k\in\{K,S,C\}}F_{1,k}.
+\end{aligned}
+\tag{F22}
+\label{laya:F22}
+\end{equation}
+
+\begin{equation}
+\begin{aligned}
+E_{S\to K}&=M_{SK}/n_S,& E_{C\to K}&=M_{CK}/n_C,\\
+E_{\neg K\to K}&=(M_{SK}+M_{CK})/(n_S+n_C),&
+E_{S\to C}&=M_{SC}/n_S,\\
+r_{\rm fallback}&=\sum_i F_i/N,&r_{\rm unfinished}&=\sum_i U_i/N.
+\end{aligned}
+\tag{F23}
+\label{laya:F23}
+\end{equation}
+
+\begin{equation}
+H_r=\prod_{i\in I_r} H_i,\quad
+A=\frac1R\sum_r H_r,\quad A_m=\frac1{|B_m|}\sum_{r\in B_m}H_r,\quad
+E_{\rm any}=\frac1R\sum_r\left(1-\prod_{i\in I_r}(1-V_i)\right).
+\tag{F24}
+\label{laya:F24}
+\end{equation}
+
+\begin{equation}
+\begin{aligned}
+A_D&=\frac1{|D|}\sum_{G\in D}\prod_{i\in G}H_i,&
+V_D&=\frac1{|D|}\sum_{G\in D}\mathbf1[|\{a_i:i\in G\}|>1],\\
+A_{\rm lookup}^{*}&=\frac1N\sum_x\max_k n_{xk}.
+\end{aligned}
+\tag{F25}
+\label{laya:F25}
+\end{equation}
+
+\begin{equation}
+\Delta=\frac1N\sum_i(H_i^{\rm new}-H_i^{\rm old})=\frac{G-L}{N},
+\qquad p_{\rm exact}=\min\left(1,\;2^{1-d}\sum_{j=0}^{\min(G,L)}{d\choose j}\right).
+\tag{F26}
+\label{laya:F26}
+\end{equation}
+
+\begin{equation}
+\mathrm{CI}_{W}=
+\frac{\hat p+z^2/(2n)\ \pm\ z\sqrt{\hat p(1-\hat p)/n+z^2/(4n^2)}}{1+z^2/n}.
+\tag{F27a}
+\label{laya:F27a}
+\end{equation}
+
+\begin{equation}
+\theta_b^*=\frac{\sum_j c_{bj}u_j}{\sum_j c_{bj}v_j},\qquad
+\mathrm{CI}_{\rm family}=[Q_{0.025}(\theta^*),Q_{0.975}(\theta^*)].
+\tag{F27b}
+\label{laya:F27b}
+\end{equation}
+
+\begin{equation}
+P_{95}=t_{(\lceil0.95 n\rceil)},\qquad
+v=N/T,\qquad B_{\max}=\lfloor\rho R\rfloor.
+\tag{F28}
+\label{laya:F28}
+\end{equation}
+
+\begin{equation}
+A^*_{\rm req}=\frac1R\sum_r\max_m\prod_{i\in I_r}H_{im},\qquad
+A^*_{\rm item}=\frac1R\sum_r\prod_{i\in I_r}\max_m H_{im}.
+\tag{F29}
+\label{laya:F29}
+\end{equation}
+
+\begin{equation}
+\mathcal V=\{j:q_j\ge q_{\min},\ r_j\le r_{\max},\ t_j\le t_{\max}\},\qquad
+j^*=\arg\min_{j\in\mathcal V}^{\rm lex}(c_j,-q_j,t_j,\mathrm{id}_j).
+\tag{F30}
+\label{laya:F30}
+\end{equation}
+
+\begin{equation}
+\begin{aligned}
+z_i&=(s_i-\bar s)/\mathrm{sd}(s),\qquad p_i=\sigma(az_i+b),\\
+\mathrm{BCE}&=-\frac1n\sum_i[y_i\log p_i+(1-y_i)\log(1-p_i)],\\
+\mathrm{Brier}&=\frac1n\sum_i(p_i-y_i)^2,\qquad
+\mathrm{ECE}_{10}=\frac1n\sum_{k=0}^{9}\left|\sum_{i\in B_k}(p_i-y_i)\right|.
+\end{aligned}
+\tag{F31}
+\label{laya:F31}
+\end{equation}
+
+\begin{equation}
+\begin{aligned}
+\sum_{k=s}^n{n\choose k}\ell^k(1-\ell)^{n-k}&=\gamma,\\
+C_{\rm lower}&=L(m,J,\alpha/2),\\
+R_{\rm upper}&=1-L(m-f,m,\alpha/2).
+\end{aligned}
+\tag{F32}
+\label{laya:F32}
+\end{equation}
+
+\begin{equation}
+D_j=\frac{\sum_{g:n_g\ge2}c_g(n_g-c_g)}
+{\sum_{g:n_g\ge2}\binom{n_g}{2}},\qquad
+V_j=\frac{\sum_{g:n_g\ge2}\mathbf1[0<c_g<n_g]}{\sum_g\mathbf1[n_g\ge2]}.
+\tag{F33}
+\label{laya:F33}
+\end{equation}
+
+% 2026-12-12-clarification-contrasts.md
+\begin{equation}
+L_P=\frac{0.05}{|\mathcal P|}\sum_{(i,j)\in\mathcal P}
+\left[v^\top(x_i-x_j)-2\right]^2 .
+\tag{F34}
+\label{laya:F34}
+\end{equation}
+
+% 2026-12-12-clarification-contrasts.md
+\begin{equation}
+L_V=\sum_i w_i[v^\top(x_i-\bar x_{g(i)})]^2,\qquad
+L=L_0+aL_P+bL_V .
+\tag{F35}
+\label{laya:F35}
+\end{equation}
+
+% 2026-12-12-clarification-contrasts.md
+\begin{equation}
+s_{\rm pooled}=g_0,\qquad
+s_{\rm routed}=\begin{cases}g_K,&A=K,\\g_S,&A=S,\\g_0,&A=C,\end{cases}
+\qquad s_{\rm both}=\min(g_K,g_S).
+\tag{F36}
+\label{laya:F36}
+\end{equation}
+
+% 2026-12-12-clarification-ranking.md
+\begin{equation}
+P_{>}=\frac{\sum_{i\in P}\sum_{j\in N}\mathbf1[s_i>s_j]}{|P|\,|N|}.
+\tag{F37}
+\label{laya:F37}
+\end{equation}
+
+% 2026-12-12-template-attribution.md
+\begin{equation}
+C_g^{(1)}(q)=q^\top G^{-1}\sum_{i\in g}w_i z_i t_i,\qquad
+s(q)=\sum_g C_g^{(1)}(q).
+\tag{F38}
+\label{laya:F38}
+\end{equation}
+
+% 2026-12-12-template-attribution.md
+\begin{equation}
+C_g^{(2)}(q)=\frac1\lambda\sum_{i\in g}w_i(t_i-z_i^\top v)\, q^\top z_i,\qquad
+s(q)=\sum_g C_g^{(2)}(q).
+\tag{F39}
+\label{laya:F39}
+\end{equation}
+
+% 2026-12-12-template-attribution.md
+\begin{equation}
+d_{ig}=1-\tfrac12\mathbf1[i\in g],\qquad
+w_{ig}'=\frac{w_i d_{ig}}{2\sum_{j\in W_{t_i}}w_j d_{jg}},\qquad
+D_g(x)=s(x)-s_{g,1/2}(x).
+\tag{F40}
+\label{laya:F40}
+\end{equation}
+
+% 2026-12-12-template-attribution.md
+\begin{equation}
+w_i^{\rm row}=\frac1{2n_t},\quad
+w_i^{\rm source}=\frac1{2S_t n_{tu}},\quad
+w_i^{\rm template}=\frac1{2T_t n_g},\quad
+w_i^{\rm nested}=\frac1{2S_t T_{tu} n_g}.
+\tag{F41}
+\label{laya:F41}
+\end{equation}
+
+% 2026-12-12-class-balance.md
+\begin{equation}
+u_i=a\mathbf1[t_i=1]+b\mathbf1[t_i=-1],\qquad
+w_i=(1-u_i)w_i^{\rm row}+u_iw_i^{\rm template},\qquad
+L=L_0(w)+cL_V(w).
+\tag{F42}
+\label{laya:F42}
+\end{equation}
+
+% 2026-12-12-class-balance.md
+\begin{equation}
+\Delta_a=\frac14\sum_{b,c}(Y_{1bc}-Y_{0bc}),\qquad
+\Delta_b=\frac14\sum_{a,c}(Y_{a1c}-Y_{a0c}),\qquad
+I_c=Y_{11c}-Y_{10c}-Y_{01c}+Y_{00c}.
+\tag{F43}
+\label{laya:F43}
+\end{equation}
+
+% 2026-12-12-clause-evidence.md
+\begin{equation}
+p=\nu\left(\frac1m\sum_{j=1}^{m}v_j\right),\qquad
+x_{\rm full}=u,\quad x_{\rm mean}=p,\quad
+x_{\rm joint}=[u,p]/\sqrt2,\quad
+x_{\rm position}=[v_1,v_m]/\sqrt2.
+\tag{F44}
+\label{laya:F44}
+\end{equation}
+
+% 2026-12-12-clause-evidence.md
+\begin{equation}
+D_j(q)=g(q)-g(q_{\setminus j}),\qquad
+H_j(q)=\mathbf1[\mathbf1[g(q)\ge0]\ne\mathbf1[g(q_{\setminus j})\ge0]],\quad j\in\{1,m\}.
+\tag{F45}
+\label{laya:F45}
+\end{equation}
+
+% 2026-12-12-clause-evidence.md
+\begin{equation}
+\overline D_j=\frac1{|B|}\sum_{q\in B}D_j(q),\qquad
+R_j=\frac1{|B|}\sum_{q\in B}H_j(q),\quad B=\{q:m(q)\ge2\}.
+\tag{F46}
+\label{laya:F46}
+\end{equation}
+
+% 2026-12-12-clarification-ceiling.md
+\begin{equation}
+A_i=\begin{cases}\{a_i\},&u_i=1,\\\{a_i,C\},&u_i=0,\end{cases}\qquad
+h_i^*=\mathbf1[y_i\in A_i],\qquad
+H^*=\sum_r\prod_{i\in I_r} h_i^* .
+\tag{F47}
+\label{laya:F47}
+\end{equation}
+
+% 2026-12-12-clarification-ceiling.md
+\begin{equation}
+b_i(d)=\mathbf1\left[y_i=\begin{cases}C,&d=1\land u_i=0,\\a_i,&\text{其余}.\end{cases}\right],
+\qquad B^*=\sum_q\max_{d\in\{0,1\}}\sum_{i\in I_q}b_i(d).
+\tag{F48}
+\label{laya:F48}
+\end{equation}
+
+% 2026-12-12-three-way-reopening.md
+\begin{equation}
+x_{\rm full}=E_{\rm state}(h,q),\quad x_{\rm task}=E_{\rm task}(q),\quad
+x_{\rm history}=E_{\rm history}(h),\quad x_{\rm dual}=[x_{\rm full},x_{\rm task}]/\sqrt{2}.
+\tag{F49}
+\label{laya:F49}
+\end{equation}
+
+% 2026-12-12-three-way-reopening.md
+\begin{equation}
+a_i^{\rm split}=\begin{cases}
+a_i^{\rm three},&m_{r(i)}=1,\\
+a_i^{\rm prior},&m_{r(i)}>1.
+\end{cases}
+\tag{F50}
+\label{laya:F50}
+\end{equation}
+
+% 2026-12-12-visible-information.md
+\begin{equation}
+U_v=\sum_{g\in G_v}\max_{c\in\{R,S,C\}}n_{gc},\qquad
+L_v=N-U_v .
+\tag{F51}
+\label{laya:F51}
+\end{equation}
+
+% 2026-12-12-visible-information.md
+\begin{equation}
+N-A_v=L_v+(U_v-A_v).
+\tag{F52}
+\label{laya:F52}
+\end{equation}
+
+% 2026-12-12-historical-budget.md
+\begin{equation}
+d_b=\max(0,\lceil 4n_b/5\rceil-c_b),\quad
+D_{\rm req}=\sum_b d_b,\qquad D_{\rm item}=\sum_b\sum_{j=1}^{d_b}e_{bj}.
+\tag{F53}
+\label{laya:F53}
+\end{equation}
+
+% 2026-12-12-historical-budget.md
+\begin{equation}
+D_{\rm class}=\sum_{k\in\{K,S,C\}}\max(0,\lceil \tau_k n_k\rceil-t_k),\qquad
+D_{\rm joint}\ge\max(D_{\rm item},D_{\rm class}).
+\tag{F54}
+\label{laya:F54}
+\end{equation}
+
+% 2026-12-12-record-alignment.md
+\begin{equation}
+d_{ij}=f(q_i)+g(h_j)+b,\qquad d_{11}+d_{22}-d_{12}-d_{21}=0.
+\tag{F55}
+\label{laya:F55}
+\end{equation}
+
+% 2026-12-12-record-alignment.md
+\begin{equation}
+l_j=|B_2(q)\cap B_2(s_j)|,\qquad
+v_j=E(u(q))^\top E(u(s_j)).
+\tag{F56}
+\label{laya:F56}
+\end{equation}
+
+% 2026-12-12-record-alignment.md
+\begin{equation}
+z_J=(\mathbf1[T\cap M\ne\varnothing],\ \mathbf1[T\ne\varnothing\ \land\ T\cap M=\varnothing],\ \mathbf1[T=\varnothing]),\qquad x_J=[E(q,h),z_J].
+\tag{F57}
+\label{laya:F57}
+\end{equation}
+
+% 2026-12-12-record-counterfactual.md
+\begin{equation}
+P_c=\frac1n\sum_i H_{iBb}H_{iBc},\quad
+S_c=\frac1n\sum_i H_{iAb}H_{iAc},\quad
+J_c=\frac1n\sum_i H_{iAb}H_{iAc}H_{iBb}H_{iBc}.
+\tag{F58}
+\label{laya:F58}
+\end{equation}
+
+% 2026-12-12-record-counterfactual.md
+\begin{equation}
+z_{i,A,1}+z_{i,B,1}=1+t_i,\qquad
+\sum_i(z_{i,A,1}+z_{i,B,1})=n+\sum_i t_i.
+\tag{F59}
+\label{laya:F59}
+\end{equation}
+
+% 2026-12-12-independent-records.md
+\begin{equation}
+s_j^l=\frac{l_j}{1+l_j},\quad s_j^v=\frac{1+v_j}{2},\quad s_j^m=\frac{s_j^l+s_j^v}{2}.
+\tag{F60}
+\label{laya:F60}
+\end{equation}
+
+% 2026-12-12-independent-records.md
+\begin{equation}
+\hat t=\underset{t}{\operatorname{argmax}}_{\rm lexicographic}
+\big(N\,TP(t)+P\,TN(t),TN(t),t\big),\quad \hat b_j=\mathbf1[s_j\ge\hat t].
+\tag{F61}
+\label{laya:F61}
+\end{equation}
+
+% 2026-12-12-independent-records.md
+\begin{equation}
+N_{\rm both\ correct}(t)\le \sum_{i=1}^n \mathbf1[s_i^+>s_i^-].
+\tag{F62}
+\label{laya:F62}
+\end{equation}
+
+% 2026-12-12-context-residual.md
+\begin{equation}
+x_Q=E_1(q),\quad x_H=E_1(h),\quad x_J=E_2(q,h),\qquad
+x_D=U(E_2(q,h)-E_2(q,\epsilon)).
+\tag{F63}
+\label{laya:F63}
+\end{equation}
+
+% 2026-12-12-context-residual.md
+\begin{equation}
+x_I=U(E_2(q,h)-E_2(q,\epsilon)-E_2(\epsilon,h)+E_2(\epsilon,\epsilon)),\qquad
+x_{HI}=[x_H,x_I]/\sqrt2 .
+\tag{F64}
+\label{laya:F64}
+\end{equation}
+
+% 2026-12-12-context-residual.md
+\begin{equation}
+B_i=g_i+(1-g_i)\mathbf1[a_i^q=y_i],\qquad
+U_{\rm item}=\sum_i B_i,\qquad U_{\rm req}=\sum_r\prod_{i\in I_r} B_i.
+\tag{F65}
+\label{laya:F65}
+\end{equation}
+
+% 2026-12-12-sibling-relevance.md
+\begin{equation}
+\begin{aligned}
+g_i^{\rm point}&=\mathbf1[s_i\ge0],&
+g_i^{\rm top}&=\mathbf1[s_i=M_r],&
+g_i^{\rm capped}&=g_i^{\rm point}g_i^{\rm top},\\
+g_i^{\rm relative}&=\mathbf1[s_i>\bar s_r],&
+g_i^{\rm conservative}&=g_i^{\rm point}g_i^{\rm relative}.
+\end{aligned}
+\tag{F66}
+\label{laya:F66}
+\end{equation}
+
+% 2026-12-12-sibling-relevance.md
+\begin{equation}
+\sum_r m_r^{\rm capped}\le\sum_r m_r^{\rm top}=\sum_r\mathbf1[d_r=0],\qquad
+\sum_r m_r^{\rm relative}=\sum_r m_r^{\rm conservative}=0.
+\tag{F67}
+\label{laya:F67}
+\end{equation}
+
+% 2026-12-12-context-sources.md
+\begin{equation}
+\begin{aligned}
+\phi_C&=\tfrac12[T(OC)-T(O)+T(OCN)-T(ON)],\\
+\phi_N&=\tfrac12[T(ON)-T(O)+T(OCN)-T(OC)],\\
+\Delta_{CN}&=T(OCN)-T(OC)-T(ON)+T(O).
+\end{aligned}
+\tag{F68}
+\label{laya:F68}
+\end{equation}
+
+% 2026-12-12-context-sources.md
+\begin{equation}
+L_N=\sum_f\prod_{u=0}^1\prod_{v=0}^1
+\mathbf1\!\left[\hat a_{fuv}=
+\begin{cases}
+\mathrm{skip},&u=v,\\
+\mathrm{retrieve},&u\ne v .
+\end{cases}\right]
+\tag{F69}
+\label{laya:F69}
+\end{equation}
+
+% 2026-12-12-consumer-decisions.md
+\begin{equation}
+C=\frac{\sum_i v_i}{n},\qquad A=\frac{\sum_i v_i\,\mathbf1[\hat a_i=y_i]}{n},\qquad
+A_{\rm req}=\frac{1}{R}\sum_r\prod_{i\in I_r}v_i\,\mathbf1[\hat a_i=y_i].
+\tag{F70}
+\label{laya:F70}
+\end{equation}
+
+% 2026-12-12-consumer-decisions.md
+\begin{equation}
+B=\frac{\sum_{i:v_i=1}\sum_k(p_{ik}-\mathbf1[y_i=k])^2}{\sum_i v_i},\qquad
+L=-\frac{\sum_{i:v_i=1}\log(\max(p_{i,y_i},10^{-12}))}{\sum_i v_i}.
+\tag{F71}
+\label{laya:F71}
+\end{equation}
+
+% 2026-12-12-consumer-decisions.md
+\begin{equation}
+T_r=\sum_{i\in I_r}t_i,\qquad Q=\frac{n}{\sum_i t_i},\qquad
+H_b=b-\max_j M_j/2^{30},\quad b\in\{8,12\}.
+\tag{F72}
+\label{laya:F72}
+\end{equation}
+
+% 2026-12-12-decision-diagnostics.md
+\begin{equation}
+A_v=\frac1n\sum_i h_i(v),\quad \Delta_v=\frac{G_v-D_v}{n}=A_v-A_F,\quad
+P_v=\frac1n\sum_i\mathbf1[a_i(v)=a_i(F)].
+\tag{F73}
+\label{laya:F73}
+\end{equation}
+
+% 2026-12-12-decision-diagnostics.md
+\begin{equation}
+g(B,S)=\begin{cases}C&B=0\\K&B=1,\ S=1\\R&B=1,\ S=0\end{cases},
+\qquad g_N(u,z)=\begin{cases}C&u=\varnothing\\g(1,z_u)&u\ne\varnothing.\end{cases}
+\tag{F74}
+\label{laya:F74}
+\end{equation}
+
+% 2026-12-12-decision-diagnostics.md
+\begin{equation}
+U=\frac1n\sum_i\mathbf1[a_i^+\ne a_i^-],\quad
+J=\frac1n\sum_i\mathbf1[a_i^+=a_i^-=y_i],\quad
+E_j=A(\hat g_{j\leftarrow y_j})-A(\hat g).
+\tag{F75}
+\label{laya:F75}
+\end{equation}
+
+% 2026-12-12-decision-diagnostics-control.md
+\begin{equation}
+s(x,t)=\frac{|T(x)\cap T(t)|}{|T(x)\cup T(t)|},\quad
+M(x)=\arg\max_{j\in D}s(x,t_j),\quad
+\hat a(x)=\arg\max_a\sum_{j\in M(x)}\mathbf1[y_j=a].
+\tag{F76}
+\label{laya:F76}
+\end{equation}
+
+% 2026-12-12-decision-diagnostics-followup.md
+\begin{equation}
+\begin{aligned}
+C &= m^{-1}\sum_{i=1}^m \mathbf1[\hat u_{i0}\ne \hat u_{i1}],\\
+F &= m^{-1}\sum_{i=1}^m \mathbf1[\hat u_{i0}=0,\ \hat u_{i1}=1],\\
+I &= m^{-1}\sum_{i=1}^m \mathbf1[\hat u_{i0}=\hat u_{i1}=u_i].
+\end{aligned}
+\tag{F77}
+\label{laya:F77}
+\end{equation}

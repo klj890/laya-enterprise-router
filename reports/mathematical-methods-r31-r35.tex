@@ -1,0 +1,98 @@
+% UTF-8. Append to mathematical-methods-r30.tex under ctex + amsmath + amssymb.
+% R31, P1. Optimistic action-only lower bound, 2/4/8 task buckets.
+\begin{equation}
+\begin{aligned}
+D&=\max\left\{\sum_{b\in\{2,4,8\}}[\lceil0.8 n_b\rceil-c_b]_+,
+                 \lceil0.8N\rceil-\sum_b c_b\right\},\\
+G_{\min}&=[D-\lfloor 0.1N\rfloor]_+,\qquad N=\sum_b n_b .
+\end{aligned}\tag{F99}\label{laya:F99}
+\end{equation}
+
+% R31. E_r is the set of error types present in request r.
+\begin{equation}
+U(S)=\sum_r \mathbf{1}[E_r\subseteq S],\qquad
+\widehat y_{-f}(x)=\arg\max_{k}n_{-f}(x,k).
+\tag{F100}\label{laya:F100}
+\end{equation}
+
+% R32. A and B are sets of character 4-grams. The grouped folds are fixed.
+\begin{equation}
+J(A,B)=\frac{|A\cap B|}{|A\cup B|},\qquad
+L_{\rm OOF}=-\sum_i\frac{\log p_{-f(i)}(y_i\mid x_i)}{|R|\,|r_i|}.
+\tag{F101}\label{laya:F101}
+\end{equation}
+
+% R33, P3. Masked mean over non-padding positions of frozen run-3.
+\begin{equation}
+\begin{aligned}
+v(s)&=\frac{\sum_t m_t H_t(s)}{\sum_t m_t},\quad
+e(s)=\frac{v(s)}{\max(\|v(s)\|_2,10^{-12})},\\
+q&=e(x),\quad u=\mathbf{1}[h\ne\varnothing],\quad
+j=\begin{cases}e(h,x)&u=1,\\q&u=0,\end{cases}\\
+z_0&=[q;j;u],\qquad z_1=[q;j;u;q\odot j;|q-j|].
+\end{aligned}\tag{F102}\label{laya:F102}
+\end{equation}
+
+% Standardization is estimated on the training part of each fold.
+\begin{equation}
+\begin{aligned}
+\tilde z&=(z-\mu_{\rm tr})\oslash\max(\sigma_{\rm tr},10^{-4}),\\
+s&=W_2\,\mathrm{GELU}(W_1\tilde z+b_1)+b_2,\qquad
+p=\mathrm{softmax}(s_{1:3}),\quad a=\mathrm{sigmoid}(s_{4:8}).
+\end{aligned}\tag{F103}\label{laya:F103}
+\end{equation}
+
+% R33, P4. m_ik masks unknown/irrelevant auxiliary targets, lambda=1 for M2.
+\begin{equation}
+\begin{aligned}
+w_i&=\frac{1}{|R|\,|r_i|},\qquad K_i=\sum_{k=1}^{5}m_{ik},\\
+L&=\sum_i w_i\left[-\log p_{i,y_i}+
+\frac{\lambda}{\max(1,K_i)}
+\sum_{k=1}^{5}m_{ik}\mathrm{BCE}(a_{ik},t_{ik})\right],\\
+\widehat y_i^{M3}&=\begin{cases}
+\mathrm{clarify}&a_{i,2}\ge 0.5,\\
+\arg\max_k p_{ik}^{M2}&a_{i,2}<0.5.
+\end{cases}
+\end{aligned}\tag{F104}\label{laya:F104}
+\end{equation}
+
+% R34, P2. Order statistic of per-request elapsed seconds, not a sum of percentiles.
+\begin{equation}
+t_{b,r}^{95}=t_{b,r,(\lceil0.95n_b\rceil)},\qquad
+\rho=\max_{b,r}\frac{t_{b,r}^{95}}{B_b},\qquad
+Q_{b,r}=\frac{n_b}{\sum_i t_{b,r,i}}.
+\tag{F105}\label{laya:F105}
+\end{equation}
+
+% R33 and R35, P5. Ten equal-width confidence bins, p=1 in the last bin.
+\begin{equation}
+\begin{aligned}
+\mathrm{Brier}&=\sum_i w_i\sum_k(p_{ik}-\mathbf1[y_i=k])^2,\\
+\mathrm{ECE}&=\sum_{m=1}^{10}
+\left|\sum_{i\in B_m}w_i(\max_k p_{ik}-\mathbf1[\widehat y_i=y_i])\right|.
+\end{aligned}\tag{F106}\label{laya:F106}
+\end{equation}
+
+% R35. Joint resampling of complete families with replacement.
+\begin{equation}
+\begin{aligned}
+C_r(a)&=\prod_{i\in r}\mathbf1[\widehat y_i^{a}=y_i],\\
+\Delta_s^*(a,W)&=\frac{\sum_{f\in F_s^*}\sum_{r\in f}(C_r(a)-C_r(W))}
+{\sum_{f\in F_s^*}|f|},\\
+I_{0.95}&=[q_{0.025}(\Delta^*),q_{0.975}(\Delta^*)].
+\end{aligned}\tag{F107}\label{laya:F107}
+\end{equation}
+
+% R35. Post-hoc scale illustration only; task errors may be correlated.
+\begin{equation}
+P_{\rm iid}(\text{exact}\mid b)=p_b^b,\qquad
+p_{\rm iid}(\text{target}=0.8\mid b)=0.8^{1/b}.
+\tag{F108}\label{laya:F108}
+\end{equation}
+
+% R35. Post-hoc row-wise signed weight rounding for the two M0 matrices only.
+\begin{equation}
+s_i=\max(10^{-12},\max_j |W_{ij}|/127),\qquad
+\widetilde W_{ij}=s_i\,\mathrm{clip}(\mathrm{round}(W_{ij}/s_i),-127,127).
+\tag{F109}\label{laya:F109}
+\end{equation}

@@ -1,0 +1,334 @@
+{
+  "scope": "authored synthetic relevance development; supplied passage boundaries; no action or blind evaluation",
+  "crossed_training": {
+    "sha256": "4b160b07dfd127254f5380202663cd196d15d21d2c52192bd15263eac45249db",
+    "pairs": 72,
+    "families": 24
+  },
+  "crossed_development": {
+    "sha256": "261498d92630aee4c485479e8509bd87842d0a1afc1b4ddb0fd758042a938e09",
+    "pairs": 72,
+    "families": 24,
+    "pairs_by_source_action": {
+      "retrieve": 24,
+      "skip": 24,
+      "clarify": 24
+    }
+  },
+  "multipassage_development": {
+    "sha256": "8c3499b516e6e3293c84934d7fc146740beac12233d23fca25a709c8307781e8",
+    "requests": 8,
+    "task_passage_rows": 64
+  },
+  "prior_training_rows": 336,
+  "prior_training_sha256": "6fb112ebbe36fd08d4d2433852c10c78955f9199447fced1c7205f5b3ee70e2f",
+  "model_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+  "encoder_device": "mps:0",
+  "encoder_precision": "fp32",
+  "fit_device": "cpu",
+  "fit_precision": "fp64",
+  "ridge_penalty": 0.001,
+  "decision_threshold": 0.0,
+  "results": {
+    "prior_filter": {
+      "crossed": {
+        "pairs": 72,
+        "ranks_relevant_first": 67,
+        "ties": 0,
+        "relevant_kept": 72,
+        "irrelevant_dropped": 0,
+        "both_correct": 0
+      },
+      "by_source_action": {
+        "retrieve": {
+          "pairs": 24,
+          "ranks_relevant_first": 23,
+          "ties": 0,
+          "relevant_kept": 24,
+          "irrelevant_dropped": 0,
+          "both_correct": 0
+        },
+        "skip": {
+          "pairs": 24,
+          "ranks_relevant_first": 22,
+          "ties": 0,
+          "relevant_kept": 24,
+          "irrelevant_dropped": 0,
+          "both_correct": 0
+        },
+        "clarify": {
+          "pairs": 24,
+          "ranks_relevant_first": 22,
+          "ties": 0,
+          "relevant_kept": 24,
+          "irrelevant_dropped": 0,
+          "both_correct": 0
+        }
+      },
+      "multipassage": {
+        "requests": 8,
+        "tasks": 16,
+        "both_required_rank_above_distractors": 10,
+        "complete_request_ranking": 3,
+        "shared_passage_kept": 16,
+        "same_item_distractor_dropped": 0,
+        "exact_task_sets": 0,
+        "exact_request_sets": 0,
+        "relevant_kept": 32,
+        "irrelevant_dropped": 0
+      }
+    },
+    "crossed_interaction": {
+      "crossed": {
+        "pairs": 72,
+        "ranks_relevant_first": 69,
+        "ties": 0,
+        "relevant_kept": 62,
+        "irrelevant_dropped": 61,
+        "both_correct": 52
+      },
+      "by_source_action": {
+        "retrieve": {
+          "pairs": 24,
+          "ranks_relevant_first": 24,
+          "ties": 0,
+          "relevant_kept": 20,
+          "irrelevant_dropped": 18,
+          "both_correct": 14
+        },
+        "skip": {
+          "pairs": 24,
+          "ranks_relevant_first": 23,
+          "ties": 0,
+          "relevant_kept": 22,
+          "irrelevant_dropped": 21,
+          "both_correct": 19
+        },
+        "clarify": {
+          "pairs": 24,
+          "ranks_relevant_first": 22,
+          "ties": 0,
+          "relevant_kept": 20,
+          "irrelevant_dropped": 22,
+          "both_correct": 19
+        }
+      },
+      "multipassage": {
+        "requests": 8,
+        "tasks": 16,
+        "both_required_rank_above_distractors": 12,
+        "complete_request_ranking": 4,
+        "shared_passage_kept": 4,
+        "same_item_distractor_dropped": 16,
+        "exact_task_sets": 2,
+        "exact_request_sets": 0,
+        "relevant_kept": 10,
+        "irrelevant_dropped": 32
+      }
+    },
+    "crossed_joint": {
+      "crossed": {
+        "pairs": 72,
+        "ranks_relevant_first": 67,
+        "ties": 0,
+        "relevant_kept": 64,
+        "irrelevant_dropped": 63,
+        "both_correct": 56
+      },
+      "by_source_action": {
+        "retrieve": {
+          "pairs": 24,
+          "ranks_relevant_first": 22,
+          "ties": 0,
+          "relevant_kept": 19,
+          "irrelevant_dropped": 23,
+          "both_correct": 18
+        },
+        "skip": {
+          "pairs": 24,
+          "ranks_relevant_first": 23,
+          "ties": 0,
+          "relevant_kept": 23,
+          "irrelevant_dropped": 20,
+          "both_correct": 20
+        },
+        "clarify": {
+          "pairs": 24,
+          "ranks_relevant_first": 22,
+          "ties": 0,
+          "relevant_kept": 22,
+          "irrelevant_dropped": 20,
+          "both_correct": 18
+        }
+      },
+      "multipassage": {
+        "requests": 8,
+        "tasks": 16,
+        "both_required_rank_above_distractors": 3,
+        "complete_request_ranking": 1,
+        "shared_passage_kept": 13,
+        "same_item_distractor_dropped": 5,
+        "exact_task_sets": 0,
+        "exact_request_sets": 0,
+        "relevant_kept": 29,
+        "irrelevant_dropped": 8
+      }
+    },
+    "task_only": {
+      "crossed": {
+        "pairs": 72,
+        "ranks_relevant_first": 0,
+        "ties": 72,
+        "relevant_kept": 72,
+        "irrelevant_dropped": 0,
+        "both_correct": 0
+      },
+      "by_source_action": {
+        "retrieve": {
+          "pairs": 24,
+          "ranks_relevant_first": 0,
+          "ties": 24,
+          "relevant_kept": 24,
+          "irrelevant_dropped": 0,
+          "both_correct": 0
+        },
+        "skip": {
+          "pairs": 24,
+          "ranks_relevant_first": 0,
+          "ties": 24,
+          "relevant_kept": 24,
+          "irrelevant_dropped": 0,
+          "both_correct": 0
+        },
+        "clarify": {
+          "pairs": 24,
+          "ranks_relevant_first": 0,
+          "ties": 24,
+          "relevant_kept": 24,
+          "irrelevant_dropped": 0,
+          "both_correct": 0
+        }
+      },
+      "multipassage": {
+        "requests": 8,
+        "tasks": 16,
+        "both_required_rank_above_distractors": 0,
+        "complete_request_ranking": 0,
+        "shared_passage_kept": 16,
+        "same_item_distractor_dropped": 0,
+        "exact_task_sets": 0,
+        "exact_request_sets": 0,
+        "relevant_kept": 32,
+        "irrelevant_dropped": 0
+      }
+    },
+    "passage_only": {
+      "crossed": {
+        "pairs": 72,
+        "ranks_relevant_first": 32,
+        "ties": 0,
+        "relevant_kept": 24,
+        "irrelevant_dropped": 48,
+        "both_correct": 16
+      },
+      "by_source_action": {
+        "retrieve": {
+          "pairs": 24,
+          "ranks_relevant_first": 10,
+          "ties": 0,
+          "relevant_kept": 7,
+          "irrelevant_dropped": 17,
+          "both_correct": 4
+        },
+        "skip": {
+          "pairs": 24,
+          "ranks_relevant_first": 11,
+          "ties": 0,
+          "relevant_kept": 9,
+          "irrelevant_dropped": 15,
+          "both_correct": 7
+        },
+        "clarify": {
+          "pairs": 24,
+          "ranks_relevant_first": 11,
+          "ties": 0,
+          "relevant_kept": 8,
+          "irrelevant_dropped": 16,
+          "both_correct": 5
+        }
+      },
+      "multipassage": {
+        "requests": 8,
+        "tasks": 16,
+        "both_required_rank_above_distractors": 4,
+        "complete_request_ranking": 0,
+        "shared_passage_kept": 4,
+        "same_item_distractor_dropped": 14,
+        "exact_task_sets": 0,
+        "exact_request_sets": 0,
+        "relevant_kept": 7,
+        "irrelevant_dropped": 27
+      }
+    },
+    "embedding_cosine_ranking": {
+      "crossed": {
+        "pairs": 72,
+        "ranks_relevant_first": 71,
+        "ties": 0
+      },
+      "by_source_action": {
+        "retrieve": {
+          "pairs": 24,
+          "ranks_relevant_first": 24,
+          "ties": 0
+        },
+        "skip": {
+          "pairs": 24,
+          "ranks_relevant_first": 24,
+          "ties": 0
+        },
+        "clarify": {
+          "pairs": 24,
+          "ranks_relevant_first": 23,
+          "ties": 0
+        }
+      },
+      "multipassage": {
+        "requests": 8,
+        "tasks": 16,
+        "both_required_rank_above_distractors": 11,
+        "complete_request_ranking": 3
+      }
+    },
+    "literal_bigram_ranking": {
+      "crossed": {
+        "pairs": 72,
+        "ranks_relevant_first": 71,
+        "ties": 0
+      },
+      "by_source_action": {
+        "retrieve": {
+          "pairs": 24,
+          "ranks_relevant_first": 24,
+          "ties": 0
+        },
+        "skip": {
+          "pairs": 24,
+          "ranks_relevant_first": 24,
+          "ties": 0
+        },
+        "clarify": {
+          "pairs": 24,
+          "ranks_relevant_first": 23,
+          "ties": 0
+        }
+      },
+      "multipassage": {
+        "requests": 8,
+        "tasks": 16,
+        "both_required_rank_above_distractors": 5,
+        "complete_request_ranking": 2
+      }
+    }
+  }
+}

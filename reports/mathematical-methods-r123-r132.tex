@@ -1,0 +1,86 @@
+% R123--132. Requires amsmath and amssymb. F205, F213, F216 and F226 reused.
+\begin{equation}
+ N_{\rm fit}=6624+48\cdot2\cdot32=9696,\quad
+ N_{\rm primary}=3\cdot8\cdot9\cdot32=6912,\quad N_{\rm arms}=2+3\cdot2\cdot3=20 .
+ \tag{F229}\label{laya:F229}
+\end{equation}
+% Text-only span proposal. B is a set of distinct, nonoverlapping matches
+% returned by SequenceMatcher on each normalized query fragment and line.
+\begin{equation}
+ j_e=\arg\max_{j\in\mathcal E}\sum_{b\in B(q,s_j),\;|b|\ge2}|b|,\qquad
+ (u,v)=\operatorname{TopTwo}_{|b|} B(q,s_{j_e}).
+ \tag{F230}\label{laya:F230}
+\end{equation}
+% If only one span of at least five characters exists, split at its rounded-up midpoint.
+% Without matched spans, try the longest nonempty query fragments of length at least 2.
+\begin{equation}
+ L(u,s)=\frac{\mathrm{LCSstr}(u,s)}{\max(1,|u|)},\quad
+ x_j=L(u,s_j),\quad y_j=L(v,s_j).
+ \tag{F231}\label{laya:F231}
+\end{equation}
+% LCSstr refers to a contiguous substring, not a subsequence.
+\begin{equation}
+ I_j^{\rm split}={\bf1}[x_j=1,\ y_j\ge .66],\qquad
+ I_j^{\rm joint}={\bf1}[x_j y_j\ge .94],\quad
+ j^*=\max(\{j>j_e:j\in\mathcal U,\ I_j=1\}\cup\{0\}).
+ \tag{F232}\label{laya:F232}
+\end{equation}
+% The correction is gated on a detected change, even if no change is selected.
+\begin{equation}
+ b=\log\max(p_{122},10^{-3}),\quad z=[b,e_{40},d_{16}],\quad
+ \tilde z=\mathrm{clip}((z-\mu)/\max(\sigma,.05),-5,5),\quad
+ s=b+g W_2\mathrm{GELU}(W_1\tilde z+c_1)+g c_2 .
+ \tag{F233}\label{laya:F233}
+\end{equation}
+\begin{equation}
+ \hat p=\begin{cases}p_{122}& g=0,\\ \mathrm{softmax}(s)& g=1,\end{cases}
+ \qquad P=32(60+1)+4(32+1)=2084 .
+ \tag{F234}\label{laya:F234}
+\end{equation}
+% Each update uses 8 x 32 aligned states plus 552 anchors.
+\begin{equation}
+ \mathcal L_{\rm pair}=\mathcal L_{\rm ce}^{808}
+ +\frac{.25}{48}\sum_{(i,j)\in F}\log(1+\exp(2-(s_i-s_j)^\top(e_{y_i}-e_{y_j})))
+ +\frac{.25}{32}\sum_{(i,j)\in H}\|\mathrm{softmax}(s_i)-\mathrm{softmax}(s_j)\|_2^2 .
+ \tag{F235}\label{laya:F235}
+\end{equation}
+% Pair endpoints: R,D for withdrawal; D,R for restoration.
+\begin{equation}
+ Z_{fm}=\tfrac12\bigl({\bf1}[(a_{f0},a_{f1})=(R,D)]+
+ {\bf1}[(a_{f2},a_{f3})=(D,R)]\bigr),\quad
+ \hat\Delta=216^{-1}\sum_f(Z_{f,\rm joint}-Z_{f,\rm R122}).
+ \tag{F236}\label{laya:F236}
+\end{equation}
+% Cluster resampling in 24 cells with 9 families each. Sign flips as in F213.
+\begin{equation}
+ d_{cj}=Z_{cj,\rm joint}-Z_{cj,\rm R122},\qquad
+ \bar d^*=\frac1{216}\sum_{c=1}^{24}\sum_{j=1}^9 d_{c,J_{cj}},
+ \qquad J_{cj}\sim\mathrm{Unif}\{1,\ldots,9\}.
+ \tag{F237}\label{laya:F237}
+\end{equation}
+\begin{equation}
+ A_{\rm whole}=\frac1M\sum_{r=1}^M\prod_{i=1}^8{\bf1}[a_{ri}=y_{ri}],
+ \quad M\in\{96,216\},\qquad
+ F_T=\frac1{6480}\sum_{i=1}^{6912}{\bf1}[a_i=T,\ y_i\ne T].
+ \tag{F238}\label{laya:F238}
+\end{equation}
+% Post hoc exclusion and source intervention. K=searchable, P=private, G=given.
+\begin{equation}
+ A_{\rm excl}=\frac{\sum_{i\notin U}{\bf1}[a_i=y_i]}{6912-216},\quad
+ B_{KP}=\frac{\sum_f{\bf1}[a_{fK}=R,\ a_{fP}=C]}{216},\qquad
+ B_{KPG}=\frac{\sum_f{\bf1}[(a_{fK},a_{fP},a_{fG})=(R,C,D)]}{216}.
+ \tag{F239}\label{laya:F239}
+\end{equation}
+% F240. Fixed last-question-only classifiers. Conditions from the history may vary.
+\begin{equation}
+ \max_{g:\mathcal Q\to\{R,S,C\}}\frac{\sum_i{\bf1}[g(q_i)=y_i]}{N}
+ =\frac{\sum_q\max_y n(q,y)}{N}=\frac{3672}{6696}.
+ \tag{F240}\label{laya:F240}
+\end{equation}
+% F241. The original route metrics, not an end-to-end service estimate.
+\begin{equation}
+ \mathrm{Recall}_R=\frac{\sum_i{\bf1}[y_i=R,\hat a_i=R]}{\sum_i{\bf1}[y_i=R]},
+ \quad
+ \mathrm{FPR}_R=\frac{\sum_i{\bf1}[y_i\ne R,\hat a_i=R]}{\sum_i{\bf1}[y_i\ne R]}.
+ \tag{F241}\label{laya:F241}
+\end{equation}

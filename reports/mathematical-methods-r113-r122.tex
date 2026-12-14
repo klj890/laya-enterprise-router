@@ -1,0 +1,83 @@
+% R113--122. amsmath and amssymb. Reuse F205, F208--209, F213, F216.
+% Shared design, 8 training panels per step and 320 anchor rows.
+\begin{equation}
+ N_{\rm fit}=3840+48\cdot2\cdot29=6624,\quad
+ N_{\rm eval}=3\cdot8\cdot6\cdot29=4176,\quad
+ N_{\rm steps}=12\cdot 12=144 .
+ \tag{F217}\label{laya:F217}
+\end{equation}
+% N_j counts occurrences in normalized text, G_j is the multiset of j-grams.
+\begin{equation}
+ c_j(q,s)=\frac{\sum_{g\in G_j(q)}{\bf1}[g\subset s]}{\max(1,|G_j(q)|)},
+ \quad b(q,s)=\min(1,\mathrm{LCSstr}(q,s)/8),\quad
+ S(q,s)=0.2c_1+c_2+c_3+b .
+ \tag{F218}\label{laya:F218}
+\end{equation}
+% LCSstr is the longest common contiguous substring. Blanks are normalized away.
+% f is the focus (question or explicit selection), e the chosen candidate evidence.
+\begin{equation}
+ r_j=\max\{b(f,s_j),b(e,s_j)\},\quad
+ I_j={\bf1}\{r_j\ge .375\lor
+ [r_j\ge .25\land\max(c_2(f,s_j),c_2(e,s_j))\ge .10]\lor D_j\}.
+ \tag{F219}\label{laya:F219}
+\end{equation}
+% Among eligible changes following e, D_j is an explicit deictic phrase.
+% Rule-specific filtering and the independent selection state are defined in r115_events.py.
+\begin{equation}
+ j^*=\max(\{j>j_e:I_j=1,\ j\in\mathcal U\}\cup\{0\}),
+ \quad v\in\{-1,0,1\}\quad\text{(revoked, unknown, active)} .
+ \tag{F220}\label{laya:F220}
+\end{equation}
+% Baseline four-way probability p. Tail hashes as in F210 with 128 buckets.
+\begin{equation}
+ l=\log\max(p,10^{-4}),\quad
+ x=[l,z_{77},z_{\rm extra}],\quad
+ u=\operatorname{clip}\left((x-\mu)/\max(\sigma,.05),-5,5\right).
+ \tag{F221}\label{laya:F221}
+\end{equation}
+% 0, 128, 40 or 133 additional features. The last uses 2 blocks of 64 sums,
+% 3 pairwise inner products and two norms, with fixed unit embedding vectors.
+\begin{equation}
+ s=l+W_2\,\mathrm{GELU}(W_1u+b_1)+b_2,\quad
+ \hat p=\operatorname{softmax}(s),\qquad
+ P(d)=32(d+1)+4(32+1).
+ \tag{F222}\label{laya:F222}
+\end{equation}
+\begin{equation}
+ \mathcal L_{\rm ce}=-\frac1{552}\sum_i\log\hat p_{i,y_i},\quad
+ \mathcal L_{\rm dir}=\frac1{64}\sum_{(i,j)\in F}
+ \log(1+\exp(2-(s_i-s_j)^\top(e_{y_i}-e_{y_j}))) .
+ \tag{F223}\label{laya:F223}
+\end{equation}
+\begin{equation}
+ \mathcal L_{\rm same}=\frac1{48}\sum_{(i,j)\in H}
+ \|\hat p_i-\hat p_j\|_2^2,\quad
+ \mathcal L=\mathcal L_{\rm ce}+\alpha\mathcal L_{\rm dir}+\beta\mathcal L_{\rm same},
+ \quad(\alpha,\beta)\in\{(0,0),(.35,0),(.35,.5)\}.
+ \tag{F224}\label{laya:F224}
+\end{equation}
+% Each of three groups requires all constituent execution actions to be correct.
+\begin{equation}
+ C_{fm}=\frac13\sum_{G\in\{M,O,V\}}\prod_{j\in G}{\bf1}[\hat e_{fjm}=y_{fj}],
+ \qquad C_m=\frac1{144}\sum_{f=1}^{144}C_{fm}.
+ \tag{F225}\label{laya:F225}
+\end{equation}
+% One predeclared comparison, signs as in F213. Resample six families in each of 24 cells.
+\begin{equation}
+ d_f=C_{f,\rm event}-C_{f,\rm R92},\quad
+ \hat\Delta=\bar d,\quad
+ I_{95}=[Q_{.025}(\bar d^*),Q_{.975}(\bar d^*)],\qquad
+ n_{.05}=\lceil(1.96+.842)^2 s_d^2/.05^2\rceil .
+ \tag{F226}\label{laya:F226}
+\end{equation}
+\begin{equation}
+ F_T=\frac{\sum_i{\bf1}[y_i\ne T,\hat e_i=T]}{4176-432},
+ \quad A_8=\frac1{96}\sum_{r=1}^{96}\prod_{j=1}^8{\bf1}[\hat e_{rj}=y_{rj}].
+ \tag{F227}\label{laya:F227}
+\end{equation}
+% Post hoc intervention: keep wording fixed and swap only the subject in the update.
+\begin{equation}
+ B=\frac1{144}\sum_f{\bf1}[\hat e_{f,a}=y_{f,a},\hat e_{f,b}=y_{f,b}],
+ \quad J=\frac1{144}\sum_f{\bf1}[\hat e_{f,a}=\hat e_{f,b}],\quad B\le1-J .
+ \tag{F228}\label{laya:F228}
+\end{equation}

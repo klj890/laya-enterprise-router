@@ -1,0 +1,42 @@
+{
+  "partition": "validation",
+  "purpose": "Frozen post-training blinded evaluation only",
+  "source_version": "r32-validation-v1",
+  "provenance": {
+    "source": "AI-authored Chinese synthetic enterprise scenarios",
+    "generator": "scripts/r32_validation.py",
+    "generator_sha256": "cdfde4065daabf57c67100a212c0ef1549467d889bc1bd9a7ff156c5660c7360",
+    "annotation_reference": "docs/real-enterprise-data-annotation-spec.md",
+    "human_review": false,
+    "training_records_used_for_authoring": false,
+    "generation_seed": 3256301,
+    "deployment_or_customer_data": false
+  },
+  "data": {
+    "file": "requests.jsonl",
+    "sha256": "894dbd5ac2b02ddd44163e349d563ce0198f476ae46024148ad33e0369a9e655",
+    "octets": 867432
+  },
+  "qc": {
+    "families": 180,
+    "requests": 810,
+    "tasks": 1800,
+    "families_by_task_count": {
+      "1": 90,
+      "2": 30,
+      "4": 30,
+      "8": 30
+    },
+    "requests_by_task_count": {
+      "1": 540,
+      "2": 90,
+      "4": 90,
+      "8": 90
+    },
+    "domain_count": 4,
+    "short_stratum_count": 6,
+    "duplicate_requests": 0,
+    "max_history_characters": 67,
+    "max_task_characters": 43
+  }
+}

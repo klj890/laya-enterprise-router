@@ -59,12 +59,12 @@
   ],
   "research_report": "reports/research-report-2026-12-12.md",
   "research_log": "reports/experiment-log.md",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "research_outcome": "synthetic_development_no_deployment",
-  "research_status": "synthetic_development_single_gpu_study_complete",
-  "latest_development_report": "reports/consumer-decisions-2026-12-12.md",
+  "research_status": "paused_after_round_162_review_complete",
+  "latest_development_report": "reports/r153-r162-positive.md",
   "mathematical_methods": "reports/mathematical-methods.md",
-  "equation_source": "reports/mathematical-methods-r24.tex",
+  "equation_source": "reports/mathematical-methods-r30.tex",
   "equation_supplements": [
     "docs/plans/2026-12-12-clarification-contrasts.md",
     "docs/plans/2026-12-12-clarification-ranking.md",
@@ -81,13 +81,45 @@
     "docs/plans/2026-12-12-context-residual.md",
     "docs/plans/2026-12-12-sibling-relevance.md",
     "docs/plans/2026-12-12-context-sources.md",
-    "docs/plans/2026-12-12-consumer-decisions.md"
+    "docs/plans/2026-12-12-consumer-decisions.md",
+    "docs/plans/2026-12-12-decision-diagnostics.md",
+    "docs/plans/2026-12-12-decision-diagnostics-control.md",
+    "docs/plans/2026-12-12-decision-diagnostics-followup.md",
+    "docs/plans/2026-12-12-object-isolation.md",
+    "docs/plans/2026-12-12-object-isolation-ranking.md",
+    "docs/plans/2026-12-12-context-applicability.md",
+    "docs/plans/2026-12-12-context-applicability-followup.md",
+    "docs/plans/2026-12-12-context-applicability-erratum.md",
+    "docs/plans/2026-12-12-factor-readouts.md",
+    "docs/plans/2026-12-12-factor-readouts-followup.md",
+    "docs/plans/2026-12-12-weight-language.md",
+    "docs/plans/2026-12-12-semantic-recovery.md",
+    "docs/plans/2026-12-12-semantic-recovery-followup.md",
+    "docs/plans/2026-12-12-accuracy-latency.md",
+    "reports/mathematical-methods-r31-r35.tex",
+    "reports/mathematical-methods-r36.tex",
+    "reports/mathematical-methods-r37.tex",
+    "reports/mathematical-methods-r38-r40.tex",
+    "reports/mathematical-methods-r41-r46-plan.tex",
+    "reports/mathematical-methods-r41-r46-observed.tex",
+    "reports/mathematical-methods-r47-r52.tex",
+    "reports/mathematical-methods-r53-r62.tex",
+    "reports/mathematical-methods-r63-r72.tex",
+    "reports/mathematical-methods-r73-r82.tex",
+    "reports/mathematical-methods-r83-r92.tex",
+    "reports/mathematical-methods-r93-r102.tex",
+    "reports/mathematical-methods-r103-r112.tex",
+    "reports/mathematical-methods-r113-r122.tex",
+    "reports/mathematical-methods-r123-r132.tex",
+    "reports/mathematical-methods-r133-r142.tex",
+    "reports/mathematical-methods-r143-r152.tex",
+    "reports/mathematical-methods-r153-r162.tex"
   ],
   "research_notebook": "reports/experiment-log.md",
-  "latest_replay": "reports/evidence/consumer-decisions-2026-12-12/comparison.json",
-  "latest_development_checks": "reports/evidence/consumer-decisions-2026-12-12/checks.json",
+  "latest_replay": "reports/evidence/r162/review.json",
+  "latest_development_checks": "reports/evidence/r162/checks.json",
   "clarification_only_ceiling": "reports/evidence/clarification-ceiling-2026-12-12.json",
-  "next_research_step": "Keep contrast families and rewrites out of training. Obtain independent reviewed evidence for reference resolution and document sufficiency before any new fit or release.",
+  "next_research_step": "R163–172 proposed. Evaluate matched training pairs and correct action boundaries. Review at R172.",
   "deployment_ready": false,
   "default_checkpoint": "checkpoints/run-3",
   "candidate_router": {
@@ -101,8 +133,578 @@
     "training_ready": false
   },
   "paper_evidence": "reports/paper-evidence-2026-12-12.md",
-  "latest_development_tables": "reports/consumer-decisions-tables-2026-12-12.md",
+  "latest_development_tables": "reports/r162-tables.md",
   "research_closeout": "reports/research-closeout-2026-12-12.md",
-  "latest_cloud_run": "reports/evidence/consumer-decisions-2026-12-12/stopped.json",
-  "latest_experiment_procedure": "reports/consumer-decisions-procedure-2026-12-12.md"
+  "latest_cloud_run": "reports/evidence/r52/stopped.json",
+  "latest_experiment_procedure": "reports/r153-r162-reproduction.md",
+  "algorithm_data_performance": "reports/algorithm-data-performance-2026-12-12.md",
+  "latest_research_plan": "docs/plans/r153-r162-positive.md",
+  "accuracy_latency_study": {
+    "synthetic": true,
+    "training_requests_added": 1980,
+    "validation_requests_added": 810,
+    "selected_with_training_folds": "M0",
+    "short_correct": [
+      442,
+      540
+    ],
+    "long_exact": [
+      139,
+      270
+    ],
+    "production_ready": false,
+    "confirmation_lock": "reports/evidence/r35-confirmation/lock.json",
+    "audit": "reports/evidence/r35-confirmation/audit.json",
+    "hardware": "Apple M3 Pro MPS, no dedicated GPU acceptance",
+    "evidence_manifest": "reports/evidence/r31-r35-manifest.json"
+  },
+  "history_transfer_study": {
+    "round": 36,
+    "synthetic": true,
+    "training_requests_replaced": 324,
+    "validation_requests": 198,
+    "validation_families": 66,
+    "primary_criteria": {
+      "switch": true,
+      "keep": false,
+      "exact": true,
+      "fixed": true
+    },
+    "all_latency_budgets_met": {
+      "A42": true,
+      "B42": false
+    },
+    "production_ready": false,
+    "confirmation_lock": "reports/evidence/r36/lock.json",
+    "audit": "reports/evidence/r36/audit.json",
+    "evidence_manifest": "reports/evidence/r36/manifest.json"
+  },
+  "paired_training_study": {
+    "round": 37,
+    "synthetic": true,
+    "training_requests": 4076,
+    "training_pairs": 1044,
+    "validation_requests": 240,
+    "validation_families": 80,
+    "primary_criteria": {
+      "keep": false,
+      "multi_keep": false,
+      "exact": false,
+      "switch": true,
+      "risa": true
+    },
+    "latency_budgets_met": {
+      "C42": true,
+      "J42": true
+    },
+    "production_ready": false,
+    "confirmation_lock": "reports/evidence/r37/lock.json",
+    "audit": "reports/evidence/r37/audit.json",
+    "evidence_manifest": "reports/evidence/r37/manifest.json"
+  },
+  "latest_retrospective": "reports/r01-r40-retrospective.md",
+  "evidence_selection_study": {
+    "rounds": [
+      38,
+      39,
+      40
+    ],
+    "synthetic": true,
+    "new_validation_families": 64,
+    "new_atomic_tasks": 512,
+    "final_directional_criteria": {
+      "exact": true,
+      "item": true,
+      "clarify": true,
+      "mis_skip": true,
+      "latency": true
+    },
+    "production_ready": false,
+    "confirmation_lock": "reports/evidence/r40/lock.json",
+    "audit": "reports/evidence/r38-r40-audit.json",
+    "evidence_manifest": "reports/evidence/r38-r40-manifest.json"
+  },
+  "rule_validity_study": {
+    "status": "complete_not_promoted",
+    "rounds": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "plan": "docs/plans/r41-r46-rule-validity.md",
+    "equations": "reports/mathematical-methods-r41-r46-plan.tex",
+    "power_scenarios": "docs/plans/r41-r46-power.json",
+    "power_calculator": "scripts/plan_rule_validity.py",
+    "synthetic": true,
+    "independent_human_reviews": 0,
+    "primary_seed": 42,
+    "primary_control": 243,
+    "primary_candidate": 250,
+    "primary_n": 512,
+    "delta_ci": [
+      -0.015625,
+      0.04296875
+    ],
+    "p_conditional": 0.4426260049464714,
+    "shared_templates": true,
+    "system_eight_correct": 0,
+    "system_eight_n": 128,
+    "production_ready": false,
+    "confirmation_lock": "reports/evidence/r46/lock.json",
+    "timing": "reports/r46-timing-tables.md",
+    "audit": "reports/evidence/r46/quality-audit.json",
+    "evidence_manifest": "reports/evidence/r41-r46-manifest.json"
+  },
+  "dual_laya_study": {
+    "status": "complete_not_promoted",
+    "rounds": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "synthetic": true,
+    "independent_human_reviews": 0,
+    "ai_rechecked_items": 1280,
+    "default_version": "0.3.21",
+    "isolated_version": "0.6.0",
+    "same_checkpoint_action_changes": 0,
+    "primary_seed": 42,
+    "primary_control": 51,
+    "primary_candidate": 29,
+    "primary_n": 128,
+    "delta_ci": [
+      -0.265625,
+      -0.078125
+    ],
+    "p_conditional": 0.0009406740282429382,
+    "eight_item_correct": {
+      "B": 297,
+      "V": 346,
+      "BV": 346,
+      "n": 512
+    },
+    "eight_exact": {
+      "B": 0,
+      "V": 0,
+      "BV": 0,
+      "n": 64
+    },
+    "production_ready": false,
+    "confirmation_lock": "reports/evidence/r52/lock.json",
+    "audit": "reports/evidence/r52/audit.json",
+    "timing": "reports/evidence/r52/latency.json",
+    "evidence_manifest": "reports/evidence/r47-r52-manifest.json"
+  },
+  "review_cadence": {
+    "start_round": 53,
+    "interval_rounds": 10,
+    "last_review": 162,
+    "next_review": 172,
+    "review": "reports/r01-r162-review.md",
+    "history": [
+      "reports/r01-r62-review.md",
+      "reports/r01-r72-review.md",
+      "reports/r01-r82-review.md",
+      "reports/r01-r92-review.md",
+      "reports/r01-r102-review.md",
+      "reports/r01-r112-review.md",
+      "reports/r01-r122-review.md",
+      "reports/r01-r132-review.md",
+      "reports/r01-r142-review.md",
+      "reports/r01-r152-review.md",
+      "reports/r01-r162-review.md"
+    ]
+  },
+  "evidence_cycle": {
+    "status": "complete_not_promoted",
+    "rounds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "synthetic": true,
+    "independent_human_reviews": 0,
+    "ai_rechecked_items": 192,
+    "primary_seed": 42,
+    "control": "B-42",
+    "candidate": "plus-8-42",
+    "primary_control": 7,
+    "primary_candidate": 26,
+    "primary_n": 96,
+    "delta_ci": [
+      0.10416666666666667,
+      0.2916666666666667
+    ],
+    "p_conditional": 0.00015652179718017578,
+    "primary_met": true,
+    "guardrails_met": false,
+    "eight_item_correct": {
+      "control": 434,
+      "candidate": 559,
+      "n": 768
+    },
+    "eight_exact": {
+      "control": 0,
+      "candidate": 5,
+      "n": 96
+    },
+    "posthoc_index_wrong_skip": {
+      "control": 5,
+      "candidate": 81,
+      "n": 96
+    },
+    "production_ready": false,
+    "cloud_used": false,
+    "confirmation_lock": "reports/evidence/r62/lock.json",
+    "audit": "reports/evidence/r62/audit.json",
+    "timing": "reports/evidence/r62/latency.json",
+    "evidence_manifest": "reports/evidence/r53-r62-manifest.json"
+  },
+  "assertion_cycle": {
+    "status": "complete_not_promoted",
+    "rounds": [
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "synthetic": true,
+    "independent_human_reviews": 0,
+    "ai_rechecked_items": 384,
+    "primary_seed": 42,
+    "control": "old-42",
+    "candidate": "new-111-0-8-42",
+    "primary_control": 1,
+    "primary_candidate": 2,
+    "primary_n": 96,
+    "delta_ci": [
+      -0.020833333333333332,
+      0.041666666666666664
+    ],
+    "p_conditional": 1,
+    "primary_met": false,
+    "guardrails_met": false,
+    "eight_item_correct": {
+      "control": 559,
+      "candidate": 552,
+      "n": 768
+    },
+    "eight_exact": {
+      "control": 5,
+      "candidate": 6,
+      "n": 96
+    },
+    "posthoc_time_cue": "reports/evidence/r72/cue.json",
+    "production_ready": false,
+    "cloud_used": false,
+    "confirmation_lock": "reports/evidence/r72/lock.json",
+    "audit": "reports/evidence/r72/audit.json",
+    "timing": "reports/evidence/r72/latency.json",
+    "evidence_manifest": "reports/evidence/r63-r72-manifest.json"
+  },
+  "cross_cycle": {
+    "status": "complete_not_promoted",
+    "rounds": [
+      73,
+      82
+    ],
+    "synthetic": true,
+    "independent_human_reviews": 0,
+    "production_ready": false,
+    "cloud_used": false,
+    "device": "Apple M3 Pro MPS float32, CPU heads",
+    "models": 54,
+    "main_predictions": 512136,
+    "posthoc_predictions": 99072,
+    "primary_families": 48,
+    "primary_A": [
+      0,
+      22
+    ],
+    "primary_B": [
+      1,
+      6
+    ],
+    "joint_p": 0.0625,
+    "old_eight_correct": [
+      552,
+      467
+    ],
+    "old_eight_items": 768,
+    "posthoc_id": "reports/evidence/r82/id.json",
+    "channels": "reports/evidence/r82/channels.json",
+    "confirmation_lock": "reports/evidence/r82/lock.json",
+    "audit": "reports/evidence/r82/replay.json",
+    "timing": "reports/evidence/r82/latency.json",
+    "evidence_manifest": "reports/evidence/r73-r82-manifest.json"
+  },
+  "role_cycle": {
+    "status": "complete_not_promoted",
+    "rounds": [
+      83,
+      92
+    ],
+    "synthetic": true,
+    "independent_human_reviews": 0,
+    "production_ready": false,
+    "cloud_used": false,
+    "device": "Apple M3 Pro MPS float32, CPU heads",
+    "trained": 36,
+    "paths": 45,
+    "posthoc_retrained": 3,
+    "main_predictions": 665820,
+    "posthoc_predictions": 30912,
+    "primary_families": 64,
+    "primary_A": [
+      0,
+      5
+    ],
+    "primary_B": [
+      13,
+      17
+    ],
+    "joint_p": 0.5412561893463135,
+    "old_eight_correct": [
+      467,
+      484
+    ],
+    "old_eight_items": 768,
+    "posthoc_lexical": "reports/evidence/r92/lex.json",
+    "confirmation_lock": "reports/evidence/r92/lock.json",
+    "audit": "reports/evidence/r92/audit.json",
+    "timing": "reports/evidence/r92/latency.json",
+    "evidence_manifest": "reports/evidence/r83-r92-manifest.json"
+  },
+  "natural_cycle": {
+    "status": "complete_not_promoted",
+    "rounds": [
+      93,
+      102
+    ],
+    "synthetic": true,
+    "independent_human_reviews": 0,
+    "production_ready": false,
+    "cloud_used": false,
+    "device": "Apple M3 Pro MPS float32, CPU heads",
+    "trained": 48,
+    "paths": 51,
+    "main_predictions": 1023876,
+    "posthoc_predictions": 81600,
+    "primary_families": 80,
+    "primary_A": [
+      21,
+      6
+    ],
+    "primary_B": [
+      31,
+      78
+    ],
+    "joint_improvement": false,
+    "old_eight_correct": [
+      484,
+      409
+    ],
+    "old_eight_items": 768,
+    "posthoc_collision": "reports/evidence/r102/collision.json",
+    "confirmation_lock": "reports/evidence/r102/lock.json",
+    "audit": "reports/evidence/r102/audit.json",
+    "timing": "reports/evidence/r102/latency.json",
+    "evidence_manifest": "reports/evidence/r93-r102-manifest.json"
+  },
+  "unified_cycle": {
+    "status": "complete_not_promoted",
+    "rounds": [
+      103,
+      112
+    ],
+    "synthetic": true,
+    "independent_human_reviews": 0,
+    "production_ready": false,
+    "cloud_used": false,
+    "device": "Apple M3 Pro MPS float32, CPU heads and FP64 ridge",
+    "arms": [
+      "run3",
+      "E3",
+      "mix",
+      "R62",
+      "R72",
+      "R82",
+      "R92",
+      "R102"
+    ],
+    "archived_e3_reproduced": false,
+    "e3_recipe_sha": "0a7ea21673a3179a6b9ae475dcb277fc888e9948b564993b59584d2dc19ca580",
+    "primary_families": 48,
+    "primary_rows": 720,
+    "stress_rows": 384,
+    "predictions": 8832,
+    "hot_requests": 3456,
+    "best_observed_macro": "R92",
+    "holm_not_resolved_vs_R92": [
+      "R82",
+      "R102"
+    ],
+    "timing": "reports/evidence/r112/latency.json",
+    "scores": "reports/evidence/r112/paired.json",
+    "evidence_manifest": "reports/evidence/r103-r112-manifest.json"
+  },
+  "event_cycle": {
+    "status": "complete_not_promoted",
+    "rounds": [
+      113,
+      122
+    ],
+    "synthetic": true,
+    "independent_human_reviews": 0,
+    "production_ready": false,
+    "cloud_used": false,
+    "device": "Apple M3 Pro MPS float32, CPU float32 residual heads",
+    "train_rows": 6624,
+    "trained_heads": 36,
+    "primary_families": 144,
+    "primary_rows": 4176,
+    "predictions": 209568,
+    "posthoc_predictions": 1152,
+    "hot_requests": 2880,
+    "baseline": "R92",
+    "research_candidate": "event-direction-42",
+    "development_gates_passed": true,
+    "known_limits": [
+      "wrong-object revocations",
+      "mixed-language evidence",
+      "whole eight-task regression",
+      "reference ambiguity"
+    ],
+    "timing": "reports/evidence/r122/latency.json",
+    "scores": "reports/evidence/r122/paired.json",
+    "evidence_manifest": "reports/evidence/r113-r122-manifest.json"
+  },
+  "binding_cycle": {
+    "status": "complete_not_promoted",
+    "rounds": [
+      123,
+      132
+    ],
+    "synthetic": true,
+    "independent_human_reviews": 0,
+    "production_ready": false,
+    "cloud_used": false,
+    "device": "Apple M3 Pro MPS float32, CPU float32 residual heads",
+    "train_rows": 9696,
+    "trained_heads": 18,
+    "primary_families": 216,
+    "primary_rows": 6912,
+    "predictions": 314880,
+    "posthoc_predictions": 15552,
+    "hot_requests": 2808,
+    "baseline": "R122",
+    "research_candidate": "joint-pair-42",
+    "development_gates_passed": true,
+    "original_rag_goals_met": false,
+    "decision": "reports/evidence/r132/decision.json",
+    "timing": "reports/evidence/r132/latency.json",
+    "scores": "reports/evidence/r132/paired.json",
+    "evidence_manifest": "reports/evidence/r123-r132-manifest.json"
+  },
+  "single_cycle": {
+    "status": "complete_not_promoted",
+    "rounds": [
+      133,
+      142
+    ],
+    "synthetic": true,
+    "independent_human_reviews": 0,
+    "production_ready": false,
+    "cloud_used": false,
+    "device": "Apple M3 Pro MPS float32, CPU float64 ridge",
+    "train_rows": 1500,
+    "trained_heads": 10,
+    "primary_rows": 112,
+    "unresolved": 8,
+    "history_families": 32,
+    "predictions": 83936,
+    "supplementary_history_check": 736,
+    "hot_requests": 1656,
+    "baseline": "R132",
+    "research_candidate": "equal-full",
+    "development_gates_passed": false,
+    "original_rag_goals_met": false,
+    "decision": "reports/evidence/r142/review.json",
+    "timing": "reports/evidence/r142/trials.json",
+    "scores": "reports/evidence/r142/metrics.json",
+    "evidence_manifest": "reports/evidence/r133-r142-manifest.json"
+  },
+  "ranking_cycle": {
+    "status": "complete_not_promoted",
+    "rounds": [
+      143,
+      152
+    ],
+    "synthetic": true,
+    "independent_human_reviews": 0,
+    "production_ready": false,
+    "cloud_used": false,
+    "device": "Apple M3 Pro MPS float32, CPU float64 readout",
+    "train_rows": 1500,
+    "trained_heads": 8,
+    "primary_rows": 138,
+    "unresolved": 6,
+    "history_families": 24,
+    "predictions": 149088,
+    "hot_requests": 1152,
+    "baseline": "R142",
+    "research_candidate": "equal-hard-rank",
+    "development_gates_passed": false,
+    "original_rag_goals_met": false,
+    "decision": "reports/evidence/r152/review.json",
+    "timing": "reports/evidence/r152/trials.json",
+    "scores": "reports/evidence/r152/metrics.json",
+    "evidence_manifest": "reports/evidence/r143-r152-manifest.json"
+  },
+  "positive_cycle": {
+    "status": "complete_not_promoted",
+    "rounds": [
+      153,
+      162
+    ],
+    "synthetic": true,
+    "independent_human_reviews": 0,
+    "production_ready": false,
+    "cloud_used": false,
+    "device": "Apple M3 Pro MPS float32, CPU float64 readout",
+    "train_rows": 1500,
+    "trained_heads": 8,
+    "primary_rows": 880,
+    "unresolved": 16,
+    "paired_families": 400,
+    "predictions": 175376,
+    "hot_requests": 1056,
+    "baseline": "R152",
+    "research_candidate": "both-max",
+    "development_gates_passed": false,
+    "original_rag_goals_met": false,
+    "decision": "reports/evidence/r162/review.json",
+    "timing": "reports/evidence/r162/trials.json",
+    "scores": "reports/evidence/r162/metrics.json",
+    "evidence_manifest": "reports/evidence/r153-r162-manifest.json"
+  }
 }

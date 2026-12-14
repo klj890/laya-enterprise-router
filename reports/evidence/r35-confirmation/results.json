@@ -1,0 +1,6561 @@
+{
+  "new_short": {
+    "native": {
+      "correct": 270,
+      "total": 540,
+      "new_correct": 131,
+      "new_wrong": 150,
+      "families": 90,
+      "all_correct_families": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 114,
+          "skip": 46,
+          "clarify": 20,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 70,
+          "skip": 110,
+          "clarify": 63,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 35,
+          "skip": 36,
+          "clarify": 46,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.6333333333333333,
+        "skip_correct": 0.45267489711934156,
+        "clarify_recall": 0.39316239316239315,
+        "skip_rag_misfire": 0.2880658436213992,
+        "clarify_rag_misfire": 0.29914529914529914,
+        "skip_wrong_clarify": 0.25925925925925924,
+        "nonrag_rag_misfire": 0.2916666666666667,
+        "skip_precision": 0.5729166666666666
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "clarify_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 540,
+          "correct": 270,
+          "fixed": 131,
+          "lost": 150,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.46111111111111114,
+              0.5407407407407407
+            ],
+            "delta_to_W": [
+              -0.08888888888888889,
+              0.018518518518518517
+            ]
+          }
+        },
+        "overall": {
+          "n": 540,
+          "correct": 270,
+          "fixed": 131,
+          "lost": 150,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.46111111111111114,
+              0.5407407407407407
+            ],
+            "delta_to_W": [
+              -0.08888888888888889,
+              0.018518518518518517
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          85,
+          189
+        ],
+        "live_tool": [
+          25,
+          54
+        ]
+      },
+      "strata": {
+        "coreference": [
+          44,
+          90
+        ],
+        "irrelevant_or_tools": [
+          40,
+          90
+        ],
+        "missing_user_vs_enterprise": [
+          54,
+          90
+        ],
+        "noisy_mixed": [
+          54,
+          90
+        ],
+        "sufficiency": [
+          37,
+          90
+        ],
+        "validity": [
+          41,
+          90
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-b79cf335f603054b5595#0",
+        "retrieve>clarify": "validation-request-d358f71c24ed889e06bd#0",
+        "skip>retrieve": "validation-request-dc3f7d21a9a130c57395#0",
+        "skip>clarify": "validation-request-583a622074fcced28dc4#0",
+        "clarify>retrieve": "validation-request-5dde3aafcdc54cd8f282#0",
+        "clarify>skip": "validation-request-380601d02dc2923a353d#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 270,
+        "denominator": 540,
+        "estimate": 0.5,
+        "lower": 0.45797749483369943,
+        "upper": 0.5420225051663006
+      }
+    },
+    "policy": {
+      "correct": 206,
+      "total": 540,
+      "new_correct": 152,
+      "new_wrong": 235,
+      "families": 90,
+      "all_correct_families": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 160,
+          "skip": 0,
+          "clarify": 20,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 180,
+          "skip": 0,
+          "clarify": 63,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 71,
+          "skip": 0,
+          "clarify": 46,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.8888888888888888,
+        "skip_correct": 0.0,
+        "clarify_recall": 0.39316239316239315,
+        "skip_rag_misfire": 0.7407407407407407,
+        "clarify_rag_misfire": 0.6068376068376068,
+        "skip_wrong_clarify": 0.25925925925925924,
+        "nonrag_rag_misfire": 0.6972222222222222,
+        "skip_precision": null
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "clarify_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 540,
+          "correct": 206,
+          "fixed": 152,
+          "lost": 235,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.35555555555555557,
+              0.4074074074074074
+            ],
+            "delta_to_W": [
+              -0.19444444444444445,
+              -0.11296296296296296
+            ]
+          }
+        },
+        "overall": {
+          "n": 540,
+          "correct": 206,
+          "fixed": 152,
+          "lost": 235,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.35555555555555557,
+              0.4074074074074074
+            ],
+            "delta_to_W": [
+              -0.19444444444444445,
+              -0.11296296296296296
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          0,
+          189
+        ],
+        "live_tool": [
+          0,
+          54
+        ]
+      },
+      "strata": {
+        "coreference": [
+          38,
+          90
+        ],
+        "irrelevant_or_tools": [
+          32,
+          90
+        ],
+        "missing_user_vs_enterprise": [
+          43,
+          90
+        ],
+        "noisy_mixed": [
+          37,
+          90
+        ],
+        "sufficiency": [
+          26,
+          90
+        ],
+        "validity": [
+          30,
+          90
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": "validation-request-d358f71c24ed889e06bd#0",
+        "skip>retrieve": "validation-request-f520484d48fcdbbd4679#0",
+        "skip>clarify": "validation-request-583a622074fcced28dc4#0",
+        "clarify>retrieve": "validation-request-380601d02dc2923a353d#0",
+        "clarify>skip": null
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 206,
+        "denominator": 540,
+        "estimate": 0.3814814814814815,
+        "lower": 0.34148517240908444,
+        "upper": 0.42315211677889936
+      }
+    },
+    "W": {
+      "correct": 289,
+      "total": 540,
+      "new_correct": 0,
+      "new_wrong": 0,
+      "families": 90,
+      "all_correct_families": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 51,
+          "skip": 107,
+          "clarify": 22,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 13,
+          "skip": 219,
+          "clarify": 11,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 12,
+          "skip": 86,
+          "clarify": 19,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.2833333333333333,
+        "skip_correct": 0.9012345679012346,
+        "clarify_recall": 0.1623931623931624,
+        "skip_rag_misfire": 0.053497942386831275,
+        "clarify_rag_misfire": 0.10256410256410256,
+        "skip_wrong_clarify": 0.04526748971193416,
+        "nonrag_rag_misfire": 0.06944444444444445,
+        "skip_precision": 0.5315533980582524
+      },
+      "below_target": [
+        "retrieve_recall",
+        "clarify_recall",
+        "clarify_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 540,
+          "correct": 289,
+          "fixed": 0,
+          "lost": 0,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.5074074074074074,
+              0.562962962962963
+            ],
+            "delta_to_W": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "overall": {
+          "n": 540,
+          "correct": 289,
+          "fixed": 0,
+          "lost": 0,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.5074074074074074,
+              0.562962962962963
+            ],
+            "delta_to_W": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          172,
+          189
+        ],
+        "live_tool": [
+          47,
+          54
+        ]
+      },
+      "strata": {
+        "coreference": [
+          43,
+          90
+        ],
+        "irrelevant_or_tools": [
+          53,
+          90
+        ],
+        "missing_user_vs_enterprise": [
+          51,
+          90
+        ],
+        "noisy_mixed": [
+          43,
+          90
+        ],
+        "sufficiency": [
+          51,
+          90
+        ],
+        "validity": [
+          48,
+          90
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-8286db56cea65b617699#0",
+        "retrieve>clarify": "validation-request-4278539c459e92214390#0",
+        "skip>retrieve": "validation-request-15d1982c49c1d90d18d9#0",
+        "skip>clarify": "validation-request-9566b9022f753ad6a00f#0",
+        "clarify>retrieve": "validation-request-380601d02dc2923a353d#0",
+        "clarify>skip": "validation-request-26dcfba7e7a8840f876a#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 289,
+        "denominator": 540,
+        "estimate": 0.5351851851851852,
+        "lower": 0.49301758707637855,
+        "upper": 0.5768557176959387
+      }
+    },
+    "M0": {
+      "correct": 442,
+      "total": 540,
+      "new_correct": 205,
+      "new_wrong": 52,
+      "families": 90,
+      "all_correct_families": 28,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 163,
+          "skip": 12,
+          "clarify": 5,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 38,
+          "skip": 188,
+          "clarify": 17,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 8,
+          "skip": 18,
+          "clarify": 91,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.9055555555555556,
+        "skip_correct": 0.7736625514403292,
+        "clarify_recall": 0.7777777777777778,
+        "skip_rag_misfire": 0.15637860082304528,
+        "clarify_rag_misfire": 0.06837606837606838,
+        "skip_wrong_clarify": 0.06995884773662552,
+        "nonrag_rag_misfire": 0.12777777777777777,
+        "skip_precision": 0.8623853211009175
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 540,
+          "correct": 442,
+          "fixed": 205,
+          "lost": 52,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.7833333333333333,
+              0.8518518518518519
+            ],
+            "delta_to_W": [
+              0.24074074074074073,
+              0.32592592592592595
+            ]
+          }
+        },
+        "overall": {
+          "n": 540,
+          "correct": 442,
+          "fixed": 205,
+          "lost": 52,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.7833333333333333,
+              0.8518518518518519
+            ],
+            "delta_to_W": [
+              0.24074074074074073,
+              0.32592592592592595
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          147,
+          189
+        ],
+        "live_tool": [
+          41,
+          54
+        ]
+      },
+      "strata": {
+        "coreference": [
+          70,
+          90
+        ],
+        "irrelevant_or_tools": [
+          78,
+          90
+        ],
+        "missing_user_vs_enterprise": [
+          76,
+          90
+        ],
+        "noisy_mixed": [
+          70,
+          90
+        ],
+        "sufficiency": [
+          70,
+          90
+        ],
+        "validity": [
+          78,
+          90
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-1dac5a8239dea9a88df3#0",
+        "retrieve>clarify": "validation-request-490157edec25df059564#0",
+        "skip>retrieve": "validation-request-e69ce72943e3f2ddc72b#0",
+        "skip>clarify": "validation-request-ec30dd77e59419e1dac8#0",
+        "clarify>retrieve": "validation-request-5dde3aafcdc54cd8f282#0",
+        "clarify>skip": "validation-request-e50071b5f9de6c63d0e2#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 442,
+        "denominator": 540,
+        "estimate": 0.8185185185185185,
+        "lower": 0.783798259925235,
+        "upper": 0.8487390253820583
+      },
+      "calibration": {
+        "nll": 0.5267325857696734,
+        "brier": 0.2763305054028861,
+        "ece": 0.06713355625117266
+      }
+    },
+    "M1": {
+      "correct": 421,
+      "total": 540,
+      "new_correct": 195,
+      "new_wrong": 63,
+      "families": 90,
+      "all_correct_families": 25,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 153,
+          "skip": 21,
+          "clarify": 6,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 43,
+          "skip": 179,
+          "clarify": 21,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 13,
+          "skip": 15,
+          "clarify": 89,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.85,
+        "skip_correct": 0.7366255144032922,
+        "clarify_recall": 0.7606837606837606,
+        "skip_rag_misfire": 0.17695473251028807,
+        "clarify_rag_misfire": 0.1111111111111111,
+        "skip_wrong_clarify": 0.08641975308641975,
+        "nonrag_rag_misfire": 0.15555555555555556,
+        "skip_precision": 0.8325581395348837
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "clarify_rag_misfire",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 540,
+          "correct": 421,
+          "fixed": 195,
+          "lost": 63,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.7388888888888889,
+              0.8185185185185185
+            ],
+            "delta_to_W": [
+              0.2,
+              0.28888888888888886
+            ]
+          }
+        },
+        "overall": {
+          "n": 540,
+          "correct": 421,
+          "fixed": 195,
+          "lost": 63,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.7388888888888889,
+              0.8185185185185185
+            ],
+            "delta_to_W": [
+              0.2,
+              0.28888888888888886
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          138,
+          189
+        ],
+        "live_tool": [
+          41,
+          54
+        ]
+      },
+      "strata": {
+        "coreference": [
+          67,
+          90
+        ],
+        "irrelevant_or_tools": [
+          75,
+          90
+        ],
+        "missing_user_vs_enterprise": [
+          76,
+          90
+        ],
+        "noisy_mixed": [
+          67,
+          90
+        ],
+        "sufficiency": [
+          71,
+          90
+        ],
+        "validity": [
+          65,
+          90
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-1dac5a8239dea9a88df3#0",
+        "retrieve>clarify": "validation-request-490157edec25df059564#0",
+        "skip>retrieve": "validation-request-8a734eec724ff04717a5#0",
+        "skip>clarify": "validation-request-fe265504794cc05531ef#0",
+        "clarify>retrieve": "validation-request-d6e9e01ac15ea7a1f52a#0",
+        "clarify>skip": "validation-request-e50071b5f9de6c63d0e2#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 421,
+        "denominator": 540,
+        "estimate": 0.7796296296296297,
+        "lower": 0.7427621428731827,
+        "upper": 0.812546752948918
+      },
+      "calibration": {
+        "nll": 0.7429327562569072,
+        "brier": 0.3381268858815475,
+        "ece": 0.11426240376852176
+      }
+    },
+    "M1half": {
+      "correct": 442,
+      "total": 540,
+      "new_correct": 207,
+      "new_wrong": 54,
+      "families": 90,
+      "all_correct_families": 28,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 160,
+          "skip": 16,
+          "clarify": 4,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 37,
+          "skip": 187,
+          "clarify": 19,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 9,
+          "skip": 13,
+          "clarify": 95,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.8888888888888888,
+        "skip_correct": 0.7695473251028807,
+        "clarify_recall": 0.811965811965812,
+        "skip_rag_misfire": 0.1522633744855967,
+        "clarify_rag_misfire": 0.07692307692307693,
+        "skip_wrong_clarify": 0.07818930041152264,
+        "nonrag_rag_misfire": 0.12777777777777777,
+        "skip_precision": 0.8657407407407407
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 540,
+          "correct": 442,
+          "fixed": 207,
+          "lost": 54,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.7851851851851852,
+              0.8518518518518519
+            ],
+            "delta_to_W": [
+              0.24259259259259258,
+              0.32407407407407407
+            ]
+          }
+        },
+        "overall": {
+          "n": 540,
+          "correct": 442,
+          "fixed": 207,
+          "lost": 54,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.7851851851851852,
+              0.8518518518518519
+            ],
+            "delta_to_W": [
+              0.24259259259259258,
+              0.32407407407407407
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          146,
+          189
+        ],
+        "live_tool": [
+          41,
+          54
+        ]
+      },
+      "strata": {
+        "coreference": [
+          72,
+          90
+        ],
+        "irrelevant_or_tools": [
+          78,
+          90
+        ],
+        "missing_user_vs_enterprise": [
+          77,
+          90
+        ],
+        "noisy_mixed": [
+          69,
+          90
+        ],
+        "sufficiency": [
+          72,
+          90
+        ],
+        "validity": [
+          74,
+          90
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-1dac5a8239dea9a88df3#0",
+        "retrieve>clarify": "validation-request-490157edec25df059564#0",
+        "skip>retrieve": "validation-request-8a734eec724ff04717a5#0",
+        "skip>clarify": "validation-request-4ea2ee59a1b03affd0c5#0",
+        "clarify>retrieve": "validation-request-d6e9e01ac15ea7a1f52a#0",
+        "clarify>skip": "validation-request-e50071b5f9de6c63d0e2#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 442,
+        "denominator": 540,
+        "estimate": 0.8185185185185185,
+        "lower": 0.783798259925235,
+        "upper": 0.8487390253820583
+      },
+      "calibration": {
+        "nll": 0.5635885824454454,
+        "brier": 0.2843589632673269,
+        "ece": 0.08802258256408903
+      }
+    },
+    "M2": {
+      "correct": 412,
+      "total": 540,
+      "new_correct": 197,
+      "new_wrong": 74,
+      "families": 90,
+      "all_correct_families": 17,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 152,
+          "skip": 24,
+          "clarify": 4,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 50,
+          "skip": 167,
+          "clarify": 26,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 13,
+          "skip": 11,
+          "clarify": 93,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.8444444444444444,
+        "skip_correct": 0.6872427983539094,
+        "clarify_recall": 0.7948717948717948,
+        "skip_rag_misfire": 0.205761316872428,
+        "clarify_rag_misfire": 0.1111111111111111,
+        "skip_wrong_clarify": 0.10699588477366255,
+        "nonrag_rag_misfire": 0.175,
+        "skip_precision": 0.8267326732673267
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "clarify_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 540,
+          "correct": 412,
+          "fixed": 197,
+          "lost": 74,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.7296296296296296,
+              0.7944444444444444
+            ],
+            "delta_to_W": [
+              0.18703703703703703,
+              0.26851851851851855
+            ]
+          }
+        },
+        "overall": {
+          "n": 540,
+          "correct": 412,
+          "fixed": 197,
+          "lost": 74,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.7296296296296296,
+              0.7944444444444444
+            ],
+            "delta_to_W": [
+              0.18703703703703703,
+              0.26851851851851855
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          126,
+          189
+        ],
+        "live_tool": [
+          41,
+          54
+        ]
+      },
+      "strata": {
+        "coreference": [
+          65,
+          90
+        ],
+        "irrelevant_or_tools": [
+          74,
+          90
+        ],
+        "missing_user_vs_enterprise": [
+          76,
+          90
+        ],
+        "noisy_mixed": [
+          63,
+          90
+        ],
+        "sufficiency": [
+          69,
+          90
+        ],
+        "validity": [
+          65,
+          90
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-f3e97345beb6374d917b#0",
+        "retrieve>clarify": "validation-request-9180828eb278b4c9e8fb#0",
+        "skip>retrieve": "validation-request-8a734eec724ff04717a5#0",
+        "skip>clarify": "validation-request-fe265504794cc05531ef#0",
+        "clarify>retrieve": "validation-request-d6e9e01ac15ea7a1f52a#0",
+        "clarify>skip": "validation-request-e50071b5f9de6c63d0e2#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 412,
+        "denominator": 540,
+        "estimate": 0.762962962962963,
+        "lower": 0.7253158574188497,
+        "upper": 0.796895157195311
+      },
+      "calibration": {
+        "nll": 0.7817867384753352,
+        "brier": 0.36080777188684676,
+        "ece": 0.13985311797371616
+      }
+    },
+    "base": {
+      "correct": 396,
+      "total": 540,
+      "new_correct": 161,
+      "new_wrong": 54,
+      "families": 90,
+      "all_correct_families": 10,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 134,
+          "skip": 36,
+          "clarify": 10,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 28,
+          "skip": 190,
+          "clarify": 25,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 16,
+          "skip": 29,
+          "clarify": 72,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.7444444444444445,
+        "skip_correct": 0.7818930041152263,
+        "clarify_recall": 0.6153846153846154,
+        "skip_rag_misfire": 0.11522633744855967,
+        "clarify_rag_misfire": 0.13675213675213677,
+        "skip_wrong_clarify": 0.102880658436214,
+        "nonrag_rag_misfire": 0.12222222222222222,
+        "skip_precision": 0.7450980392156863
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "clarify_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 540,
+          "correct": 396,
+          "fixed": 161,
+          "lost": 54,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.6962962962962963,
+              0.7685185185185185
+            ],
+            "delta_to_W": [
+              0.1537037037037037,
+              0.24074074074074073
+            ]
+          }
+        },
+        "overall": {
+          "n": 540,
+          "correct": 396,
+          "fixed": 161,
+          "lost": 54,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.6962962962962963,
+              0.7685185185185185
+            ],
+            "delta_to_W": [
+              0.1537037037037037,
+              0.24074074074074073
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          143,
+          189
+        ],
+        "live_tool": [
+          47,
+          54
+        ]
+      },
+      "strata": {
+        "coreference": [
+          70,
+          90
+        ],
+        "irrelevant_or_tools": [
+          72,
+          90
+        ],
+        "missing_user_vs_enterprise": [
+          71,
+          90
+        ],
+        "noisy_mixed": [
+          64,
+          90
+        ],
+        "sufficiency": [
+          62,
+          90
+        ],
+        "validity": [
+          57,
+          90
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-490157edec25df059564#0",
+        "retrieve>clarify": "validation-request-d358f71c24ed889e06bd#0",
+        "skip>retrieve": "validation-request-dc3f7d21a9a130c57395#0",
+        "skip>clarify": "validation-request-583a622074fcced28dc4#0",
+        "clarify>retrieve": "validation-request-5dde3aafcdc54cd8f282#0",
+        "clarify>skip": "validation-request-e50071b5f9de6c63d0e2#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 396,
+        "denominator": 540,
+        "estimate": 0.7333333333333333,
+        "lower": 0.6944825397432611,
+        "upper": 0.7688877971678955
+      },
+      "calibration": {
+        "nll": 0.6769491038273031,
+        "brier": 0.37753650089616,
+        "ece": 0.07963601179696897
+      }
+    },
+    "quarter": {
+      "correct": 445,
+      "total": 540,
+      "new_correct": 199,
+      "new_wrong": 43,
+      "families": 90,
+      "all_correct_families": 29,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 158,
+          "skip": 19,
+          "clarify": 3,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 29,
+          "skip": 195,
+          "clarify": 19,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 6,
+          "skip": 19,
+          "clarify": 92,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.8777777777777778,
+        "skip_correct": 0.8024691358024691,
+        "clarify_recall": 0.7863247863247863,
+        "skip_rag_misfire": 0.11934156378600823,
+        "clarify_rag_misfire": 0.05128205128205128,
+        "skip_wrong_clarify": 0.07818930041152264,
+        "nonrag_rag_misfire": 0.09722222222222222,
+        "skip_precision": 0.8369098712446352
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 540,
+          "correct": 445,
+          "fixed": 199,
+          "lost": 43,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.7907407407407407,
+              0.8555555555555555
+            ],
+            "delta_to_W": [
+              0.24814814814814815,
+              0.3277777777777778
+            ]
+          }
+        },
+        "overall": {
+          "n": 540,
+          "correct": 445,
+          "fixed": 199,
+          "lost": 43,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.7907407407407407,
+              0.8555555555555555
+            ],
+            "delta_to_W": [
+              0.24814814814814815,
+              0.3277777777777778
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          153,
+          189
+        ],
+        "live_tool": [
+          42,
+          54
+        ]
+      },
+      "strata": {
+        "coreference": [
+          69,
+          90
+        ],
+        "irrelevant_or_tools": [
+          80,
+          90
+        ],
+        "missing_user_vs_enterprise": [
+          80,
+          90
+        ],
+        "noisy_mixed": [
+          70,
+          90
+        ],
+        "sufficiency": [
+          74,
+          90
+        ],
+        "validity": [
+          72,
+          90
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-1dac5a8239dea9a88df3#0",
+        "retrieve>clarify": "validation-request-bf9df17eba53da7472ab#0",
+        "skip>retrieve": "validation-request-6ccb8f40e245eb7c725c#0",
+        "skip>clarify": "validation-request-4ea2ee59a1b03affd0c5#0",
+        "clarify>retrieve": "validation-request-5dde3aafcdc54cd8f282#0",
+        "clarify>skip": "validation-request-e50071b5f9de6c63d0e2#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 445,
+        "denominator": 540,
+        "estimate": 0.8240740740740741,
+        "lower": 0.7897024493992579,
+        "upper": 0.8538674629773486
+      },
+      "calibration": {
+        "nll": 0.5274575374235508,
+        "brier": 0.27911073055350155,
+        "ece": 0.07001115067137613
+      }
+    },
+    "half": {
+      "correct": 448,
+      "total": 540,
+      "new_correct": 205,
+      "new_wrong": 46,
+      "families": 90,
+      "all_correct_families": 27,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 159,
+          "skip": 15,
+          "clarify": 6,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 26,
+          "skip": 194,
+          "clarify": 23,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 9,
+          "skip": 13,
+          "clarify": 95,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.8833333333333333,
+        "skip_correct": 0.7983539094650206,
+        "clarify_recall": 0.811965811965812,
+        "skip_rag_misfire": 0.10699588477366255,
+        "clarify_rag_misfire": 0.07692307692307693,
+        "skip_wrong_clarify": 0.09465020576131687,
+        "nonrag_rag_misfire": 0.09722222222222222,
+        "skip_precision": 0.8738738738738738
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 540,
+          "correct": 448,
+          "fixed": 205,
+          "lost": 46,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.8,
+              0.8592592592592593
+            ],
+            "delta_to_W": [
+              0.2574074074074074,
+              0.3314814814814815
+            ]
+          }
+        },
+        "overall": {
+          "n": 540,
+          "correct": 448,
+          "fixed": 205,
+          "lost": 46,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.8,
+              0.8592592592592593
+            ],
+            "delta_to_W": [
+              0.2574074074074074,
+              0.3314814814814815
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          147,
+          189
+        ],
+        "live_tool": [
+          47,
+          54
+        ]
+      },
+      "strata": {
+        "coreference": [
+          72,
+          90
+        ],
+        "irrelevant_or_tools": [
+          78,
+          90
+        ],
+        "missing_user_vs_enterprise": [
+          79,
+          90
+        ],
+        "noisy_mixed": [
+          69,
+          90
+        ],
+        "sufficiency": [
+          74,
+          90
+        ],
+        "validity": [
+          76,
+          90
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-1dac5a8239dea9a88df3#0",
+        "retrieve>clarify": "validation-request-fd81ba9bd408d3a118ad#0",
+        "skip>retrieve": "validation-request-8a734eec724ff04717a5#0",
+        "skip>clarify": "validation-request-4ea2ee59a1b03affd0c5#0",
+        "clarify>retrieve": "validation-request-5dde3aafcdc54cd8f282#0",
+        "clarify>skip": "validation-request-e50071b5f9de6c63d0e2#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 448,
+        "denominator": 540,
+        "estimate": 0.8296296296296296,
+        "lower": 0.7956182176820543,
+        "upper": 0.8589843217638653
+      },
+      "calibration": {
+        "nll": 0.5086021970028065,
+        "brier": 0.2581945953173527,
+        "ece": 0.06353934716295312
+      }
+    },
+    "M3": {
+      "correct": 382,
+      "total": 540,
+      "new_correct": 186,
+      "new_wrong": 93,
+      "families": 90,
+      "all_correct_families": 11,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 131,
+          "skip": 17,
+          "clarify": 32,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 48,
+          "skip": 152,
+          "clarify": 43,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 11,
+          "skip": 7,
+          "clarify": 99,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.7277777777777777,
+        "skip_correct": 0.6255144032921811,
+        "clarify_recall": 0.8461538461538461,
+        "skip_rag_misfire": 0.19753086419753085,
+        "clarify_rag_misfire": 0.09401709401709402,
+        "skip_wrong_clarify": 0.17695473251028807,
+        "nonrag_rag_misfire": 0.1638888888888889,
+        "skip_precision": 0.8636363636363636
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 540,
+          "correct": 382,
+          "fixed": 186,
+          "lost": 93,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.6703703703703704,
+              0.7444444444444445
+            ],
+            "delta_to_W": [
+              0.12407407407407407,
+              0.21851851851851853
+            ]
+          }
+        },
+        "overall": {
+          "n": 540,
+          "correct": 382,
+          "fixed": 186,
+          "lost": 93,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.6703703703703704,
+              0.7444444444444445
+            ],
+            "delta_to_W": [
+              0.12407407407407407,
+              0.21851851851851853
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          118,
+          189
+        ],
+        "live_tool": [
+          34,
+          54
+        ]
+      },
+      "strata": {
+        "coreference": [
+          63,
+          90
+        ],
+        "irrelevant_or_tools": [
+          72,
+          90
+        ],
+        "missing_user_vs_enterprise": [
+          54,
+          90
+        ],
+        "noisy_mixed": [
+          58,
+          90
+        ],
+        "sufficiency": [
+          69,
+          90
+        ],
+        "validity": [
+          66,
+          90
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-f3e97345beb6374d917b#0",
+        "retrieve>clarify": "validation-request-205400aad7368a36be65#0",
+        "skip>retrieve": "validation-request-8a734eec724ff04717a5#0",
+        "skip>clarify": "validation-request-fe265504794cc05531ef#0",
+        "clarify>retrieve": "validation-request-d6e9e01ac15ea7a1f52a#0",
+        "clarify>skip": "validation-request-595fb35bfb6edd454984#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 382,
+        "denominator": 540,
+        "estimate": 0.7074074074074074,
+        "lower": 0.6676777921834889,
+        "upper": 0.7442069517375391
+      }
+    }
+  },
+  "new_long": {
+    "native": {
+      "correct": 601,
+      "total": 1260,
+      "new_correct": 255,
+      "new_wrong": 368,
+      "families": 90,
+      "all_correct_families": 6,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 236,
+          "skip": 105,
+          "clarify": 28,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 205,
+          "skip": 299,
+          "clarify": 156,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 77,
+          "skip": 88,
+          "clarify": 66,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.6395663956639567,
+        "skip_correct": 0.453030303030303,
+        "clarify_recall": 0.2857142857142857,
+        "skip_rag_misfire": 0.3106060606060606,
+        "clarify_rag_misfire": 0.3333333333333333,
+        "skip_wrong_clarify": 0.23636363636363636,
+        "nonrag_rag_misfire": 0.3164983164983165,
+        "skip_precision": 0.6077235772357723
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "clarify_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "2": {
+          "n": 90,
+          "correct": 25,
+          "fixed": 24,
+          "lost": 17,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.14444444444444443,
+              0.4222222222222222
+            ],
+            "delta_to_W": [
+              -0.12222222222222222,
+              0.2777777777777778
+            ]
+          }
+        },
+        "4": {
+          "n": 90,
+          "correct": 8,
+          "fixed": 5,
+          "lost": 4,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.011111111111111112,
+              0.18888888888888888
+            ],
+            "delta_to_W": [
+              -0.08888888888888889,
+              0.1
+            ]
+          }
+        },
+        "8": {
+          "n": 90,
+          "correct": 0,
+          "fixed": 0,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.0,
+              0.0
+            ],
+            "delta_to_W": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "overall": {
+          "n": 270,
+          "correct": 33,
+          "fixed": 29,
+          "lost": 21,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.06666666666666667,
+              0.18518518518518517
+            ],
+            "delta_to_W": [
+              -0.044444444444444446,
+              0.1037037037037037
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          205,
+          435
+        ],
+        "live_tool": [
+          94,
+          225
+        ]
+      },
+      "strata": {
+        "long_2": [
+          86,
+          180
+        ],
+        "long_4": [
+          187,
+          360
+        ],
+        "long_8": [
+          328,
+          720
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-417088f9f3b6e7f3fa4a#2",
+        "retrieve>clarify": "validation-request-0b2055dacc284cc312b8#3",
+        "skip>retrieve": "validation-request-c0d72fa10d76e8ccbac0#1",
+        "skip>clarify": "validation-request-c0d72fa10d76e8ccbac0#0",
+        "clarify>retrieve": "validation-request-7fe53b48c1d7f490be22#0",
+        "clarify>skip": "validation-request-417088f9f3b6e7f3fa4a#3"
+      },
+      "bound": {
+        "counts": {
+          "4": 90,
+          "2": 90,
+          "8": 90
+        },
+        "correct": {
+          "4": 8,
+          "2": 25,
+          "8": 0
+        },
+        "target": {
+          "4": 72,
+          "2": 72,
+          "8": 72
+        },
+        "deficits": {
+          "4": 64,
+          "2": 47,
+          "8": 72
+        },
+        "required": 183,
+        "fallback_budget": 27,
+        "min_first_pass_net_gain": 156
+      }
+    },
+    "policy": {
+      "correct": 407,
+      "total": 1260,
+      "new_correct": 281,
+      "new_wrong": 588,
+      "families": 90,
+      "all_correct_families": 3,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 341,
+          "skip": 0,
+          "clarify": 28,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 504,
+          "skip": 0,
+          "clarify": 156,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 165,
+          "skip": 0,
+          "clarify": 66,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.924119241192412,
+        "skip_correct": 0.0,
+        "clarify_recall": 0.2857142857142857,
+        "skip_rag_misfire": 0.7636363636363637,
+        "clarify_rag_misfire": 0.7142857142857143,
+        "skip_wrong_clarify": 0.23636363636363636,
+        "nonrag_rag_misfire": 0.7508417508417509,
+        "skip_precision": null
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "clarify_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "2": {
+          "n": 90,
+          "correct": 12,
+          "fixed": 12,
+          "lost": 18,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.03333333333333333,
+              0.25555555555555554
+            ],
+            "delta_to_W": [
+              -0.24444444444444444,
+              0.12222222222222222
+            ]
+          }
+        },
+        "4": {
+          "n": 90,
+          "correct": 0,
+          "fixed": 0,
+          "lost": 7,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.0,
+              0.0
+            ],
+            "delta_to_W": [
+              -0.17777777777777778,
+              0.0
+            ]
+          }
+        },
+        "8": {
+          "n": 90,
+          "correct": 0,
+          "fixed": 0,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.0,
+              0.0
+            ],
+            "delta_to_W": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "overall": {
+          "n": 270,
+          "correct": 12,
+          "fixed": 12,
+          "lost": 25,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.011111111111111112,
+              0.08888888888888889
+            ],
+            "delta_to_W": [
+              -0.11481481481481481,
+              0.018518518518518517
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          0,
+          435
+        ],
+        "live_tool": [
+          0,
+          225
+        ]
+      },
+      "strata": {
+        "long_2": [
+          66,
+          180
+        ],
+        "long_4": [
+          131,
+          360
+        ],
+        "long_8": [
+          210,
+          720
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": "validation-request-0b2055dacc284cc312b8#3",
+        "skip>retrieve": "validation-request-c104df4eef53fc3f37d4#0",
+        "skip>clarify": "validation-request-c0d72fa10d76e8ccbac0#0",
+        "clarify>retrieve": "validation-request-7fe53b48c1d7f490be22#0",
+        "clarify>skip": null
+      },
+      "bound": {
+        "counts": {
+          "4": 90,
+          "2": 90,
+          "8": 90
+        },
+        "correct": {
+          "4": 0,
+          "2": 12,
+          "8": 0
+        },
+        "target": {
+          "4": 72,
+          "2": 72,
+          "8": 72
+        },
+        "deficits": {
+          "4": 72,
+          "2": 60,
+          "8": 72
+        },
+        "required": 204,
+        "fallback_budget": 27,
+        "min_first_pass_net_gain": 177
+      }
+    },
+    "W": {
+      "correct": 714,
+      "total": 1260,
+      "new_correct": 0,
+      "new_wrong": 0,
+      "families": 90,
+      "all_correct_families": 5,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 123,
+          "skip": 199,
+          "clarify": 47,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 61,
+          "skip": 526,
+          "clarify": 73,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 10,
+          "skip": 156,
+          "clarify": 65,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.3333333333333333,
+        "skip_correct": 0.796969696969697,
+        "clarify_recall": 0.2813852813852814,
+        "skip_rag_misfire": 0.09242424242424242,
+        "clarify_rag_misfire": 0.04329004329004329,
+        "skip_wrong_clarify": 0.11060606060606061,
+        "nonrag_rag_misfire": 0.07968574635241302,
+        "skip_precision": 0.5970488081725313
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_wrong_clarify"
+      ],
+      "requests": {
+        "2": {
+          "n": 90,
+          "correct": 18,
+          "fixed": 0,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.1,
+              0.32222222222222224
+            ],
+            "delta_to_W": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "4": {
+          "n": 90,
+          "correct": 7,
+          "fixed": 0,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.0,
+              0.17777777777777778
+            ],
+            "delta_to_W": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "8": {
+          "n": 90,
+          "correct": 0,
+          "fixed": 0,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.0,
+              0.0
+            ],
+            "delta_to_W": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "overall": {
+          "n": 270,
+          "correct": 25,
+          "fixed": 0,
+          "lost": 0,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.04805555555555564,
+              0.14814814814814814
+            ],
+            "delta_to_W": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          370,
+          435
+        ],
+        "live_tool": [
+          156,
+          225
+        ]
+      },
+      "strata": {
+        "long_2": [
+          97,
+          180
+        ],
+        "long_4": [
+          195,
+          360
+        ],
+        "long_8": [
+          422,
+          720
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-376d1debee7fbc1b8291#0",
+        "retrieve>clarify": "validation-request-34cf50be6e43f00ba45e#1",
+        "skip>retrieve": "validation-request-3356d4096db0117f39fb#2",
+        "skip>clarify": "validation-request-0b2055dacc284cc312b8#7",
+        "clarify>retrieve": "validation-request-0d17457f3ba76f851b64#4",
+        "clarify>skip": "validation-request-7fe53b48c1d7f490be22#0"
+      },
+      "bound": {
+        "counts": {
+          "4": 90,
+          "2": 90,
+          "8": 90
+        },
+        "correct": {
+          "4": 7,
+          "2": 18,
+          "8": 0
+        },
+        "target": {
+          "4": 72,
+          "2": 72,
+          "8": 72
+        },
+        "deficits": {
+          "4": 65,
+          "2": 54,
+          "8": 72
+        },
+        "required": 191,
+        "fallback_budget": 27,
+        "min_first_pass_net_gain": 164
+      }
+    },
+    "M0": {
+      "correct": 1063,
+      "total": 1260,
+      "new_correct": 442,
+      "new_wrong": 93,
+      "families": 90,
+      "all_correct_families": 36,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 317,
+          "skip": 52,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 58,
+          "skip": 565,
+          "clarify": 37,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 18,
+          "skip": 32,
+          "clarify": 181,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.8590785907859079,
+        "skip_correct": 0.8560606060606061,
+        "clarify_recall": 0.7835497835497836,
+        "skip_rag_misfire": 0.08787878787878788,
+        "clarify_rag_misfire": 0.07792207792207792,
+        "skip_wrong_clarify": 0.05606060606060606,
+        "nonrag_rag_misfire": 0.08529741863075196,
+        "skip_precision": 0.8705701078582434
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall"
+      ],
+      "requests": {
+        "2": {
+          "n": 90,
+          "correct": 65,
+          "fixed": 51,
+          "lost": 4,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.5888888888888889,
+              0.8555555555555555
+            ],
+            "delta_to_W": [
+              0.34444444444444444,
+              0.6888888888888889
+            ]
+          }
+        },
+        "4": {
+          "n": 90,
+          "correct": 42,
+          "fixed": 36,
+          "lost": 1,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.3111111111111111,
+              0.622499999999996
+            ],
+            "delta_to_W": [
+              0.24444444444444444,
+              0.5444444444444444
+            ]
+          }
+        },
+        "8": {
+          "n": 90,
+          "correct": 32,
+          "fixed": 32,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.2,
+              0.5222222222222223
+            ],
+            "delta_to_W": [
+              0.2,
+              0.5222222222222223
+            ]
+          }
+        },
+        "overall": {
+          "n": 270,
+          "correct": 139,
+          "fixed": 119,
+          "lost": 5,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.42592592592592593,
+              0.6111111111111112
+            ],
+            "delta_to_W": [
+              0.3295370370370371,
+              0.5185185185185185
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          361,
+          435
+        ],
+        "live_tool": [
+          204,
+          225
+        ]
+      },
+      "strata": {
+        "long_2": [
+          155,
+          180
+        ],
+        "long_4": [
+          293,
+          360
+        ],
+        "long_8": [
+          615,
+          720
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-417088f9f3b6e7f3fa4a#2",
+        "retrieve>clarify": null,
+        "skip>retrieve": "validation-request-0b2055dacc284cc312b8#2",
+        "skip>clarify": "validation-request-94c56e5eec2c4fdb4709#2",
+        "clarify>retrieve": "validation-request-376d1debee7fbc1b8291#3",
+        "clarify>skip": "validation-request-2064ece505da6a4e3c39#5"
+      },
+      "bound": {
+        "counts": {
+          "4": 90,
+          "2": 90,
+          "8": 90
+        },
+        "correct": {
+          "4": 42,
+          "2": 65,
+          "8": 32
+        },
+        "target": {
+          "4": 72,
+          "2": 72,
+          "8": 72
+        },
+        "deficits": {
+          "4": 30,
+          "2": 7,
+          "8": 40
+        },
+        "required": 77,
+        "fallback_budget": 27,
+        "min_first_pass_net_gain": 50
+      },
+      "calibration": {
+        "nll": 0.4176809977983056,
+        "brier": 0.2292351030532488,
+        "ece": 0.051662076526769886
+      }
+    },
+    "M1": {
+      "correct": 1017,
+      "total": 1260,
+      "new_correct": 417,
+      "new_wrong": 114,
+      "families": 90,
+      "all_correct_families": 29,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 293,
+          "skip": 76,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 76,
+          "skip": 529,
+          "clarify": 55,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 26,
+          "skip": 10,
+          "clarify": 195,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.7940379403794038,
+        "skip_correct": 0.8015151515151515,
+        "clarify_recall": 0.8441558441558441,
+        "skip_rag_misfire": 0.11515151515151516,
+        "clarify_rag_misfire": 0.11255411255411256,
+        "skip_wrong_clarify": 0.08333333333333333,
+        "nonrag_rag_misfire": 0.11447811447811448,
+        "skip_precision": 0.8601626016260162
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "clarify_rag_misfire",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "2": {
+          "n": 90,
+          "correct": 62,
+          "fixed": 47,
+          "lost": 3,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.5444444444444444,
+              0.8222222222222222
+            ],
+            "delta_to_W": [
+              0.32222222222222224,
+              0.6444444444444445
+            ]
+          }
+        },
+        "4": {
+          "n": 90,
+          "correct": 31,
+          "fixed": 25,
+          "lost": 1,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.18888888888888888,
+              0.5111111111111111
+            ],
+            "delta_to_W": [
+              0.12222222222222222,
+              0.4222222222222222
+            ]
+          }
+        },
+        "8": {
+          "n": 90,
+          "correct": 18,
+          "fixed": 18,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.07777777777777778,
+              0.34444444444444444
+            ],
+            "delta_to_W": [
+              0.07777777777777778,
+              0.34444444444444444
+            ]
+          }
+        },
+        "overall": {
+          "n": 270,
+          "correct": 111,
+          "fixed": 90,
+          "lost": 4,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.32222222222222224,
+              0.5037037037037037
+            ],
+            "delta_to_W": [
+              0.22962962962962963,
+              0.4111111111111111
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          351,
+          435
+        ],
+        "live_tool": [
+          178,
+          225
+        ]
+      },
+      "strata": {
+        "long_2": [
+          152,
+          180
+        ],
+        "long_4": [
+          282,
+          360
+        ],
+        "long_8": [
+          583,
+          720
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-376d1debee7fbc1b8291#7",
+        "retrieve>clarify": null,
+        "skip>retrieve": "validation-request-0b2055dacc284cc312b8#2",
+        "skip>clarify": "validation-request-417088f9f3b6e7f3fa4a#0",
+        "clarify>retrieve": "validation-request-376d1debee7fbc1b8291#3",
+        "clarify>skip": "validation-request-66d02d3ded8f448589c5#6"
+      },
+      "bound": {
+        "counts": {
+          "4": 90,
+          "2": 90,
+          "8": 90
+        },
+        "correct": {
+          "4": 31,
+          "2": 62,
+          "8": 18
+        },
+        "target": {
+          "4": 72,
+          "2": 72,
+          "8": 72
+        },
+        "deficits": {
+          "4": 41,
+          "2": 10,
+          "8": 54
+        },
+        "required": 105,
+        "fallback_budget": 27,
+        "min_first_pass_net_gain": 78
+      },
+      "calibration": {
+        "nll": 0.5986676835544253,
+        "brier": 0.2908554190870465,
+        "ece": 0.10210760364101994
+      }
+    },
+    "M1half": {
+      "correct": 1037,
+      "total": 1260,
+      "new_correct": 435,
+      "new_wrong": 112,
+      "families": 90,
+      "all_correct_families": 35,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 323,
+          "skip": 43,
+          "clarify": 3,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 71,
+          "skip": 540,
+          "clarify": 49,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 27,
+          "skip": 30,
+          "clarify": 174,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.8753387533875339,
+        "skip_correct": 0.8181818181818182,
+        "clarify_recall": 0.7532467532467533,
+        "skip_rag_misfire": 0.10757575757575757,
+        "clarify_rag_misfire": 0.11688311688311688,
+        "skip_wrong_clarify": 0.07424242424242425,
+        "nonrag_rag_misfire": 0.10998877665544332,
+        "skip_precision": 0.8809135399673735
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "clarify_rag_misfire",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "2": {
+          "n": 90,
+          "correct": 65,
+          "fixed": 53,
+          "lost": 6,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.5777777777777777,
+              0.8555555555555555
+            ],
+            "delta_to_W": [
+              0.3333333333333333,
+              0.7
+            ]
+          }
+        },
+        "4": {
+          "n": 90,
+          "correct": 38,
+          "fixed": 31,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.25555555555555554,
+              0.5888888888888889
+            ],
+            "delta_to_W": [
+              0.2,
+              0.5
+            ]
+          }
+        },
+        "8": {
+          "n": 90,
+          "correct": 22,
+          "fixed": 22,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.1,
+              0.4
+            ],
+            "delta_to_W": [
+              0.1,
+              0.4
+            ]
+          }
+        },
+        "overall": {
+          "n": 270,
+          "correct": 125,
+          "fixed": 106,
+          "lost": 6,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.36666666666666664,
+              0.5592592592592592
+            ],
+            "delta_to_W": [
+              0.2740740740740741,
+              0.4666666666666667
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          354,
+          435
+        ],
+        "live_tool": [
+          186,
+          225
+        ]
+      },
+      "strata": {
+        "long_2": [
+          150,
+          180
+        ],
+        "long_4": [
+          289,
+          360
+        ],
+        "long_8": [
+          598,
+          720
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-34cf50be6e43f00ba45e#3",
+        "retrieve>clarify": "validation-request-486a1fe0c7de815f2f5a#1",
+        "skip>retrieve": "validation-request-0b2055dacc284cc312b8#2",
+        "skip>clarify": "validation-request-417088f9f3b6e7f3fa4a#0",
+        "clarify>retrieve": "validation-request-376d1debee7fbc1b8291#3",
+        "clarify>skip": "validation-request-2064ece505da6a4e3c39#5"
+      },
+      "bound": {
+        "counts": {
+          "4": 90,
+          "2": 90,
+          "8": 90
+        },
+        "correct": {
+          "4": 38,
+          "2": 65,
+          "8": 22
+        },
+        "target": {
+          "4": 72,
+          "2": 72,
+          "8": 72
+        },
+        "deficits": {
+          "4": 34,
+          "2": 7,
+          "8": 50
+        },
+        "required": 91,
+        "fallback_budget": 27,
+        "min_first_pass_net_gain": 64
+      },
+      "calibration": {
+        "nll": 0.4908881045211263,
+        "brier": 0.25483627018512334,
+        "ece": 0.08722437809186954
+      }
+    },
+    "M2": {
+      "correct": 1021,
+      "total": 1260,
+      "new_correct": 428,
+      "new_wrong": 121,
+      "families": 90,
+      "all_correct_families": 28,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 308,
+          "skip": 55,
+          "clarify": 6,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 91,
+          "skip": 521,
+          "clarify": 48,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 21,
+          "skip": 18,
+          "clarify": 192,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.8346883468834688,
+        "skip_correct": 0.7893939393939394,
+        "clarify_recall": 0.8311688311688312,
+        "skip_rag_misfire": 0.13787878787878788,
+        "clarify_rag_misfire": 0.09090909090909091,
+        "skip_wrong_clarify": 0.07272727272727272,
+        "nonrag_rag_misfire": 0.12570145903479238,
+        "skip_precision": 0.877104377104377
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "2": {
+          "n": 90,
+          "correct": 62,
+          "fixed": 49,
+          "lost": 5,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.5555555555555556,
+              0.8222222222222222
+            ],
+            "delta_to_W": [
+              0.3111111111111111,
+              0.6666666666666666
+            ]
+          }
+        },
+        "4": {
+          "n": 90,
+          "correct": 36,
+          "fixed": 29,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.24444444444444444,
+              0.5555555555555556
+            ],
+            "delta_to_W": [
+              0.18888888888888888,
+              0.4666666666666667
+            ]
+          }
+        },
+        "8": {
+          "n": 90,
+          "correct": 15,
+          "fixed": 15,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.05555555555555555,
+              0.3
+            ],
+            "delta_to_W": [
+              0.05555555555555555,
+              0.3
+            ]
+          }
+        },
+        "overall": {
+          "n": 270,
+          "correct": 113,
+          "fixed": 93,
+          "lost": 5,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.3296296296296296,
+              0.5111111111111111
+            ],
+            "delta_to_W": [
+              0.23703703703703705,
+              0.4185185185185185
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          348,
+          435
+        ],
+        "live_tool": [
+          173,
+          225
+        ]
+      },
+      "strata": {
+        "long_2": [
+          152,
+          180
+        ],
+        "long_4": [
+          293,
+          360
+        ],
+        "long_8": [
+          576,
+          720
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-376d1debee7fbc1b8291#7",
+        "retrieve>clarify": "validation-request-2ecfa2a2d5a2bd2b214a#2",
+        "skip>retrieve": "validation-request-0b2055dacc284cc312b8#2",
+        "skip>clarify": "validation-request-417088f9f3b6e7f3fa4a#0",
+        "clarify>retrieve": "validation-request-376d1debee7fbc1b8291#3",
+        "clarify>skip": "validation-request-2064ece505da6a4e3c39#5"
+      },
+      "bound": {
+        "counts": {
+          "4": 90,
+          "2": 90,
+          "8": 90
+        },
+        "correct": {
+          "4": 36,
+          "2": 62,
+          "8": 15
+        },
+        "target": {
+          "4": 72,
+          "2": 72,
+          "8": 72
+        },
+        "deficits": {
+          "4": 36,
+          "2": 10,
+          "8": 57
+        },
+        "required": 103,
+        "fallback_budget": 27,
+        "min_first_pass_net_gain": 76
+      },
+      "calibration": {
+        "nll": 0.5955847425164116,
+        "brier": 0.2896084856992811,
+        "ece": 0.09488506659313485
+      }
+    },
+    "base": {
+      "correct": 882,
+      "total": 1260,
+      "new_correct": 341,
+      "new_wrong": 173,
+      "families": 90,
+      "all_correct_families": 11,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 248,
+          "skip": 56,
+          "clarify": 65,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 41,
+          "skip": 489,
+          "clarify": 130,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 27,
+          "skip": 59,
+          "clarify": 145,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.6720867208672087,
+        "skip_correct": 0.740909090909091,
+        "clarify_recall": 0.6277056277056277,
+        "skip_rag_misfire": 0.06212121212121212,
+        "clarify_rag_misfire": 0.11688311688311688,
+        "skip_wrong_clarify": 0.19696969696969696,
+        "nonrag_rag_misfire": 0.07631874298540965,
+        "skip_precision": 0.8096026490066225
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "clarify_rag_misfire",
+        "skip_wrong_clarify"
+      ],
+      "requests": {
+        "2": {
+          "n": 90,
+          "correct": 42,
+          "fixed": 34,
+          "lost": 10,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.3333333333333333,
+              0.6111111111111112
+            ],
+            "delta_to_W": [
+              0.08888888888888889,
+              0.4444444444444444
+            ]
+          }
+        },
+        "4": {
+          "n": 90,
+          "correct": 15,
+          "fixed": 10,
+          "lost": 2,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.05555555555555555,
+              0.3
+            ],
+            "delta_to_W": [
+              -0.011111111111111112,
+              0.2111111111111111
+            ]
+          }
+        },
+        "8": {
+          "n": 90,
+          "correct": 5,
+          "fixed": 5,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.0,
+              0.14444444444444443
+            ],
+            "delta_to_W": [
+              0.0,
+              0.14444444444444443
+            ]
+          }
+        },
+        "overall": {
+          "n": 270,
+          "correct": 62,
+          "fixed": 49,
+          "lost": 12,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.15555555555555556,
+              0.3111111111111111
+            ],
+            "delta_to_W": [
+              0.06296296296296296,
+              0.21481481481481482
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          332,
+          435
+        ],
+        "live_tool": [
+          157,
+          225
+        ]
+      },
+      "strata": {
+        "long_2": [
+          124,
+          180
+        ],
+        "long_4": [
+          239,
+          360
+        ],
+        "long_8": [
+          519,
+          720
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-376d1debee7fbc1b8291#7",
+        "retrieve>clarify": "validation-request-34cf50be6e43f00ba45e#6",
+        "skip>retrieve": "validation-request-376d1debee7fbc1b8291#4",
+        "skip>clarify": "validation-request-376d1debee7fbc1b8291#2",
+        "clarify>retrieve": "validation-request-376d1debee7fbc1b8291#3",
+        "clarify>skip": "validation-request-7fe53b48c1d7f490be22#0"
+      },
+      "bound": {
+        "counts": {
+          "4": 90,
+          "2": 90,
+          "8": 90
+        },
+        "correct": {
+          "4": 15,
+          "2": 42,
+          "8": 5
+        },
+        "target": {
+          "4": 72,
+          "2": 72,
+          "8": 72
+        },
+        "deficits": {
+          "4": 57,
+          "2": 30,
+          "8": 67
+        },
+        "required": 154,
+        "fallback_budget": 27,
+        "min_first_pass_net_gain": 127
+      },
+      "calibration": {
+        "nll": 0.7600366354205899,
+        "brier": 0.4288097511600482,
+        "ece": 0.08685999770683273
+      }
+    },
+    "quarter": {
+      "correct": 1026,
+      "total": 1260,
+      "new_correct": 394,
+      "new_wrong": 82,
+      "families": 90,
+      "all_correct_families": 32,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 299,
+          "skip": 70,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 41,
+          "skip": 574,
+          "clarify": 45,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 29,
+          "skip": 49,
+          "clarify": 153,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.8102981029810298,
+        "skip_correct": 0.8696969696969697,
+        "clarify_recall": 0.6623376623376623,
+        "skip_rag_misfire": 0.06212121212121212,
+        "clarify_rag_misfire": 0.12554112554112554,
+        "skip_wrong_clarify": 0.06818181818181818,
+        "nonrag_rag_misfire": 0.07856341189674523,
+        "skip_precision": 0.8282828282828283
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "clarify_rag_misfire"
+      ],
+      "requests": {
+        "2": {
+          "n": 90,
+          "correct": 62,
+          "fixed": 47,
+          "lost": 3,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.5444444444444444,
+              0.8222222222222222
+            ],
+            "delta_to_W": [
+              0.32222222222222224,
+              0.6555555555555556
+            ]
+          }
+        },
+        "4": {
+          "n": 90,
+          "correct": 42,
+          "fixed": 35,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.3,
+              0.6444444444444445
+            ],
+            "delta_to_W": [
+              0.23333333333333334,
+              0.5555555555555556
+            ]
+          }
+        },
+        "8": {
+          "n": 90,
+          "correct": 16,
+          "fixed": 16,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.06666666666666667,
+              0.3
+            ],
+            "delta_to_W": [
+              0.06666666666666667,
+              0.3
+            ]
+          }
+        },
+        "overall": {
+          "n": 270,
+          "correct": 120,
+          "fixed": 98,
+          "lost": 3,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.35185185185185186,
+              0.5407407407407407
+            ],
+            "delta_to_W": [
+              0.26296296296296295,
+              0.44814814814814813
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          374,
+          435
+        ],
+        "live_tool": [
+          200,
+          225
+        ]
+      },
+      "strata": {
+        "long_2": [
+          152,
+          180
+        ],
+        "long_4": [
+          290,
+          360
+        ],
+        "long_8": [
+          584,
+          720
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-376d1debee7fbc1b8291#7",
+        "retrieve>clarify": null,
+        "skip>retrieve": "validation-request-0b2055dacc284cc312b8#2",
+        "skip>clarify": "validation-request-417088f9f3b6e7f3fa4a#0",
+        "clarify>retrieve": "validation-request-ca7d103a1665b52555cb#0",
+        "clarify>skip": "validation-request-2064ece505da6a4e3c39#5"
+      },
+      "bound": {
+        "counts": {
+          "4": 90,
+          "2": 90,
+          "8": 90
+        },
+        "correct": {
+          "4": 42,
+          "2": 62,
+          "8": 16
+        },
+        "target": {
+          "4": 72,
+          "2": 72,
+          "8": 72
+        },
+        "deficits": {
+          "4": 30,
+          "2": 10,
+          "8": 56
+        },
+        "required": 96,
+        "fallback_budget": 27,
+        "min_first_pass_net_gain": 69
+      },
+      "calibration": {
+        "nll": 0.47877267256675315,
+        "brier": 0.25972987557166827,
+        "ece": 0.056837139540800344
+      }
+    },
+    "half": {
+      "correct": 1049,
+      "total": 1260,
+      "new_correct": 423,
+      "new_wrong": 88,
+      "families": 90,
+      "all_correct_families": 31,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 295,
+          "skip": 71,
+          "clarify": 3,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 31,
+          "skip": 573,
+          "clarify": 56,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 12,
+          "skip": 38,
+          "clarify": 181,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.7994579945799458,
+        "skip_correct": 0.8681818181818182,
+        "clarify_recall": 0.7835497835497836,
+        "skip_rag_misfire": 0.04696969696969697,
+        "clarify_rag_misfire": 0.05194805194805195,
+        "skip_wrong_clarify": 0.08484848484848485,
+        "nonrag_rag_misfire": 0.04826038159371493,
+        "skip_precision": 0.8401759530791789
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall"
+      ],
+      "requests": {
+        "2": {
+          "n": 90,
+          "correct": 63,
+          "fixed": 48,
+          "lost": 3,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.5555555555555556,
+              0.8333333333333334
+            ],
+            "delta_to_W": [
+              0.3333333333333333,
+              0.6666666666666666
+            ]
+          }
+        },
+        "4": {
+          "n": 90,
+          "correct": 36,
+          "fixed": 30,
+          "lost": 1,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.24444444444444444,
+              0.5666666666666667
+            ],
+            "delta_to_W": [
+              0.17777777777777778,
+              0.4777777777777778
+            ]
+          }
+        },
+        "8": {
+          "n": 90,
+          "correct": 23,
+          "fixed": 23,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.12222222222222222,
+              0.4
+            ],
+            "delta_to_W": [
+              0.12222222222222222,
+              0.4
+            ]
+          }
+        },
+        "overall": {
+          "n": 270,
+          "correct": 122,
+          "fixed": 101,
+          "lost": 4,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.3592592592592593,
+              0.5444444444444444
+            ],
+            "delta_to_W": [
+              0.26666666666666666,
+              0.45185185185185184
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          358,
+          435
+        ],
+        "live_tool": [
+          215,
+          225
+        ]
+      },
+      "strata": {
+        "long_2": [
+          153,
+          180
+        ],
+        "long_4": [
+          295,
+          360
+        ],
+        "long_8": [
+          601,
+          720
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-376d1debee7fbc1b8291#7",
+        "retrieve>clarify": "validation-request-0d17457f3ba76f851b64#0",
+        "skip>retrieve": "validation-request-0b2055dacc284cc312b8#2",
+        "skip>clarify": "validation-request-94c56e5eec2c4fdb4709#2",
+        "clarify>retrieve": "validation-request-376d1debee7fbc1b8291#3",
+        "clarify>skip": "validation-request-2064ece505da6a4e3c39#5"
+      },
+      "bound": {
+        "counts": {
+          "4": 90,
+          "2": 90,
+          "8": 90
+        },
+        "correct": {
+          "4": 36,
+          "2": 63,
+          "8": 23
+        },
+        "target": {
+          "4": 72,
+          "2": 72,
+          "8": 72
+        },
+        "deficits": {
+          "4": 36,
+          "2": 9,
+          "8": 49
+        },
+        "required": 94,
+        "fallback_budget": 27,
+        "min_first_pass_net_gain": 67
+      },
+      "calibration": {
+        "nll": 0.4791643904317904,
+        "brier": 0.25200512822275434,
+        "ece": 0.046550602879789134
+      }
+    },
+    "M3": {
+      "correct": 1018,
+      "total": 1260,
+      "new_correct": 433,
+      "new_wrong": 129,
+      "families": 90,
+      "all_correct_families": 27,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 300,
+          "skip": 55,
+          "clarify": 14,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 91,
+          "skip": 517,
+          "clarify": 52,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 15,
+          "skip": 15,
+          "clarify": 201,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": 0.8130081300813008,
+        "skip_correct": 0.7833333333333333,
+        "clarify_recall": 0.8701298701298701,
+        "skip_rag_misfire": 0.13787878787878788,
+        "clarify_rag_misfire": 0.06493506493506493,
+        "skip_wrong_clarify": 0.07878787878787878,
+        "nonrag_rag_misfire": 0.11896745230078563,
+        "skip_precision": 0.8807495741056218
+      },
+      "below_target": [
+        "retrieve_recall",
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "2": {
+          "n": 90,
+          "correct": 56,
+          "fixed": 43,
+          "lost": 5,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.4777777777777778,
+              0.7666666666666667
+            ],
+            "delta_to_W": [
+              0.24444444444444444,
+              0.5888888888888889
+            ]
+          }
+        },
+        "4": {
+          "n": 90,
+          "correct": 39,
+          "fixed": 32,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.2777777777777778,
+              0.5888888888888889
+            ],
+            "delta_to_W": [
+              0.2111111111111111,
+              0.5
+            ]
+          }
+        },
+        "8": {
+          "n": 90,
+          "correct": 16,
+          "fixed": 16,
+          "lost": 0,
+          "paired": {
+            "families": 30,
+            "status": "ok",
+            "correct": [
+              0.06666666666666667,
+              0.3111111111111111
+            ],
+            "delta_to_W": [
+              0.06666666666666667,
+              0.3111111111111111
+            ]
+          }
+        },
+        "overall": {
+          "n": 270,
+          "correct": 111,
+          "fixed": 91,
+          "lost": 5,
+          "paired": {
+            "families": 90,
+            "status": "ok",
+            "correct": [
+              0.32592592592592595,
+              0.5
+            ],
+            "delta_to_W": [
+              0.23333333333333334,
+              0.4111111111111111
+            ]
+          }
+        }
+      },
+      "pairs": {},
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          344,
+          435
+        ],
+        "live_tool": [
+          173,
+          225
+        ]
+      },
+      "strata": {
+        "long_2": [
+          144,
+          180
+        ],
+        "long_4": [
+          292,
+          360
+        ],
+        "long_8": [
+          582,
+          720
+        ]
+      },
+      "errors": {
+        "retrieve>skip": "validation-request-376d1debee7fbc1b8291#7",
+        "retrieve>clarify": "validation-request-fcac86f98d3b13773cc1#1",
+        "skip>retrieve": "validation-request-0b2055dacc284cc312b8#2",
+        "skip>clarify": "validation-request-417088f9f3b6e7f3fa4a#0",
+        "clarify>retrieve": "validation-request-366a77f68f9c92fdcda8#1",
+        "clarify>skip": "validation-request-2064ece505da6a4e3c39#5"
+      },
+      "bound": {
+        "counts": {
+          "4": 90,
+          "2": 90,
+          "8": 90
+        },
+        "correct": {
+          "4": 39,
+          "2": 56,
+          "8": 16
+        },
+        "target": {
+          "4": 72,
+          "2": 72,
+          "8": 72
+        },
+        "deficits": {
+          "4": 33,
+          "2": 16,
+          "8": 56
+        },
+        "required": 105,
+        "fallback_budget": 27,
+        "min_first_pass_net_gain": 78
+      }
+    }
+  },
+  "sharc": {
+    "native": {
+      "correct": 43,
+      "total": 465,
+      "new_correct": 12,
+      "new_wrong": 234,
+      "families": 24,
+      "all_correct_families": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 157,
+          "skip": 35,
+          "clarify": 10,
+          "unsupported": 70
+        },
+        "clarify": {
+          "retrieve": 132,
+          "skip": 24,
+          "clarify": 8,
+          "unsupported": 29
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.12867647058823528,
+        "clarify_recall": 0.04145077720207254,
+        "skip_rag_misfire": 0.5772058823529411,
+        "clarify_rag_misfire": 0.6839378238341969,
+        "skip_wrong_clarify": 0.03676470588235294,
+        "nonrag_rag_misfire": 0.621505376344086,
+        "skip_precision": 0.5932203389830508
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "clarify_rag_misfire",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 465,
+          "correct": 43,
+          "fixed": 12,
+          "lost": 234,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        },
+        "overall": {
+          "n": 465,
+          "correct": 43,
+          "fixed": 12,
+          "lost": 234,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        }
+      },
+      "pairs": {
+        "keep_total": 1008,
+        "keep_both": 31,
+        "keep_changed": 417,
+        "switch_total": 1150,
+        "switch_both": 10,
+        "switch_changed": 523
+      },
+      "unfinished": 99,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          35,
+          272
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "sharc": [
+          43,
+          465
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "sharc-01bd4d2761b5f116c750708ceda971c168c10671#0",
+        "skip>clarify": "sharc-141090677b1d315b517a28cab4a54e60a3986cde#0",
+        "clarify>retrieve": "sharc-00b0d8f1fa9168e7869154b3e5090e847e005456#0",
+        "clarify>skip": "sharc-0a688682103816f94923e1207d3fc38a206bfbb8#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 43,
+        "denominator": 465,
+        "estimate": 0.09247311827956989,
+        "lower": 0.06937804749311172,
+        "upper": 0.12224634307737645
+      },
+      "paired_both": [
+        0,
+        272
+      ]
+    },
+    "policy": {
+      "correct": 8,
+      "total": 465,
+      "new_correct": 7,
+      "new_wrong": 264,
+      "families": 24,
+      "all_correct_families": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 192,
+          "skip": 0,
+          "clarify": 10,
+          "unsupported": 70
+        },
+        "clarify": {
+          "retrieve": 156,
+          "skip": 0,
+          "clarify": 8,
+          "unsupported": 29
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.0,
+        "clarify_recall": 0.04145077720207254,
+        "skip_rag_misfire": 0.7058823529411765,
+        "clarify_rag_misfire": 0.8082901554404145,
+        "skip_wrong_clarify": 0.03676470588235294,
+        "nonrag_rag_misfire": 0.7483870967741936,
+        "skip_precision": null
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "clarify_rag_misfire",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 465,
+          "correct": 8,
+          "fixed": 7,
+          "lost": 264,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        },
+        "overall": {
+          "n": 465,
+          "correct": 8,
+          "fixed": 7,
+          "lost": 264,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        }
+      },
+      "pairs": {
+        "keep_total": 1008,
+        "keep_both": 1,
+        "keep_changed": 311,
+        "switch_total": 1150,
+        "switch_both": 0,
+        "switch_changed": 378
+      },
+      "unfinished": 99,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          0,
+          272
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "sharc": [
+          8,
+          465
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "sharc-01bd4d2761b5f116c750708ceda971c168c10671#0",
+        "skip>clarify": "sharc-141090677b1d315b517a28cab4a54e60a3986cde#0",
+        "clarify>retrieve": "sharc-00b0d8f1fa9168e7869154b3e5090e847e005456#0",
+        "clarify>skip": null
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 8,
+        "denominator": 465,
+        "estimate": 0.017204301075268817,
+        "lower": 0.008742896783815565,
+        "upper": 0.0335772915173696
+      },
+      "paired_both": [
+        0,
+        272
+      ]
+    },
+    "W": {
+      "correct": 265,
+      "total": 465,
+      "new_correct": 0,
+      "new_wrong": 0,
+      "families": 24,
+      "all_correct_families": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 1,
+          "skip": 223,
+          "clarify": 48,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 5,
+          "skip": 146,
+          "clarify": 42,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.8198529411764706,
+        "clarify_recall": 0.21761658031088082,
+        "skip_rag_misfire": 0.003676470588235294,
+        "clarify_rag_misfire": 0.025906735751295335,
+        "skip_wrong_clarify": 0.17647058823529413,
+        "nonrag_rag_misfire": 0.012903225806451613,
+        "skip_precision": 0.6043360433604336
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "skip_wrong_clarify"
+      ],
+      "requests": {
+        "1": {
+          "n": 465,
+          "correct": 265,
+          "fixed": 0,
+          "lost": 0,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        },
+        "overall": {
+          "n": 465,
+          "correct": 265,
+          "fixed": 0,
+          "lost": 0,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        }
+      },
+      "pairs": {
+        "keep_total": 1008,
+        "keep_both": 559,
+        "keep_changed": 152,
+        "switch_total": 1150,
+        "switch_both": 103,
+        "switch_changed": 195
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          223,
+          272
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "sharc": [
+          265,
+          465
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "sharc-4a5c2832718103741e2e54f90da2b889d3d30db7#0",
+        "skip>clarify": "sharc-07868304da5e1c36291f1f913ddc7983548641b2#0",
+        "clarify>retrieve": "sharc-3a1a4e35c7eb40441da262a88619f91115d2fc5a#0",
+        "clarify>skip": "sharc-00b0d8f1fa9168e7869154b3e5090e847e005456#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 265,
+        "denominator": 465,
+        "estimate": 0.5698924731182796,
+        "lower": 0.5245014932833372,
+        "upper": 0.614138123109587
+      },
+      "paired_both": [
+        12,
+        272
+      ]
+    },
+    "M0": {
+      "correct": 259,
+      "total": 465,
+      "new_correct": 82,
+      "new_wrong": 88,
+      "families": 24,
+      "all_correct_families": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 9,
+          "skip": 177,
+          "clarify": 86,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 11,
+          "skip": 100,
+          "clarify": 82,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.6507352941176471,
+        "clarify_recall": 0.42487046632124353,
+        "skip_rag_misfire": 0.03308823529411765,
+        "clarify_rag_misfire": 0.05699481865284974,
+        "skip_wrong_clarify": 0.3161764705882353,
+        "nonrag_rag_misfire": 0.043010752688172046,
+        "skip_precision": 0.6389891696750902
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "skip_wrong_clarify"
+      ],
+      "requests": {
+        "1": {
+          "n": 465,
+          "correct": 259,
+          "fixed": 82,
+          "lost": 88,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        },
+        "overall": {
+          "n": 465,
+          "correct": 259,
+          "fixed": 82,
+          "lost": 88,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        }
+      },
+      "pairs": {
+        "keep_total": 1008,
+        "keep_both": 544,
+        "keep_changed": 142,
+        "switch_total": 1150,
+        "switch_both": 103,
+        "switch_changed": 217
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          177,
+          272
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "sharc": [
+          259,
+          465
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "sharc-7ee1e3b22ea042041a305acdddb4261745a71d96#0",
+        "skip>clarify": "sharc-03f065e5ea768358e8d01439d5cf41ce868e05ed#0",
+        "clarify>retrieve": "sharc-0cd3e4c2776ec9ffb19c22f617d4ded9cb7ad4b8#0",
+        "clarify>skip": "sharc-00b0d8f1fa9168e7869154b3e5090e847e005456#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 259,
+        "denominator": 465,
+        "estimate": 0.556989247311828,
+        "lower": 0.5115558095448172,
+        "upper": 0.601488800744798
+      },
+      "calibration": {
+        "nll": 1.273329357737266,
+        "brier": 0.6679164767286813,
+        "ece": 0.23538707296053568
+      },
+      "paired_both": [
+        28,
+        272
+      ]
+    },
+    "M1": {
+      "correct": 260,
+      "total": 465,
+      "new_correct": 56,
+      "new_wrong": 61,
+      "families": 24,
+      "all_correct_families": 1,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 12,
+          "skip": 236,
+          "clarify": 24,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 16,
+          "skip": 153,
+          "clarify": 24,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.8676470588235294,
+        "clarify_recall": 0.12435233160621761,
+        "skip_rag_misfire": 0.04411764705882353,
+        "clarify_rag_misfire": 0.08290155440414508,
+        "skip_wrong_clarify": 0.08823529411764706,
+        "nonrag_rag_misfire": 0.060215053763440864,
+        "skip_precision": 0.6066838046272494
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall"
+      ],
+      "requests": {
+        "1": {
+          "n": 465,
+          "correct": 260,
+          "fixed": 56,
+          "lost": 61,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        },
+        "overall": {
+          "n": 465,
+          "correct": 260,
+          "fixed": 56,
+          "lost": 61,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        }
+      },
+      "pairs": {
+        "keep_total": 1008,
+        "keep_both": 574,
+        "keep_changed": 102,
+        "switch_total": 1150,
+        "switch_both": 53,
+        "switch_changed": 139
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          236,
+          272
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "sharc": [
+          260,
+          465
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "sharc-0ca136591dacd9c5a609f6f2c5e56af0726b0fbc#0",
+        "skip>clarify": "sharc-043ce934ea834660f2aa899e3ee1006bb6edf4e9#0",
+        "clarify>retrieve": "sharc-00b0d8f1fa9168e7869154b3e5090e847e005456#0",
+        "clarify>skip": "sharc-0430051c561a01f18cc58247080415bec66666f1#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 260,
+        "denominator": 465,
+        "estimate": 0.5591397849462365,
+        "lower": 0.5137112989752278,
+        "upper": 0.6035991456649387
+      },
+      "calibration": {
+        "nll": 1.9439708288447346,
+        "brier": 0.7159678606347252,
+        "ece": 0.30150932817048925
+      },
+      "paired_both": [
+        14,
+        272
+      ]
+    },
+    "M1half": {
+      "correct": 259,
+      "total": 465,
+      "new_correct": 53,
+      "new_wrong": 59,
+      "families": 24,
+      "all_correct_families": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 13,
+          "skip": 233,
+          "clarify": 26,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 25,
+          "skip": 142,
+          "clarify": 26,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.8566176470588235,
+        "clarify_recall": 0.13471502590673576,
+        "skip_rag_misfire": 0.04779411764705882,
+        "clarify_rag_misfire": 0.12953367875647667,
+        "skip_wrong_clarify": 0.09558823529411764,
+        "nonrag_rag_misfire": 0.08172043010752689,
+        "skip_precision": 0.6213333333333333
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "clarify_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 465,
+          "correct": 259,
+          "fixed": 53,
+          "lost": 59,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        },
+        "overall": {
+          "n": 465,
+          "correct": 259,
+          "fixed": 53,
+          "lost": 59,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        }
+      },
+      "pairs": {
+        "keep_total": 1008,
+        "keep_both": 560,
+        "keep_changed": 153,
+        "switch_total": 1150,
+        "switch_both": 66,
+        "switch_changed": 212
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          233,
+          272
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "sharc": [
+          259,
+          465
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "sharc-0ca136591dacd9c5a609f6f2c5e56af0726b0fbc#0",
+        "skip>clarify": "sharc-043ce934ea834660f2aa899e3ee1006bb6edf4e9#0",
+        "clarify>retrieve": "sharc-00b0d8f1fa9168e7869154b3e5090e847e005456#0",
+        "clarify>skip": "sharc-0430051c561a01f18cc58247080415bec66666f1#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 259,
+        "denominator": 465,
+        "estimate": 0.556989247311828,
+        "lower": 0.5115558095448172,
+        "upper": 0.601488800744798
+      },
+      "calibration": {
+        "nll": 1.512848911256734,
+        "brier": 0.6728185663444566,
+        "ece": 0.26326461351046004
+      },
+      "paired_both": [
+        12,
+        272
+      ]
+    },
+    "M2": {
+      "correct": 254,
+      "total": 465,
+      "new_correct": 49,
+      "new_wrong": 60,
+      "families": 24,
+      "all_correct_families": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 20,
+          "skip": 241,
+          "clarify": 11,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 22,
+          "skip": 158,
+          "clarify": 13,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.8860294117647058,
+        "clarify_recall": 0.06735751295336788,
+        "skip_rag_misfire": 0.07352941176470588,
+        "clarify_rag_misfire": 0.11398963730569948,
+        "skip_wrong_clarify": 0.04044117647058824,
+        "nonrag_rag_misfire": 0.09032258064516129,
+        "skip_precision": 0.6040100250626567
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "clarify_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 465,
+          "correct": 254,
+          "fixed": 49,
+          "lost": 60,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        },
+        "overall": {
+          "n": 465,
+          "correct": 254,
+          "fixed": 49,
+          "lost": 60,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        }
+      },
+      "pairs": {
+        "keep_total": 1008,
+        "keep_both": 572,
+        "keep_changed": 87,
+        "switch_total": 1150,
+        "switch_both": 34,
+        "switch_changed": 120
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          241,
+          272
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "sharc": [
+          254,
+          465
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "sharc-043ce934ea834660f2aa899e3ee1006bb6edf4e9#0",
+        "skip>clarify": "sharc-405a1500847ca31c032623d43c0b47b68be95d80#0",
+        "clarify>retrieve": "sharc-00b0d8f1fa9168e7869154b3e5090e847e005456#0",
+        "clarify>skip": "sharc-0430051c561a01f18cc58247080415bec66666f1#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 254,
+        "denominator": 465,
+        "estimate": 0.546236559139785,
+        "lower": 0.5007910393183268,
+        "upper": 0.5909243992185309
+      },
+      "calibration": {
+        "nll": 1.9501603281740343,
+        "brier": 0.7273926554921817,
+        "ece": 0.30291567515301443
+      },
+      "paired_both": [
+        8,
+        272
+      ]
+    },
+    "base": {
+      "correct": 219,
+      "total": 465,
+      "new_correct": 77,
+      "new_wrong": 123,
+      "families": 24,
+      "all_correct_families": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 41,
+          "skip": 140,
+          "clarify": 91,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 67,
+          "skip": 47,
+          "clarify": 79,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.5147058823529411,
+        "clarify_recall": 0.40932642487046633,
+        "skip_rag_misfire": 0.15073529411764705,
+        "clarify_rag_misfire": 0.3471502590673575,
+        "skip_wrong_clarify": 0.33455882352941174,
+        "nonrag_rag_misfire": 0.23225806451612904,
+        "skip_precision": 0.7486631016042781
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "clarify_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 465,
+          "correct": 219,
+          "fixed": 77,
+          "lost": 123,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        },
+        "overall": {
+          "n": 465,
+          "correct": 219,
+          "fixed": 77,
+          "lost": 123,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        }
+      },
+      "pairs": {
+        "keep_total": 1008,
+        "keep_both": 345,
+        "keep_changed": 336,
+        "switch_total": 1150,
+        "switch_both": 165,
+        "switch_changed": 484
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          140,
+          272
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "sharc": [
+          219,
+          465
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "sharc-0233bb9ade7e2a97f9196bc478bdf3492d9f4187#0",
+        "skip>clarify": "sharc-03d7ed0e5690b4054e64687a617d4cb96310e4b4#0",
+        "clarify>retrieve": "sharc-00b0d8f1fa9168e7869154b3e5090e847e005456#0",
+        "clarify>skip": "sharc-0430051c561a01f18cc58247080415bec66666f1#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 219,
+        "denominator": 465,
+        "estimate": 0.47096774193548385,
+        "lower": 0.4260223371982065,
+        "upper": 0.5163888990693482
+      },
+      "calibration": {
+        "nll": 1.197956714872417,
+        "brier": 0.7080245720573896,
+        "ece": 0.16775216261545817
+      },
+      "paired_both": [
+        34,
+        272
+      ]
+    },
+    "quarter": {
+      "correct": 244,
+      "total": 465,
+      "new_correct": 86,
+      "new_wrong": 107,
+      "families": 24,
+      "all_correct_families": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 17,
+          "skip": 139,
+          "clarify": 116,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 33,
+          "skip": 55,
+          "clarify": 105,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.5110294117647058,
+        "clarify_recall": 0.5440414507772021,
+        "skip_rag_misfire": 0.0625,
+        "clarify_rag_misfire": 0.17098445595854922,
+        "skip_wrong_clarify": 0.4264705882352941,
+        "nonrag_rag_misfire": 0.10752688172043011,
+        "skip_precision": 0.7164948453608248
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "clarify_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 465,
+          "correct": 244,
+          "fixed": 86,
+          "lost": 107,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        },
+        "overall": {
+          "n": 465,
+          "correct": 244,
+          "fixed": 86,
+          "lost": 107,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        }
+      },
+      "pairs": {
+        "keep_total": 1008,
+        "keep_both": 424,
+        "keep_changed": 274,
+        "switch_total": 1150,
+        "switch_both": 134,
+        "switch_changed": 371
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          139,
+          272
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "sharc": [
+          244,
+          465
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "sharc-0ca136591dacd9c5a609f6f2c5e56af0726b0fbc#0",
+        "skip>clarify": "sharc-0286140439a524cac3240fce7558b8bfad2c9e1c#0",
+        "clarify>retrieve": "sharc-00b0d8f1fa9168e7869154b3e5090e847e005456#0",
+        "clarify>skip": "sharc-0430051c561a01f18cc58247080415bec66666f1#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 244,
+        "denominator": 465,
+        "estimate": 0.524731182795699,
+        "lower": 0.47932447662489025,
+        "upper": 0.5697326184064522
+      },
+      "calibration": {
+        "nll": 1.1350555390897947,
+        "brier": 0.6474027294424435,
+        "ece": 0.16308168230518216
+      },
+      "paired_both": [
+        39,
+        272
+      ]
+    },
+    "half": {
+      "correct": 240,
+      "total": 465,
+      "new_correct": 93,
+      "new_wrong": 118,
+      "families": 24,
+      "all_correct_families": 1,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 16,
+          "skip": 129,
+          "clarify": 127,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 22,
+          "skip": 60,
+          "clarify": 111,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.4742647058823529,
+        "clarify_recall": 0.5751295336787565,
+        "skip_rag_misfire": 0.058823529411764705,
+        "clarify_rag_misfire": 0.11398963730569948,
+        "skip_wrong_clarify": 0.46691176470588236,
+        "nonrag_rag_misfire": 0.08172043010752689,
+        "skip_precision": 0.6825396825396826
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "clarify_rag_misfire",
+        "skip_wrong_clarify"
+      ],
+      "requests": {
+        "1": {
+          "n": 465,
+          "correct": 240,
+          "fixed": 93,
+          "lost": 118,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        },
+        "overall": {
+          "n": 465,
+          "correct": 240,
+          "fixed": 93,
+          "lost": 118,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        }
+      },
+      "pairs": {
+        "keep_total": 1008,
+        "keep_both": 441,
+        "keep_changed": 244,
+        "switch_total": 1150,
+        "switch_both": 148,
+        "switch_changed": 327
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          129,
+          272
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "sharc": [
+          240,
+          465
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "sharc-19e259fa9132c11c8b42d6fea5d7e20ea4b65e23#0",
+        "skip>clarify": "sharc-03f065e5ea768358e8d01439d5cf41ce868e05ed#0",
+        "clarify>retrieve": "sharc-00b0d8f1fa9168e7869154b3e5090e847e005456#0",
+        "clarify>skip": "sharc-0430051c561a01f18cc58247080415bec66666f1#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 240,
+        "denominator": 465,
+        "estimate": 0.5161290322580645,
+        "lower": 0.47076122549141247,
+        "upper": 0.5612325321377238
+      },
+      "calibration": {
+        "nll": 1.277074706223376,
+        "brier": 0.6907133678804998,
+        "ece": 0.20283216154703526
+      },
+      "paired_both": [
+        34,
+        272
+      ]
+    },
+    "M3": {
+      "correct": 263,
+      "total": 465,
+      "new_correct": 58,
+      "new_wrong": 60,
+      "families": 24,
+      "all_correct_families": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 17,
+          "skip": 237,
+          "clarify": 18,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 16,
+          "skip": 151,
+          "clarify": 26,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.8713235294117647,
+        "clarify_recall": 0.13471502590673576,
+        "skip_rag_misfire": 0.0625,
+        "clarify_rag_misfire": 0.08290155440414508,
+        "skip_wrong_clarify": 0.0661764705882353,
+        "nonrag_rag_misfire": 0.07096774193548387,
+        "skip_precision": 0.6108247422680413
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall"
+      ],
+      "requests": {
+        "1": {
+          "n": 465,
+          "correct": 263,
+          "fixed": 58,
+          "lost": 60,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        },
+        "overall": {
+          "n": 465,
+          "correct": 263,
+          "fixed": 58,
+          "lost": 60,
+          "paired": {
+            "families": 24,
+            "status": "insufficient"
+          }
+        }
+      },
+      "pairs": {
+        "keep_total": 1008,
+        "keep_both": 583,
+        "keep_changed": 109,
+        "switch_total": 1150,
+        "switch_both": 56,
+        "switch_changed": 170
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          237,
+          272
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "sharc": [
+          263,
+          465
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "sharc-043ce934ea834660f2aa899e3ee1006bb6edf4e9#0",
+        "skip>clarify": "sharc-38448b1267db68615a51439acc265b139e01fd3f#0",
+        "clarify>retrieve": "sharc-00b0d8f1fa9168e7869154b3e5090e847e005456#0",
+        "clarify>skip": "sharc-0430051c561a01f18cc58247080415bec66666f1#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 263,
+        "denominator": 465,
+        "estimate": 0.5655913978494623,
+        "lower": 0.5201828605644013,
+        "upper": 0.6099250871274199
+      },
+      "paired_both": [
+        15,
+        272
+      ]
+    }
+  },
+  "risa": {
+    "native": {
+      "correct": 47,
+      "total": 118,
+      "new_correct": 26,
+      "new_wrong": 38,
+      "families": 48,
+      "all_correct_families": 3,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 9,
+          "skip": 27,
+          "clarify": 23,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 4,
+          "skip": 35,
+          "clarify": 20,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.4576271186440678,
+        "clarify_recall": 0.3389830508474576,
+        "skip_rag_misfire": 0.15254237288135594,
+        "clarify_rag_misfire": 0.06779661016949153,
+        "skip_wrong_clarify": 0.3898305084745763,
+        "nonrag_rag_misfire": 0.11016949152542373,
+        "skip_precision": 0.43548387096774194
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 118,
+          "correct": 47,
+          "fixed": 26,
+          "lost": 38,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.3220338983050847,
+              0.47501024590163915
+            ],
+            "delta_to_W": [
+              -0.17796610169491525,
+              -0.024989754098360805
+            ]
+          }
+        },
+        "overall": {
+          "n": 118,
+          "correct": 47,
+          "fixed": 26,
+          "lost": 38,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.3220338983050847,
+              0.47501024590163915
+            ],
+            "delta_to_W": [
+              -0.17796610169491525,
+              -0.024989754098360805
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "switch_total": 59,
+        "switch_both": 6,
+        "switch_changed": 30
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          27,
+          59
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "risa": [
+          47,
+          118
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "risa-10092-1-1#0",
+        "skip>clarify": "risa-10898-3-1#0",
+        "clarify>retrieve": "risa-11030-1-0#0",
+        "clarify>skip": "risa-10023-1-0#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 47,
+        "denominator": 118,
+        "estimate": 0.3983050847457627,
+        "lower": 0.314526855599215,
+        "upper": 0.4884958574223093
+      },
+      "paired_both": [
+        6,
+        59
+      ]
+    },
+    "policy": {
+      "correct": 20,
+      "total": 118,
+      "new_correct": 2,
+      "new_wrong": 41,
+      "families": 48,
+      "all_correct_families": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 36,
+          "skip": 0,
+          "clarify": 23,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 39,
+          "skip": 0,
+          "clarify": 20,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.0,
+        "clarify_recall": 0.3389830508474576,
+        "skip_rag_misfire": 0.6101694915254238,
+        "clarify_rag_misfire": 0.6610169491525424,
+        "skip_wrong_clarify": 0.3898305084745763,
+        "nonrag_rag_misfire": 0.635593220338983,
+        "skip_precision": null
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "clarify_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 118,
+          "correct": 20,
+          "fixed": 2,
+          "lost": 41,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.109375,
+              0.23333333333333334
+            ],
+            "delta_to_W": [
+              -0.390625,
+              -0.26666666666666666
+            ]
+          }
+        },
+        "overall": {
+          "n": 118,
+          "correct": 20,
+          "fixed": 2,
+          "lost": 41,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.109375,
+              0.23333333333333334
+            ],
+            "delta_to_W": [
+              -0.390625,
+              -0.26666666666666666
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "switch_total": 59,
+        "switch_both": 0,
+        "switch_changed": 23
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          0,
+          59
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "risa": [
+          20,
+          118
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "risa-10023-1-1#0",
+        "skip>clarify": "risa-10898-3-1#0",
+        "clarify>retrieve": "risa-10023-1-0#0",
+        "clarify>skip": null
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 20,
+        "denominator": 118,
+        "estimate": 0.1694915254237288,
+        "lower": 0.11248310046569439,
+        "upper": 0.2473407168542595
+      },
+      "paired_both": [
+        0,
+        59
+      ]
+    },
+    "W": {
+      "correct": 59,
+      "total": 118,
+      "new_correct": 0,
+      "new_wrong": 0,
+      "families": 48,
+      "all_correct_families": 0,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 2,
+          "skip": 4,
+          "clarify": 53,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 0,
+          "skip": 4,
+          "clarify": 55,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.06779661016949153,
+        "clarify_recall": 0.9322033898305084,
+        "skip_rag_misfire": 0.03389830508474576,
+        "clarify_rag_misfire": 0.0,
+        "skip_wrong_clarify": 0.8983050847457628,
+        "nonrag_rag_misfire": 0.01694915254237288,
+        "skip_precision": 0.5
+      },
+      "below_target": [
+        "skip_correct",
+        "skip_wrong_clarify"
+      ],
+      "requests": {
+        "1": {
+          "n": 118,
+          "correct": 59,
+          "fixed": 0,
+          "lost": 0,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.5,
+              0.5
+            ],
+            "delta_to_W": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "overall": {
+          "n": 118,
+          "correct": 59,
+          "fixed": 0,
+          "lost": 0,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.5,
+              0.5
+            ],
+            "delta_to_W": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "switch_total": 59,
+        "switch_both": 0,
+        "switch_changed": 2
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          4,
+          59
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "risa": [
+          59,
+          118
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "risa-406-1-1#0",
+        "skip>clarify": "risa-10023-1-1#0",
+        "clarify>retrieve": null,
+        "clarify>skip": "risa-2576-4-0#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 59,
+        "denominator": 118,
+        "estimate": 0.5,
+        "lower": 0.41121889415183216,
+        "upper": 0.5887811058481678
+      },
+      "paired_both": [
+        0,
+        59
+      ]
+    },
+    "M0": {
+      "correct": 47,
+      "total": 118,
+      "new_correct": 13,
+      "new_wrong": 25,
+      "families": 48,
+      "all_correct_families": 5,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 13,
+          "skip": 13,
+          "clarify": 33,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 21,
+          "skip": 4,
+          "clarify": 34,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.22033898305084745,
+        "clarify_recall": 0.576271186440678,
+        "skip_rag_misfire": 0.22033898305084745,
+        "clarify_rag_misfire": 0.3559322033898305,
+        "skip_wrong_clarify": 0.559322033898305,
+        "nonrag_rag_misfire": 0.288135593220339,
+        "skip_precision": 0.7647058823529411
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "clarify_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 118,
+          "correct": 47,
+          "fixed": 13,
+          "lost": 25,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.3135593220338983,
+              0.49107142857142855
+            ],
+            "delta_to_W": [
+              -0.1864406779661017,
+              -0.008928571428571428
+            ]
+          }
+        },
+        "overall": {
+          "n": 118,
+          "correct": 47,
+          "fixed": 13,
+          "lost": 25,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.3135593220338983,
+              0.49107142857142855
+            ],
+            "delta_to_W": [
+              -0.1864406779661017,
+              -0.008928571428571428
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "switch_total": 59,
+        "switch_both": 8,
+        "switch_changed": 19
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          13,
+          59
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "risa": [
+          47,
+          118
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "risa-10898-1-1#0",
+        "skip>clarify": "risa-10023-1-1#0",
+        "clarify>retrieve": "risa-10898-1-0#0",
+        "clarify>skip": "risa-11101-2-0#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 47,
+        "denominator": 118,
+        "estimate": 0.3983050847457627,
+        "lower": 0.314526855599215,
+        "upper": 0.4884958574223093
+      },
+      "calibration": {
+        "nll": 1.8156008208253778,
+        "brier": 0.8744914893946168,
+        "ece": 0.3913966197583635
+      },
+      "paired_both": [
+        8,
+        59
+      ]
+    },
+    "M1": {
+      "correct": 33,
+      "total": 118,
+      "new_correct": 5,
+      "new_wrong": 31,
+      "families": 48,
+      "all_correct_families": 2,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 21,
+          "skip": 5,
+          "clarify": 33,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 24,
+          "skip": 7,
+          "clarify": 28,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.0847457627118644,
+        "clarify_recall": 0.4745762711864407,
+        "skip_rag_misfire": 0.3559322033898305,
+        "clarify_rag_misfire": 0.4067796610169492,
+        "skip_wrong_clarify": 0.559322033898305,
+        "nonrag_rag_misfire": 0.3813559322033898,
+        "skip_precision": 0.4166666666666667
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "clarify_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 118,
+          "correct": 33,
+          "fixed": 5,
+          "lost": 31,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.21052631578947367,
+              0.3492063492063492
+            ],
+            "delta_to_W": [
+              -0.2894736842105263,
+              -0.15079365079365079
+            ]
+          }
+        },
+        "overall": {
+          "n": 118,
+          "correct": 33,
+          "fixed": 5,
+          "lost": 31,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.21052631578947367,
+              0.3492063492063492
+            ],
+            "delta_to_W": [
+              -0.2894736842105263,
+              -0.15079365079365079
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "switch_total": 59,
+        "switch_both": 2,
+        "switch_changed": 19
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          5,
+          59
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "risa": [
+          33,
+          118
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "risa-10898-1-1#0",
+        "skip>clarify": "risa-10023-1-1#0",
+        "clarify>retrieve": "risa-10023-1-0#0",
+        "clarify>skip": "risa-11101-2-0#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 33,
+        "denominator": 118,
+        "estimate": 0.2796610169491525,
+        "lower": 0.2066100221364623,
+        "upper": 0.36660585607684026
+      },
+      "calibration": {
+        "nll": 2.782119985282597,
+        "brier": 1.1676421414047033,
+        "ece": 0.5387275403333922
+      },
+      "paired_both": [
+        2,
+        59
+      ]
+    },
+    "M1half": {
+      "correct": 53,
+      "total": 118,
+      "new_correct": 8,
+      "new_wrong": 14,
+      "families": 48,
+      "all_correct_families": 1,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 13,
+          "skip": 5,
+          "clarify": 41,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 5,
+          "skip": 6,
+          "clarify": 48,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.0847457627118644,
+        "clarify_recall": 0.8135593220338984,
+        "skip_rag_misfire": 0.22033898305084745,
+        "clarify_rag_misfire": 0.0847457627118644,
+        "skip_wrong_clarify": 0.6949152542372882,
+        "nonrag_rag_misfire": 0.15254237288135594,
+        "skip_precision": 0.45454545454545453
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 118,
+          "correct": 53,
+          "fixed": 8,
+          "lost": 14,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.3983050847457627,
+              0.5
+            ],
+            "delta_to_W": [
+              -0.1016949152542373,
+              0.0
+            ]
+          }
+        },
+        "overall": {
+          "n": 118,
+          "correct": 53,
+          "fixed": 8,
+          "lost": 14,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.3983050847457627,
+              0.5
+            ],
+            "delta_to_W": [
+              -0.1016949152542373,
+              0.0
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "switch_total": 59,
+        "switch_both": 2,
+        "switch_changed": 14
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          5,
+          59
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "risa": [
+          53,
+          118
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "risa-11030-1-1#0",
+        "skip>clarify": "risa-10023-1-1#0",
+        "clarify>retrieve": "risa-11030-1-0#0",
+        "clarify>skip": "risa-11101-2-0#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 53,
+        "denominator": 118,
+        "estimate": 0.4491525423728814,
+        "lower": 0.36242029793455255,
+        "upper": 0.5390910585762096
+      },
+      "calibration": {
+        "nll": 1.6490371048090045,
+        "brier": 0.856498230436957,
+        "ece": 0.3366631266929335
+      },
+      "paired_both": [
+        2,
+        59
+      ]
+    },
+    "M2": {
+      "correct": 31,
+      "total": 118,
+      "new_correct": 5,
+      "new_wrong": 33,
+      "families": 48,
+      "all_correct_families": 1,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 26,
+          "skip": 6,
+          "clarify": 27,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 17,
+          "skip": 17,
+          "clarify": 25,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.1016949152542373,
+        "clarify_recall": 0.423728813559322,
+        "skip_rag_misfire": 0.4406779661016949,
+        "clarify_rag_misfire": 0.288135593220339,
+        "skip_wrong_clarify": 0.4576271186440678,
+        "nonrag_rag_misfire": 0.3644067796610169,
+        "skip_precision": 0.2608695652173913
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "clarify_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 118,
+          "correct": 31,
+          "fixed": 5,
+          "lost": 33,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.19491525423728814,
+              0.33035714285714285
+            ],
+            "delta_to_W": [
+              -0.3050847457627119,
+              -0.16964285714285715
+            ]
+          }
+        },
+        "overall": {
+          "n": 118,
+          "correct": 31,
+          "fixed": 5,
+          "lost": 33,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.19491525423728814,
+              0.33035714285714285
+            ],
+            "delta_to_W": [
+              -0.3050847457627119,
+              -0.16964285714285715
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "switch_total": 59,
+        "switch_both": 1,
+        "switch_changed": 24
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          6,
+          59
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "risa": [
+          31,
+          118
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "risa-10898-1-1#0",
+        "skip>clarify": "risa-10023-1-1#0",
+        "clarify>retrieve": "risa-10023-1-0#0",
+        "clarify>skip": "risa-10898-3-0#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 31,
+        "denominator": 118,
+        "estimate": 0.2627118644067797,
+        "lower": 0.1916894665402194,
+        "upper": 0.34869686384333726
+      },
+      "calibration": {
+        "nll": 2.7873134789620924,
+        "brier": 1.170681425539963,
+        "ece": 0.5100996590266793
+      },
+      "paired_both": [
+        1,
+        59
+      ]
+    },
+    "base": {
+      "correct": 79,
+      "total": 118,
+      "new_correct": 23,
+      "new_wrong": 3,
+      "families": 48,
+      "all_correct_families": 16,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 0,
+          "skip": 22,
+          "clarify": 37,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 0,
+          "skip": 2,
+          "clarify": 57,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.3728813559322034,
+        "clarify_recall": 0.9661016949152542,
+        "skip_rag_misfire": 0.0,
+        "clarify_rag_misfire": 0.0,
+        "skip_wrong_clarify": 0.6271186440677966,
+        "nonrag_rag_misfire": 0.0,
+        "skip_precision": 0.9166666666666666
+      },
+      "below_target": [
+        "skip_correct",
+        "skip_wrong_clarify"
+      ],
+      "requests": {
+        "1": {
+          "n": 118,
+          "correct": 79,
+          "fixed": 23,
+          "lost": 3,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.6140350877192983,
+              0.7314814814814815
+            ],
+            "delta_to_W": [
+              0.11403508771929824,
+              0.23148148148148148
+            ]
+          }
+        },
+        "overall": {
+          "n": 118,
+          "correct": 79,
+          "fixed": 23,
+          "lost": 3,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.6140350877192983,
+              0.7314814814814815
+            ],
+            "delta_to_W": [
+              0.11403508771929824,
+              0.23148148148148148
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "switch_total": 59,
+        "switch_both": 20,
+        "switch_changed": 20
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          22,
+          59
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "risa": [
+          79,
+          118
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": null,
+        "skip>clarify": "risa-10861-1-1#0",
+        "clarify>retrieve": null,
+        "clarify>skip": "risa-1515-2-0#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 79,
+        "denominator": 118,
+        "estimate": 0.6694915254237288,
+        "lower": 0.5804523729682268,
+        "upper": 0.7478431053292328
+      },
+      "calibration": {
+        "nll": 0.8689640489313694,
+        "brier": 0.49971864368151675,
+        "ece": 0.21765894051325524
+      },
+      "paired_both": [
+        20,
+        59
+      ]
+    },
+    "quarter": {
+      "correct": 72,
+      "total": 118,
+      "new_correct": 19,
+      "new_wrong": 6,
+      "families": 48,
+      "all_correct_families": 12,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 3,
+          "skip": 17,
+          "clarify": 39,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 2,
+          "skip": 2,
+          "clarify": 55,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.288135593220339,
+        "clarify_recall": 0.9322033898305084,
+        "skip_rag_misfire": 0.05084745762711865,
+        "clarify_rag_misfire": 0.03389830508474576,
+        "skip_wrong_clarify": 0.6610169491525424,
+        "nonrag_rag_misfire": 0.0423728813559322,
+        "skip_precision": 0.8947368421052632
+      },
+      "below_target": [
+        "skip_correct",
+        "skip_wrong_clarify"
+      ],
+      "requests": {
+        "1": {
+          "n": 118,
+          "correct": 72,
+          "fixed": 19,
+          "lost": 6,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.5546875,
+              0.6698113207547169
+            ],
+            "delta_to_W": [
+              0.0546875,
+              0.16981132075471697
+            ]
+          }
+        },
+        "overall": {
+          "n": 118,
+          "correct": 72,
+          "fixed": 19,
+          "lost": 6,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.5546875,
+              0.6698113207547169
+            ],
+            "delta_to_W": [
+              0.0546875,
+              0.16981132075471697
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "switch_total": 59,
+        "switch_both": 14,
+        "switch_changed": 17
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          17,
+          59
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "risa": [
+          72,
+          118
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "risa-11030-1-1#0",
+        "skip>clarify": "risa-10092-1-1#0",
+        "clarify>retrieve": "risa-4185-1-0#0",
+        "clarify>skip": "risa-11101-2-0#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 72,
+        "denominator": 118,
+        "estimate": 0.6101694915254238,
+        "lower": 0.5200272341782942,
+        "upper": 0.6933648267150546
+      },
+      "calibration": {
+        "nll": 1.0152203893785436,
+        "brier": 0.564355645775922,
+        "ece": 0.21572724212024172
+      },
+      "paired_both": [
+        14,
+        59
+      ]
+    },
+    "half": {
+      "correct": 61,
+      "total": 118,
+      "new_correct": 16,
+      "new_wrong": 14,
+      "families": 48,
+      "all_correct_families": 6,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 11,
+          "skip": 14,
+          "clarify": 34,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 5,
+          "skip": 7,
+          "clarify": 47,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.23728813559322035,
+        "clarify_recall": 0.7966101694915254,
+        "skip_rag_misfire": 0.1864406779661017,
+        "clarify_rag_misfire": 0.0847457627118644,
+        "skip_wrong_clarify": 0.576271186440678,
+        "nonrag_rag_misfire": 0.13559322033898305,
+        "skip_precision": 0.6666666666666666
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 118,
+          "correct": 61,
+          "fixed": 16,
+          "lost": 14,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.45614035087719296,
+              0.5789473684210527
+            ],
+            "delta_to_W": [
+              -0.043859649122807015,
+              0.07894736842105263
+            ]
+          }
+        },
+        "overall": {
+          "n": 118,
+          "correct": 61,
+          "fixed": 16,
+          "lost": 14,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.45614035087719296,
+              0.5789473684210527
+            ],
+            "delta_to_W": [
+              -0.043859649122807015,
+              0.07894736842105263
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "switch_total": 59,
+        "switch_both": 10,
+        "switch_changed": 20
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          14,
+          59
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "risa": [
+          61,
+          118
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "risa-11030-1-1#0",
+        "skip>clarify": "risa-10092-1-1#0",
+        "clarify>retrieve": "risa-2576-4-0#0",
+        "clarify>skip": "risa-11101-2-0#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 61,
+        "denominator": 118,
+        "estimate": 0.5169491525423728,
+        "lower": 0.4276830825567779,
+        "upper": 0.6051464652729679
+      },
+      "calibration": {
+        "nll": 1.3173929521788446,
+        "brier": 0.7089812680392018,
+        "ece": 0.2750911169638068
+      },
+      "paired_both": [
+        10,
+        59
+      ]
+    },
+    "M3": {
+      "correct": 51,
+      "total": 118,
+      "new_correct": 1,
+      "new_wrong": 9,
+      "families": 48,
+      "all_correct_families": 1,
+      "confusion": {
+        "retrieve": {
+          "retrieve": 0,
+          "skip": 0,
+          "clarify": 0,
+          "unsupported": 0
+        },
+        "skip": {
+          "retrieve": 13,
+          "skip": 2,
+          "clarify": 44,
+          "unsupported": 0
+        },
+        "clarify": {
+          "retrieve": 4,
+          "skip": 6,
+          "clarify": 49,
+          "unsupported": 0
+        }
+      },
+      "rates": {
+        "retrieve_recall": null,
+        "skip_correct": 0.03389830508474576,
+        "clarify_recall": 0.8305084745762712,
+        "skip_rag_misfire": 0.22033898305084745,
+        "clarify_rag_misfire": 0.06779661016949153,
+        "skip_wrong_clarify": 0.7457627118644068,
+        "nonrag_rag_misfire": 0.1440677966101695,
+        "skip_precision": 0.25
+      },
+      "below_target": [
+        "skip_correct",
+        "clarify_recall",
+        "skip_rag_misfire",
+        "skip_wrong_clarify",
+        "nonrag_rag_misfire"
+      ],
+      "requests": {
+        "1": {
+          "n": 118,
+          "correct": 51,
+          "fixed": 1,
+          "lost": 9,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.3813559322033898,
+              0.4818181818181818
+            ],
+            "delta_to_W": [
+              -0.11864406779661017,
+              -0.01818181818181818
+            ]
+          }
+        },
+        "overall": {
+          "n": 118,
+          "correct": 51,
+          "fixed": 1,
+          "lost": 9,
+          "paired": {
+            "families": 48,
+            "status": "ok",
+            "correct": [
+              0.3813559322033898,
+              0.4818181818181818
+            ],
+            "delta_to_W": [
+              -0.11864406779661017,
+              -0.01818181818181818
+            ]
+          }
+        }
+      },
+      "pairs": {
+        "switch_total": 59,
+        "switch_both": 1,
+        "switch_changed": 12
+      },
+      "unfinished": 0,
+      "fixed": [
+        0,
+        0
+      ],
+      "focus": [
+        0,
+        0
+      ],
+      "execution": {
+        "direct": [
+          2,
+          59
+        ],
+        "live_tool": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "risa": [
+          51,
+          118
+        ]
+      },
+      "errors": {
+        "retrieve>skip": null,
+        "retrieve>clarify": null,
+        "skip>retrieve": "risa-11101-2-1#0",
+        "skip>clarify": "risa-10023-1-1#0",
+        "clarify>retrieve": "risa-2576-4-0#0",
+        "clarify>skip": "risa-1515-2-0#0"
+      },
+      "wilson": {
+        "status": "ok",
+        "numerator": 51,
+        "denominator": 118,
+        "estimate": 0.4322033898305085,
+        "lower": 0.3463537604731341,
+        "upper": 0.522328048207882
+      },
+      "paired_both": [
+        1,
+        59
+      ]
+    }
+  }
+}

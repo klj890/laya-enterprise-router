@@ -1,0 +1,98 @@
+% R47--52, include with amsmath and amssymb. B and V denote full pipelines.
+% Matching run-3 inputs require the same SHA256 of token and marker sequences.
+\begin{equation}
+ D_p=\max_{i,k}|p^{.6}_{ik}-p^{.3}_{ik}|,\qquad
+ D_a=\sum_i {\bf1}\{\arg\max p^{.6}_i\ne\arg\max p^{.3}_i\}.
+ \tag{F144}\label{laya:F144}
+\end{equation}
+% B uses a masked mean. V uses the final selected pooled state vector.
+% The fixed projection is sampled once with seed 4801. Only its expectation is isometric.
+\begin{equation}
+\begin{aligned}
+ N(v)&=v/\max(\|v\|_2,10^{-9}),\quad B(s)=N(\sum_jm_ju_j/\sum_jm_j),\\
+ V(s)&=N(v_s P),\quad P_{jk}\sim {\rm Unif}\{\pm1/\sqrt{768}\},
+ \quad {\mathbb E}\|vP\|^2=\|v\|^2,\\
+ x&=[f(q),{\bf1}_{h\ne\emptyset}f(h), f(h,q),{\bf1}_{h\ne\emptyset}],\quad
+ z_d=(x_d-\bar x_d)/\max(\sigma_d,10^{-4}).
+\end{aligned}\tag{F145}\label{laya:F145}
+\end{equation}
+% A missing history is a zero vector. All moments are fit-only.
+% c,t,a are conditional sigmoids for clarify, live tool, direct.
+\begin{equation}
+ p=( (1-c)(1-t)(1-a), (1-c)(1-t)a, (1-c)t, c),\quad
+ r=(p_1,p_2+p_3,p_4).
+ \tag{F146}\label{laya:F146}
+\end{equation}
+% A skip is refined by comparing p2 and p3. With R requests and n_i items in i's request,
+% equal-request training uses CE for chain and linear, independent BCE for ind.
+\begin{equation}
+\begin{aligned}
+ L&=\sum_i\ell_i/(R n_i),\quad \ell_i^{\rm CE}=-\log p_{i,y_i},\\
+ \ell_i^{\rm ind}&=-\tfrac14\sum_{k=1}^4[Y_{ik}\log s_{ik}+(1-Y_{ik})\log(1-s_{ik})],
+ \quad p_{ik}^{\rm ind}=s_{ik}/\sum_j s_{ij}.
+\end{aligned}\tag{F147}\label{laya:F147}
+\end{equation}
+% TTTHead uses equally weighted rows. U is the centered, standardized native
+% joint view after projection onto 128 principal axes and rescaling by SD + 1e-6.
+\begin{equation}
+ L_{\rm TTT}=-N^{-1}\sum_i\log {\rm softmax}(U_iW+b)_{y_i}
+ +0.005\|W\|_F^2.
+ \tag{F148}\label{laya:F148}
+\end{equation}
+% y' is the coarsened three-route label. Temperature changes no ranking.
+\begin{equation}
+ r^T={\rm softmax}(\log(\max(r,10^{-30}))/T),\quad
+ T_*=\arg\min_{T\in\{0.5,0.6,\ldots,5\}}-\sum_{i\in{\cal T}}
+ \frac{\log\max(r^T_{i,y'_i},10^{-30})}{R_{\cal T} n_i}.
+ \tag{F149}\label{laya:F149}
+\end{equation}
+% A split-conformal guarantee would need exchangeable groups of the same construction.
+\begin{equation}
+ S_g=\max_{i\in g}(1-r^{T_*}_{i,y'_i}),\quad
+ Q=S_{(\lceil(40+1)0.9\rceil)}=S_{(37)},\quad
+ C_i=\{k:1-r^{T_*}_{ik}\le Q\}.
+ \tag{F150}\label{laya:F150}
+\end{equation}
+% Error conditional on automatic decisions is undefined with zero singletons.
+\begin{equation}
+ A_i={\bf1}\{|C_i|=1\},\quad
+ R_{\rm auto}=\frac{\sum A_i{\bf1}\{\hat y'_i\ne y'_i\}}{\sum A_i},\qquad
+ G_j=1-\prod_{i\in j} A_i^B.
+ \tag{F151}\label{laya:F151}
+\end{equation}
+% Exact request correctness, actual gain and clairvoyant 10 percent upper bound.
+\begin{equation}
+\begin{aligned}
+ H^a_j&=\prod_{i\in j}{\bf1}\{\hat y^a_i=y_i\},\quad
+ H^{BV}_j=H^B_j+G_j(H^V_j-H^B_j),\\
+ U_{10}&=\min(R,\sum_j H^B_j+\lfloor R/10\rfloor),\quad
+ U_{10}^{BV}=\min(U_{10},\sum_j\max(H^B_j,H^V_j)).
+\end{aligned}\tag{F152}\label{laya:F152}
+\end{equation}
+% Twin success in the designated row. W,L are discordant wins and losses.
+% Bootstrap the vector of differences within each source by domain cell, keeping family intact.
+\begin{equation}
+ H_f=H_{f,\rm match}H_{f,\rm mismatch},\quad
+ \Delta=(W-L)/F,\quad
+ p_{\rm exact}=\min\left(1,2^{1-W-L}\sum_{i=0}^{\min(W,L)}{W+L\choose i}\right).
+ \tag{F153}\label{laya:F153}
+\end{equation}
+% b indexes ten equally spaced top-confidence bins. q is raw or calibrated.
+\begin{equation}
+ {\rm Brier}=N^{-1}\sum_i\|q_i-e_{y'_i}\|^2,\qquad
+ {\rm ECE}=\sum_{b:n_b>0}(n_b/N)|\bar c_b-\overline{\rm hit}_b|.
+ \tag{F154}\label{laya:F154}
+\end{equation}
+% Synchronized serial wall times in ms. 16 observations per width per repetition.
+\begin{equation}
+ Q_s=t_{(\lceil16s\rceil)},\quad {\rm QPS}=16000/\sum_{i=1}^{16}t_i,\quad
+ L_{95}=\max_{j=1,2,3} Q_{.95,j}.
+ \tag{F155}\label{laya:F155}
+\end{equation}
+% Exploratory oracle after unblinding. G is a fixed list of heads.
+% This relaxes whole-request selection and requires unavailable true labels.
+\begin{equation}
+ O^{\rm item}_i=\max_{a\in G}{\bf1}\{\hat y_i^a=y_i\},\qquad
+ \sum_j\max_{a\in G} H^a_j\ \le\ \sum_j\prod_{i\in j}O^{\rm item}_i .
+ \tag{F156}\label{laya:F156}
+\end{equation}

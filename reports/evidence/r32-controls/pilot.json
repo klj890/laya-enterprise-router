@@ -1,0 +1,166 @@
+{
+  "sha": "06d3e70f9c9bafee7f1d733fa3e5b55ebc4dab65d3a936a62f01dc6640e3a074",
+  "coverage": {
+    "sha256": "d2fead77adde392d81cf13414fecd284f0b67632ff403a04e1e339592ca07d2c",
+    "rows": 396,
+    "normalized": 306,
+    "requests": 198,
+    "conversations": 42,
+    "families": 42,
+    "known_version_chains": 0,
+    "task_clear_known": 0,
+    "history": 396,
+    "actions": {
+      "retrieve": 110,
+      "clarify": 77,
+      "skip": 209
+    },
+    "aux": {
+      "unique": {
+        "1": 366,
+        "0": 30
+      },
+      "user_missing": {
+        "0": 321,
+        "1": 75
+      },
+      "belongs": {
+        "None": 276,
+        "1": 99,
+        "0": 21
+      },
+      "sufficient": {
+        "None": 297,
+        "1": 90,
+        "0": 9
+      },
+      "valid": {
+        "None": 296,
+        "1": 93,
+        "0": 7
+      }
+    },
+    "transition": {
+      "fixed_q": {
+        "retrieve>retrieve": 0,
+        "retrieve>skip": 17,
+        "retrieve>clarify": 6,
+        "skip>retrieve": 3,
+        "skip>skip": 0,
+        "skip>clarify": 1,
+        "clarify>retrieve": 0,
+        "clarify>skip": 5,
+        "clarify>clarify": 0
+      },
+      "fixed_h": {
+        "retrieve>retrieve": 105,
+        "retrieve>skip": 350,
+        "retrieve>clarify": 84,
+        "skip>retrieve": 359,
+        "skip>skip": 604,
+        "skip>clarify": 179,
+        "clarify>retrieve": 109,
+        "clarify>skip": 220,
+        "clarify>clarify": 25
+      }
+    },
+    "changed_queries_per_matched_family": {
+      "1": 20
+    },
+    "shortcut_hits_unseen": {
+      "prior": [
+        209,
+        0
+      ],
+      "all": [
+        237,
+        22
+      ],
+      "length": [
+        217,
+        0
+      ],
+      "without_length": [
+        240,
+        14
+      ],
+      "punctuation": [
+        209,
+        3
+      ],
+      "without_punctuation": [
+        228,
+        3
+      ],
+      "history": [
+        209,
+        0
+      ],
+      "without_history": [
+        237,
+        22
+      ],
+      "id_position": [
+        208,
+        0
+      ],
+      "without_id_position": [
+        226,
+        13
+      ],
+      "punctuation_sequence": [
+        226,
+        3
+      ],
+      "without_punctuation_sequence": [
+        228,
+        3
+      ]
+    },
+    "fold": {
+      "train-long-04-04": 0,
+      "train-long-02-04": 1,
+      "train-long-04-05": 2,
+      "train-short-03-01": 3,
+      "train-short-05-04": 0,
+      "train-short-01-01": 1,
+      "train-short-06-02": 2,
+      "train-short-02-04": 3,
+      "train-long-02-05": 0,
+      "train-short-04-04": 1,
+      "train-short-02-01": 2,
+      "train-long-04-06": 3,
+      "train-short-03-04": 0,
+      "train-short-01-04": 1,
+      "train-long-08-01": 2,
+      "train-short-02-03": 3,
+      "train-short-05-02": 0,
+      "train-short-05-03": 1,
+      "train-short-04-03": 2,
+      "train-long-08-02": 3,
+      "train-short-02-02": 0,
+      "train-short-01-03": 1,
+      "train-short-03-03": 2,
+      "train-short-06-01": 3,
+      "train-short-04-01": 0,
+      "train-short-01-02": 1,
+      "train-long-08-05": 2,
+      "train-short-06-04": 3,
+      "train-short-05-01": 0,
+      "train-short-04-02": 1,
+      "train-long-02-01": 2,
+      "train-long-02-03": 3,
+      "train-short-03-02": 0,
+      "train-long-02-06": 1,
+      "train-long-04-01": 2,
+      "train-long-04-03": 3,
+      "train-long-08-03": 0,
+      "train-long-08-04": 1,
+      "train-long-08-06": 2,
+      "train-long-02-02": 3,
+      "train-long-04-02": 0,
+      "train-short-06-03": 1
+    }
+  },
+  "max_tokens": 95
+}

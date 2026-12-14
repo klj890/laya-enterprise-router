@@ -1,0 +1,77 @@
+% R83--92. Requires amsmath and amssymb. Previous references F146--147,
+% F155, F167, F177--178, F180--181. Chinese interpretations are in the report.
+% Proxy discordance from the previous development intervention, 25 pp planning effect.
+\begin{equation}
+ \widehat d=\frac{22}{48},\quad
+ n_{\rm approx}=\left\lceil \frac{(1.96+0.842)^2\widehat d}{0.25^2}\right\rceil=58,\quad
+ n_{\rm balanced}=2\cdot4\cdot8=64.
+ \tag{F185}\label{laya:F185}
+\end{equation}
+% Normal approximation only. No guarantee for the joint test or different populations.
+\begin{equation}
+ N_{\rm train}=5120+768+48\cdot 2(4\cdot4+2+3)=7904,\qquad
+ N_{\rm panel}=64(5\cdot4\cdot4+3)=5312.
+ \tag{F186}\label{laya:F186}
+\end{equation}
+% r(i) is request identity. O marks OLD clarify rows, excluding new clarify examples.
+\begin{equation}
+ w_i=\frac{1}{|\mathcal R|\,n_{r(i)}},\quad
+ p=\sum_{i\in O}w_i,\quad
+ \alpha=\frac{p_*(1-p)}{p(1-p_*)},\quad
+ w'_i=\frac{w_i\alpha^{\mathbf1\{i\in O\}}}{1-p+\alpha p}.
+ \tag{F187}\label{laya:F187}
+\end{equation}
+% p_* is the old share in R72. The two alternatives have alpha=1 or the value above.
+\begin{equation}
+ \mathcal L=\frac{1}{|B|}\sum_{i\in B}-N_{\rm train} w'_i\log P_\theta(y_i|x_i)
+ +\frac{\lambda}{32}\sum_{(i,j)\in M}
+ \|P_\theta(\cdot|x_i)-P_\theta(\cdot|x_j)\|_2^2 .
+ \tag{F188}\label{laya:F188}
+\end{equation}
+% M samples 32 of 1008 training pairs with replacement. lambda=0 or 1.
+% Distinct labels are not tied. This is a penalty on four-way probabilities.
+\begin{equation}
+ z_k^{\rm split}=v_k^\top{\rm GELU}(W_kx+b_k)+a_k,\qquad
+ W_k\in\mathbb R^{11\times 2000},\quad k\in\{C,T,D\}.
+ \tag{F189}\label{laya:F189}
+\end{equation}
+% Shared variant has 32 hidden units. Sigmoid leaves are conditional probabilities.
+\begin{equation}
+ (P_R,P_D,P_T,P_C)=
+ ((1-c)(1-t)(1-d),(1-c)(1-t)d,(1-c)t,c),\quad
+ (c,t,d)=\sigma(z).
+ \tag{F190}\label{laya:F190}
+\end{equation}
+% Scoring first combines D and T into skip. Only a winning skip is split again.
+% The local feature block uses one line, with the sorted ID-overlap bit first.
+\begin{equation}
+ j^*=\mathop{\rm argmax}_{j}^{\rm lex}
+ (\mathbf1\{I(q)\cap I(h_j)\ne\varnothing\},S(q,h_j)),\qquad
+ d_x=768+16(63+14)=2000.
+ \tag{F191}\label{laya:F191}
+\end{equation}
+% Fixed text parser I and lexical score S. Legacy pooled columns remain present.
+\begin{equation}
+ A_f=\prod_{m\in\{0,1\}}\prod_{t=0}^1
+ \mathbf1\{\hat y_{f,m,S_t,\rm mention}=R\}
+ \mathbf1\{\hat y_{f,m,L_t,\rm mention}=T\},\quad
+ B_f=\mathbf1\{\hat y_{f,S_1,\rm match}=D,\hat y_{f,S_1,\rm mismatch}=R\}.
+ \tag{F192}\label{laya:F192}
+\end{equation}
+% 0/1 on m denotes raw/header. The mismatch changes only the policy ID in evidence.
+\begin{equation}
+ H=\frac1n\sum_i\mathbf1\{\hat y_i=\hat y'_i\},\quad
+ J=\frac1n\sum_i\mathbf1\{\hat y_i=\hat y'_i=y_i\},\quad
+ H-J=\frac1n\sum_i\mathbf1\{\hat y_i=\hat y'_i\ne y_i\}.
+ \tag{F193}\label{laya:F193}
+\end{equation}
+% This decomposition assumes the intended label is invariant between the two forms.
+\begin{equation}
+ C_f=\mathbf1\{\hat y_{f,0}=C,\hat y_{f,1}=T,\hat y_{f,2}=C\},
+ \quad
+ \bar\Delta_x=\frac{1}{|\mathcal G_x|}\sum_{g\in\mathcal G_x}
+ (Y_{g,x=1}-Y_{g,x=0}).
+ \tag{F194}\label{laya:F194}
+\end{equation}
+% C_f requires correct clarification, resolution and re-ambiguation. G pairs all
+% other settings and seeds. For F180 use denominator 64; F181 uses 8 by 8 cells.

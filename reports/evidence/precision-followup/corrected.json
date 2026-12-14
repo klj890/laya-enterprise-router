@@ -1,0 +1,1269 @@
+{
+  "code": "1bcaaaf85d6006b2756a26db11153ec415b8749d0689774d0770005df9a090df",
+  "runs": [
+    {
+      "raw_sha": "51f5b26f9e179ce430c1d8cc669e59edb5f44e8ed313e8c5adefabebe856c085",
+      "drift": [
+        "long-evidence-battery_labelling-0"
+      ],
+      "quality": {
+        "short": {
+          "correct": 213,
+          "total": 240,
+          "new_correct": 0,
+          "new_wrong": 0,
+          "families": 80,
+          "all_correct_families": 53,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 80,
+              "skip": 0,
+              "clarify": 0,
+              "unsupported": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 80,
+              "clarify": 0,
+              "unsupported": 0
+            },
+            "clarify": {
+              "retrieve": 15,
+              "skip": 12,
+              "clarify": 53,
+              "unsupported": 0
+            }
+          },
+          "rates": {
+            "retrieve_recall": 1.0,
+            "skip_correct": 1.0,
+            "clarify_recall": 0.6625,
+            "skip_rag_misfire": 0.0,
+            "clarify_rag_misfire": 0.1875,
+            "skip_wrong_clarify": 0.0,
+            "nonrag_rag_misfire": 0.09375,
+            "skip_precision": 0.8695652173913043
+          },
+          "below_target": [
+            "clarify_recall",
+            "clarify_rag_misfire"
+          ],
+          "requests": {
+            "1": {
+              "n": 240,
+              "correct": 213,
+              "fixed": 0,
+              "lost": 0
+            },
+            "overall": {
+              "n": 240,
+              "correct": 213,
+              "fixed": 0,
+              "lost": 0
+            }
+          },
+          "pairs": {},
+          "unfinished": 0,
+          "fixed": [
+            0,
+            0
+          ],
+          "focus": [
+            0,
+            0
+          ],
+          "execution": {
+            "direct": [
+              68,
+              68
+            ],
+            "live_tool": [
+              12,
+              12
+            ]
+          },
+          "strata": {
+            "business": [
+              56,
+              60
+            ],
+            "general": [
+              53,
+              60
+            ],
+            "operations": [
+              52,
+              60
+            ],
+            "technical": [
+              52,
+              60
+            ]
+          },
+          "errors": {
+            "retrieve>skip": null,
+            "retrieve>clarify": null,
+            "skip>retrieve": null,
+            "skip>clarify": null,
+            "clarify>retrieve": "v3-validation-technical-family-002-clarify",
+            "clarify>skip": "v3-validation-technical-family-006-clarify"
+          },
+          "wilson": {
+            "status": "ok",
+            "numerator": 213,
+            "denominator": 240,
+            "estimate": 0.8875,
+            "lower": 0.8412680944383407,
+            "upper": 0.9215226176069512
+          }
+        },
+        "long": {
+          "correct": 255,
+          "total": 370,
+          "new_correct": 0,
+          "new_wrong": 0,
+          "families": 80,
+          "all_correct_families": 24,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 126,
+              "skip": 0,
+              "clarify": 0,
+              "unsupported": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0,
+              "unsupported": 0
+            },
+            "clarify": {
+              "retrieve": 52,
+              "skip": 63,
+              "clarify": 8,
+              "unsupported": 0
+            }
+          },
+          "rates": {
+            "retrieve_recall": 1.0,
+            "skip_correct": 1.0,
+            "clarify_recall": 0.06504065040650407,
+            "skip_rag_misfire": 0.0,
+            "clarify_rag_misfire": 0.42276422764227645,
+            "skip_wrong_clarify": 0.0,
+            "nonrag_rag_misfire": 0.21311475409836064,
+            "skip_precision": 0.657608695652174
+          },
+          "below_target": [
+            "clarify_recall",
+            "clarify_rag_misfire",
+            "nonrag_rag_misfire"
+          ],
+          "requests": {
+            "2": {
+              "n": 27,
+              "correct": 12,
+              "fixed": 0,
+              "lost": 0
+            },
+            "4": {
+              "n": 27,
+              "correct": 7,
+              "fixed": 0,
+              "lost": 0
+            },
+            "8": {
+              "n": 26,
+              "correct": 5,
+              "fixed": 0,
+              "lost": 0
+            },
+            "overall": {
+              "n": 80,
+              "correct": 24,
+              "fixed": 0,
+              "lost": 0
+            }
+          },
+          "pairs": {},
+          "unfinished": 0,
+          "fixed": [
+            0,
+            0
+          ],
+          "focus": [
+            0,
+            0
+          ],
+          "execution": {
+            "direct": [
+              0,
+              0
+            ],
+            "live_tool": [
+              121,
+              121
+            ]
+          },
+          "strata": {
+            "business": [
+              58,
+              94
+            ],
+            "general": [
+              70,
+              90
+            ],
+            "operations": [
+              72,
+              96
+            ],
+            "technical": [
+              55,
+              90
+            ]
+          },
+          "errors": {
+            "retrieve>skip": null,
+            "retrieve>clarify": null,
+            "skip>retrieve": null,
+            "skip>clarify": null,
+            "clarify>retrieve": "v3-long-validation-002:subtask-6",
+            "clarify>skip": "v3-long-validation-002:subtask-1"
+          },
+          "bound": {
+            "counts": {
+              "2": 27,
+              "4": 27,
+              "8": 26
+            },
+            "correct": {
+              "2": 12,
+              "4": 7,
+              "8": 5
+            },
+            "target": {
+              "2": 22,
+              "4": 22,
+              "8": 21
+            },
+            "deficits": {
+              "2": 10,
+              "4": 15,
+              "8": 16
+            },
+            "required": 41,
+            "fallback_budget": 8,
+            "min_first_pass_net_gain": 33
+          }
+        },
+        "independent": {
+          "correct": 267,
+          "total": 336,
+          "new_correct": 0,
+          "new_wrong": 1,
+          "families": 24,
+          "all_correct_families": 1,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 71,
+              "skip": 5,
+              "clarify": 38,
+              "unsupported": 0
+            },
+            "skip": {
+              "retrieve": 10,
+              "skip": 99,
+              "clarify": 5,
+              "unsupported": 0
+            },
+            "clarify": {
+              "retrieve": 9,
+              "skip": 2,
+              "clarify": 97,
+              "unsupported": 0
+            }
+          },
+          "rates": {
+            "retrieve_recall": 0.6228070175438597,
+            "skip_correct": 0.868421052631579,
+            "clarify_recall": 0.8981481481481481,
+            "skip_rag_misfire": 0.08771929824561403,
+            "clarify_rag_misfire": 0.08333333333333333,
+            "skip_wrong_clarify": 0.043859649122807015,
+            "nonrag_rag_misfire": 0.08558558558558559,
+            "skip_precision": 0.9339622641509434
+          },
+          "below_target": [
+            "retrieve_recall",
+            "skip_correct",
+            "clarify_recall"
+          ],
+          "requests": {
+            "2": {
+              "n": 24,
+              "correct": 12,
+              "fixed": 0,
+              "lost": 1
+            },
+            "4": {
+              "n": 24,
+              "correct": 11,
+              "fixed": 0,
+              "lost": 0
+            },
+            "8": {
+              "n": 24,
+              "correct": 5,
+              "fixed": 0,
+              "lost": 0
+            },
+            "overall": {
+              "n": 72,
+              "correct": 28,
+              "fixed": 0,
+              "lost": 1
+            }
+          },
+          "pairs": {
+            "keep_total": 264,
+            "keep_both": 206,
+            "keep_changed": 44,
+            "switch_total": 72,
+            "switch_both": 18,
+            "switch_changed": 36
+          },
+          "unfinished": 0,
+          "fixed": [
+            228,
+            264
+          ],
+          "focus": [
+            39,
+            72
+          ],
+          "execution": {
+            "direct": [
+              75,
+              90
+            ],
+            "live_tool": [
+              24,
+              24
+            ]
+          },
+          "strata": {
+            "business": [
+              105,
+              120
+            ],
+            "general": [
+              71,
+              96
+            ],
+            "operations": [
+              48,
+              60
+            ],
+            "technical": [
+              43,
+              60
+            ]
+          },
+          "errors": {
+            "retrieve>skip": "long-evidence-scanner_verification-2:subtask-2",
+            "retrieve>clarify": "long-evidence-scanner_verification-1:subtask-1",
+            "skip>retrieve": "long-evidence-gateway_warranty-2:subtask-2",
+            "skip>clarify": "long-evidence-screen_colour-2:subtask-7",
+            "clarify>retrieve": "long-evidence-scanner_verification-1:subtask-2",
+            "clarify>skip": "long-evidence-dock_schedule-2:subtask-1"
+          },
+          "bound": {
+            "counts": {
+              "2": 24,
+              "4": 24,
+              "8": 24
+            },
+            "correct": {
+              "2": 12,
+              "4": 11,
+              "8": 5
+            },
+            "target": {
+              "2": 20,
+              "4": 20,
+              "8": 20
+            },
+            "deficits": {
+              "2": 8,
+              "4": 9,
+              "8": 15
+            },
+            "required": 32,
+            "fallback_budget": 7,
+            "min_first_pass_net_gain": 25
+          },
+          "focus_fixed": {
+            "11": 28,
+            "00": 13,
+            "10": 11,
+            "01": 20
+          }
+        }
+      },
+      "driver": 2773565440,
+      "load_s": 4.050229250002303,
+      "cold_ms": 1469.4032500046887,
+      "qps": 16.208535606077252,
+      "p95": {
+        "1": 68.83537500107195,
+        "2": 138.8827089976985,
+        "4": 149.29600000323262,
+        "8": 305.88883299787994
+      }
+    },
+    {
+      "raw_sha": "cfacbc1a5a232a74293d39719ac173e441b8fa7172c0f84c743072b77fce80a9",
+      "drift": [
+        "long-evidence-battery_labelling-0"
+      ],
+      "quality": {
+        "short": {
+          "correct": 213,
+          "total": 240,
+          "new_correct": 0,
+          "new_wrong": 0,
+          "families": 80,
+          "all_correct_families": 53,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 80,
+              "skip": 0,
+              "clarify": 0,
+              "unsupported": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 80,
+              "clarify": 0,
+              "unsupported": 0
+            },
+            "clarify": {
+              "retrieve": 15,
+              "skip": 12,
+              "clarify": 53,
+              "unsupported": 0
+            }
+          },
+          "rates": {
+            "retrieve_recall": 1.0,
+            "skip_correct": 1.0,
+            "clarify_recall": 0.6625,
+            "skip_rag_misfire": 0.0,
+            "clarify_rag_misfire": 0.1875,
+            "skip_wrong_clarify": 0.0,
+            "nonrag_rag_misfire": 0.09375,
+            "skip_precision": 0.8695652173913043
+          },
+          "below_target": [
+            "clarify_recall",
+            "clarify_rag_misfire"
+          ],
+          "requests": {
+            "1": {
+              "n": 240,
+              "correct": 213,
+              "fixed": 0,
+              "lost": 0
+            },
+            "overall": {
+              "n": 240,
+              "correct": 213,
+              "fixed": 0,
+              "lost": 0
+            }
+          },
+          "pairs": {},
+          "unfinished": 0,
+          "fixed": [
+            0,
+            0
+          ],
+          "focus": [
+            0,
+            0
+          ],
+          "execution": {
+            "direct": [
+              68,
+              68
+            ],
+            "live_tool": [
+              12,
+              12
+            ]
+          },
+          "strata": {
+            "business": [
+              56,
+              60
+            ],
+            "general": [
+              53,
+              60
+            ],
+            "operations": [
+              52,
+              60
+            ],
+            "technical": [
+              52,
+              60
+            ]
+          },
+          "errors": {
+            "retrieve>skip": null,
+            "retrieve>clarify": null,
+            "skip>retrieve": null,
+            "skip>clarify": null,
+            "clarify>retrieve": "v3-validation-technical-family-002-clarify",
+            "clarify>skip": "v3-validation-technical-family-006-clarify"
+          },
+          "wilson": {
+            "status": "ok",
+            "numerator": 213,
+            "denominator": 240,
+            "estimate": 0.8875,
+            "lower": 0.8412680944383407,
+            "upper": 0.9215226176069512
+          }
+        },
+        "long": {
+          "correct": 255,
+          "total": 370,
+          "new_correct": 0,
+          "new_wrong": 0,
+          "families": 80,
+          "all_correct_families": 24,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 126,
+              "skip": 0,
+              "clarify": 0,
+              "unsupported": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0,
+              "unsupported": 0
+            },
+            "clarify": {
+              "retrieve": 52,
+              "skip": 63,
+              "clarify": 8,
+              "unsupported": 0
+            }
+          },
+          "rates": {
+            "retrieve_recall": 1.0,
+            "skip_correct": 1.0,
+            "clarify_recall": 0.06504065040650407,
+            "skip_rag_misfire": 0.0,
+            "clarify_rag_misfire": 0.42276422764227645,
+            "skip_wrong_clarify": 0.0,
+            "nonrag_rag_misfire": 0.21311475409836064,
+            "skip_precision": 0.657608695652174
+          },
+          "below_target": [
+            "clarify_recall",
+            "clarify_rag_misfire",
+            "nonrag_rag_misfire"
+          ],
+          "requests": {
+            "2": {
+              "n": 27,
+              "correct": 12,
+              "fixed": 0,
+              "lost": 0
+            },
+            "4": {
+              "n": 27,
+              "correct": 7,
+              "fixed": 0,
+              "lost": 0
+            },
+            "8": {
+              "n": 26,
+              "correct": 5,
+              "fixed": 0,
+              "lost": 0
+            },
+            "overall": {
+              "n": 80,
+              "correct": 24,
+              "fixed": 0,
+              "lost": 0
+            }
+          },
+          "pairs": {},
+          "unfinished": 0,
+          "fixed": [
+            0,
+            0
+          ],
+          "focus": [
+            0,
+            0
+          ],
+          "execution": {
+            "direct": [
+              0,
+              0
+            ],
+            "live_tool": [
+              121,
+              121
+            ]
+          },
+          "strata": {
+            "business": [
+              58,
+              94
+            ],
+            "general": [
+              70,
+              90
+            ],
+            "operations": [
+              72,
+              96
+            ],
+            "technical": [
+              55,
+              90
+            ]
+          },
+          "errors": {
+            "retrieve>skip": null,
+            "retrieve>clarify": null,
+            "skip>retrieve": null,
+            "skip>clarify": null,
+            "clarify>retrieve": "v3-long-validation-002:subtask-6",
+            "clarify>skip": "v3-long-validation-002:subtask-1"
+          },
+          "bound": {
+            "counts": {
+              "2": 27,
+              "4": 27,
+              "8": 26
+            },
+            "correct": {
+              "2": 12,
+              "4": 7,
+              "8": 5
+            },
+            "target": {
+              "2": 22,
+              "4": 22,
+              "8": 21
+            },
+            "deficits": {
+              "2": 10,
+              "4": 15,
+              "8": 16
+            },
+            "required": 41,
+            "fallback_budget": 8,
+            "min_first_pass_net_gain": 33
+          }
+        },
+        "independent": {
+          "correct": 267,
+          "total": 336,
+          "new_correct": 0,
+          "new_wrong": 1,
+          "families": 24,
+          "all_correct_families": 1,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 71,
+              "skip": 5,
+              "clarify": 38,
+              "unsupported": 0
+            },
+            "skip": {
+              "retrieve": 10,
+              "skip": 99,
+              "clarify": 5,
+              "unsupported": 0
+            },
+            "clarify": {
+              "retrieve": 9,
+              "skip": 2,
+              "clarify": 97,
+              "unsupported": 0
+            }
+          },
+          "rates": {
+            "retrieve_recall": 0.6228070175438597,
+            "skip_correct": 0.868421052631579,
+            "clarify_recall": 0.8981481481481481,
+            "skip_rag_misfire": 0.08771929824561403,
+            "clarify_rag_misfire": 0.08333333333333333,
+            "skip_wrong_clarify": 0.043859649122807015,
+            "nonrag_rag_misfire": 0.08558558558558559,
+            "skip_precision": 0.9339622641509434
+          },
+          "below_target": [
+            "retrieve_recall",
+            "skip_correct",
+            "clarify_recall"
+          ],
+          "requests": {
+            "2": {
+              "n": 24,
+              "correct": 12,
+              "fixed": 0,
+              "lost": 1
+            },
+            "4": {
+              "n": 24,
+              "correct": 11,
+              "fixed": 0,
+              "lost": 0
+            },
+            "8": {
+              "n": 24,
+              "correct": 5,
+              "fixed": 0,
+              "lost": 0
+            },
+            "overall": {
+              "n": 72,
+              "correct": 28,
+              "fixed": 0,
+              "lost": 1
+            }
+          },
+          "pairs": {
+            "keep_total": 264,
+            "keep_both": 206,
+            "keep_changed": 44,
+            "switch_total": 72,
+            "switch_both": 18,
+            "switch_changed": 36
+          },
+          "unfinished": 0,
+          "fixed": [
+            228,
+            264
+          ],
+          "focus": [
+            39,
+            72
+          ],
+          "execution": {
+            "direct": [
+              75,
+              90
+            ],
+            "live_tool": [
+              24,
+              24
+            ]
+          },
+          "strata": {
+            "business": [
+              105,
+              120
+            ],
+            "general": [
+              71,
+              96
+            ],
+            "operations": [
+              48,
+              60
+            ],
+            "technical": [
+              43,
+              60
+            ]
+          },
+          "errors": {
+            "retrieve>skip": "long-evidence-scanner_verification-2:subtask-2",
+            "retrieve>clarify": "long-evidence-scanner_verification-1:subtask-1",
+            "skip>retrieve": "long-evidence-gateway_warranty-2:subtask-2",
+            "skip>clarify": "long-evidence-screen_colour-2:subtask-7",
+            "clarify>retrieve": "long-evidence-scanner_verification-1:subtask-2",
+            "clarify>skip": "long-evidence-dock_schedule-2:subtask-1"
+          },
+          "bound": {
+            "counts": {
+              "2": 24,
+              "4": 24,
+              "8": 24
+            },
+            "correct": {
+              "2": 12,
+              "4": 11,
+              "8": 5
+            },
+            "target": {
+              "2": 20,
+              "4": 20,
+              "8": 20
+            },
+            "deficits": {
+              "2": 8,
+              "4": 9,
+              "8": 15
+            },
+            "required": 32,
+            "fallback_budget": 7,
+            "min_first_pass_net_gain": 25
+          },
+          "focus_fixed": {
+            "11": 28,
+            "00": 13,
+            "10": 11,
+            "01": 20
+          }
+        }
+      },
+      "driver": 2771468288,
+      "load_s": 3.4058860830045887,
+      "cold_ms": 167.92854200321017,
+      "qps": 18.61267307741673,
+      "p95": {
+        "1": 66.37320799927693,
+        "2": 94.1013749979902,
+        "4": 132.0876660029171,
+        "8": 209.1542499983916
+      }
+    },
+    {
+      "raw_sha": "d9fe1e3f32f952e1535825001468589bc1c2c3f25dc6f6a2d3d816ba5839f6cf",
+      "drift": [
+        "long-evidence-battery_labelling-0"
+      ],
+      "quality": {
+        "short": {
+          "correct": 213,
+          "total": 240,
+          "new_correct": 0,
+          "new_wrong": 0,
+          "families": 80,
+          "all_correct_families": 53,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 80,
+              "skip": 0,
+              "clarify": 0,
+              "unsupported": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 80,
+              "clarify": 0,
+              "unsupported": 0
+            },
+            "clarify": {
+              "retrieve": 15,
+              "skip": 12,
+              "clarify": 53,
+              "unsupported": 0
+            }
+          },
+          "rates": {
+            "retrieve_recall": 1.0,
+            "skip_correct": 1.0,
+            "clarify_recall": 0.6625,
+            "skip_rag_misfire": 0.0,
+            "clarify_rag_misfire": 0.1875,
+            "skip_wrong_clarify": 0.0,
+            "nonrag_rag_misfire": 0.09375,
+            "skip_precision": 0.8695652173913043
+          },
+          "below_target": [
+            "clarify_recall",
+            "clarify_rag_misfire"
+          ],
+          "requests": {
+            "1": {
+              "n": 240,
+              "correct": 213,
+              "fixed": 0,
+              "lost": 0
+            },
+            "overall": {
+              "n": 240,
+              "correct": 213,
+              "fixed": 0,
+              "lost": 0
+            }
+          },
+          "pairs": {},
+          "unfinished": 0,
+          "fixed": [
+            0,
+            0
+          ],
+          "focus": [
+            0,
+            0
+          ],
+          "execution": {
+            "direct": [
+              68,
+              68
+            ],
+            "live_tool": [
+              12,
+              12
+            ]
+          },
+          "strata": {
+            "business": [
+              56,
+              60
+            ],
+            "general": [
+              53,
+              60
+            ],
+            "operations": [
+              52,
+              60
+            ],
+            "technical": [
+              52,
+              60
+            ]
+          },
+          "errors": {
+            "retrieve>skip": null,
+            "retrieve>clarify": null,
+            "skip>retrieve": null,
+            "skip>clarify": null,
+            "clarify>retrieve": "v3-validation-technical-family-002-clarify",
+            "clarify>skip": "v3-validation-technical-family-006-clarify"
+          },
+          "wilson": {
+            "status": "ok",
+            "numerator": 213,
+            "denominator": 240,
+            "estimate": 0.8875,
+            "lower": 0.8412680944383407,
+            "upper": 0.9215226176069512
+          }
+        },
+        "long": {
+          "correct": 255,
+          "total": 370,
+          "new_correct": 0,
+          "new_wrong": 0,
+          "families": 80,
+          "all_correct_families": 24,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 126,
+              "skip": 0,
+              "clarify": 0,
+              "unsupported": 0
+            },
+            "skip": {
+              "retrieve": 0,
+              "skip": 121,
+              "clarify": 0,
+              "unsupported": 0
+            },
+            "clarify": {
+              "retrieve": 52,
+              "skip": 63,
+              "clarify": 8,
+              "unsupported": 0
+            }
+          },
+          "rates": {
+            "retrieve_recall": 1.0,
+            "skip_correct": 1.0,
+            "clarify_recall": 0.06504065040650407,
+            "skip_rag_misfire": 0.0,
+            "clarify_rag_misfire": 0.42276422764227645,
+            "skip_wrong_clarify": 0.0,
+            "nonrag_rag_misfire": 0.21311475409836064,
+            "skip_precision": 0.657608695652174
+          },
+          "below_target": [
+            "clarify_recall",
+            "clarify_rag_misfire",
+            "nonrag_rag_misfire"
+          ],
+          "requests": {
+            "2": {
+              "n": 27,
+              "correct": 12,
+              "fixed": 0,
+              "lost": 0
+            },
+            "4": {
+              "n": 27,
+              "correct": 7,
+              "fixed": 0,
+              "lost": 0
+            },
+            "8": {
+              "n": 26,
+              "correct": 5,
+              "fixed": 0,
+              "lost": 0
+            },
+            "overall": {
+              "n": 80,
+              "correct": 24,
+              "fixed": 0,
+              "lost": 0
+            }
+          },
+          "pairs": {},
+          "unfinished": 0,
+          "fixed": [
+            0,
+            0
+          ],
+          "focus": [
+            0,
+            0
+          ],
+          "execution": {
+            "direct": [
+              0,
+              0
+            ],
+            "live_tool": [
+              121,
+              121
+            ]
+          },
+          "strata": {
+            "business": [
+              58,
+              94
+            ],
+            "general": [
+              70,
+              90
+            ],
+            "operations": [
+              72,
+              96
+            ],
+            "technical": [
+              55,
+              90
+            ]
+          },
+          "errors": {
+            "retrieve>skip": null,
+            "retrieve>clarify": null,
+            "skip>retrieve": null,
+            "skip>clarify": null,
+            "clarify>retrieve": "v3-long-validation-002:subtask-6",
+            "clarify>skip": "v3-long-validation-002:subtask-1"
+          },
+          "bound": {
+            "counts": {
+              "2": 27,
+              "4": 27,
+              "8": 26
+            },
+            "correct": {
+              "2": 12,
+              "4": 7,
+              "8": 5
+            },
+            "target": {
+              "2": 22,
+              "4": 22,
+              "8": 21
+            },
+            "deficits": {
+              "2": 10,
+              "4": 15,
+              "8": 16
+            },
+            "required": 41,
+            "fallback_budget": 8,
+            "min_first_pass_net_gain": 33
+          }
+        },
+        "independent": {
+          "correct": 267,
+          "total": 336,
+          "new_correct": 0,
+          "new_wrong": 1,
+          "families": 24,
+          "all_correct_families": 1,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 71,
+              "skip": 5,
+              "clarify": 38,
+              "unsupported": 0
+            },
+            "skip": {
+              "retrieve": 10,
+              "skip": 99,
+              "clarify": 5,
+              "unsupported": 0
+            },
+            "clarify": {
+              "retrieve": 9,
+              "skip": 2,
+              "clarify": 97,
+              "unsupported": 0
+            }
+          },
+          "rates": {
+            "retrieve_recall": 0.6228070175438597,
+            "skip_correct": 0.868421052631579,
+            "clarify_recall": 0.8981481481481481,
+            "skip_rag_misfire": 0.08771929824561403,
+            "clarify_rag_misfire": 0.08333333333333333,
+            "skip_wrong_clarify": 0.043859649122807015,
+            "nonrag_rag_misfire": 0.08558558558558559,
+            "skip_precision": 0.9339622641509434
+          },
+          "below_target": [
+            "retrieve_recall",
+            "skip_correct",
+            "clarify_recall"
+          ],
+          "requests": {
+            "2": {
+              "n": 24,
+              "correct": 12,
+              "fixed": 0,
+              "lost": 1
+            },
+            "4": {
+              "n": 24,
+              "correct": 11,
+              "fixed": 0,
+              "lost": 0
+            },
+            "8": {
+              "n": 24,
+              "correct": 5,
+              "fixed": 0,
+              "lost": 0
+            },
+            "overall": {
+              "n": 72,
+              "correct": 28,
+              "fixed": 0,
+              "lost": 1
+            }
+          },
+          "pairs": {
+            "keep_total": 264,
+            "keep_both": 206,
+            "keep_changed": 44,
+            "switch_total": 72,
+            "switch_both": 18,
+            "switch_changed": 36
+          },
+          "unfinished": 0,
+          "fixed": [
+            228,
+            264
+          ],
+          "focus": [
+            39,
+            72
+          ],
+          "execution": {
+            "direct": [
+              75,
+              90
+            ],
+            "live_tool": [
+              24,
+              24
+            ]
+          },
+          "strata": {
+            "business": [
+              105,
+              120
+            ],
+            "general": [
+              71,
+              96
+            ],
+            "operations": [
+              48,
+              60
+            ],
+            "technical": [
+              43,
+              60
+            ]
+          },
+          "errors": {
+            "retrieve>skip": "long-evidence-scanner_verification-2:subtask-2",
+            "retrieve>clarify": "long-evidence-scanner_verification-1:subtask-1",
+            "skip>retrieve": "long-evidence-gateway_warranty-2:subtask-2",
+            "skip>clarify": "long-evidence-screen_colour-2:subtask-7",
+            "clarify>retrieve": "long-evidence-scanner_verification-1:subtask-2",
+            "clarify>skip": "long-evidence-dock_schedule-2:subtask-1"
+          },
+          "bound": {
+            "counts": {
+              "2": 24,
+              "4": 24,
+              "8": 24
+            },
+            "correct": {
+              "2": 12,
+              "4": 11,
+              "8": 5
+            },
+            "target": {
+              "2": 20,
+              "4": 20,
+              "8": 20
+            },
+            "deficits": {
+              "2": 8,
+              "4": 9,
+              "8": 15
+            },
+            "required": 32,
+            "fallback_budget": 7,
+            "min_first_pass_net_gain": 25
+          },
+          "focus_fixed": {
+            "11": 28,
+            "00": 13,
+            "10": 11,
+            "01": 20
+          }
+        }
+      },
+      "driver": 2773565440,
+      "load_s": 3.386616584000876,
+      "cold_ms": 173.71683300007135,
+      "qps": 18.56154801344507,
+      "p95": {
+        "1": 63.852416998997796,
+        "2": 94.51379199890653,
+        "4": 134.55454200448003,
+        "8": 209.4617089969688
+      }
+    }
+  ],
+  "erratum": "Original drift compared tuple with list. Recomputed from original per-request observations."
+}

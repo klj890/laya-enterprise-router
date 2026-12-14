@@ -1,0 +1,2171 @@
+{
+  "replay": {
+    "calls": 4499,
+    "observations": 5360,
+    "gpu_max_mib": 5374,
+    "samples": 4535,
+    "start": "2026-12-12T11:23:37.075868+00:00",
+    "finish": "2026-12-12T11:31:11.637946+00:00",
+    "load_seconds": 5.232209909999995,
+    "first_ms": 156.44276699998727,
+    "wall_seconds": 454.56192763999996,
+    "actions_changed": 0,
+    "max_probability_delta": 0.0,
+    "short": {
+      "n": 240,
+      "total_s": 24.182379366000006,
+      "per_second": 9.92458171165058,
+      "p50_ms": 98.99776400000349,
+      "p95_ms": 111.75815800000066,
+      "p99_ms": 112.93546299999946
+    },
+    "diagnostics": {
+      "n": 2981,
+      "total_s": 278.5746776410005,
+      "per_second": 10.70090083292358,
+      "p50_ms": 93.14070499999616,
+      "p95_ms": 102.93198400000847,
+      "p99_ms": 104.19912599996906
+    }
+  },
+  "views": {
+    "short": {
+      "task": {
+        "total": 240,
+        "before": 216,
+        "after": 225,
+        "gained": 9,
+        "lost": 0,
+        "interval": {
+          "status": "ok",
+          "clusters": 80,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 9.0,
+          "denominator": 240.0,
+          "estimate": 0.0375,
+          "lower": 0.016666666666666666,
+          "upper": 0.0625,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "same": 231,
+        "confusion": {
+          "retrieve": {
+            "retrieve": 80
+          },
+          "skip": {
+            "skip": 76,
+            "clarify": 3,
+            "retrieve": 1
+          },
+          "clarify": {
+            "clarify": 69,
+            "skip": 10,
+            "retrieve": 1
+          }
+        },
+        "distinct_inputs": 240
+      },
+      "han": {
+        "total": 240,
+        "before": 216,
+        "after": 204,
+        "gained": 20,
+        "lost": 32,
+        "interval": {
+          "status": "ok",
+          "clusters": 80,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": -12.0,
+          "denominator": 240.0,
+          "estimate": -0.05,
+          "lower": -0.1,
+          "upper": 0.0,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "same": 188,
+        "confusion": {
+          "retrieve": {
+            "retrieve": 79,
+            "clarify": 1
+          },
+          "skip": {
+            "skip": 65,
+            "clarify": 15
+          },
+          "clarify": {
+            "clarify": 60,
+            "skip": 20
+          }
+        },
+        "distinct_inputs": 240
+      },
+      "shape": {
+        "total": 240,
+        "before": 216,
+        "after": 96,
+        "gained": 13,
+        "lost": 133,
+        "interval": {
+          "status": "ok",
+          "clusters": 80,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": -120.0,
+          "denominator": 240.0,
+          "estimate": -0.5,
+          "lower": -0.5416666666666666,
+          "upper": -0.4583333333333333,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "same": 93,
+        "confusion": {
+          "retrieve": {
+            "clarify": 80
+          },
+          "skip": {
+            "skip": 16,
+            "clarify": 64
+          },
+          "clarify": {
+            "clarify": 80
+          }
+        },
+        "distinct_inputs": 240
+      }
+    },
+    "long": {
+      "task": {
+        "total": 370,
+        "before": 370,
+        "after": 370,
+        "gained": 0,
+        "lost": 0,
+        "interval": {
+          "status": "degenerate_resampling",
+          "clusters": 80,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 0.0,
+          "denominator": 370.0,
+          "estimate": 0.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "same": 370,
+        "confusion": {
+          "retrieve": {
+            "retrieve": 126
+          },
+          "skip": {
+            "skip": 121
+          },
+          "clarify": {
+            "clarify": 123
+          }
+        },
+        "distinct_inputs": 340,
+        "whole": {
+          "total": 80,
+          "before": 80,
+          "after": 80,
+          "gained": 0,
+          "lost": 0,
+          "interval": {
+            "status": "degenerate_resampling",
+            "clusters": 80,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 80.0,
+            "estimate": 0.0,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        }
+      },
+      "han": {
+        "total": 370,
+        "before": 370,
+        "after": 370,
+        "gained": 0,
+        "lost": 0,
+        "interval": {
+          "status": "degenerate_resampling",
+          "clusters": 80,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": 0.0,
+          "denominator": 370.0,
+          "estimate": 0.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "same": 370,
+        "confusion": {
+          "retrieve": {
+            "retrieve": 126
+          },
+          "skip": {
+            "skip": 121
+          },
+          "clarify": {
+            "clarify": 123
+          }
+        },
+        "distinct_inputs": 279,
+        "whole": {
+          "total": 80,
+          "before": 80,
+          "after": 80,
+          "gained": 0,
+          "lost": 0,
+          "interval": {
+            "status": "degenerate_resampling",
+            "clusters": 80,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": 0.0,
+            "denominator": 80.0,
+            "estimate": 0.0,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        }
+      },
+      "shape": {
+        "total": 370,
+        "before": 370,
+        "after": 123,
+        "gained": 0,
+        "lost": 247,
+        "interval": {
+          "status": "ok",
+          "clusters": 80,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": -247.0,
+          "denominator": 370.0,
+          "estimate": -0.6675675675675675,
+          "lower": -0.731483918128655,
+          "upper": -0.5984031653296129,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "same": 123,
+        "confusion": {
+          "retrieve": {
+            "clarify": 126
+          },
+          "skip": {
+            "clarify": 121
+          },
+          "clarify": {
+            "clarify": 123
+          }
+        },
+        "distinct_inputs": 255,
+        "whole": {
+          "total": 80,
+          "before": 80,
+          "after": 8,
+          "gained": 0,
+          "lost": 72,
+          "interval": {
+            "status": "ok",
+            "clusters": 80,
+            "iterations": 10000,
+            "valid_iterations": 10000,
+            "numerator": -72.0,
+            "denominator": 80.0,
+            "estimate": -0.9,
+            "lower": -0.9625,
+            "upper": -0.825,
+            "method": "scenario_family_cluster_bootstrap_linear",
+            "seed": 20260928
+          }
+        }
+      }
+    },
+    "binding": {
+      "task": {
+        "total": 384,
+        "before": 237,
+        "after": 202,
+        "gained": 7,
+        "lost": 42,
+        "interval": {
+          "status": "ok",
+          "clusters": 32,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": -35.0,
+          "denominator": 384.0,
+          "estimate": -0.09114583333333333,
+          "lower": -0.15104166666666666,
+          "upper": -0.03125,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "same": 333,
+        "confusion": {
+          "retrieve": {
+            "retrieve": 126,
+            "clarify": 2
+          },
+          "skip": {
+            "retrieve": 126,
+            "clarify": 2
+          },
+          "clarify": {
+            "clarify": 76,
+            "retrieve": 52
+          }
+        },
+        "distinct_inputs": 96
+      }
+    },
+    "free": {
+      "task": {
+        "total": 64,
+        "before": 51,
+        "after": 16,
+        "gained": 3,
+        "lost": 38,
+        "interval": {
+          "status": "ok",
+          "clusters": 32,
+          "iterations": 10000,
+          "valid_iterations": 10000,
+          "numerator": -35.0,
+          "denominator": 64.0,
+          "estimate": -0.546875,
+          "lower": -0.671875,
+          "upper": -0.40625,
+          "method": "scenario_family_cluster_bootstrap_linear",
+          "seed": 20260928
+        },
+        "same": 17,
+        "confusion": {
+          "retrieve": {
+            "clarify": 19,
+            "retrieve": 4
+          },
+          "skip": {
+            "clarify": 29
+          },
+          "clarify": {
+            "clarify": 12
+          }
+        },
+        "distinct_inputs": 32
+      }
+    },
+    "independent": {
+      "task": {
+        "total": 336,
+        "before": 285,
+        "after": 288,
+        "gained": 7,
+        "lost": 4,
+        "interval": {
+          "status": "insufficient_support",
+          "clusters": 24,
+          "iterations": 10000,
+          "valid_iterations": 0,
+          "numerator": 3.0,
+          "denominator": 336.0,
+          "estimate": 0.008928571428571428,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear"
+        },
+        "same": 325,
+        "confusion": {
+          "retrieve": {
+            "retrieve": 114
+          },
+          "skip": {
+            "retrieve": 24,
+            "skip": 90
+          },
+          "clarify": {
+            "retrieve": 24,
+            "clarify": 84
+          }
+        },
+        "distinct_inputs": 111,
+        "whole": {
+          "total": 72,
+          "before": 24,
+          "after": 24,
+          "gained": 4,
+          "lost": 4,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 24,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 0.0,
+            "denominator": 72.0,
+            "estimate": 0.0,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        }
+      }
+    },
+    "anchor": {
+      "task": {
+        "total": 264,
+        "before": 257,
+        "after": 264,
+        "gained": 7,
+        "lost": 0,
+        "interval": {
+          "status": "insufficient_support",
+          "clusters": 24,
+          "iterations": 10000,
+          "valid_iterations": 0,
+          "numerator": 7.0,
+          "denominator": 264.0,
+          "estimate": 0.026515151515151516,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear"
+        },
+        "same": 257,
+        "confusion": {
+          "retrieve": {
+            "retrieve": 90
+          },
+          "skip": {
+            "skip": 90
+          },
+          "clarify": {
+            "clarify": 84
+          }
+        },
+        "distinct_inputs": 87
+      }
+    },
+    "focus": {
+      "task": {
+        "total": 72,
+        "before": 28,
+        "after": 24,
+        "gained": 0,
+        "lost": 4,
+        "interval": {
+          "status": "insufficient_support",
+          "clusters": 24,
+          "iterations": 10000,
+          "valid_iterations": 0,
+          "numerator": -4.0,
+          "denominator": 72.0,
+          "estimate": -0.05555555555555555,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear"
+        },
+        "same": 68,
+        "confusion": {
+          "retrieve": {
+            "retrieve": 24
+          },
+          "skip": {
+            "retrieve": 24
+          },
+          "clarify": {
+            "retrieve": 24
+          }
+        },
+        "distinct_inputs": 24
+      }
+    },
+    "direct": {
+      "task": {
+        "total": 28,
+        "before": 27,
+        "after": 27,
+        "gained": 0,
+        "lost": 0,
+        "interval": {
+          "status": "insufficient_support",
+          "clusters": 6,
+          "iterations": 10000,
+          "valid_iterations": 0,
+          "numerator": 0.0,
+          "denominator": 28.0,
+          "estimate": 0.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear"
+        },
+        "same": 28,
+        "confusion": {
+          "retrieve": {
+            "retrieve": 2
+          },
+          "skip": {
+            "skip": 21,
+            "retrieve": 1
+          },
+          "clarify": {
+            "clarify": 4
+          }
+        },
+        "distinct_inputs": 28,
+        "whole": {
+          "total": 6,
+          "before": 5,
+          "after": 5,
+          "gained": 0,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 6,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 0.0,
+            "denominator": 6.0,
+            "estimate": 0.0,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          }
+        }
+      }
+    },
+    "C_dev": {
+      "task": {
+        "total": 32,
+        "before": 15,
+        "after": 15,
+        "gained": 8,
+        "lost": 8,
+        "interval": {
+          "status": "insufficient_support",
+          "clusters": 8,
+          "iterations": 10000,
+          "valid_iterations": 0,
+          "numerator": 0.0,
+          "denominator": 32.0,
+          "estimate": 0.0,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear"
+        },
+        "same": 14,
+        "confusion": {
+          "retrieve": {
+            "clarify": 7,
+            "retrieve": 1
+          },
+          "skip": {
+            "clarify": 7,
+            "retrieve": 1
+          },
+          "clarify": {
+            "clarify": 14,
+            "retrieve": 2
+          }
+        },
+        "distinct_inputs": 8
+      }
+    },
+    "N_dev": {
+      "task": {
+        "total": 64,
+        "before": 38,
+        "after": 14,
+        "gained": 5,
+        "lost": 29,
+        "interval": {
+          "status": "insufficient_support",
+          "clusters": 8,
+          "iterations": 10000,
+          "valid_iterations": 0,
+          "numerator": -24.0,
+          "denominator": 64.0,
+          "estimate": -0.375,
+          "lower": null,
+          "upper": null,
+          "method": "scenario_family_cluster_bootstrap_linear"
+        },
+        "same": 20,
+        "confusion": {
+          "retrieve": {
+            "retrieve": 9,
+            "clarify": 15
+          },
+          "skip": {
+            "retrieve": 12,
+            "clarify": 20
+          },
+          "clarify": {
+            "retrieve": 3,
+            "clarify": 5
+          }
+        },
+        "distinct_inputs": 8
+      }
+    }
+  },
+  "probes": {
+    "C_dev": {
+      "bound": {
+        "total": 32,
+        "positive": 25,
+        "reverse": 26,
+        "changed": 1,
+        "joint": 25,
+        "by_gold": {
+          "no": {
+            "total": 16,
+            "positive": 13,
+            "reverse": 13
+          },
+          "yes": {
+            "total": 16,
+            "positive": 12,
+            "reverse": 13
+          }
+        }
+      },
+      "enough": {
+        "total": 16,
+        "positive": 12,
+        "reverse": 13,
+        "changed": 1,
+        "joint": 12,
+        "by_gold": {
+          "no": {
+            "total": 8,
+            "positive": 8,
+            "reverse": 8
+          },
+          "yes": {
+            "total": 8,
+            "positive": 4,
+            "reverse": 5
+          }
+        }
+      }
+    },
+    "N_dev": {
+      "bound": {
+        "total": 64,
+        "positive": 46,
+        "reverse": 46,
+        "changed": 2,
+        "joint": 45,
+        "by_gold": {
+          "no": {
+            "total": 8,
+            "positive": 8,
+            "reverse": 7
+          },
+          "yes": {
+            "total": 56,
+            "positive": 38,
+            "reverse": 39
+          }
+        }
+      },
+      "enough": {
+        "total": 56,
+        "positive": 43,
+        "reverse": 42,
+        "changed": 1,
+        "joint": 42,
+        "by_gold": {
+          "no": {
+            "total": 24,
+            "positive": 13,
+            "reverse": 12
+          },
+          "yes": {
+            "total": 32,
+            "positive": 30,
+            "reverse": 30
+          }
+        }
+      },
+      "object": {
+        "total": 64,
+        "positive": 46,
+        "reverse": 43,
+        "changed": 5,
+        "joint": 42,
+        "by_gold": {
+          "a": {
+            "total": 32,
+            "positive": 23,
+            "reverse": 22
+          },
+          "b": {
+            "total": 24,
+            "positive": 15,
+            "reverse": 15
+          },
+          "unknown": {
+            "total": 8,
+            "positive": 8,
+            "reverse": 6
+          }
+        }
+      },
+      "rule_0": {
+        "total": 64,
+        "positive": 64,
+        "reverse": 64,
+        "changed": 0,
+        "joint": 64,
+        "by_gold": {
+          "no": {
+            "total": 24,
+            "positive": 24,
+            "reverse": 24
+          },
+          "yes": {
+            "total": 40,
+            "positive": 40,
+            "reverse": 40
+          }
+        }
+      },
+      "rule_1": {
+        "total": 64,
+        "positive": 64,
+        "reverse": 64,
+        "changed": 0,
+        "joint": 64,
+        "by_gold": {
+          "no": {
+            "total": 24,
+            "positive": 24,
+            "reverse": 24
+          },
+          "yes": {
+            "total": 40,
+            "positive": 40,
+            "reverse": 40
+          }
+        }
+      }
+    },
+    "focus": {
+      "bound": {
+        "total": 72,
+        "positive": 65,
+        "reverse": 68,
+        "changed": 3,
+        "joint": 65,
+        "by_gold": {
+          "no": {
+            "total": 24,
+            "positive": 21,
+            "reverse": 22
+          },
+          "yes": {
+            "total": 48,
+            "positive": 44,
+            "reverse": 46
+          }
+        }
+      },
+      "enough": {
+        "total": 48,
+        "positive": 42,
+        "reverse": 43,
+        "changed": 1,
+        "joint": 42,
+        "by_gold": {
+          "no": {
+            "total": 24,
+            "positive": 24,
+            "reverse": 24
+          },
+          "yes": {
+            "total": 24,
+            "positive": 18,
+            "reverse": 19
+          }
+        }
+      }
+    },
+    "valid": {
+      "valid": {
+        "total": 24,
+        "positive": 23,
+        "reverse": 23,
+        "changed": 0,
+        "joint": 23,
+        "by_gold": {
+          "no": {
+            "total": 8,
+            "positive": 7,
+            "reverse": 7
+          },
+          "yes": {
+            "total": 16,
+            "positive": 16,
+            "reverse": 16
+          }
+        }
+      }
+    }
+  },
+  "panels": {
+    "C_dev": {
+      "normal": {
+        "direct": {
+          "total": 32,
+          "before": 15,
+          "after": 15,
+          "gained": 0,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 0.0,
+            "denominator": 32.0,
+            "estimate": 0.0,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 32,
+          "confusion": {
+            "retrieve": {
+              "clarify": 3,
+              "retrieve": 5
+            },
+            "skip": {
+              "clarify": 3,
+              "retrieve": 1,
+              "skip": 4
+            },
+            "clarify": {
+              "clarify": 6,
+              "retrieve": 4,
+              "skip": 6
+            }
+          },
+          "baseline": "direct",
+          "whole": 0,
+          "families": 8,
+          "by_variant": {
+            "00": 3,
+            "01": 3,
+            "10": 5,
+            "11": 4
+          }
+        },
+        "staged": {
+          "total": 32,
+          "before": 15,
+          "after": 23,
+          "gained": 10,
+          "lost": 2,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 8.0,
+            "denominator": 32.0,
+            "estimate": 0.25,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 19,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 6,
+              "clarify": 2
+            },
+            "skip": {
+              "clarify": 2,
+              "retrieve": 2,
+              "skip": 4
+            },
+            "clarify": {
+              "clarify": 13,
+              "retrieve": 2,
+              "skip": 1
+            }
+          },
+          "baseline": "direct",
+          "whole": 2,
+          "families": 8,
+          "by_variant": {
+            "00": 6,
+            "01": 7,
+            "10": 6,
+            "11": 4
+          }
+        },
+        "true_B": {
+          "total": 32,
+          "before": 23,
+          "after": 28,
+          "gained": 5,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 5.0,
+            "denominator": 32.0,
+            "estimate": 0.15625,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 25,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 8
+            },
+            "skip": {
+              "retrieve": 4,
+              "skip": 4
+            },
+            "clarify": {
+              "clarify": 16
+            }
+          },
+          "baseline": "staged",
+          "whole": 4,
+          "families": 8,
+          "by_variant": {
+            "00": 8,
+            "01": 8,
+            "10": 8,
+            "11": 4
+          }
+        },
+        "true_S": {
+          "total": 32,
+          "before": 23,
+          "after": 25,
+          "gained": 2,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 2.0,
+            "denominator": 32.0,
+            "estimate": 0.0625,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 30,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 6,
+              "clarify": 2
+            },
+            "skip": {
+              "clarify": 2,
+              "skip": 6
+            },
+            "clarify": {
+              "clarify": 13,
+              "retrieve": 2,
+              "skip": 1
+            }
+          },
+          "baseline": "staged",
+          "whole": 3,
+          "families": 8,
+          "by_variant": {
+            "00": 6,
+            "01": 7,
+            "10": 6,
+            "11": 6
+          }
+        }
+      },
+      "reverse": {
+        "direct": {
+          "total": 32,
+          "before": 15,
+          "after": 15,
+          "gained": 0,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 0.0,
+            "denominator": 32.0,
+            "estimate": 0.0,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 32,
+          "confusion": {
+            "retrieve": {
+              "clarify": 3,
+              "retrieve": 5
+            },
+            "skip": {
+              "clarify": 3,
+              "retrieve": 1,
+              "skip": 4
+            },
+            "clarify": {
+              "clarify": 6,
+              "retrieve": 4,
+              "skip": 6
+            }
+          },
+          "baseline": "direct",
+          "whole": 0,
+          "families": 8,
+          "by_variant": {
+            "00": 3,
+            "01": 3,
+            "10": 5,
+            "11": 4
+          }
+        },
+        "staged": {
+          "total": 32,
+          "before": 15,
+          "after": 24,
+          "gained": 11,
+          "lost": 2,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 9.0,
+            "denominator": 32.0,
+            "estimate": 0.28125,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 17,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 6,
+              "clarify": 2
+            },
+            "skip": {
+              "clarify": 1,
+              "retrieve": 2,
+              "skip": 5
+            },
+            "clarify": {
+              "clarify": 13,
+              "retrieve": 2,
+              "skip": 1
+            }
+          },
+          "baseline": "direct",
+          "whole": 2,
+          "families": 8,
+          "by_variant": {
+            "00": 6,
+            "01": 7,
+            "10": 6,
+            "11": 5
+          }
+        },
+        "true_B": {
+          "total": 32,
+          "before": 24,
+          "after": 29,
+          "gained": 5,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 5.0,
+            "denominator": 32.0,
+            "estimate": 0.15625,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 26,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 8
+            },
+            "skip": {
+              "retrieve": 3,
+              "skip": 5
+            },
+            "clarify": {
+              "clarify": 16
+            }
+          },
+          "baseline": "staged",
+          "whole": 5,
+          "families": 8,
+          "by_variant": {
+            "00": 8,
+            "01": 8,
+            "10": 8,
+            "11": 5
+          }
+        },
+        "true_S": {
+          "total": 32,
+          "before": 24,
+          "after": 26,
+          "gained": 2,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 2.0,
+            "denominator": 32.0,
+            "estimate": 0.0625,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 30,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 6,
+              "clarify": 2
+            },
+            "skip": {
+              "clarify": 1,
+              "skip": 7
+            },
+            "clarify": {
+              "clarify": 13,
+              "retrieve": 2,
+              "skip": 1
+            }
+          },
+          "baseline": "staged",
+          "whole": 3,
+          "families": 8,
+          "by_variant": {
+            "00": 6,
+            "01": 7,
+            "10": 6,
+            "11": 7
+          }
+        }
+      }
+    },
+    "N_dev": {
+      "normal": {
+        "direct": {
+          "total": 64,
+          "before": 38,
+          "after": 38,
+          "gained": 0,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 64,
+          "confusion": {
+            "retrieve": {
+              "skip": 5,
+              "retrieve": 14,
+              "clarify": 5
+            },
+            "skip": {
+              "skip": 19,
+              "retrieve": 5,
+              "clarify": 8
+            },
+            "clarify": {
+              "skip": 3,
+              "clarify": 5
+            }
+          },
+          "baseline": "direct",
+          "whole": 0,
+          "families": 8,
+          "by_variant": {
+            "both_first": 6,
+            "both_second": 6,
+            "first_rule_first": 4,
+            "first_rule_second": 3,
+            "second_rule_first": 4,
+            "second_rule_second": 3,
+            "unselected": 5,
+            "withdrawn_only": 7
+          },
+          "core": 0
+        },
+        "staged": {
+          "total": 64,
+          "before": 38,
+          "after": 37,
+          "gained": 12,
+          "lost": 13,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": -1.0,
+            "denominator": 64.0,
+            "estimate": -0.015625,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 36,
+          "confusion": {
+            "retrieve": {
+              "skip": 7,
+              "retrieve": 10,
+              "clarify": 7
+            },
+            "skip": {
+              "clarify": 11,
+              "skip": 19,
+              "retrieve": 2
+            },
+            "clarify": {
+              "clarify": 8
+            }
+          },
+          "baseline": "direct",
+          "whole": 0,
+          "families": 8,
+          "by_variant": {
+            "both_first": 4,
+            "both_second": 4,
+            "first_rule_first": 6,
+            "first_rule_second": 1,
+            "second_rule_first": 2,
+            "second_rule_second": 5,
+            "unselected": 8,
+            "withdrawn_only": 7
+          },
+          "core": 0
+        },
+        "true_B": {
+          "total": 64,
+          "before": 37,
+          "after": 51,
+          "gained": 14,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 14.0,
+            "denominator": 64.0,
+            "estimate": 0.21875,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 46,
+          "confusion": {
+            "retrieve": {
+              "skip": 11,
+              "retrieve": 13
+            },
+            "skip": {
+              "skip": 30,
+              "retrieve": 2
+            },
+            "clarify": {
+              "clarify": 8
+            }
+          },
+          "baseline": "staged",
+          "whole": 0,
+          "families": 8,
+          "by_variant": {
+            "both_first": 8,
+            "both_second": 8,
+            "first_rule_first": 7,
+            "first_rule_second": 2,
+            "second_rule_first": 3,
+            "second_rule_second": 7,
+            "unselected": 8,
+            "withdrawn_only": 8
+          },
+          "core": 0
+        },
+        "true_S": {
+          "total": 64,
+          "before": 37,
+          "after": 46,
+          "gained": 9,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 9.0,
+            "denominator": 64.0,
+            "estimate": 0.140625,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 55,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 17,
+              "clarify": 7
+            },
+            "skip": {
+              "clarify": 11,
+              "skip": 21
+            },
+            "clarify": {
+              "clarify": 8
+            }
+          },
+          "baseline": "staged",
+          "whole": 2,
+          "families": 8,
+          "by_variant": {
+            "both_first": 4,
+            "both_second": 4,
+            "first_rule_first": 7,
+            "first_rule_second": 6,
+            "second_rule_first": 4,
+            "second_rule_second": 6,
+            "unselected": 8,
+            "withdrawn_only": 7
+          },
+          "core": 3
+        },
+        "indexed": {
+          "total": 64,
+          "before": 38,
+          "after": 47,
+          "gained": 15,
+          "lost": 6,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 9.0,
+            "denominator": 64.0,
+            "estimate": 0.140625,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 42,
+          "confusion": {
+            "retrieve": {
+              "skip": 10,
+              "retrieve": 11,
+              "clarify": 3
+            },
+            "skip": {
+              "skip": 28,
+              "clarify": 4
+            },
+            "clarify": {
+              "clarify": 8
+            }
+          },
+          "baseline": "direct",
+          "whole": 1,
+          "families": 8,
+          "by_variant": {
+            "both_first": 7,
+            "both_second": 6,
+            "first_rule_first": 8,
+            "first_rule_second": 2,
+            "second_rule_first": 2,
+            "second_rule_second": 7,
+            "unselected": 8,
+            "withdrawn_only": 7
+          },
+          "core": 1
+        },
+        "true_object": {
+          "total": 64,
+          "before": 47,
+          "after": 64,
+          "gained": 17,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 17.0,
+            "denominator": 64.0,
+            "estimate": 0.265625,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 47,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 24
+            },
+            "skip": {
+              "skip": 32
+            },
+            "clarify": {
+              "clarify": 8
+            }
+          },
+          "baseline": "indexed",
+          "whole": 8,
+          "families": 8,
+          "by_variant": {
+            "both_first": 8,
+            "both_second": 8,
+            "first_rule_first": 8,
+            "first_rule_second": 8,
+            "second_rule_first": 8,
+            "second_rule_second": 8,
+            "unselected": 8,
+            "withdrawn_only": 8
+          },
+          "core": 8
+        },
+        "true_rules": {
+          "total": 64,
+          "before": 47,
+          "after": 47,
+          "gained": 0,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 64,
+          "confusion": {
+            "retrieve": {
+              "skip": 10,
+              "retrieve": 11,
+              "clarify": 3
+            },
+            "skip": {
+              "skip": 28,
+              "clarify": 4
+            },
+            "clarify": {
+              "clarify": 8
+            }
+          },
+          "baseline": "indexed",
+          "whole": 1,
+          "families": 8,
+          "by_variant": {
+            "both_first": 7,
+            "both_second": 6,
+            "first_rule_first": 8,
+            "first_rule_second": 2,
+            "second_rule_first": 2,
+            "second_rule_second": 7,
+            "unselected": 8,
+            "withdrawn_only": 7
+          },
+          "core": 1
+        }
+      },
+      "reverse": {
+        "direct": {
+          "total": 64,
+          "before": 38,
+          "after": 38,
+          "gained": 0,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 64,
+          "confusion": {
+            "retrieve": {
+              "skip": 5,
+              "retrieve": 14,
+              "clarify": 5
+            },
+            "skip": {
+              "skip": 19,
+              "retrieve": 5,
+              "clarify": 8
+            },
+            "clarify": {
+              "skip": 3,
+              "clarify": 5
+            }
+          },
+          "baseline": "direct",
+          "whole": 0,
+          "families": 8,
+          "by_variant": {
+            "both_first": 6,
+            "both_second": 6,
+            "first_rule_first": 4,
+            "first_rule_second": 3,
+            "second_rule_first": 4,
+            "second_rule_second": 3,
+            "unselected": 5,
+            "withdrawn_only": 7
+          },
+          "core": 0
+        },
+        "staged": {
+          "total": 64,
+          "before": 38,
+          "after": 36,
+          "gained": 11,
+          "lost": 13,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": -2.0,
+            "denominator": 64.0,
+            "estimate": -0.03125,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 37,
+          "confusion": {
+            "retrieve": {
+              "skip": 8,
+              "retrieve": 9,
+              "clarify": 7
+            },
+            "skip": {
+              "clarify": 10,
+              "skip": 20,
+              "retrieve": 2
+            },
+            "clarify": {
+              "clarify": 7,
+              "skip": 1
+            }
+          },
+          "baseline": "direct",
+          "whole": 0,
+          "families": 8,
+          "by_variant": {
+            "both_first": 4,
+            "both_second": 4,
+            "first_rule_first": 6,
+            "first_rule_second": 1,
+            "second_rule_first": 1,
+            "second_rule_second": 6,
+            "unselected": 7,
+            "withdrawn_only": 7
+          },
+          "core": 0
+        },
+        "true_B": {
+          "total": 64,
+          "before": 36,
+          "after": 50,
+          "gained": 14,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 14.0,
+            "denominator": 64.0,
+            "estimate": 0.21875,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 46,
+          "confusion": {
+            "retrieve": {
+              "skip": 12,
+              "retrieve": 12
+            },
+            "skip": {
+              "skip": 30,
+              "retrieve": 2
+            },
+            "clarify": {
+              "clarify": 8
+            }
+          },
+          "baseline": "staged",
+          "whole": 0,
+          "families": 8,
+          "by_variant": {
+            "both_first": 8,
+            "both_second": 8,
+            "first_rule_first": 7,
+            "first_rule_second": 2,
+            "second_rule_first": 2,
+            "second_rule_second": 7,
+            "unselected": 8,
+            "withdrawn_only": 8
+          },
+          "core": 0
+        },
+        "true_S": {
+          "total": 64,
+          "before": 36,
+          "after": 46,
+          "gained": 10,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 10.0,
+            "denominator": 64.0,
+            "estimate": 0.15625,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 54,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 17,
+              "clarify": 7
+            },
+            "skip": {
+              "clarify": 10,
+              "skip": 22
+            },
+            "clarify": {
+              "clarify": 7,
+              "skip": 1
+            }
+          },
+          "baseline": "staged",
+          "whole": 2,
+          "families": 8,
+          "by_variant": {
+            "both_first": 4,
+            "both_second": 4,
+            "first_rule_first": 7,
+            "first_rule_second": 6,
+            "second_rule_first": 4,
+            "second_rule_second": 7,
+            "unselected": 7,
+            "withdrawn_only": 7
+          },
+          "core": 3
+        },
+        "indexed": {
+          "total": 64,
+          "before": 38,
+          "after": 44,
+          "gained": 13,
+          "lost": 7,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 6.0,
+            "denominator": 64.0,
+            "estimate": 0.09375,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 42,
+          "confusion": {
+            "retrieve": {
+              "skip": 11,
+              "retrieve": 9,
+              "clarify": 4
+            },
+            "skip": {
+              "skip": 29,
+              "clarify": 3
+            },
+            "clarify": {
+              "skip": 2,
+              "clarify": 6
+            }
+          },
+          "baseline": "direct",
+          "whole": 1,
+          "families": 8,
+          "by_variant": {
+            "both_first": 7,
+            "both_second": 6,
+            "first_rule_first": 8,
+            "first_rule_second": 1,
+            "second_rule_first": 1,
+            "second_rule_second": 8,
+            "unselected": 6,
+            "withdrawn_only": 7
+          },
+          "core": 1
+        },
+        "true_object": {
+          "total": 64,
+          "before": 44,
+          "after": 64,
+          "gained": 20,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 20.0,
+            "denominator": 64.0,
+            "estimate": 0.3125,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 44,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 24
+            },
+            "skip": {
+              "skip": 32
+            },
+            "clarify": {
+              "clarify": 8
+            }
+          },
+          "baseline": "indexed",
+          "whole": 8,
+          "families": 8,
+          "by_variant": {
+            "both_first": 8,
+            "both_second": 8,
+            "first_rule_first": 8,
+            "first_rule_second": 8,
+            "second_rule_first": 8,
+            "second_rule_second": 8,
+            "unselected": 8,
+            "withdrawn_only": 8
+          },
+          "core": 8
+        },
+        "true_rules": {
+          "total": 64,
+          "before": 44,
+          "after": 44,
+          "gained": 0,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 8,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 0.0,
+            "denominator": 64.0,
+            "estimate": 0.0,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 64,
+          "confusion": {
+            "retrieve": {
+              "skip": 11,
+              "retrieve": 9,
+              "clarify": 4
+            },
+            "skip": {
+              "skip": 29,
+              "clarify": 3
+            },
+            "clarify": {
+              "skip": 2,
+              "clarify": 6
+            }
+          },
+          "baseline": "indexed",
+          "whole": 1,
+          "families": 8,
+          "by_variant": {
+            "both_first": 7,
+            "both_second": 6,
+            "first_rule_first": 8,
+            "first_rule_second": 1,
+            "second_rule_first": 1,
+            "second_rule_second": 8,
+            "unselected": 6,
+            "withdrawn_only": 7
+          },
+          "core": 1
+        }
+      }
+    },
+    "focus": {
+      "normal": {
+        "direct": {
+          "total": 72,
+          "before": 28,
+          "after": 28,
+          "gained": 0,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 24,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 0.0,
+            "denominator": 72.0,
+            "estimate": 0.0,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 72,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 24
+            },
+            "skip": {
+              "skip": 3,
+              "retrieve": 21
+            },
+            "clarify": {
+              "retrieve": 23,
+              "clarify": 1
+            }
+          },
+          "baseline": "direct",
+          "whole": 0,
+          "families": 24,
+          "by_variant": {}
+        },
+        "staged": {
+          "total": 72,
+          "before": 28,
+          "after": 59,
+          "gained": 35,
+          "lost": 4,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 24,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 31.0,
+            "denominator": 72.0,
+            "estimate": 0.4305555555555556,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 33,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 20,
+              "clarify": 4
+            },
+            "skip": {
+              "skip": 18,
+              "retrieve": 6
+            },
+            "clarify": {
+              "clarify": 21,
+              "retrieve": 3
+            }
+          },
+          "baseline": "direct",
+          "whole": 12,
+          "families": 24,
+          "by_variant": {}
+        },
+        "true_B": {
+          "total": 72,
+          "before": 59,
+          "after": 66,
+          "gained": 7,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 24,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 7.0,
+            "denominator": 72.0,
+            "estimate": 0.09722222222222222,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 65,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 24
+            },
+            "skip": {
+              "skip": 18,
+              "retrieve": 6
+            },
+            "clarify": {
+              "clarify": 24
+            }
+          },
+          "baseline": "staged",
+          "whole": 18,
+          "families": 24,
+          "by_variant": {}
+        },
+        "true_S": {
+          "total": 72,
+          "before": 59,
+          "after": 65,
+          "gained": 6,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 24,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 6.0,
+            "denominator": 72.0,
+            "estimate": 0.08333333333333333,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 66,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 20,
+              "clarify": 4
+            },
+            "skip": {
+              "skip": 24
+            },
+            "clarify": {
+              "clarify": 21,
+              "retrieve": 3
+            }
+          },
+          "baseline": "staged",
+          "whole": 17,
+          "families": 24,
+          "by_variant": {}
+        }
+      },
+      "reverse": {
+        "direct": {
+          "total": 72,
+          "before": 28,
+          "after": 28,
+          "gained": 0,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 24,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 0.0,
+            "denominator": 72.0,
+            "estimate": 0.0,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 72,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 24
+            },
+            "skip": {
+              "skip": 3,
+              "retrieve": 21
+            },
+            "clarify": {
+              "retrieve": 23,
+              "clarify": 1
+            }
+          },
+          "baseline": "direct",
+          "whole": 0,
+          "families": 24,
+          "by_variant": {}
+        },
+        "staged": {
+          "total": 72,
+          "before": 28,
+          "after": 63,
+          "gained": 37,
+          "lost": 2,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 24,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 35.0,
+            "denominator": 72.0,
+            "estimate": 0.4861111111111111,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 33,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 22,
+              "clarify": 2
+            },
+            "skip": {
+              "skip": 19,
+              "retrieve": 5
+            },
+            "clarify": {
+              "clarify": 22,
+              "retrieve": 2
+            }
+          },
+          "baseline": "direct",
+          "whole": 16,
+          "families": 24,
+          "by_variant": {}
+        },
+        "true_B": {
+          "total": 72,
+          "before": 63,
+          "after": 67,
+          "gained": 4,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 24,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 4.0,
+            "denominator": 72.0,
+            "estimate": 0.05555555555555555,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 68,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 24
+            },
+            "skip": {
+              "skip": 19,
+              "retrieve": 5
+            },
+            "clarify": {
+              "clarify": 24
+            }
+          },
+          "baseline": "staged",
+          "whole": 19,
+          "families": 24,
+          "by_variant": {}
+        },
+        "true_S": {
+          "total": 72,
+          "before": 63,
+          "after": 68,
+          "gained": 5,
+          "lost": 0,
+          "interval": {
+            "status": "insufficient_support",
+            "clusters": 24,
+            "iterations": 10000,
+            "valid_iterations": 0,
+            "numerator": 5.0,
+            "denominator": 72.0,
+            "estimate": 0.06944444444444445,
+            "lower": null,
+            "upper": null,
+            "method": "scenario_family_cluster_bootstrap_linear"
+          },
+          "same": 67,
+          "confusion": {
+            "retrieve": {
+              "retrieve": 22,
+              "clarify": 2
+            },
+            "skip": {
+              "skip": 24
+            },
+            "clarify": {
+              "clarify": 22,
+              "retrieve": 2
+            }
+          },
+          "baseline": "staged",
+          "whole": 20,
+          "families": 24,
+          "by_variant": {}
+        }
+      }
+    }
+  }
+}

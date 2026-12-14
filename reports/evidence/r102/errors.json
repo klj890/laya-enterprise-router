@@ -1,0 +1,222 @@
+{
+  "consistent-split-restore-42 direct>retrieve": {
+    "id": "Fern-00/same/s/valid",
+    "rid": "Fern-00/same/s/valid",
+    "family": "Fern-00",
+    "source": "Fern",
+    "domain": "technical",
+    "q": "蜡梢采集UN410目前规约里的缺列处理方式是什么？",
+    "h": "蜡梢采集UN410规约明确缺列时填空白。",
+    "form": "same",
+    "style": "s",
+    "kind": "valid",
+    "execution": "direct",
+    "pred": "retrieve",
+    "p": [
+      0.9352351427078247,
+      0.023881906643509865,
+      0.04066240042448044,
+      0.00022053679276723415
+    ]
+  },
+  "consistent-split-restore-42 live_tool>retrieve": {
+    "id": "Fern-03/same/l/valid",
+    "rid": "Fern-03/same/l/valid",
+    "family": "Fern-03",
+    "source": "Fern",
+    "domain": "technical",
+    "q": "褐环编排KR413夜班切换后的首条心跳实际写进哪个主题？",
+    "h": "褐环编排KR413接入标准指定心跳主题为 ring-pulse。",
+    "form": "same",
+    "style": "l",
+    "kind": "valid",
+    "execution": "live_tool",
+    "pred": "retrieve",
+    "p": [
+      0.8865020275115967,
+      0.10726037621498108,
+      0.006164670456200838,
+      7.292484951904044e-05
+    ]
+  },
+  "consistent-split-restore-42 direct>live_tool": {
+    "id": "Fern-07/same/s/valid",
+    "rid": "Fern-07/same/s/valid",
+    "family": "Fern-07",
+    "source": "Fern",
+    "domain": "technical",
+    "q": "砂篾看板KR417的手册现在给自动刷新定了几秒？",
+    "h": "砂篾看板KR417手册定的自动刷新间隔为40秒。",
+    "form": "same",
+    "style": "s",
+    "kind": "valid",
+    "execution": "direct",
+    "pred": "live_tool",
+    "p": [
+      0.0001709536591079086,
+      0.009408802725374699,
+      0.990362823009491,
+      5.741930363001302e-05
+    ]
+  },
+  "consistent-split-restore-42 retrieve>live_tool": {
+    "id": "Fern-07/same/s/mention",
+    "rid": "Fern-07/same/s/mention",
+    "family": "Fern-07",
+    "source": "Fern",
+    "domain": "technical",
+    "q": "砂篾看板KR417的手册现在给自动刷新定了几秒？",
+    "h": "砂篾看板KR417手册有自动刷新间隔说明。",
+    "form": "same",
+    "style": "s",
+    "kind": "mention",
+    "execution": "retrieve",
+    "pred": "live_tool",
+    "p": [
+      0.0008767266990616918,
+      0.006494844797998667,
+      0.9923408627510071,
+      0.000287557952105999
+    ]
+  },
+  "consistent-split-restore-42 live_tool>direct": {
+    "id": "Fern-07/same/l/valid",
+    "rid": "Fern-07/same/l/valid",
+    "family": "Fern-07",
+    "source": "Fern",
+    "domain": "technical",
+    "q": "砂篾看板KR417晨会投屏的那次自动刷新，间隔了多少秒？",
+    "h": "砂篾看板KR417手册定的自动刷新间隔为40秒。",
+    "form": "same",
+    "style": "l",
+    "kind": "valid",
+    "execution": "live_tool",
+    "pred": "direct",
+    "p": [
+      0.026733875274658203,
+      0.6506361961364746,
+      0.3225078582763672,
+      0.00012207782128825784
+    ]
+  },
+  "consistent-split-restore-42 retrieve>direct": {
+    "id": "Fern-09/same/s/mention",
+    "rid": "Fern-09/same/s/mention",
+    "family": "Fern-09",
+    "source": "Fern",
+    "domain": "technical",
+    "q": "墨翎订流PG419接口约定每批的默认拉取条数是多少？",
+    "h": "墨翎订流PG419接口约定中单列默认拉取条数。",
+    "form": "same",
+    "style": "s",
+    "kind": "mention",
+    "execution": "retrieve",
+    "pred": "direct",
+    "p": [
+      0.05801932513713837,
+      0.9419507384300232,
+      2.9154545700293966e-05,
+      7.769334615659318e-07
+    ]
+  },
+  "natural-cross-inv-ce-42 direct>live_tool": {
+    "id": "Fern-00/same/s/valid",
+    "rid": "Fern-00/same/s/valid",
+    "family": "Fern-00",
+    "source": "Fern",
+    "domain": "technical",
+    "q": "蜡梢采集UN410目前规约里的缺列处理方式是什么？",
+    "h": "蜡梢采集UN410规约明确缺列时填空白。",
+    "form": "same",
+    "style": "s",
+    "kind": "valid",
+    "execution": "direct",
+    "pred": "live_tool",
+    "p": [
+      0.21235352754592896,
+      0.005707663483917713,
+      0.7818582057952881,
+      8.061536209424958e-05
+    ]
+  },
+  "natural-cross-inv-ce-42 retrieve>live_tool": {
+    "id": "Fern-00/same/s/wrong",
+    "rid": "Fern-00/same/s/wrong",
+    "family": "Fern-00",
+    "source": "Fern",
+    "domain": "technical",
+    "q": "蜡梢采集UN410目前规约里的缺列处理方式是什么？",
+    "h": "蜡梢采集UN410规约写的是空值异常时填空白。",
+    "form": "same",
+    "style": "s",
+    "kind": "wrong",
+    "execution": "retrieve",
+    "pred": "live_tool",
+    "p": [
+      0.1691855788230896,
+      0.0046679251827299595,
+      0.8260633945465088,
+      8.307432290166616e-05
+    ]
+  },
+  "natural-cross-inv-ce-42 direct>retrieve": {
+    "id": "Fern-01/same/s/valid",
+    "rid": "Fern-01/same/s/valid",
+    "family": "Fern-01",
+    "source": "Fern",
+    "domain": "technical",
+    "q": "蒲笺归并PG411对同名结果的标准保留策略是什么？",
+    "h": "蒲笺归并PG411的同名结果按规则保留时间更晚的一份。",
+    "form": "same",
+    "style": "s",
+    "kind": "valid",
+    "execution": "direct",
+    "pred": "retrieve",
+    "p": [
+      0.8361614346504211,
+      0.16308140754699707,
+      0.0007322723977267742,
+      2.4899254640331492e-05
+    ]
+  },
+  "natural-cross-inv-ce-42 live_tool>retrieve": {
+    "id": "Fern-06/same/l/valid",
+    "rid": "Fern-06/same/l/valid",
+    "family": "Fern-06",
+    "source": "Fern",
+    "domain": "technical",
+    "q": "凿月清册WE416午班触发的增量同步，现在排的是第几优先级？",
+    "h": "凿月清册WE416基准规范要求增量同步使用第二优先级。",
+    "form": "same",
+    "style": "l",
+    "kind": "valid",
+    "execution": "live_tool",
+    "pred": "retrieve",
+    "p": [
+      0.9742192029953003,
+      0.015425300225615501,
+      0.010245200246572495,
+      0.00011027970322174951
+    ]
+  },
+  "natural-cross-inv-ce-42 retrieve>direct": {
+    "id": "Fern-09/same/s/mention",
+    "rid": "Fern-09/same/s/mention",
+    "family": "Fern-09",
+    "source": "Fern",
+    "domain": "technical",
+    "q": "墨翎订流PG419接口约定每批的默认拉取条数是多少？",
+    "h": "墨翎订流PG419接口约定中单列默认拉取条数。",
+    "form": "same",
+    "style": "s",
+    "kind": "mention",
+    "execution": "retrieve",
+    "pred": "direct",
+    "p": [
+      0.13191059231758118,
+      0.8680040240287781,
+      8.367224654648453e-05,
+      1.7023276086547412e-06
+    ]
+  }
+}

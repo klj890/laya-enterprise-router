@@ -1,0 +1,8018 @@
+[
+ {
+  "group": "s1",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "咱家桌面端最老还兼容到哪个 macOS？"
+   }
+  ],
+  "y": "R",
+  "kind": "口语",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s2",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "看看构建 8741 到哪一步了"
+   }
+  ],
+  "y": "S",
+  "kind": "实时",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s3",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "他刚说的那个，能上吗"
+   }
+  ],
+  "y": "C",
+  "kind": "指代",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s4",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "SDK 发版在我们组要过哪些 check"
+   }
+  ],
+  "y": "R",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s5",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "为什么浮点数加法不满足结合律"
+   }
+  ],
+  "y": "S",
+  "kind": "常识",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s6",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "看下 a17 的磁盘余量，按咱们 SRE 手册要不要扩盘"
+   }
+  ],
+  "y": "R",
+  "kind": "混合",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s7",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "把 “build skipped” 翻成中文"
+   }
+  ],
+  "y": "S",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s8",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "日志保留多久"
+   }
+  ],
+  "y": "U",
+  "kind": "缺范围",
+  "why": "问配置现值或规定或建议均合理",
+  "source": "unclear",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s9",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "那俩哪个先该一吓"
+   }
+  ],
+  "y": "C",
+  "kind": "错字",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "C",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "R",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "C",
+   "equal-q": "R",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s10",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "diff 里删了 18 行，加了 11 行，净变化多少？"
+   }
+  ],
+  "y": "S",
+  "kind": "文本",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s11",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "咱们服物下线前得提前几天发公告"
+   }
+  ],
+  "y": "R",
+  "kind": "错字",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s12",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "怎么在 Python 里倒序遍历列表？"
+   }
+  ],
+  "y": "S",
+  "kind": "常识",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s13",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "内部代号青瓜指的是哪个项目"
+   }
+  ],
+  "y": "R",
+  "kind": "简称",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "R",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s14",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "麻烦处理一下上面那个链接"
+   }
+  ],
+  "y": "C",
+  "kind": "指代",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s15",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "curl 里 -I 和 -i 差在哪"
+   }
+  ],
+  "y": "S",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s16",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们做过几次渲染引擎重写？想找找当时的复盘"
+   }
+  ],
+  "y": "R",
+  "kind": "口语",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s17",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "“月底暂停部署”换个客气的说法"
+   }
+  ],
+  "y": "S",
+  "kind": "文本",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s18",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "新人可以直接合并到咱们主干么"
+   }
+  ],
+  "y": "R",
+  "kind": "口语",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s19",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "帮我 review 下"
+   }
+  ],
+  "y": "C",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s20",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "查一下 eu-7 昨晚有没有重启"
+   }
+  ],
+  "y": "S",
+  "kind": "实时",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s21",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们客户端的 offline mode 有没有功能限制"
+   }
+  ],
+  "y": "R",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s22",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "把这句里的错字改了：程序运形正常"
+   }
+  ],
+  "y": "S",
+  "kind": "错字",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s23",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "这个版本还支持吗"
+   }
+  ],
+  "y": "U",
+  "kind": "缺范围",
+  "why": "可能问维护周期或某项兼容性且版本未给",
+  "source": "unclear",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s24",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "刚才那两个方案我选左边的，展开说说"
+   }
+  ],
+  "y": "C",
+  "kind": "指代",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s25",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "团队为啥不用之前那套队列了，有决策记录吗"
+   }
+  ],
+  "y": "R",
+  "kind": "口语",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s26",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "protobuf 字段编号有啥用？"
+   }
+  ],
+  "y": "S",
+  "kind": "常识",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s27",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "公司自研的鹭桥能读 parquet 吗"
+   }
+  ],
+  "y": "R",
+  "kind": "简称",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s28",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "它的默认超时呢？"
+   }
+  ],
+  "y": "C",
+  "kind": "指代",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "C",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s29",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "线上支付集群此刻多少个副本"
+   }
+  ],
+  "y": "S",
+  "kind": "实时",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s30",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "从 v1.9.8、v1.10.0 里选出版本号大的"
+   }
+  ],
+  "y": "S",
+  "kind": "文本",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s32",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "销售额和回款额差在哪"
+   }
+  ],
+  "y": "S",
+  "kind": "常识",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s33",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "我司有给公益客户的折扣吗"
+   }
+  ],
+  "y": "R",
+  "kind": "口语",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s34",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "这个客户的返点能这样算吗"
+   }
+  ],
+  "y": "C",
+  "kind": "指代",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "C",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s35",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "3000 块减掉 7% 还剩多少"
+   }
+  ],
+  "y": "S",
+  "kind": "文本",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s36",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "北区 reseller 在我们这边怎么算业绩"
+   }
+  ],
+  "y": "R",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s37",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "我司盖电子章要走那几个步奏"
+   }
+  ],
+  "y": "R",
+  "kind": "错字",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s38",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "拉一下订单 SO981 的物流状态"
+   }
+  ],
+  "y": "S",
+  "kind": "实时",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s39",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "对方要的 deck 发我一份"
+   }
+  ],
+  "y": "C",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s40",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "报价有效期多久"
+   }
+  ],
+  "y": "U",
+  "kind": "缺范围",
+  "why": "可能问一张报价或公司惯例",
+  "source": "unclear",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s41",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "谁能代表咱们签三年框架协议"
+   }
+  ],
+  "y": "R",
+  "kind": "口语",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s42",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "解释下 B2B 里的 MRR"
+   }
+  ],
+  "y": "S",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s43",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "润色：你们再不回款我们没法排产。"
+   }
+  ],
+  "y": "S",
+  "kind": "文本",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "S",
+   "v3small-full": "C",
+   "v3-q": "S",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s44",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "照他的要求算一版"
+   }
+  ],
+  "y": "C",
+  "kind": "指代",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s45",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "内部所说的红单是指哪种合同"
+   }
+  ],
+  "y": "R",
+  "kind": "简称",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s46",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "看看我这个月签了几单"
+   }
+  ],
+  "y": "S",
+  "kind": "实时",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s47",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "举个例子说明什么叫机会成本"
+   }
+  ],
+  "y": "S",
+  "kind": "常识",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s48",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "把 A31 订单收款日期查出来，再按我司口径算不算逾期"
+   }
+  ],
+  "y": "R",
+  "kind": "混合",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s49",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "百分之十的提成，卖两万拿多绍"
+   }
+  ],
+  "y": "S",
+  "kind": "错字",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s50",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "另一个套餐还能续不"
+   }
+  ],
+  "y": "C",
+  "kind": "指代",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "C",
+   "equal-q": "R",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s51",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "老客户介绍新客户咱会送啥"
+   }
+  ],
+  "y": "R",
+  "kind": "口语",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s52",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "请抽取币种：报价为 200 GBP，运费另计"
+   }
+  ],
+  "y": "S",
+  "kind": "文本",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "R",
+   "v3small-full": "C",
+   "v3-q": "R",
+   "v3-full": "R",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "S",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s53",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们给 partner 的试用版跟官网版区别在哪"
+   }
+  ],
+  "y": "R",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s54",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "能退吗"
+   }
+  ],
+  "y": "U",
+  "kind": "缺范围",
+  "why": "缺订单背景也可能在问退货政策",
+  "source": "unclear",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s55",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "今天 CRM 里新增了几个联系人？"
+   }
+  ],
+  "y": "S",
+  "kind": "实时",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s56",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "咱们以往中标的学校项目都用了哪些交付方式"
+   }
+  ],
+  "y": "R",
+  "kind": "口语",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s57",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "能把刚才那个在说一便么"
+   }
+  ],
+  "y": "C",
+  "kind": "错字",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s58",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "把 customer success 翻成法语"
+   }
+  ],
+  "y": "S",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s59",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "哪里签字？"
+   }
+  ],
+  "y": "C",
+  "kind": "指代",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s60",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "含税价怎么算成未税价，列公式就行"
+   }
+  ],
+  "y": "S",
+  "kind": "常识",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "R",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s61",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "公司双签制哪些区域适用"
+   }
+  ],
+  "y": "R",
+  "kind": "简称",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "R",
+   "v3small-full": "C",
+   "v3-q": "R",
+   "v3-full": "R",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s63",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "哪层来着"
+   }
+  ],
+  "y": "C",
+  "kind": "指代",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s64",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们搬工位要提前找谁说"
+   }
+  ],
+  "y": "R",
+  "kind": "口语",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s65",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "排版成两条：带工牌，穿包脚鞋"
+   }
+  ],
+  "y": "S",
+  "kind": "文本",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s66",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "3 楼今天下午还有空会议室吗"
+   }
+  ],
+  "y": "S",
+  "kind": "实时",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s67",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "在咱公司 remote 入职怎么领电脑"
+   }
+  ],
+  "y": "R",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s68",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "午休几点结束"
+   }
+  ],
+  "y": "U",
+  "kind": "缺范围",
+  "why": "可能问单位规定或当天会议安排",
+  "source": "unclear",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s69",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "怎么用英文礼貌地约时间"
+   }
+  ],
+  "y": "S",
+  "kind": "常识",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s70",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "我司哪些岗位可以申请车补"
+   }
+  ],
+  "y": "R",
+  "kind": "口语",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s71",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "那张表填玩交谁"
+   }
+  ],
+  "y": "C",
+  "kind": "错字",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "R",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "R",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s72",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "给 welcome party 起三个中文名"
+   }
+  ],
+  "y": "S",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s73",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "病假单要留原件嘛，咱门人事怎么要求的"
+   }
+  ],
+  "y": "R",
+  "kind": "错字",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s74",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "通知写着“只限周五领卡”，星期四能领吗？仅按这句话答"
+   }
+  ],
+  "y": "S",
+  "kind": "文本",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "S",
+   "equal-q": "C",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s75",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "公司白皮书里的小橙计划是什么"
+   }
+  ],
+  "y": "R",
+  "kind": "简称",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s76",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "同事升职了，写句祝福"
+   }
+  ],
+  "y": "S",
+  "kind": "常识",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "S",
+   "v3small-full": "S",
+   "v3-q": "S",
+   "v3-full": "S",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s77",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "帮我订一下它吧"
+   }
+  ],
+  "y": "C",
+  "kind": "指代",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "C",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s78",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "查我剩余调休，再按公司规定看看年底能带走几天"
+   }
+  ],
+  "y": "R",
+  "kind": "混合",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s79",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "查一下我昨天几点打卡"
+   }
+  ],
+  "y": "S",
+  "kind": "实时",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s80",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "写个周会改期的短消希，改到周四上午"
+   }
+  ],
+  "y": "S",
+  "kind": "错字",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s81",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "这个 form 是最新版吗"
+   }
+  ],
+  "y": "C",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "C",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s82",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "上回全员大会提到的跨部门轮岗方案是怎样的"
+   }
+  ],
+  "y": "R",
+  "kind": "口语",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s83",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "公司允许把家属加进班车名单吗"
+   }
+  ],
+  "y": "R",
+  "kind": "口语",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s84",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "工单 HR-998 到谁那了"
+   }
+  ],
+  "y": "S",
+  "kind": "实时",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "S",
+   "equal-q": "R",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s85",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "我要第二种，流程呢"
+   }
+  ],
+  "y": "C",
+  "kind": "指代",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s86",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "一天可以报多少"
+   }
+  ],
+  "y": "U",
+  "kind": "缺范围",
+  "why": "缺费用类型和适用范围",
+  "source": "unclear",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s87",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们的 PTO 能预支不"
+   }
+  ],
+  "y": "R",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s88",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "9 点到 17 点半扣掉午休 1 小时，工时多少？"
+   }
+  ],
+  "y": "S",
+  "kind": "文本",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "S",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s89",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "我司导师制带教周期多长"
+   }
+  ],
+  "y": "R",
+  "kind": "简称",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s90",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "“out of office” 有哪些常见缩写"
+   }
+  ],
+  "y": "S",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s91",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "她刚才说的地方在哪"
+   }
+  ],
+  "y": "C",
+  "kind": "指代",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s92",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "想个不尴尬的团建破冰游戏"
+   }
+  ],
+  "y": "S",
+  "kind": "常识",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s94",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们交付部哪类项目得请客户现场签收"
+   }
+  ],
+  "y": "R",
+  "kind": "口语",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "R",
+   "v3small-full": "R",
+   "v3-q": "R",
+   "v3-full": "R",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s95",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "仓库里 B52 转接头还剩多少"
+   }
+  ],
+  "y": "S",
+  "kind": "实时",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s96",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "帮我把清单跟它核一下"
+   }
+  ],
+  "y": "C",
+  "kind": "指代",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "C",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s97",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "甘特图和看板各适合什么场景"
+   }
+  ],
+  "y": "S",
+  "kind": "常识",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s98",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "咱门发出去的样机丢了按什么流成处理"
+   }
+  ],
+  "y": "R",
+  "kind": "错字",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "R",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s99",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "标箱的英文简称是啥，物流语境"
+   }
+  ],
+  "y": "S",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "S",
+   "v3small-full": "C",
+   "v3-q": "S",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s100",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "到货要几天"
+   }
+  ],
+  "y": "U",
+  "kind": "缺范围",
+  "why": "可能问预计物流时间或承诺时效",
+  "source": "unclear",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "C",
+   "equal-q": "R",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s101",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "我司给医院做 UAT 时要客户提供哪些材料"
+   }
+  ],
+  "y": "R",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s102",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "合同片段是“验收次日起计费”，今天验收，哪天开始算？只说相对日期"
+   }
+  ],
+  "y": "S",
+  "kind": "文本",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s103",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "把上一个 milestone 往后放放"
+   }
+  ],
+  "y": "C",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "S",
+   "v3small-full": "C",
+   "v3-q": "S",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s104",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "查下批次 Z9 的实测重量，再按厂内标准判下超没超"
+   }
+  ],
+  "y": "R",
+  "kind": "混合",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s105",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "解释一下什么是滚动交付"
+   }
+  ],
+  "y": "S",
+  "kind": "常识",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s106",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "帮我看运单 SF7981 最新一站"
+   }
+  ],
+  "y": "S",
+  "kind": "实时",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s107",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "想找咱去年东区实施失败的经验总结"
+   }
+  ],
+  "y": "R",
+  "kind": "口语",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s108",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "按那个表葛做吧"
+   }
+  ],
+  "y": "C",
+  "kind": "错字",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s109",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "把“装箱后务必扫码”精简到五个字"
+   }
+  ],
+  "y": "S",
+  "kind": "文本",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "S",
+   "v3small-q": "S",
+   "v3small-full": "S",
+   "v3-q": "S",
+   "v3-full": "S",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s110",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "内部的蓝标件可以空运么"
+   }
+  ],
+  "y": "R",
+  "kind": "简称",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s111",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "三箱每厢十个，一共几个"
+   }
+  ],
+  "y": "S",
+  "kind": "错字",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s112",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们给海外客户做培训允许录屏吗"
+   }
+  ],
+  "y": "R",
+  "kind": "口语",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "S",
+   "equal-q": "R",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s113",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "他想改的那项现在谁负责"
+   }
+  ],
+  "y": "C",
+  "kind": "指代",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "C",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s114",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "返工怎么算"
+   }
+  ],
+  "y": "U",
+  "kind": "缺范围",
+  "why": "可能问工时或收费或责任归属",
+  "source": "unclear",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s115",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "把 on-site support 写得口语一点，用中文"
+   }
+  ],
+  "y": "S",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s116",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "咱的 SLA 对节假日报修怎么约定的"
+   }
+  ],
+  "y": "R",
+  "kind": "混写",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s117",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "调一下北仓上周发货总数"
+   }
+  ],
+  "y": "S",
+  "kind": "实时",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s118",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们设备出厂附的那张合格证明长什么样"
+   }
+  ],
+  "y": "R",
+  "kind": "口语",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s119",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "换成红色那款可以么"
+   }
+  ],
+  "y": "C",
+  "kind": "指代",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "s120",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "给项目周报列一个通用提纲"
+   }
+  ],
+  "y": "S",
+  "kind": "常识",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s121",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "公司交付 SOP 里首检该抽多少"
+   }
+  ],
+  "y": "R",
+  "kind": "简称",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "R",
+   "v3small-full": "R",
+   "v3-q": "R",
+   "v3-full": "R",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "s122",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "按描述归类：裂纹属外观，断电属功能。壳有裂纹算哪类？"
+   }
+  ],
+  "y": "S",
+  "kind": "文本",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "S",
+   "v3small-full": "S",
+   "v3-q": "S",
+   "v3-full": "S",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "s123",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "上面说的最迟那天是几号"
+   }
+  ],
+  "y": "C",
+  "kind": "指代",
+  "why": "",
+  "source": "single",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "S",
+   "equal-q": "C",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h1",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "我问的是我们自研的绘图插件松果。"
+   },
+   {
+    "role": "user",
+    "content": "能离线跑吗"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "C",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "h1",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "松果说明原文写着“断网后仍可在本地运行”，只看这句话。"
+   },
+   {
+    "role": "user",
+    "content": "能离线跑吗"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "S",
+   "equal-q": "R",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h2",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "报错和告警我各有一份，等下发你。"
+   },
+   {
+    "role": "user",
+    "content": "帮我解释下这个"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "C",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h2",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "终端显示 permission denied。"
+   },
+   {
+    "role": "user",
+    "content": "帮我解释下这个"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "S",
+   "equal-q": "C",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h3",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "这里说的是公司内部的制品库。"
+   },
+   {
+    "role": "user",
+    "content": "它的升级窗口一般定在什么时候"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "S",
+   "v3small-full": "C",
+   "v3-q": "S",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "R",
+   "equal-q": "S",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "h3",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "我负责内部邮件和财务两个系统，升级窗口分开定。"
+   },
+   {
+    "role": "user",
+    "content": "它的升级窗口一般定在什么时候"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "C",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "R",
+   "v2-full": "S",
+   "v3small-q": "S",
+   "v3small-full": "C",
+   "v3-q": "S",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "R",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h4",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "团队的规定是显示器每五年换一次，我问显示器。"
+   },
+   {
+    "role": "user",
+    "content": "多久换一次"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "R",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h4",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "我想了解我们这儿显示器的更新制度。"
+   },
+   {
+    "role": "user",
+    "content": "多久换一次"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "R",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h5",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "说的是 alpha 集群里的节点，帮我看实时值。"
+   },
+   {
+    "role": "user",
+    "content": "现在还有几个活着"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h5",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "我盯着两组任务，离线训练还有定时导出。"
+   },
+   {
+    "role": "user",
+    "content": "现在还有几个活着"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "C",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h6",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "想把本公司公共组件仓库改成只读。"
+   },
+   {
+    "role": "user",
+    "content": "需要走审批吗"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "h6",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "通知原文是“组件归档无需审批”，只看这条，我要归档组件。"
+   },
+   {
+    "role": "user",
+    "content": "需要走审批吗"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h7",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "要么开内部账号，要么注销旧账号，我还没说选哪个。"
+   },
+   {
+    "role": "user",
+    "content": "第一步做啥"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "R",
+   "equal-q": "S",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h7",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "新人要在我司开研发账号，想按内部手册办。"
+   },
+   {
+    "role": "user",
+    "content": "第一步做啥"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "R",
+   "v3-q": "C",
+   "v3-full": "R",
+   "pool-q": "S",
+   "pool-full": "R",
+   "equal-q": "S",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "h8",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "我问二进制 110 转十进制。"
+   },
+   {
+    "role": "user",
+    "content": "这个怎么算"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "S",
+   "equal-q": "C",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h8",
+  "domain": "工程",
+  "state": [
+   {
+    "role": "user",
+    "content": "求昨天 api-a 的平均延迟，想知道通用计算方法。"
+   },
+   {
+    "role": "user",
+    "content": "这个怎么算"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "S",
+   "equal-q": "C",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h10",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "活动页说“满减与会员折扣互斥”，就问这两项，只按页面答。"
+   },
+   {
+    "role": "user",
+    "content": "能叠加吗"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "h10",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "本公司老客券和节庆券的组合使用规则我不熟。"
+   },
+   {
+    "role": "user",
+    "content": "能叠加吗"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h11",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "咱们渠道政策里有一种叫城市合伙人。"
+   },
+   {
+    "role": "user",
+    "content": "这类的返佣标准呢"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "C",
+   "equal-q": "R",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h11",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "我对比的是公司直销和代理两种模式，它们各有结算标准。"
+   },
+   {
+    "role": "user",
+    "content": "这类的返佣标准呢"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "C",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "C",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "h12",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "我有两份草稿，还没贴。"
+   },
+   {
+    "role": "user",
+    "content": "帮忙改得委婉一点"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h12",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "草稿是“你们给的价格不行”。"
+   },
+   {
+    "role": "user",
+    "content": "帮忙改得委婉一点"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h13",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们事业部要给老客户免首年服务费，想知道内部程序。"
+   },
+   {
+    "role": "user",
+    "content": "要谁批准"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "R",
+   "equal-q": "C",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "h13",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "邮件写着“免单由区域总监审批”，问题只围绕这条免单说明。"
+   },
+   {
+    "role": "user",
+    "content": "要谁批准"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h14",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "我问本季度销售实时榜单里我的名次。"
+   },
+   {
+    "role": "user",
+    "content": "现在排第几"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h14",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "我有三位销售同事都上榜了。"
+   },
+   {
+    "role": "user",
+    "content": "现在排第几"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h15",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们公司内部拿“雪票”给部分订单做标记。"
+   },
+   {
+    "role": "user",
+    "content": "这词是啥意思"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h15",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "外贸合同上写的是 FOB，我只问一般定义。"
+   },
+   {
+    "role": "user",
+    "content": "这词是啥意思"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "C",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h16",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "两家客户一家要改税号，另一家要换签约主体，我只处理其中一家。"
+   },
+   {
+    "role": "user",
+    "content": "能不能改"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "R",
+   "equal-q": "C",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "h16",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "合同已经归档，按我司制度，想把纸质寄送改成电子寄送。"
+   },
+   {
+    "role": "user",
+    "content": "能不能改"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h17",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "按我们渠道条款，问经销商账期。"
+   },
+   {
+    "role": "user",
+    "content": "最长可以给几个月"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "R",
+   "pool-q": "C",
+   "pool-full": "R",
+   "equal-q": "C",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "h17",
+  "domain": "商务",
+  "state": [
+   {
+    "role": "user",
+    "content": "按公司销售手册，问试点客户的免费试用期。"
+   },
+   {
+    "role": "user",
+    "content": "最长可以给几个月"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "R",
+   "equal-q": "C",
+   "equal-full": "R",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h19",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "想知道我们公司正式员工的餐卡领取地点。"
+   },
+   {
+    "role": "user",
+    "content": "去哪领"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h19",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "公司给了餐卡和停车证，领取地点不同。"
+   },
+   {
+    "role": "user",
+    "content": "去哪领"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h20",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "仅按这句算总时长：一天入职培训，随后两天实操。"
+   },
+   {
+    "role": "user",
+    "content": "要多久"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h20",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们新员工转正前规定的培训期我还不清楚。"
+   },
+   {
+    "role": "user",
+    "content": "要多久"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h21",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "我日历上有两个会，在不同时间。"
+   },
+   {
+    "role": "user",
+    "content": "明天几点开始"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h21",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "查我日历里的季度动员会。"
+   },
+   {
+    "role": "user",
+    "content": "明天几点开始"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h22",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "我准备去公司办访客接待登记，想先看一下内部要求。"
+   },
+   {
+    "role": "user",
+    "content": "需要带什么"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "R",
+   "pool-q": "S",
+   "pool-full": "R",
+   "equal-q": "S",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "h22",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "按通知回答，登记时请携带本人证件和邀请函。"
+   },
+   {
+    "role": "user",
+    "content": "需要带什么"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "R",
+   "pool-q": "S",
+   "pool-full": "R",
+   "equal-q": "S",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "h23",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "按这段算：每人补 8 元，共 4 人，我问合计。"
+   },
+   {
+    "role": "user",
+    "content": "能加多少"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h23",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "有两个补贴项目，不同人适用不同档。"
+   },
+   {
+    "role": "user",
+    "content": "能加多少"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h24",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "我在办储物柜和车位，两件事分开。"
+   },
+   {
+    "role": "user",
+    "content": "那个有期限吗"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "C",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "R",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h24",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "公司长期外派的借住宿舍，想问内部期限要求。"
+   },
+   {
+    "role": "user",
+    "content": "那个有期限吗"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "h25",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "我司员工手册里提到的“晨间弹性段”。"
+   },
+   {
+    "role": "user",
+    "content": "这里说的是什么"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "C",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "S",
+   "equal-q": "C",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h25",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "解释一下“非全日制”这个中文词的一般意思。"
+   },
+   {
+    "role": "user",
+    "content": "这里说的是什么"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "S",
+   "equal-q": "C",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h26",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "我还没把表和同事的说明发出来。"
+   },
+   {
+    "role": "user",
+    "content": "帮我按他说的填"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h26",
+  "domain": "行政",
+  "state": [
+   {
+    "role": "user",
+    "content": "张三和李四发了两套相反的填法，都还没给你。"
+   },
+   {
+    "role": "user",
+    "content": "帮我按他说的填"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "C",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h28",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "我司海外验收手册要求的纸质回执。"
+   },
+   {
+    "role": "user",
+    "content": "需要几份"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "R",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h28",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "只按这句：“回执一式三份”。"
+   },
+   {
+    "role": "user",
+    "content": "需要几份"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h29",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "两个仓库都在盘点，数据还没发过来。"
+   },
+   {
+    "role": "user",
+    "content": "算一下还差多少"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "R",
+   "equal-q": "S",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h29",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "目标 40 套，已装好 27 套。"
+   },
+   {
+    "role": "user",
+    "content": "算一下还差多少"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h30",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "按我们公司的交付规程，刚做完客户移交。"
+   },
+   {
+    "role": "user",
+    "content": "之后还要做啥"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "R",
+   "equal-q": "C",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "h30",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "可能要办退货，也可能要补发，等我选一个。"
+   },
+   {
+    "role": "user",
+    "content": "之后还要做啥"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "R",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h31",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "据此列出条款：只能白天卸货，车辆限高三米。"
+   },
+   {
+    "role": "user",
+    "content": "有哪些限制"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "R",
+   "equal-q": "S",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "h31",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "我想知道咱们西仓的卸货规定。"
+   },
+   {
+    "role": "user",
+    "content": "有哪些限制"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h32",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "帮我查下运单 K925 的实时状态。"
+   },
+   {
+    "role": "user",
+    "content": "已经到了吗"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h32",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "我寄出两件包裹，一件给客户一件给仓库。"
+   },
+   {
+    "role": "user",
+    "content": "已经到了吗"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h33",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "延迟和物料损坏选一个先报，我还没决定。"
+   },
+   {
+    "role": "user",
+    "content": "这个怎么报备"
+   }
+  ],
+  "y": "C",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "C",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "h33",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "我想按我们部门规定报备客户临时改地址。"
+   },
+   {
+    "role": "user",
+    "content": "这个怎么报备"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "R",
+   "equal-q": "C",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "h34",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "这次问的是我司交付白皮书里的“静默验收”。"
+   },
+   {
+    "role": "user",
+    "content": "怎么理解"
+   }
+  ],
+  "y": "R",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h34",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "我问英语短语 ready to ship 的字面含义。"
+   },
+   {
+    "role": "user",
+    "content": "怎么理解"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h35",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "这句是“请勿倒置”。"
+   },
+   {
+    "role": "user",
+    "content": "翻成英文"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "h35",
+  "domain": "交付",
+  "state": [
+   {
+    "role": "user",
+    "content": "这句是“到场前电话联系”。"
+   },
+   {
+    "role": "user",
+    "content": "翻成英文"
+   }
+  ],
+  "y": "S",
+  "kind": "history",
+  "source": "history",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-technical-retrieve-00",
+  "conv": "v2-validation-technical-retrieve-00",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "assistant",
+    "content": "你要接入的是我们给实验室提供的光谱分析平台。"
+   },
+   {
+    "role": "user",
+    "content": "它支持一边采集一边给样品打标签吗？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "R",
+   "v3-q": "C",
+   "v3-full": "R",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-technical-retrieve-01",
+  "conv": "v2-validation-technical-retrieve-01",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们研发部门准备把一个内部 Python 包开放给合作高校。"
+   },
+   {
+    "role": "assistant",
+    "content": "包的用途已经明确。"
+   },
+   {
+    "role": "user",
+    "content": "发布前知识产权评估找哪个岗位做？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-technical-retrieve-02",
+  "conv": "v2-validation-technical-retrieve-02",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "user",
+    "content": "咱们的设备驱动以前走轮询，后来换成中断，是被什么问题推动的？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-technical-retrieve-03",
+  "conv": "v2-validation-technical-retrieve-03",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们的开发电脑可以安装社区维护的浏览器扩展吗？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-technical-retrieve-04",
+  "conv": "v2-validation-technical-retrieve-04",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们那套电子签章 SDK 能在没有摄像头的终端上完成实名认证吗？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "R",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-technical-retrieve-05",
+  "conv": "v2-validation-technical-retrieve-05",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "user",
+    "content": "查出近期实际的数据库连接峰值，再按我们的连接池容量指南判断要不要分库。"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "R",
+   "v3small-full": "R",
+   "v3-q": "R",
+   "v3-full": "R",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-technical-skip-00",
+  "conv": "v2-validation-technical-skip-00",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "assistant",
+    "content": "这里的请求格式已经确定：POST /echo，JSON 正文只有 message 字段，返回原字符串。"
+   },
+   {
+    "role": "user",
+    "content": "帮我写一个 fetch 调用。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-technical-skip-01",
+  "conv": "v2-validation-technical-skip-01",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "user",
+    "content": "看一下研发看板里的缺陷 bug-318 有没有指派负责人。"
+   },
+   {
+    "role": "assistant",
+    "content": "你只需要这条记录的当前状态。"
+   },
+   {
+    "role": "user",
+    "content": "把负责人姓名查出来。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-technical-skip-02",
+  "conv": "v2-validation-technical-skip-02",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "user",
+    "content": "解释一下浮点数为什么不能精确表示所有小数。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "R",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-technical-skip-03",
+  "conv": "v2-validation-technical-skip-03",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "user",
+    "content": "三段音频长度是 125 秒、80 秒和 95 秒，拼接后有多长？"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-technical-skip-04",
+  "conv": "v2-validation-technical-skip-04",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "user",
+    "content": "给定代码是 for i in range(3): print(i * i)。列出它的输出。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "C",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "S",
+   "v3-q": "S",
+   "v3-full": "S",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-technical-skip-05",
+  "conv": "v2-validation-technical-skip-05",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "user",
+    "content": "给一个空白的个人博客设计通用的移动端导航交互。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-technical-clarify-00",
+  "conv": "v2-validation-technical-clarify-00",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "assistant",
+    "content": "刚刚讨论的是嵌入式固件和网页控制台，两个都有待办。"
+   },
+   {
+    "role": "user",
+    "content": "先把它的测试补上。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "C",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-technical-clarify-01",
+  "conv": "v2-validation-technical-clarify-01",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "user",
+    "content": "我想让你给一个函数加缓存。"
+   },
+   {
+    "role": "assistant",
+    "content": "请把函数内容发来。"
+   },
+   {
+    "role": "user",
+    "content": "你先按原来的结构改吧。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-technical-clarify-02",
+  "conv": "v2-validation-technical-clarify-02",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "user",
+    "content": "这项参数能调成你上次推荐的那个值吗？"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-technical-clarify-03",
+  "conv": "v2-validation-technical-clarify-03",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "user",
+    "content": "我拿到了两份开发分支，帮我检出最终选的那份。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-technical-clarify-04",
+  "conv": "v2-validation-technical-clarify-04",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们下周要做技术输出，你先把我要的东西写出来。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "R",
+   "v3small-full": "C",
+   "v3-q": "R",
+   "v3-full": "R",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-technical-clarify-05",
+  "conv": "v2-validation-technical-clarify-05",
+  "domain": "technical",
+  "state": [
+   {
+    "role": "user",
+    "content": "给这个弹窗的截屏标上问题位置。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "C",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "S",
+   "equal-q": "C",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-operations-retrieve-00",
+  "conv": "v2-validation-operations-retrieve-00",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "assistant",
+    "content": "你关注的是公司在西安的备件仓，存的是网络设备。"
+   },
+   {
+    "role": "user",
+    "content": "报废电池能暂时和交换机放在一起吗？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-operations-retrieve-01",
+  "conv": "v2-validation-operations-retrieve-01",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们现在准备换掉监控采集代理。"
+   },
+   {
+    "role": "assistant",
+    "content": "你想参考先前的替换经历。"
+   },
+   {
+    "role": "user",
+    "content": "上一轮迁移为什么最后暂停了？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "R",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-operations-retrieve-02",
+  "conv": "v2-validation-operations-retrieve-02",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "user",
+    "content": "咱们给分支机构寄出预配置路由器，出库前由谁检查配置封存？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-operations-retrieve-03",
+  "conv": "v2-validation-operations-retrieve-03",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "user",
+    "content": "看一下当前 UPS 的剩余供电时长，再按本机房断电预案判断该关闭哪些设备。"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "R",
+   "v3small-full": "R",
+   "v3-q": "R",
+   "v3-full": "R",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-operations-retrieve-04",
+  "conv": "v2-validation-operations-retrieve-04",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们租用的专线出了故障，运营商承诺几小时到场？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-operations-retrieve-05",
+  "conv": "v2-validation-operations-retrieve-05",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "user",
+    "content": "生产交换机的管理密码在我们这里要求多久轮换一次？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-operations-skip-00",
+  "conv": "v2-validation-operations-skip-00",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "assistant",
+    "content": "你说的是证书服务里编号 cert-247 的证书，不涉及续签规则。"
+   },
+   {
+    "role": "user",
+    "content": "查一下它现在到期了吗？"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-operations-skip-01",
+  "conv": "v2-validation-operations-skip-01",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "user",
+    "content": "备份文件一共有 150 份，其中 18 份校验失败。"
+   },
+   {
+    "role": "assistant",
+    "content": "两个数字已确认。"
+   },
+   {
+    "role": "user",
+    "content": "算出校验成功的比例。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-operations-skip-02",
+  "conv": "v2-validation-operations-skip-02",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "user",
+    "content": "为什么时间不同步会影响 TLS 证书验证？"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-operations-skip-03",
+  "conv": "v2-validation-operations-skip-03",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "user",
+    "content": "变更内容只有这些：新增域名 api.demo.invalid，解析到 192.0.2.6，TTL 设为 300 秒。把它整理成表格。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-operations-skip-04",
+  "conv": "v2-validation-operations-skip-04",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "user",
+    "content": "获取集群 north-03 当前所有节点的内核版本。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-operations-skip-05",
+  "conv": "v2-validation-operations-skip-05",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "user",
+    "content": "写一个通用 Python 脚本，检查给定目录里的文件是否大于 100MB。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-operations-clarify-00",
+  "conv": "v2-validation-operations-clarify-00",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "assistant",
+    "content": "数据库监听端口和消息队列端口都在这次排查范围内。"
+   },
+   {
+    "role": "user",
+    "content": "先把那个放通。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "R",
+   "v3-q": "C",
+   "v3-full": "R",
+   "pool-q": "C",
+   "pool-full": "R",
+   "equal-q": "C",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-operations-clarify-01",
+  "conv": "v2-validation-operations-clarify-01",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "user",
+    "content": "刚才你说有个服务经常重启。"
+   },
+   {
+    "role": "assistant",
+    "content": "需要知道服务名字或所在环境。"
+   },
+   {
+    "role": "user",
+    "content": "你去看它上一次退出的原因。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "C",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-operations-clarify-02",
+  "conv": "v2-validation-operations-clarify-02",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "user",
+    "content": "根据这份没有附上的容量曲线，帮我预测下月的峰值。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-operations-clarify-03",
+  "conv": "v2-validation-operations-clarify-03",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "user",
+    "content": "把值班那边的事情优化一下。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-operations-clarify-04",
+  "conv": "v2-validation-operations-clarify-04",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "user",
+    "content": "我有两份域名解析导出，恢复成业务认可的那份。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-operations-clarify-05",
+  "conv": "v2-validation-operations-clarify-05",
+  "domain": "operations",
+  "state": [
+   {
+    "role": "user",
+    "content": "把他昨天新建的那个账号锁了吧。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-business-retrieve-00",
+  "conv": "v2-validation-business-retrieve-00",
+  "domain": "business",
+  "state": [
+   {
+    "role": "assistant",
+    "content": "客户问的是我们推出的社区团购电子礼券。"
+   },
+   {
+    "role": "user",
+    "content": "领券后可以分三次消费吗？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-business-retrieve-01",
+  "conv": "v2-validation-business-retrieve-01",
+  "domain": "business",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们准备邀请经销商参加新品内测。"
+   },
+   {
+    "role": "assistant",
+    "content": "邀请对象已经确定。"
+   },
+   {
+    "role": "user",
+    "content": "名单在发送前要给谁审核？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "R",
+   "v3-q": "C",
+   "v3-full": "R",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-business-retrieve-02",
+  "conv": "v2-validation-business-retrieve-02",
+  "domain": "business",
+  "state": [
+   {
+    "role": "user",
+    "content": "咱们的售后会给二手转卖来的商品提供免费维修吗？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "R",
+   "v3small-full": "R",
+   "v3-q": "R",
+   "v3-full": "R",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-business-retrieve-03",
+  "conv": "v2-validation-business-retrieve-03",
+  "domain": "business",
+  "state": [
+   {
+    "role": "user",
+    "content": "去年我们把招商说明会改成预约制，后来客户到场率有变化吗？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-business-retrieve-04",
+  "conv": "v2-validation-business-retrieve-04",
+  "domain": "business",
+  "state": [
+   {
+    "role": "user",
+    "content": "查今天合作商的欠款余额，再按我们的信用账期规则判断还能不能继续发货。"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "R",
+   "v3small-full": "R",
+   "v3-q": "R",
+   "v3-full": "R",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-business-retrieve-05",
+  "conv": "v2-validation-business-retrieve-05",
+  "domain": "business",
+  "state": [
+   {
+    "role": "user",
+    "content": "这位大客户购买的服务包，节假日的客服响应也包括在约定里吗？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-business-skip-00",
+  "conv": "v2-validation-business-skip-00",
+  "domain": "business",
+  "state": [
+   {
+    "role": "assistant",
+    "content": "客人留言全文是“谢谢招待，下次来希望能有不含奶的饮品”。"
+   },
+   {
+    "role": "user",
+    "content": "提炼出他提出的一个需求。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-business-skip-01",
+  "conv": "v2-validation-business-skip-01",
+  "domain": "business",
+  "state": [
+   {
+    "role": "user",
+    "content": "两个展位分别花了 2400 元和 3600 元，一共收集 120 条有效线索。"
+   },
+   {
+    "role": "assistant",
+    "content": "支出与数量都已给齐。"
+   },
+   {
+    "role": "user",
+    "content": "每条线索的平均成本是多少？"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "S",
+   "equal-q": "R",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-business-skip-02",
+  "conv": "v2-validation-business-skip-02",
+  "domain": "business",
+  "state": [
+   {
+    "role": "user",
+    "content": "商业谈判中的 BATNA 一般是什么意思？"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "S",
+   "v3small-full": "S",
+   "v3-q": "S",
+   "v3-full": "S",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-business-skip-03",
+  "conv": "v2-validation-business-skip-03",
+  "domain": "business",
+  "state": [
+   {
+    "role": "user",
+    "content": "查一下采购单 po-503 现在的审批节点，不做权限合规判断。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-business-skip-04",
+  "conv": "v2-validation-business-skip-04",
+  "domain": "business",
+  "state": [
+   {
+    "role": "user",
+    "content": "给虚构的手工陶瓷品牌写一段首页介绍。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-business-skip-05",
+  "conv": "v2-validation-business-skip-05",
+  "domain": "business",
+  "state": [
+   {
+    "role": "user",
+    "content": "现有商品数据为红款 12 件、蓝款 7 件、绿款 19 件。按库存由多到少排一下。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "S",
+   "v3small-full": "S",
+   "v3-q": "S",
+   "v3-full": "S",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-business-clarify-00",
+  "conv": "v2-validation-business-clarify-00",
+  "domain": "business",
+  "state": [
+   {
+    "role": "assistant",
+    "content": "我们有团购客户和单店客户两个不同的报价文件。"
+   },
+   {
+    "role": "user",
+    "content": "把它转成 PDF 发我。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "C",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-business-clarify-01",
+  "conv": "v2-validation-business-clarify-01",
+  "domain": "business",
+  "state": [
+   {
+    "role": "user",
+    "content": "我准备让你帮忙起草一封回复客户的邮件。"
+   },
+   {
+    "role": "assistant",
+    "content": "需要先知道客户原来的问题。"
+   },
+   {
+    "role": "user",
+    "content": "你照他的意思回就行。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-business-clarify-02",
+  "conv": "v2-validation-business-clarify-02",
+  "domain": "business",
+  "state": [
+   {
+    "role": "user",
+    "content": "他那单现在该怎么赔？"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "R",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-business-clarify-03",
+  "conv": "v2-validation-business-clarify-03",
+  "domain": "business",
+  "state": [
+   {
+    "role": "user",
+    "content": "门店要做点新的动作，你按我想的来安排。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "R",
+   "pool-q": "C",
+   "pool-full": "R",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-business-clarify-04",
+  "conv": "v2-validation-business-clarify-04",
+  "domain": "business",
+  "state": [
+   {
+    "role": "user",
+    "content": "宣传页有静态图版和视频版，把老板点头的那个挂上去。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-business-clarify-05",
+  "conv": "v2-validation-business-clarify-05",
+  "domain": "business",
+  "state": [
+   {
+    "role": "user",
+    "content": "根据我手边那张排期表，找出两个活动冲突的日期。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-general-retrieve-00",
+  "conv": "v2-validation-general-retrieve-00",
+  "domain": "general",
+  "state": [
+   {
+    "role": "assistant",
+    "content": "你问的是我们单位的暑期子女托管班。"
+   },
+   {
+    "role": "user",
+    "content": "兼职员工的小孩也能报名吗？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-general-retrieve-01",
+  "conv": "v2-validation-general-retrieve-01",
+  "domain": "general",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们想给一个来访研究团队借用实验室参观路线。"
+   },
+   {
+    "role": "assistant",
+    "content": "访客和目的已经明确。"
+   },
+   {
+    "role": "user",
+    "content": "路线确认后还要哪个部门盖章？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "C",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-general-retrieve-02",
+  "conv": "v2-validation-general-retrieve-02",
+  "domain": "general",
+  "state": [
+   {
+    "role": "user",
+    "content": "公司之前取消纸质工资条时，员工主要担心什么？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-general-retrieve-03",
+  "conv": "v2-validation-general-retrieve-03",
+  "domain": "general",
+  "state": [
+   {
+    "role": "user",
+    "content": "我们和班车运营方签的协议里，车辆临时停运要怎么补偿员工？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-general-retrieve-04",
+  "conv": "v2-validation-general-retrieve-04",
+  "domain": "general",
+  "state": [
+   {
+    "role": "user",
+    "content": "查我的差旅申请实际住宿天数，再根据本公司的城市补助标准算补贴。"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-general-retrieve-05",
+  "conv": "v2-validation-general-retrieve-05",
+  "domain": "general",
+  "state": [
+   {
+    "role": "user",
+    "content": "公司有两处办公地址，跨办公区跑会议能报市内打车费吗？"
+   }
+  ],
+  "y": "R",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "R",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "R",
+   "pool-full": "R",
+   "equal-q": "R",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-general-skip-00",
+  "conv": "v2-validation-general-skip-00",
+  "domain": "general",
+  "state": [
+   {
+    "role": "assistant",
+    "content": "原文只有一句“请不要把纸箱堆在消防通道”。"
+   },
+   {
+    "role": "user",
+    "content": "改成语气温和的提醒。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-general-skip-01",
+  "conv": "v2-validation-general-skip-01",
+  "domain": "general",
+  "state": [
+   {
+    "role": "user",
+    "content": "明天下午我们想借投影仪，资产编号是 equip-36。"
+   },
+   {
+    "role": "assistant",
+    "content": "目前只需要知道设备是否被借走。"
+   },
+   {
+    "role": "user",
+    "content": "查一下它的当前借用状态。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "R",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "C",
+   "equal-q": "S",
+   "equal-full": "R",
+   "shift": "R"
+  }
+ },
+ {
+  "group": "v2-validation-general-skip-02",
+  "conv": "v2-validation-general-skip-02",
+  "domain": "general",
+  "state": [
+   {
+    "role": "user",
+    "content": "一个培训班有 18 人，分成每组 3 人，需要几组？"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-general-skip-03",
+  "conv": "v2-validation-general-skip-03",
+  "domain": "general",
+  "state": [
+   {
+    "role": "user",
+    "content": "通常怎样区分会议中的议题、决议和行动项？"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-general-skip-04",
+  "conv": "v2-validation-general-skip-04",
+  "domain": "general",
+  "state": [
+   {
+    "role": "user",
+    "content": "帮我拟一个普通办公室午间拉伸活动的流程。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-general-skip-05",
+  "conv": "v2-validation-general-skip-05",
+  "domain": "general",
+  "state": [
+   {
+    "role": "user",
+    "content": "已给出全部支出：纸杯 28 元、果汁 46 元、水果 72 元。做个合计表。"
+   }
+  ],
+  "y": "S",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "R",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "S",
+   "v2-full": "S",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "S",
+   "pool-full": "S",
+   "equal-q": "S",
+   "equal-full": "S",
+   "shift": "S"
+  }
+ },
+ {
+  "group": "v2-validation-general-clarify-00",
+  "conv": "v2-validation-general-clarify-00",
+  "domain": "general",
+  "state": [
+   {
+    "role": "assistant",
+    "content": "你提过招聘宣讲和家属开放日两场活动，场地不同。"
+   },
+   {
+    "role": "user",
+    "content": "先帮那个找个主持人。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "R",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "R",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-general-clarify-01",
+  "conv": "v2-validation-general-clarify-01",
+  "domain": "general",
+  "state": [
+   {
+    "role": "user",
+    "content": "我想让你确认他是否还在休假。"
+   },
+   {
+    "role": "assistant",
+    "content": "请给我姓名或员工编号。"
+   },
+   {
+    "role": "user",
+    "content": "就是昨天说的那位呀。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-general-clarify-02",
+  "conv": "v2-validation-general-clarify-02",
+  "domain": "general",
+  "state": [
+   {
+    "role": "user",
+    "content": "照这张还没发给你的手写草稿排成正式通知。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-general-clarify-03",
+  "conv": "v2-validation-general-clarify-03",
+  "domain": "general",
+  "state": [
+   {
+    "role": "user",
+    "content": "最近行政这里需要做点整理，你先处理起来。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-general-clarify-04",
+  "conv": "v2-validation-general-clarify-04",
+  "domain": "general",
+  "state": [
+   {
+    "role": "user",
+    "content": "部门资料在两个共享目录里，把要保留的那个重新命名。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "C",
+   "run3": "S",
+   "policy": "R",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ },
+ {
+  "group": "v2-validation-general-clarify-05",
+  "conv": "v2-validation-general-clarify-05",
+  "domain": "general",
+  "state": [
+   {
+    "role": "user",
+    "content": "替我把这件事转告负责的人。"
+   }
+  ],
+  "y": "C",
+  "kind": "v2",
+  "source": "v2validation",
+  "pred": {
+   "R132": "S",
+   "run3": "C",
+   "policy": "C",
+   "v2-q": "C",
+   "v2-full": "C",
+   "v3small-q": "C",
+   "v3small-full": "C",
+   "v3-q": "C",
+   "v3-full": "C",
+   "pool-q": "C",
+   "pool-full": "C",
+   "equal-q": "C",
+   "equal-full": "C",
+   "shift": "C"
+  }
+ }
+]

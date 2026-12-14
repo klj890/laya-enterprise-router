@@ -1,0 +1,78 @@
+{
+ "gates": {
+  "primary": false,
+  "latency": true,
+  "single_recall": false,
+  "single_fpr": true,
+  "single_clarify": false,
+  "history_recall": false,
+  "history_fpr": true,
+  "history_clarify": false,
+  "old_single_retained": true,
+  "old_history_retained": true,
+  "v2validation_retained": true,
+  "r132_retained": true,
+  "r112_retained": true
+ },
+ "passed": false,
+ "decisions": 149088,
+ "timing": {
+  "load_s": 1.1620464579973486,
+  "first_ms": 36.18537500005914,
+  "R142": {
+   "single": {
+    "n": 432,
+    "p50": 24.426958501862828,
+    "p95": 34.86323940342117,
+    "per_rep": [
+     39.42511609930079,
+     34.40549384904443,
+     33.493893795093754
+    ],
+    "rps": 39.472290543464226
+   },
+   "history": {
+    "n": 144,
+    "p50": 26.868729502893984,
+    "p95": 42.73543300078017,
+    "per_rep": [
+     59.978206046434934,
+     40.41302269761217,
+     37.24857720080763
+    ],
+    "rps": 34.94961135281223
+   }
+  },
+  "equal-hard-rank": {
+   "single": {
+    "n": 432,
+    "p50": 24.129437500960194,
+    "p95": 34.8535103006725,
+    "per_rep": [
+     40.152393803873565,
+     33.29921880358597,
+     33.78209190086636
+    ],
+    "rps": 39.74631593294944
+   },
+   "history": {
+    "n": 144,
+    "p50": 28.471521000028588,
+    "p95": 40.45395179746264,
+    "per_rep": [
+     54.00321249981061,
+     36.31455009854107,
+     37.77813740052807
+    ],
+    "rps": 34.27183252094392
+   }
+  }
+ },
+ "hashes": {
+  "trials.json": "b6cc913c6c32d9b4dbb9d6580e2de1da584f97b9ed4ac1b7d9bc2f4a2a463ec0",
+  "metrics.json": "4e67c627eff183342a62cac7703587e6317ed2fb407d4cb370ef47b598b8bd17",
+  "scores.npz": "21cd701a9cb73becc3f115989af8b20754f4e1e9515d47b2ac89f9dfd8e64416",
+  "fit.json": "7ec4fde13d4d99bf397b54932e57163e17d35098793dd0134a6c5bca8a6739aa",
+  "tail.json": "69b41196f7b6ba6e642f8500137ef83a0c8a38b9a769f5db8c658fe7d59bf9cc"
+ }
+}

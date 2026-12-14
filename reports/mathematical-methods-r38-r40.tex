@@ -1,0 +1,38 @@
+% Append after F122 under amsmath + amssymb.
+% G returns the set of consecutive character bigrams after normalization.
+\begin{equation}
+ D(q,h)=\frac{2|G(q)\cap G(h)|}{\max(1,|G(q)|+|G(h)|)},\quad
+ L(q,H)=
+ \begin{cases}
+ h_{\min\arg\max_j D(q,h_j)},&\max_j D(q,h_j)>0,\\
+ \varnothing,&\text{otherwise}.
+ \end{cases}
+ \tag{F123}\label{laya:F123}
+\end{equation}
+% An empty list has maximum score zero. O_i is the author's own fragment.
+\begin{equation}
+ S_{\rm hit}=\frac{\sum_{i:O_i\ne\varnothing}{\bf1}[L_i=O_i]}
+ {\sum_i{\bf1}[O_i\ne\varnothing]},\quad
+ S_{\rm false}=\frac{\sum_{i:O_i=\varnothing}{\bf1}[L_i\ne\varnothing]}
+ {\sum_i{\bf1}[O_i=\varnothing]}.
+ \tag{F124}\label{laya:F124}
+\end{equation}
+% Same atomic tasks at every width b; h is the item correctness indicator.
+\begin{equation}
+ A_b=\frac{\sum_{i=1}^N h_{ib}}N,\quad
+ E_b=\frac{1}{|\mathcal R_b|}\sum_{r\in\mathcal R_b}\prod_{i\in r}h_{ib},\quad
+ A_b-A_1=\frac{n_{01}-n_{10}}{N}.
+ \tag{F125}\label{laya:F125}
+\end{equation}
+% n_uv counts tasks with h_i1=u and h_ib=v. Reverse the same visible fragments.
+\begin{equation}
+ T_b=\frac{1}{N}\sum_i {\bf1}
+ [\hat y_i(H_b)\ne\hat y_i(\operatorname{rev}H_b)] .
+ \tag{F126}\label{laya:F126}
+\end{equation}
+% Descriptive oracle using only existence of an own fragment, not a fitted predictor.
+\begin{equation}
+ U_{\rm presence}=\frac{1}{N}\sum_{z\in\{0,1\}}\max_c
+ \sum_i {\bf1}\{ {\bf1}[O_i\ne\varnothing]=z,\ y_i=c\}.
+ \tag{F127}\label{laya:F127}
+\end{equation}

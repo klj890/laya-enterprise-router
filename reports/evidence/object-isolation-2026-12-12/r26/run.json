@@ -1,0 +1,95 @@
+{
+  "start": "2026-12-12T11:46:54.316966+00:00",
+  "requests": "7fc29925bb6040f24215be27f7d0734c91e6bb653dc89649f50066d130bbfb04",
+  "engine": "c160d7cd2210aecb1410728e1c85ec25e6ae566634fd6c394b6c8d6b96fda6f3",
+  "weights": "acfe5d1b0b3d37ca4fe1a6855418908fc55f8c4ab192fcea702799a5493d44a6",
+  "runner": "6664d8ad0913ffa8962948ad266579e03f40ec321de040088b1b890b06ae6441",
+  "completed": 3768,
+  "status": "ok",
+  "warmup": [
+    {
+      "index": 0,
+      "p": {
+        "yes": 0.9155050328907572,
+        "no": 0.08449496710924279
+      },
+      "choice": "yes",
+      "tokens": 199,
+      "truncated": false,
+      "seconds": 0.1336749400000059
+    },
+    {
+      "index": 1,
+      "p": {
+        "yes": 0.9199803104282518,
+        "no": 0.08001968957174811
+      },
+      "choice": "yes",
+      "tokens": 184,
+      "truncated": false,
+      "seconds": 0.07925071500000058
+    },
+    {
+      "index": 2,
+      "p": {
+        "yes": 0.5827758247956192,
+        "no": 0.4172241752043808
+      },
+      "choice": "yes",
+      "tokens": 212,
+      "truncated": false,
+      "seconds": 0.08716650699999207
+    },
+    {
+      "index": 3,
+      "p": {
+        "yes": 0.9520174191074962,
+        "no": 0.047982580892503866
+      },
+      "choice": "yes",
+      "tokens": 210,
+      "truncated": false,
+      "seconds": 0.08775065400000415
+    },
+    {
+      "index": 4,
+      "p": {
+        "yes": 0.2944998237839027,
+        "no": 0.7055001762160973
+      },
+      "choice": "no",
+      "tokens": 180,
+      "truncated": false,
+      "seconds": 0.07690094800000224
+    }
+  ],
+  "server_sha256": "c160d7cd2210aecb1410728e1c85ec25e6ae566634fd6c394b6c8d6b96fda6f3",
+  "precision": "IQ4_XS",
+  "command": [
+    "/home/wangtao/r24/engine/bin/llama-server",
+    "-m",
+    "/home/wangtao/r24/flash/d3-flash-Artemis-IQ4_XS.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18873",
+    "-c",
+    "4096",
+    "-ub",
+    "4096",
+    "-b",
+    "4096",
+    "-ngl",
+    "99",
+    "-np",
+    "1",
+    "--cache-ram",
+    "0",
+    "--no-warmup"
+  ],
+  "import_seconds": 0,
+  "load_seconds": 5.031347253000007,
+  "predictions": "8e3384cabbc7ff17d3354b002ec8edd45bd7c56d5df2c418a09b2f19eb69d5d8",
+  "finish": "2026-12-12T11:52:20.806440+00:00",
+  "wall_seconds": 326.489335613
+}

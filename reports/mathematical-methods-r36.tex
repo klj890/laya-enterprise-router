@@ -1,0 +1,43 @@
+% Append after F109. F102--104 still define M0; no new training objective.
+% One family, two histories i < j, and positions k = 1,...,m.
+\begin{equation}
+  d_{fijk}=\mathbf{1}\{y_{fik}\ne y_{fjk}\},\quad
+  D_{fij}=\sum_{k=1}^{m_f}d_{fijk},\quad
+  h^{as}_{fik}=\mathbf{1}\{\hat y^{as}_{fik}=y_{fik}\}.
+  \tag{F110}\label{laya:F110}
+\end{equation}
+% G selects switch, keep, or their intersection with D >= 2.
+\begin{equation}
+\begin{aligned}
+ Q^{as}_G &=\frac{\sum_{(f,i,j,k)\in G} h^{as}_{fik}h^{as}_{fjk}}{|G|},\\
+ C^{as}_G &=\frac{\sum_{(f,i,j,k)\in G}
+  \mathbf{1}\{\hat y^{as}_{fik}\ne\hat y^{as}_{fjk}\}}{|G|},\qquad
+ E^{as}=\frac{\sum_{f,i}\prod_k h^{as}_{fik}}{\sum_f n_f}.
+\end{aligned}\tag{F111}\label{laya:F111}
+\end{equation}
+% Each M is one fixed metric, and S and L denote the short and long arms.
+\begin{equation}
+ \bar M_a=\tfrac13\sum_{s\in\{42,17,73\}} M^{as},\quad
+ \Delta=\bar M_B-\bar M_A,\quad
+ I=\bar M_B-\bar M_S-\bar M_L+\bar M_A .
+ \tag{F112}\label{laya:F112}
+\end{equation}
+% Sample eligible families with replacement. x is a numerator, t a denominator.
+\begin{equation}
+ \Delta_b^*=\frac{\sum_{f\in F_b^*}(\bar x_{Bf}-\bar x_{Af})}
+                     {\sum_{f\in F_b^*}t_f},\qquad
+ J_{.95}=[q_{.025}(\Delta^*),q_{.975}(\Delta^*)].
+ \tag{F113}\label{laya:F113}
+\end{equation}
+% Post hoc. Upper bound on item accuracy for deterministic history-blind decisions.
+\begin{equation}
+ U_{q}=\frac{\sum_q\max_{a}\sum_{\ell:q_\ell=q}\mathbf{1}\{y_\ell=a\}}{N}.
+ \tag{F114}\label{laya:F114}
+\end{equation}
+% Nearest rank in one hot run, and worst ratio across repeats and task buckets.
+\begin{equation}
+ P_{95,rk}=t_{rk,(\lceil .95 n_{rk}\rceil)},\quad
+ R=\max_{r,k}P_{95,rk}/b_k,\quad
+ (b_1,b_2,b_4,b_8)=(60,125,245,760)\,\mathrm{ms}.
+ \tag{F115}\label{laya:F115}
+\end{equation}

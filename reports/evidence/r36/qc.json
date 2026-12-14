@@ -1,0 +1,105 @@
+{
+  "train": {
+    "sha": "0d05b7502947b8408f842e6511709526ca02473111455ea14283c0117c8b9fbb",
+    "requests": 324,
+    "families": {
+      "1": 36,
+      "2": 12,
+      "4": 12,
+      "8": 12
+    },
+    "actions": 720
+  },
+  "validation": {
+    "sha": "f3400568551e45e2ec1bbf039075151e753240f6bddfa1403a7f497b7827b506",
+    "requests": 198,
+    "families": {
+      "2": 12,
+      "4": 12,
+      "1": 30,
+      "8": 12
+    },
+    "actions": 594
+  },
+  "checks": {
+    "train_validation": {
+      "identical_pairs": 0,
+      "common_queries": 0,
+      "common_histories": 0,
+      "near_ge_08": 0,
+      "maximum_jaccard": 0.057692307692307696,
+      "common_families": 0
+    },
+    "archives_train": {
+      "identical_pairs": 0,
+      "common_queries": 0,
+      "common_histories": 0,
+      "near_ge_08": 0,
+      "maximum_jaccard": 0.05263157894736842,
+      "common_families": 0
+    },
+    "archives_validation": {
+      "identical_pairs": 0,
+      "common_queries": 0,
+      "common_histories": 0,
+      "near_ge_08": 0,
+      "maximum_jaccard": 0.06349206349206349,
+      "common_families": 0
+    }
+  },
+  "train_shortcut": {
+    "prior": [
+      337,
+      0
+    ],
+    "all": [
+      468,
+      21
+    ],
+    "length": [
+      337,
+      3
+    ],
+    "without_length": [
+      465,
+      6
+    ],
+    "punctuation": [
+      369,
+      0
+    ],
+    "without_punctuation": [
+      330,
+      9
+    ],
+    "history": [
+      337,
+      0
+    ],
+    "without_history": [
+      468,
+      21
+    ],
+    "id_position": [
+      337,
+      0
+    ],
+    "without_id_position": [
+      464,
+      15
+    ],
+    "punctuation_sequence": [
+      461,
+      0
+    ],
+    "without_punctuation_sequence": [
+      330,
+      9
+    ]
+  },
+  "train_actions": {
+    "skip": 337,
+    "retrieve": 308,
+    "clarify": 75
+  }
+}

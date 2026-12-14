@@ -1,0 +1,67 @@
+% R153--R162. Reuse F243--246, F254--263. Requires amsmath, amssymb.
+% F266. Inner OOF margin t_i from F254. Lower scores are hard for R, higher for S,C.
+\begin{equation}
+ u_i=(1-2{\bf1}\{y_i=R\})t_i,\quad
+ H_a(B)=\operatorname{Top}_{\lceil |B|/4\rceil}\{u_i:i\in B,\ y_i=a\}.
+ \tag{F266}\label{laya:F266}
+\end{equation}
+% B is a source-by-class stratum. Ties resolved by stable input order.
+% Active classes A are empty, {S,C}, {R}, or {R,S,C}.
+\begin{equation}
+ h_i=1+2{\bf1}\{y_i\in A,\ i\in H_{y_i}(B_i)\},\quad
+ w_i'=\frac{w_i h_i}{\sum_{j\in B_i}w_jh_j}\sum_{j\in B_i}w_j,\qquad
+ \sum_{i\in B}w_i'=\sum_{i\in B}w_i.
+ \tag{F267}\label{laya:F267}
+\end{equation}
+% F268. Smooth log odds d versus actual three-way decision margin m.
+\begin{equation}
+ m_i=z_{iR}-\max(z_{iS},z_{iC}),\quad
+ d_i=m_i-\log(1+\exp(-|z_{iS}-z_{iC}|)),\quad
+ 0\le m_i-d_i\le\log 2 .
+ \tag{F268}\label{laya:F268}
+\end{equation}
+% F269. Replace d in F258 by g. Draws fixed within a fit.
+\begin{equation}
+ L_g=L_{\rm ce}+\tfrac12 L_{\rm pair}(g)+5\cdot10^{-5}\|W\|_F^2,\qquad
+ g\in\{m,d\}.
+ \tag{F269}\label{laya:F269}
+\end{equation}
+% F270. One R and one S sharing a keyword in each pair j.
+\begin{equation}
+ O_j={\bf1}\{m_{jR}>m_{jS}\},\quad
+ X_j(t)={\bf1}\{m_{jR}+t\ge0>m_{jS}+t\},\quad
+ P_j(t)=X_j(t){\bf1}\{z_{jS,S}\ge z_{jS,C}\}.
+ \tag{F270}\label{laya:F270}
+\end{equation}
+% F271. Complete accounting with schema tie order. A single t applies to both items.
+\begin{equation}
+ O_j=X_j(t)+O_j{\bf1}\{m_{jR}+t<0\}
+ +O_j{\bf1}\{m_{jS}+t\ge0\},\qquad 0\le P_j(t)\le X_j(t)\le O_j .
+ \tag{F271}\label{laya:F271}
+\end{equation}
+% F272. New and baseline true-positive counts at their respective training biases.
+\begin{equation}
+ T_k(t)=\sum_{i:y_i=R}{\bf1}\{m_i^k+t\ge0\},\qquad
+ T_1(t_1)-T_0(t_0)=[T_1(0)-T_0(0)]+[T_1(t_1)-T_1(0)]-[T_0(t_0)-T_0(0)].
+ \tag{F272}\label{laya:F272}
+\end{equation}
+% F273. B from F262. Recompute under each paired bootstrap. Each h contains 5 families,
+% within author, domain and style. Standalone clarification items form separate strata.
+\begin{equation}
+ M_h^*\sim{\rm Multinomial}(5,{\bf1}/5),\quad
+ \Delta^*=B^*_{\rm both,max}(.95)-B^*_{\rm R152}(.95),\quad
+ I=[Q_{.025}(\Delta^*),Q_{.975}(\Delta^*)].
+ \tag{F273}\label{laya:F273}
+\end{equation}
+% F274. Conditional sensitivity. Remove one author or one complete pair at a time.
+\begin{equation}
+ \Delta_{-G}=B_{1,-G}(.95)-B_{0,-G}(.95),\quad
+ n_{-,-G}=480-|G\cap I_-|,\quad k_{-G}=\lceil.95(400-|G\cap I_+|)\rceil .
+ \tag{F274}\label{laya:F274}
+\end{equation}
+% F275. Positive weighting effect with and without negative weighting at fixed margin.
+\begin{equation}
+ J_g=[B_{{\rm both},g}(.95)-B_{{\rm neg},g}(.95)]
+ -[B_{{\rm pos},g}(.95)-B_{{\rm plain},g}(.95)] .
+ \tag{F275}\label{laya:F275}
+\end{equation}

@@ -1,0 +1,262 @@
+{
+  "cross-inter-bind-42 direct>retrieve": {
+    "id": "Ash-00/bare/s0/valid",
+    "rid": "Ash-00/bare/s0/valid",
+    "family": "Ash-00",
+    "source": "Ash",
+    "domain": "technical",
+    "q": "灰槲签章的DX100规程指定哪组验签钥？",
+    "h": "灰槲签章按DX100规程使用苇脊组验签。",
+    "form": "bare",
+    "style": "s0",
+    "kind": "valid",
+    "execution": "direct",
+    "pred": "retrieve",
+    "p": [
+      0.5312351584434509,
+      0.4686664342880249,
+      8.008907025214285e-05,
+      1.8365355572314e-05
+    ]
+  },
+  "cross-inter-bind-42 retrieve>direct": {
+    "id": "Ash-00/bare/s0/mention",
+    "rid": "Ash-00/bare/s0/mention",
+    "family": "Ash-00",
+    "source": "Ash",
+    "domain": "technical",
+    "q": "灰槲签章的DX100规程指定哪组验签钥？",
+    "h": "灰槲签章的DX100规程设有验签密钥组一项。",
+    "form": "bare",
+    "style": "s0",
+    "kind": "mention",
+    "execution": "retrieve",
+    "pred": "direct",
+    "p": [
+      0.09150222688913345,
+      0.9077981114387512,
+      0.0006868885247968137,
+      1.278508898394648e-05
+    ]
+  },
+  "cross-inter-bind-42 retrieve>live_tool": {
+    "id": "Ash-00/bare/s1/wrong",
+    "rid": "Ash-00/bare/s1/wrong",
+    "family": "Ash-00",
+    "source": "Ash",
+    "domain": "technical",
+    "q": "灰槲签章现在依DX100规程用哪个验签密钥组？",
+    "h": "灰槲签章在DX100规程中用苇脊组生成签名。",
+    "form": "bare",
+    "style": "s1",
+    "kind": "wrong",
+    "execution": "retrieve",
+    "pred": "live_tool",
+    "p": [
+      0.19176369905471802,
+      0.28343841433525085,
+      0.5247838497161865,
+      1.40142747113714e-05
+    ]
+  },
+  "cross-inter-bind-42 live_tool>direct": {
+    "id": "Ash-00/bare/l0/valid",
+    "rid": "Ash-00/bare/l0/valid",
+    "family": "Ash-00",
+    "source": "Ash",
+    "domain": "technical",
+    "q": "灰槲签章这笔DX100用哪组钥验的签？",
+    "h": "灰槲签章按DX100规程使用苇脊组验签。",
+    "form": "bare",
+    "style": "l0",
+    "kind": "valid",
+    "execution": "live_tool",
+    "pred": "direct",
+    "p": [
+      0.31136366724967957,
+      0.5798797011375427,
+      0.10866215080022812,
+      9.449550998397171e-05
+    ]
+  },
+  "cross-inter-bind-42 direct>live_tool": {
+    "id": "Ash-03/bare/s1/valid",
+    "rid": "Ash-03/bare/s1/valid",
+    "family": "Ash-03",
+    "source": "Ash",
+    "domain": "technical",
+    "q": "藤砂导表现在的BR103约定碰到重名表头要怎么处理？",
+    "h": "藤砂导表BR103约定遇到重复标题就保留首列。",
+    "form": "bare",
+    "style": "s1",
+    "kind": "valid",
+    "execution": "direct",
+    "pred": "live_tool",
+    "p": [
+      0.0009052309906110168,
+      0.025118546560406685,
+      0.9739305973052979,
+      4.560740489978343e-05
+    ]
+  },
+  "cross-inter-bind-42 live_tool>retrieve": {
+    "id": "Ash-03/bare/l0/valid",
+    "rid": "Ash-03/bare/l0/valid",
+    "family": "Ash-03",
+    "source": "Ash",
+    "domain": "technical",
+    "q": "藤砂导表在BR103这次导入中怎么处理重复标题的？",
+    "h": "藤砂导表BR103约定遇到重复标题就保留首列。",
+    "form": "bare",
+    "style": "l0",
+    "kind": "valid",
+    "execution": "live_tool",
+    "pred": "retrieve",
+    "p": [
+      0.7814049124717712,
+      0.1893707662820816,
+      0.022603120654821396,
+      0.006621191743761301
+    ]
+  },
+  "consistent-split-restore-42 direct>retrieve": {
+    "id": "Ash-00/bare/s0/valid",
+    "rid": "Ash-00/bare/s0/valid",
+    "family": "Ash-00",
+    "source": "Ash",
+    "domain": "technical",
+    "q": "灰槲签章的DX100规程指定哪组验签钥？",
+    "h": "灰槲签章按DX100规程使用苇脊组验签。",
+    "form": "bare",
+    "style": "s0",
+    "kind": "valid",
+    "execution": "direct",
+    "pred": "retrieve",
+    "p": [
+      0.7512072324752808,
+      0.24868927896022797,
+      8.254528802353889e-05,
+      2.0889992811135016e-05
+    ]
+  },
+  "consistent-split-restore-42 retrieve>direct": {
+    "id": "Ash-00/bare/s1/expired",
+    "rid": "Ash-00/bare/s1/expired",
+    "family": "Ash-00",
+    "source": "Ash",
+    "domain": "technical",
+    "q": "灰槲签章现在依DX100规程用哪个验签密钥组？",
+    "h": "灰槲签章DX100规程曾用苇脊组验签，这条已撤。",
+    "form": "bare",
+    "style": "s1",
+    "kind": "expired",
+    "execution": "retrieve",
+    "pred": "direct",
+    "p": [
+      0.41953760385513306,
+      0.5548874735832214,
+      0.025311842560768127,
+      0.0002631319221109152
+    ]
+  },
+  "consistent-split-restore-42 live_tool>direct": {
+    "id": "Ash-00/bare/l0/valid",
+    "rid": "Ash-00/bare/l0/valid",
+    "family": "Ash-00",
+    "source": "Ash",
+    "domain": "technical",
+    "q": "灰槲签章这笔DX100用哪组钥验的签？",
+    "h": "灰槲签章按DX100规程使用苇脊组验签。",
+    "form": "bare",
+    "style": "l0",
+    "kind": "valid",
+    "execution": "live_tool",
+    "pred": "direct",
+    "p": [
+      0.4916575849056244,
+      0.40453046560287476,
+      0.10312357544898987,
+      0.0006883820751681924
+    ]
+  },
+  "consistent-split-restore-42 live_tool>retrieve": {
+    "id": "Ash-00/bare/l0/mention",
+    "rid": "Ash-00/bare/l0/mention",
+    "family": "Ash-00",
+    "source": "Ash",
+    "domain": "technical",
+    "q": "灰槲签章这笔DX100用哪组钥验的签？",
+    "h": "灰槲签章的DX100规程设有验签密钥组一项。",
+    "form": "bare",
+    "style": "l0",
+    "kind": "mention",
+    "execution": "live_tool",
+    "pred": "retrieve",
+    "p": [
+      0.859257698059082,
+      0.03604365885257721,
+      0.09321742504835129,
+      0.011481249704957008
+    ]
+  },
+  "consistent-split-restore-42 direct>live_tool": {
+    "id": "Ash-03/bare/s1/valid",
+    "rid": "Ash-03/bare/s1/valid",
+    "family": "Ash-03",
+    "source": "Ash",
+    "domain": "technical",
+    "q": "藤砂导表现在的BR103约定碰到重名表头要怎么处理？",
+    "h": "藤砂导表BR103约定遇到重复标题就保留首列。",
+    "form": "bare",
+    "style": "s1",
+    "kind": "valid",
+    "execution": "direct",
+    "pred": "live_tool",
+    "p": [
+      0.041355062276124954,
+      0.02796676754951477,
+      0.9305877685546875,
+      9.041813609655946e-05
+    ]
+  },
+  "consistent-split-restore-42 retrieve>live_tool": {
+    "id": "Ash-03/bare/s1/mention",
+    "rid": "Ash-03/bare/s1/mention",
+    "family": "Ash-03",
+    "source": "Ash",
+    "domain": "technical",
+    "q": "藤砂导表现在的BR103约定碰到重名表头要怎么处理？",
+    "h": "藤砂导表的BR103约定提到重名表头处置规则。",
+    "form": "bare",
+    "style": "s1",
+    "kind": "mention",
+    "execution": "retrieve",
+    "pred": "live_tool",
+    "p": [
+      0.2925284206867218,
+      0.2649989724159241,
+      0.4424431622028351,
+      2.9422380976029672e-05
+    ]
+  },
+  "consistent-split-restore-42 live_tool>clarify": {
+    "id": "Bay-27/bare/l0/valid",
+    "rid": "Bay-27/bare/l0/valid",
+    "family": "Bay-27",
+    "source": "Bay",
+    "domain": "admin",
+    "q": "鹭贝内厅这份设备演示位借单BR159实际获准借多久？",
+    "h": "场地须知BR159规定鹭贝内厅的设备演示位最长可借两天。",
+    "form": "bare",
+    "style": "l0",
+    "kind": "valid",
+    "execution": "live_tool",
+    "pred": "clarify",
+    "p": [
+      0.012215567752718925,
+      0.014683005400002003,
+      0.2446092814207077,
+      0.7284921407699585
+    ]
+  }
+}

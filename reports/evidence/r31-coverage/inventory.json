@@ -1,0 +1,2900 @@
+{
+  "inputs": {
+    "data/train.jsonl": "fe170b059df57eb27ee129e85e25904a92b264759436497a09035833136f9fda",
+    "data-v2/train.jsonl": "c7ac2946649e39cc34f087f16887d9da5dbfed0ff36e88e9ade26315da988bae",
+    "data-v3/train.jsonl": "61a5af9265186fa785d347811fd531d835bd8b40899ff6629175fe6dd81460ea",
+    "data-v3-long/train.jsonl": "5fdef0fb50b4efbf7e391bb879ffa83dfabe2fc33097ce96df2eb6d4c4fbae45",
+    "scripts/r31_coverage.py": "8e142f53a346fcd37e60ad1b89a983e66f20ea02455092ce7bda9747be637cca",
+    "docs/plans/r31-r35-execution.md": "426ac238a31888a58c5866ebef731c177b79ffffc923588c1f0ebf15f9a2b948",
+    "reports/evidence/semantic-recovery-2026-12-12/results.json": "6705356e229db2faaed3d6b9f2aa3177375f20ff12558b54e8f955369caa47e0",
+    "reports/evidence/consumer-decisions-2026-12-12/local-labels.json": "2cd16bf8fd3f0a9d3e51024b39a9756c5f1456d28b370ca5522c5ba30a27b6d1",
+    "reports/evaluation-protocol-v3.json": "6656699bcd35440740b41c630db66f5379771ddb500490c377cdbfccf04c3ed2"
+  },
+  "coverage": {
+    "data": {
+      "sha256": "b4a83091e4fda135fe2aa224bf42288fdd04a2db834bc74c14b612827774495f",
+      "rows": 720,
+      "normalized": 720,
+      "requests": 720,
+      "conversations": 44,
+      "families": 44,
+      "known_version_chains": 0,
+      "task_clear_known": 0,
+      "history": 192,
+      "actions": {
+        "retrieve": 320,
+        "skip": 320,
+        "clarify": 80
+      },
+      "aux": {
+        "unique": {
+          "None": 720
+        },
+        "user_missing": {
+          "None": 720
+        },
+        "belongs": {
+          "None": 720
+        },
+        "sufficient": {
+          "None": 720
+        },
+        "valid": {
+          "None": 720
+        }
+      },
+      "transition": {
+        "fixed_q": {
+          "retrieve>retrieve": 0,
+          "retrieve>skip": 0,
+          "retrieve>clarify": 0,
+          "skip>retrieve": 0,
+          "skip>skip": 0,
+          "skip>clarify": 0,
+          "clarify>retrieve": 0,
+          "clarify>skip": 0,
+          "clarify>clarify": 0
+        },
+        "fixed_h": {
+          "retrieve>retrieve": 120,
+          "retrieve>skip": 0,
+          "retrieve>clarify": 0,
+          "skip>retrieve": 0,
+          "skip>skip": 120,
+          "skip>clarify": 0,
+          "clarify>retrieve": 0,
+          "clarify>skip": 0,
+          "clarify>clarify": 112
+        }
+      },
+      "changed_queries_per_matched_family": {},
+      "shortcut_hits_unseen": {
+        "prior": [
+          240,
+          0
+        ],
+        "all": [
+          463,
+          129
+        ],
+        "length": [
+          301,
+          1
+        ],
+        "without_length": [
+          472,
+          81
+        ],
+        "punctuation": [
+          270,
+          0
+        ],
+        "without_punctuation": [
+          410,
+          13
+        ],
+        "history": [
+          240,
+          0
+        ],
+        "without_history": [
+          463,
+          119
+        ],
+        "id_position": [
+          296,
+          0
+        ],
+        "without_id_position": [
+          463,
+          74
+        ],
+        "punctuation_sequence": [
+          474,
+          24
+        ],
+        "without_punctuation_sequence": [
+          410,
+          13
+        ]
+      },
+      "fold": {
+        "business-skip-04": 0,
+        "business-retrieve-04": 1,
+        "business-skip-07": 2,
+        "technical-clarify-01": 3,
+        "technical-skip-00": 0,
+        "general-skip-03": 1,
+        "operations-skip-05": 2,
+        "operations-retrieve-06": 3,
+        "business-retrieve-05": 0,
+        "technical-retrieve-03": 1,
+        "operations-retrieve-00": 2,
+        "general-clarify-03": 3,
+        "operations-skip-04": 0,
+        "general-skip-07": 1,
+        "general-retrieve-00": 2,
+        "operations-retrieve-05": 3,
+        "technical-retrieve-06": 0,
+        "technical-retrieve-07": 1,
+        "operations-skip-00": 2,
+        "general-retrieve-01": 3,
+        "operations-retrieve-02": 0,
+        "general-skip-06": 1,
+        "operations-clarify-00": 2,
+        "operations-skip-02": 3,
+        "technical-skip-07": 0,
+        "business-clarify-02": 1,
+        "general-skip-04": 2,
+        "general-retrieve-07": 3,
+        "technical-skip-04": 0,
+        "technical-retrieve-04": 1,
+        "operations-skip-07": 2,
+        "technical-skip-03": 3,
+        "business-retrieve-03": 0,
+        "operations-retrieve-07": 1,
+        "business-retrieve-06": 2,
+        "technical-retrieve-02": 3,
+        "business-skip-00": 0,
+        "business-skip-03": 1,
+        "general-retrieve-02": 2,
+        "general-retrieve-03": 3,
+        "general-skip-02": 0,
+        "business-retrieve-00": 1,
+        "business-skip-01": 2,
+        "technical-skip-02": 3
+      }
+    },
+    "data-v2": {
+      "sha256": "ccc7f579a6315540498c2a20643fe5c6dc29289dc2e8882347e2c7657e0487d2",
+      "rows": 300,
+      "normalized": 300,
+      "requests": 300,
+      "conversations": 300,
+      "families": 300,
+      "known_version_chains": 0,
+      "task_clear_known": 0,
+      "history": 84,
+      "actions": {
+        "retrieve": 100,
+        "skip": 100,
+        "clarify": 100
+      },
+      "aux": {
+        "unique": {
+          "None": 300
+        },
+        "user_missing": {
+          "None": 300
+        },
+        "belongs": {
+          "None": 300
+        },
+        "sufficient": {
+          "None": 300
+        },
+        "valid": {
+          "None": 300
+        }
+      },
+      "transition": {
+        "fixed_q": {
+          "retrieve>retrieve": 0,
+          "retrieve>skip": 0,
+          "retrieve>clarify": 0,
+          "skip>retrieve": 0,
+          "skip>skip": 0,
+          "skip>clarify": 0,
+          "clarify>retrieve": 0,
+          "clarify>skip": 0,
+          "clarify>clarify": 0
+        },
+        "fixed_h": {
+          "retrieve>retrieve": 0,
+          "retrieve>skip": 0,
+          "retrieve>clarify": 0,
+          "skip>retrieve": 0,
+          "skip>skip": 0,
+          "skip>clarify": 0,
+          "clarify>retrieve": 0,
+          "clarify>skip": 0,
+          "clarify>clarify": 0
+        }
+      },
+      "changed_queries_per_matched_family": {},
+      "shortcut_hits_unseen": {
+        "prior": [
+          87,
+          0
+        ],
+        "all": [
+          211,
+          35
+        ],
+        "length": [
+          118,
+          1
+        ],
+        "without_length": [
+          214,
+          28
+        ],
+        "punctuation": [
+          184,
+          0
+        ],
+        "without_punctuation": [
+          153,
+          9
+        ],
+        "history": [
+          81,
+          0
+        ],
+        "without_history": [
+          201,
+          32
+        ],
+        "id_position": [
+          123,
+          0
+        ],
+        "without_id_position": [
+          214,
+          25
+        ],
+        "punctuation_sequence": [
+          209,
+          18
+        ],
+        "without_punctuation_sequence": [
+          153,
+          9
+        ]
+      },
+      "fold": {
+        "v2-train-general-retrieve-06": 0,
+        "v2-train-technical-clarify-14": 1,
+        "v2-train-business-retrieve-12": 2,
+        "v2-train-general-clarify-14": 3,
+        "v2-train-business-retrieve-07": 0,
+        "v2-train-technical-retrieve-00": 1,
+        "v2-train-operations-retrieve-17": 2,
+        "v2-train-general-retrieve-20": 3,
+        "v2-train-business-clarify-19": 0,
+        "v2-train-technical-clarify-00": 1,
+        "v2-train-business-clarify-24": 2,
+        "v2-train-technical-skip-20": 3,
+        "v2-train-general-retrieve-03": 0,
+        "v2-train-operations-skip-20": 1,
+        "v2-train-operations-skip-05": 2,
+        "v2-train-technical-skip-22": 3,
+        "v2-train-technical-skip-16": 0,
+        "v2-train-business-retrieve-13": 1,
+        "v2-train-operations-clarify-08": 2,
+        "v2-train-operations-clarify-23": 3,
+        "v2-train-technical-clarify-20": 0,
+        "v2-train-business-clarify-01": 1,
+        "v2-train-operations-skip-24": 2,
+        "v2-train-technical-retrieve-01": 3,
+        "v2-train-general-skip-19": 0,
+        "v2-train-general-skip-08": 1,
+        "v2-train-technical-clarify-21": 2,
+        "v2-train-operations-skip-06": 3,
+        "v2-train-general-clarify-11": 0,
+        "v2-train-business-clarify-05": 1,
+        "v2-train-technical-skip-08": 2,
+        "v2-train-general-retrieve-23": 3,
+        "v2-train-operations-retrieve-15": 0,
+        "v2-train-business-retrieve-09": 1,
+        "v2-train-technical-clarify-06": 2,
+        "v2-train-operations-retrieve-06": 3,
+        "v2-train-technical-retrieve-02": 0,
+        "v2-train-general-retrieve-07": 1,
+        "v2-train-general-retrieve-15": 2,
+        "v2-train-business-retrieve-23": 3,
+        "v2-train-technical-retrieve-03": 0,
+        "v2-train-technical-clarify-17": 1,
+        "v2-train-technical-skip-01": 2,
+        "v2-train-business-skip-23": 3,
+        "v2-train-technical-retrieve-18": 0,
+        "v2-train-general-retrieve-00": 1,
+        "v2-train-technical-retrieve-11": 2,
+        "v2-train-operations-clarify-09": 3,
+        "v2-train-operations-skip-08": 0,
+        "v2-train-business-skip-05": 1,
+        "v2-train-business-clarify-06": 2,
+        "v2-train-technical-retrieve-19": 3,
+        "v2-train-business-retrieve-01": 0,
+        "v2-train-technical-clarify-08": 1,
+        "v2-train-general-retrieve-13": 2,
+        "v2-train-general-skip-14": 3,
+        "v2-train-operations-clarify-03": 0,
+        "v2-train-general-retrieve-05": 1,
+        "v2-train-technical-skip-09": 2,
+        "v2-train-operations-retrieve-14": 3,
+        "v2-train-technical-clarify-07": 0,
+        "v2-train-technical-clarify-18": 1,
+        "v2-train-business-retrieve-21": 2,
+        "v2-train-technical-retrieve-06": 3,
+        "v2-train-technical-clarify-03": 0,
+        "v2-train-operations-skip-17": 1,
+        "v2-train-technical-clarify-11": 2,
+        "v2-train-general-skip-07": 3,
+        "v2-train-business-skip-15": 0,
+        "v2-train-operations-skip-07": 1,
+        "v2-train-business-retrieve-17": 2,
+        "v2-train-general-skip-06": 3,
+        "v2-train-technical-retrieve-20": 0,
+        "v2-train-technical-retrieve-21": 1,
+        "v2-train-technical-clarify-02": 2,
+        "v2-train-business-clarify-09": 3,
+        "v2-train-general-skip-09": 0,
+        "v2-train-general-clarify-24": 1,
+        "v2-train-technical-skip-00": 2,
+        "v2-train-operations-clarify-06": 3,
+        "v2-train-technical-retrieve-16": 0,
+        "v2-train-operations-clarify-01": 1,
+        "v2-train-operations-clarify-07": 2,
+        "v2-train-operations-skip-22": 3,
+        "v2-train-general-skip-23": 0,
+        "v2-train-operations-skip-10": 1,
+        "v2-train-business-retrieve-06": 2,
+        "v2-train-technical-skip-13": 3,
+        "v2-train-technical-skip-24": 0,
+        "v2-train-business-skip-16": 1,
+        "v2-train-operations-retrieve-02": 2,
+        "v2-train-technical-retrieve-17": 3,
+        "v2-train-operations-skip-09": 0,
+        "v2-train-general-clarify-10": 1,
+        "v2-train-business-skip-01": 2,
+        "v2-train-general-skip-13": 3,
+        "v2-train-general-clarify-16": 0,
+        "v2-train-technical-clarify-16": 1,
+        "v2-train-general-clarify-13": 2,
+        "v2-train-operations-clarify-11": 3,
+        "v2-train-general-clarify-21": 0,
+        "v2-train-operations-skip-15": 1,
+        "v2-train-operations-skip-12": 2,
+        "v2-train-operations-retrieve-20": 3,
+        "v2-train-general-clarify-02": 0,
+        "v2-train-general-skip-21": 1,
+        "v2-train-business-retrieve-08": 2,
+        "v2-train-business-clarify-21": 3,
+        "v2-train-business-skip-20": 0,
+        "v2-train-business-skip-10": 1,
+        "v2-train-general-clarify-09": 2,
+        "v2-train-general-retrieve-24": 3,
+        "v2-train-technical-clarify-01": 0,
+        "v2-train-operations-retrieve-16": 1,
+        "v2-train-operations-clarify-04": 2,
+        "v2-train-technical-skip-05": 3,
+        "v2-train-operations-skip-04": 0,
+        "v2-train-general-retrieve-04": 1,
+        "v2-train-operations-skip-19": 2,
+        "v2-train-technical-retrieve-10": 3,
+        "v2-train-general-retrieve-22": 0,
+        "v2-train-business-clarify-10": 1,
+        "v2-train-general-retrieve-21": 2,
+        "v2-train-business-skip-22": 3,
+        "v2-train-technical-skip-06": 0,
+        "v2-train-business-retrieve-05": 1,
+        "v2-train-business-clarify-07": 2,
+        "v2-train-business-skip-11": 3,
+        "v2-train-general-clarify-03": 0,
+        "v2-train-operations-retrieve-03": 1,
+        "v2-train-operations-skip-23": 2,
+        "v2-train-business-clarify-04": 3,
+        "v2-train-technical-skip-21": 0,
+        "v2-train-general-clarify-07": 1,
+        "v2-train-technical-retrieve-04": 2,
+        "v2-train-technical-clarify-24": 3,
+        "v2-train-technical-clarify-19": 0,
+        "v2-train-general-clarify-20": 1,
+        "v2-train-operations-clarify-20": 2,
+        "v2-train-business-skip-00": 3,
+        "v2-train-technical-retrieve-05": 0,
+        "v2-train-general-clarify-01": 1,
+        "v2-train-business-retrieve-02": 2,
+        "v2-train-general-skip-04": 3,
+        "v2-train-business-retrieve-20": 0,
+        "v2-train-general-skip-03": 1,
+        "v2-train-technical-clarify-22": 2,
+        "v2-train-business-clarify-00": 3,
+        "v2-train-technical-clarify-13": 0,
+        "v2-train-operations-clarify-18": 1,
+        "v2-train-technical-skip-11": 2,
+        "v2-train-general-clarify-00": 3,
+        "v2-train-technical-clarify-05": 0,
+        "v2-train-general-clarify-12": 1,
+        "v2-train-operations-skip-01": 2,
+        "v2-train-operations-retrieve-09": 3,
+        "v2-train-business-retrieve-04": 0,
+        "v2-train-business-clarify-02": 1,
+        "v2-train-general-skip-16": 2,
+        "v2-train-business-skip-14": 3,
+        "v2-train-technical-retrieve-12": 0,
+        "v2-train-technical-skip-10": 1,
+        "v2-train-operations-clarify-16": 2,
+        "v2-train-technical-retrieve-24": 3,
+        "v2-train-general-clarify-23": 0,
+        "v2-train-operations-skip-00": 1,
+        "v2-train-operations-clarify-02": 2,
+        "v2-train-general-retrieve-08": 3,
+        "v2-train-technical-retrieve-07": 0,
+        "v2-train-operations-clarify-10": 1,
+        "v2-train-business-retrieve-14": 2,
+        "v2-train-business-retrieve-03": 3,
+        "v2-train-technical-skip-23": 0,
+        "v2-train-business-clarify-23": 1,
+        "v2-train-general-skip-01": 2,
+        "v2-train-general-skip-05": 3,
+        "v2-train-operations-retrieve-12": 0,
+        "v2-train-operations-skip-11": 1,
+        "v2-train-general-clarify-17": 2,
+        "v2-train-operations-skip-02": 3,
+        "v2-train-operations-retrieve-07": 0,
+        "v2-train-general-retrieve-09": 1,
+        "v2-train-general-skip-24": 2,
+        "v2-train-operations-retrieve-13": 3,
+        "v2-train-general-skip-12": 0,
+        "v2-train-general-skip-18": 1,
+        "v2-train-technical-retrieve-09": 2,
+        "v2-train-business-retrieve-10": 3,
+        "v2-train-business-skip-17": 0,
+        "v2-train-business-retrieve-11": 1,
+        "v2-train-general-retrieve-17": 2,
+        "v2-train-operations-clarify-14": 3,
+        "v2-train-technical-skip-07": 0,
+        "v2-train-general-skip-02": 1,
+        "v2-train-operations-clarify-17": 2,
+        "v2-train-operations-retrieve-24": 3,
+        "v2-train-operations-skip-03": 0,
+        "v2-train-technical-retrieve-14": 1,
+        "v2-train-general-skip-20": 2,
+        "v2-train-business-skip-04": 3,
+        "v2-train-technical-skip-14": 0,
+        "v2-train-technical-skip-03": 1,
+        "v2-train-general-retrieve-02": 2,
+        "v2-train-general-clarify-05": 3,
+        "v2-train-business-clarify-08": 0,
+        "v2-train-technical-clarify-23": 1,
+        "v2-train-business-clarify-14": 2,
+        "v2-train-operations-retrieve-23": 3,
+        "v2-train-operations-retrieve-21": 0,
+        "v2-train-general-clarify-08": 1,
+        "v2-train-operations-retrieve-00": 2,
+        "v2-train-business-skip-06": 3,
+        "v2-train-technical-retrieve-22": 0,
+        "v2-train-technical-retrieve-13": 1,
+        "v2-train-operations-clarify-13": 2,
+        "v2-train-business-skip-19": 3,
+        "v2-train-technical-clarify-15": 0,
+        "v2-train-general-retrieve-18": 1,
+        "v2-train-technical-clarify-09": 2,
+        "v2-train-business-skip-12": 3,
+        "v2-train-operations-retrieve-11": 0,
+        "v2-train-general-skip-11": 1,
+        "v2-train-business-retrieve-18": 2,
+        "v2-train-technical-clarify-12": 3,
+        "v2-train-operations-clarify-05": 0,
+        "v2-train-business-clarify-18": 1,
+        "v2-train-operations-clarify-15": 2,
+        "v2-train-technical-retrieve-23": 3,
+        "v2-train-operations-retrieve-04": 0,
+        "v2-train-business-skip-18": 1,
+        "v2-train-operations-clarify-21": 2,
+        "v2-train-business-skip-03": 3,
+        "v2-train-general-clarify-15": 0,
+        "v2-train-general-clarify-19": 1,
+        "v2-train-business-retrieve-16": 2,
+        "v2-train-general-clarify-18": 3,
+        "v2-train-operations-skip-13": 0,
+        "v2-train-operations-clarify-12": 1,
+        "v2-train-general-retrieve-16": 2,
+        "v2-train-technical-skip-19": 3,
+        "v2-train-general-clarify-22": 0,
+        "v2-train-business-retrieve-00": 1,
+        "v2-train-operations-skip-21": 2,
+        "v2-train-business-skip-09": 3,
+        "v2-train-operations-skip-18": 0,
+        "v2-train-business-clarify-20": 1,
+        "v2-train-business-skip-24": 2,
+        "v2-train-operations-retrieve-22": 3,
+        "v2-train-business-skip-08": 0,
+        "v2-train-operations-clarify-19": 1,
+        "v2-train-business-clarify-11": 2,
+        "v2-train-business-clarify-17": 3,
+        "v2-train-operations-retrieve-05": 0,
+        "v2-train-technical-retrieve-15": 1,
+        "v2-train-general-skip-22": 2,
+        "v2-train-operations-retrieve-10": 3,
+        "v2-train-operations-clarify-00": 0,
+        "v2-train-business-retrieve-15": 1,
+        "v2-train-operations-retrieve-18": 2,
+        "v2-train-business-skip-13": 3,
+        "v2-train-technical-clarify-10": 0,
+        "v2-train-business-clarify-22": 1,
+        "v2-train-general-skip-10": 2,
+        "v2-train-operations-retrieve-01": 3,
+        "v2-train-operations-retrieve-08": 0,
+        "v2-train-business-retrieve-24": 1,
+        "v2-train-operations-retrieve-19": 2,
+        "v2-train-technical-skip-12": 3,
+        "v2-train-technical-skip-18": 0,
+        "v2-train-operations-clarify-22": 1,
+        "v2-train-general-retrieve-10": 2,
+        "v2-train-general-clarify-04": 3,
+        "v2-train-technical-skip-02": 0,
+        "v2-train-operations-clarify-24": 1,
+        "v2-train-technical-skip-15": 2,
+        "v2-train-general-clarify-06": 3,
+        "v2-train-business-clarify-03": 0,
+        "v2-train-general-skip-17": 1,
+        "v2-train-technical-clarify-04": 2,
+        "v2-train-general-retrieve-12": 3,
+        "v2-train-operations-skip-14": 0,
+        "v2-train-technical-skip-17": 1,
+        "v2-train-general-retrieve-01": 2,
+        "v2-train-business-clarify-13": 3,
+        "v2-train-technical-retrieve-08": 0,
+        "v2-train-general-retrieve-19": 1,
+        "v2-train-general-retrieve-11": 2,
+        "v2-train-business-retrieve-22": 3,
+        "v2-train-business-clarify-15": 0,
+        "v2-train-business-clarify-16": 1,
+        "v2-train-operations-skip-16": 2,
+        "v2-train-business-retrieve-19": 3,
+        "v2-train-technical-skip-04": 0,
+        "v2-train-business-skip-02": 1,
+        "v2-train-business-skip-21": 2,
+        "v2-train-general-retrieve-14": 3,
+        "v2-train-general-skip-00": 0,
+        "v2-train-general-skip-15": 1,
+        "v2-train-business-clarify-12": 2,
+        "v2-train-business-skip-07": 3
+      }
+    },
+    "data-v3": {
+      "sha256": "2f0b3a030e37d9e220e6484e2fda347cade36394d3929a1a3e3ae2c22c34b817",
+      "rows": 1200,
+      "normalized": 1200,
+      "requests": 1200,
+      "conversations": 400,
+      "families": 400,
+      "known_version_chains": 0,
+      "task_clear_known": 1200,
+      "history": 792,
+      "actions": {
+        "retrieve": 400,
+        "skip": 400,
+        "clarify": 400
+      },
+      "aux": {
+        "unique": {
+          "None": 1200
+        },
+        "user_missing": {
+          "None": 1200
+        },
+        "belongs": {
+          "None": 1200
+        },
+        "sufficient": {
+          "None": 1200
+        },
+        "valid": {
+          "None": 1200
+        }
+      },
+      "transition": {
+        "fixed_q": {
+          "retrieve>retrieve": 0,
+          "retrieve>skip": 0,
+          "retrieve>clarify": 0,
+          "skip>retrieve": 0,
+          "skip>skip": 0,
+          "skip>clarify": 0,
+          "clarify>retrieve": 0,
+          "clarify>skip": 0,
+          "clarify>clarify": 0
+        },
+        "fixed_h": {
+          "retrieve>retrieve": 0,
+          "retrieve>skip": 264,
+          "retrieve>clarify": 264,
+          "skip>retrieve": 0,
+          "skip>skip": 0,
+          "skip>clarify": 264,
+          "clarify>retrieve": 0,
+          "clarify>skip": 0,
+          "clarify>clarify": 0
+        }
+      },
+      "changed_queries_per_matched_family": {},
+      "shortcut_hits_unseen": {
+        "prior": [
+          400,
+          0
+        ],
+        "all": [
+          1196,
+          11
+        ],
+        "length": [
+          783,
+          0
+        ],
+        "without_length": [
+          1199,
+          4
+        ],
+        "punctuation": [
+          604,
+          0
+        ],
+        "without_punctuation": [
+          925,
+          2
+        ],
+        "history": [
+          400,
+          0
+        ],
+        "without_history": [
+          1196,
+          11
+        ],
+        "id_position": [
+          795,
+          0
+        ],
+        "without_id_position": [
+          1199,
+          3
+        ],
+        "punctuation_sequence": [
+          1200,
+          0
+        ],
+        "without_punctuation_sequence": [
+          925,
+          2
+        ]
+      },
+      "fold": {
+        "v3-train-operations-family-049": 0,
+        "v3-train-business-family-094": 1,
+        "v3-train-general-family-058": 2,
+        "v3-train-general-family-064": 3,
+        "v3-train-operations-family-046": 0,
+        "v3-train-operations-family-028": 1,
+        "v3-train-general-family-090": 2,
+        "v3-train-general-family-022": 3,
+        "v3-train-operations-family-057": 0,
+        "v3-train-operations-family-092": 1,
+        "v3-train-general-family-092": 2,
+        "v3-train-technical-family-005": 3,
+        "v3-train-business-family-038": 0,
+        "v3-train-technical-family-038": 1,
+        "v3-train-technical-family-047": 2,
+        "v3-train-technical-family-064": 3,
+        "v3-train-business-family-043": 0,
+        "v3-train-operations-family-017": 1,
+        "v3-train-business-family-099": 2,
+        "v3-train-business-family-053": 3,
+        "v3-train-operations-family-071": 0,
+        "v3-train-general-family-069": 1,
+        "v3-train-operations-family-051": 2,
+        "v3-train-business-family-077": 3,
+        "v3-train-business-family-009": 0,
+        "v3-train-business-family-068": 1,
+        "v3-train-general-family-098": 2,
+        "v3-train-business-family-002": 3,
+        "v3-train-technical-family-067": 0,
+        "v3-train-technical-family-072": 1,
+        "v3-train-operations-family-059": 2,
+        "v3-train-operations-family-053": 3,
+        "v3-train-operations-family-044": 0,
+        "v3-train-operations-family-009": 1,
+        "v3-train-business-family-055": 2,
+        "v3-train-business-family-034": 3,
+        "v3-train-technical-family-054": 0,
+        "v3-train-operations-family-080": 1,
+        "v3-train-business-family-059": 2,
+        "v3-train-operations-family-043": 3,
+        "v3-train-technical-family-086": 0,
+        "v3-train-operations-family-089": 1,
+        "v3-train-operations-family-030": 2,
+        "v3-train-technical-family-080": 3,
+        "v3-train-business-family-029": 0,
+        "v3-train-technical-family-031": 1,
+        "v3-train-operations-family-040": 2,
+        "v3-train-business-family-097": 3,
+        "v3-train-technical-family-022": 0,
+        "v3-train-general-family-043": 1,
+        "v3-train-general-family-075": 2,
+        "v3-train-business-family-066": 3,
+        "v3-train-technical-family-051": 0,
+        "v3-train-business-family-045": 1,
+        "v3-train-operations-family-027": 2,
+        "v3-train-general-family-044": 3,
+        "v3-train-operations-family-013": 0,
+        "v3-train-business-family-075": 1,
+        "v3-train-technical-family-074": 2,
+        "v3-train-technical-family-035": 3,
+        "v3-train-business-family-088": 0,
+        "v3-train-technical-family-085": 1,
+        "v3-train-business-family-026": 2,
+        "v3-train-business-family-072": 3,
+        "v3-train-general-family-080": 0,
+        "v3-train-business-family-031": 1,
+        "v3-train-technical-family-026": 2,
+        "v3-train-general-family-030": 3,
+        "v3-train-general-family-027": 0,
+        "v3-train-general-family-023": 1,
+        "v3-train-operations-family-048": 2,
+        "v3-train-technical-family-033": 3,
+        "v3-train-business-family-010": 0,
+        "v3-train-business-family-065": 1,
+        "v3-train-technical-family-045": 2,
+        "v3-train-technical-family-049": 3,
+        "v3-train-operations-family-084": 0,
+        "v3-train-business-family-064": 1,
+        "v3-train-general-family-062": 2,
+        "v3-train-business-family-085": 3,
+        "v3-train-general-family-054": 0,
+        "v3-train-general-family-020": 1,
+        "v3-train-technical-family-030": 2,
+        "v3-train-operations-family-025": 3,
+        "v3-train-operations-family-020": 0,
+        "v3-train-business-family-074": 1,
+        "v3-train-general-family-006": 2,
+        "v3-train-operations-family-003": 3,
+        "v3-train-business-family-037": 0,
+        "v3-train-operations-family-011": 1,
+        "v3-train-operations-family-068": 2,
+        "v3-train-operations-family-031": 3,
+        "v3-train-technical-family-036": 0,
+        "v3-train-general-family-067": 1,
+        "v3-train-general-family-065": 2,
+        "v3-train-business-family-093": 3,
+        "v3-train-business-family-089": 0,
+        "v3-train-technical-family-056": 1,
+        "v3-train-technical-family-018": 2,
+        "v3-train-general-family-070": 3,
+        "v3-train-general-family-000": 0,
+        "v3-train-general-family-059": 1,
+        "v3-train-technical-family-073": 2,
+        "v3-train-operations-family-093": 3,
+        "v3-train-operations-family-026": 0,
+        "v3-train-general-family-088": 1,
+        "v3-train-business-family-007": 2,
+        "v3-train-operations-family-041": 3,
+        "v3-train-general-family-039": 0,
+        "v3-train-operations-family-021": 1,
+        "v3-train-operations-family-094": 2,
+        "v3-train-technical-family-055": 3,
+        "v3-train-operations-family-018": 0,
+        "v3-train-operations-family-083": 1,
+        "v3-train-general-family-033": 2,
+        "v3-train-business-family-096": 3,
+        "v3-train-business-family-011": 0,
+        "v3-train-operations-family-064": 1,
+        "v3-train-technical-family-020": 2,
+        "v3-train-business-family-069": 3,
+        "v3-train-technical-family-013": 0,
+        "v3-train-business-family-006": 1,
+        "v3-train-technical-family-097": 2,
+        "v3-train-operations-family-081": 3,
+        "v3-train-general-family-009": 0,
+        "v3-train-general-family-049": 1,
+        "v3-train-general-family-078": 2,
+        "v3-train-general-family-013": 3,
+        "v3-train-business-family-019": 0,
+        "v3-train-operations-family-050": 1,
+        "v3-train-general-family-018": 2,
+        "v3-train-operations-family-047": 3,
+        "v3-train-operations-family-078": 0,
+        "v3-train-general-family-057": 1,
+        "v3-train-technical-family-034": 2,
+        "v3-train-technical-family-093": 3,
+        "v3-train-general-family-052": 0,
+        "v3-train-technical-family-052": 1,
+        "v3-train-general-family-084": 2,
+        "v3-train-technical-family-070": 3,
+        "v3-train-technical-family-039": 0,
+        "v3-train-general-family-003": 1,
+        "v3-train-general-family-091": 2,
+        "v3-train-business-family-025": 3,
+        "v3-train-technical-family-076": 0,
+        "v3-train-technical-family-029": 1,
+        "v3-train-general-family-005": 2,
+        "v3-train-operations-family-001": 3,
+        "v3-train-business-family-090": 0,
+        "v3-train-technical-family-062": 1,
+        "v3-train-general-family-051": 2,
+        "v3-train-operations-family-077": 3,
+        "v3-train-business-family-048": 0,
+        "v3-train-general-family-004": 1,
+        "v3-train-general-family-056": 2,
+        "v3-train-business-family-062": 3,
+        "v3-train-operations-family-007": 0,
+        "v3-train-general-family-047": 1,
+        "v3-train-general-family-046": 2,
+        "v3-train-technical-family-000": 3,
+        "v3-train-operations-family-038": 0,
+        "v3-train-operations-family-000": 1,
+        "v3-train-technical-family-015": 2,
+        "v3-train-operations-family-098": 3,
+        "v3-train-business-family-060": 0,
+        "v3-train-general-family-031": 1,
+        "v3-train-general-family-073": 2,
+        "v3-train-business-family-084": 3,
+        "v3-train-business-family-008": 0,
+        "v3-train-technical-family-069": 1,
+        "v3-train-general-family-077": 2,
+        "v3-train-technical-family-082": 3,
+        "v3-train-operations-family-097": 0,
+        "v3-train-business-family-018": 1,
+        "v3-train-technical-family-078": 2,
+        "v3-train-operations-family-076": 3,
+        "v3-train-general-family-079": 0,
+        "v3-train-operations-family-066": 1,
+        "v3-train-general-family-041": 2,
+        "v3-train-operations-family-062": 3,
+        "v3-train-operations-family-067": 0,
+        "v3-train-business-family-086": 1,
+        "v3-train-technical-family-004": 2,
+        "v3-train-operations-family-063": 3,
+        "v3-train-technical-family-044": 0,
+        "v3-train-business-family-030": 1,
+        "v3-train-general-family-015": 2,
+        "v3-train-general-family-032": 3,
+        "v3-train-technical-family-041": 0,
+        "v3-train-operations-family-042": 1,
+        "v3-train-technical-family-007": 2,
+        "v3-train-general-family-071": 3,
+        "v3-train-general-family-002": 0,
+        "v3-train-technical-family-058": 1,
+        "v3-train-general-family-082": 2,
+        "v3-train-technical-family-028": 3,
+        "v3-train-technical-family-050": 0,
+        "v3-train-technical-family-024": 1,
+        "v3-train-technical-family-043": 2,
+        "v3-train-operations-family-069": 3,
+        "v3-train-business-family-054": 0,
+        "v3-train-operations-family-096": 1,
+        "v3-train-operations-family-045": 2,
+        "v3-train-operations-family-037": 3,
+        "v3-train-business-family-067": 0,
+        "v3-train-business-family-042": 1,
+        "v3-train-technical-family-095": 2,
+        "v3-train-general-family-021": 3,
+        "v3-train-general-family-068": 0,
+        "v3-train-operations-family-010": 1,
+        "v3-train-operations-family-072": 2,
+        "v3-train-general-family-096": 3,
+        "v3-train-operations-family-065": 0,
+        "v3-train-technical-family-017": 1,
+        "v3-train-business-family-017": 2,
+        "v3-train-operations-family-008": 3,
+        "v3-train-general-family-024": 0,
+        "v3-train-general-family-087": 1,
+        "v3-train-business-family-021": 2,
+        "v3-train-business-family-020": 3,
+        "v3-train-general-family-045": 0,
+        "v3-train-operations-family-023": 1,
+        "v3-train-business-family-014": 2,
+        "v3-train-business-family-061": 3,
+        "v3-train-operations-family-088": 0,
+        "v3-train-operations-family-006": 1,
+        "v3-train-operations-family-012": 2,
+        "v3-train-operations-family-024": 3,
+        "v3-train-business-family-092": 0,
+        "v3-train-technical-family-006": 1,
+        "v3-train-business-family-004": 2,
+        "v3-train-technical-family-014": 3,
+        "v3-train-business-family-082": 0,
+        "v3-train-general-family-053": 1,
+        "v3-train-business-family-000": 2,
+        "v3-train-technical-family-089": 3,
+        "v3-train-operations-family-091": 0,
+        "v3-train-technical-family-012": 1,
+        "v3-train-general-family-099": 2,
+        "v3-train-technical-family-010": 3,
+        "v3-train-business-family-041": 0,
+        "v3-train-operations-family-070": 1,
+        "v3-train-business-family-095": 2,
+        "v3-train-business-family-039": 3,
+        "v3-train-business-family-050": 0,
+        "v3-train-general-family-055": 1,
+        "v3-train-operations-family-054": 2,
+        "v3-train-general-family-063": 3,
+        "v3-train-operations-family-015": 0,
+        "v3-train-business-family-076": 1,
+        "v3-train-general-family-060": 2,
+        "v3-train-operations-family-061": 3,
+        "v3-train-business-family-027": 0,
+        "v3-train-operations-family-033": 1,
+        "v3-train-general-family-029": 2,
+        "v3-train-business-family-091": 3,
+        "v3-train-operations-family-056": 0,
+        "v3-train-operations-family-086": 1,
+        "v3-train-business-family-001": 2,
+        "v3-train-technical-family-025": 3,
+        "v3-train-business-family-080": 0,
+        "v3-train-operations-family-022": 1,
+        "v3-train-technical-family-040": 2,
+        "v3-train-technical-family-098": 3,
+        "v3-train-technical-family-060": 0,
+        "v3-train-technical-family-019": 1,
+        "v3-train-business-family-058": 2,
+        "v3-train-business-family-005": 3,
+        "v3-train-general-family-028": 0,
+        "v3-train-operations-family-039": 1,
+        "v3-train-general-family-095": 2,
+        "v3-train-general-family-097": 3,
+        "v3-train-business-family-032": 0,
+        "v3-train-technical-family-061": 1,
+        "v3-train-technical-family-063": 2,
+        "v3-train-business-family-078": 3,
+        "v3-train-business-family-056": 0,
+        "v3-train-business-family-024": 1,
+        "v3-train-business-family-046": 2,
+        "v3-train-operations-family-052": 3,
+        "v3-train-operations-family-060": 0,
+        "v3-train-business-family-070": 1,
+        "v3-train-technical-family-091": 2,
+        "v3-train-technical-family-037": 3,
+        "v3-train-operations-family-004": 0,
+        "v3-train-operations-family-019": 1,
+        "v3-train-general-family-034": 2,
+        "v3-train-operations-family-075": 3,
+        "v3-train-technical-family-075": 0,
+        "v3-train-general-family-026": 1,
+        "v3-train-technical-family-092": 2,
+        "v3-train-technical-family-048": 3,
+        "v3-train-business-family-073": 0,
+        "v3-train-operations-family-034": 1,
+        "v3-train-operations-family-002": 2,
+        "v3-train-operations-family-055": 3,
+        "v3-train-operations-family-099": 0,
+        "v3-train-technical-family-003": 1,
+        "v3-train-operations-family-090": 2,
+        "v3-train-general-family-008": 3,
+        "v3-train-business-family-033": 0,
+        "v3-train-general-family-037": 1,
+        "v3-train-operations-family-005": 2,
+        "v3-train-general-family-061": 3,
+        "v3-train-technical-family-083": 0,
+        "v3-train-general-family-017": 1,
+        "v3-train-business-family-028": 2,
+        "v3-train-general-family-066": 3,
+        "v3-train-technical-family-068": 0,
+        "v3-train-operations-family-085": 1,
+        "v3-train-general-family-038": 2,
+        "v3-train-technical-family-099": 3,
+        "v3-train-operations-family-036": 0,
+        "v3-train-technical-family-023": 1,
+        "v3-train-technical-family-094": 2,
+        "v3-train-operations-family-073": 3,
+        "v3-train-business-family-087": 0,
+        "v3-train-technical-family-011": 1,
+        "v3-train-business-family-036": 2,
+        "v3-train-general-family-036": 3,
+        "v3-train-general-family-007": 0,
+        "v3-train-general-family-081": 1,
+        "v3-train-general-family-089": 2,
+        "v3-train-business-family-083": 3,
+        "v3-train-general-family-086": 0,
+        "v3-train-operations-family-032": 1,
+        "v3-train-technical-family-071": 2,
+        "v3-train-technical-family-053": 3,
+        "v3-train-business-family-051": 0,
+        "v3-train-technical-family-088": 1,
+        "v3-train-technical-family-042": 2,
+        "v3-train-general-family-048": 3,
+        "v3-train-general-family-016": 0,
+        "v3-train-business-family-023": 1,
+        "v3-train-business-family-035": 2,
+        "v3-train-business-family-098": 3,
+        "v3-train-operations-family-095": 0,
+        "v3-train-general-family-085": 1,
+        "v3-train-technical-family-016": 2,
+        "v3-train-technical-family-021": 3,
+        "v3-train-general-family-050": 0,
+        "v3-train-operations-family-082": 1,
+        "v3-train-business-family-040": 2,
+        "v3-train-general-family-093": 3,
+        "v3-train-business-family-063": 0,
+        "v3-train-operations-family-074": 1,
+        "v3-train-operations-family-035": 2,
+        "v3-train-business-family-022": 3,
+        "v3-train-general-family-035": 0,
+        "v3-train-technical-family-009": 1,
+        "v3-train-general-family-076": 2,
+        "v3-train-general-family-083": 3,
+        "v3-train-business-family-049": 0,
+        "v3-train-general-family-094": 1,
+        "v3-train-technical-family-081": 2,
+        "v3-train-technical-family-090": 3,
+        "v3-train-general-family-072": 0,
+        "v3-train-general-family-010": 1,
+        "v3-train-business-family-079": 2,
+        "v3-train-technical-family-065": 3,
+        "v3-train-general-family-074": 0,
+        "v3-train-technical-family-084": 1,
+        "v3-train-technical-family-057": 2,
+        "v3-train-business-family-081": 3,
+        "v3-train-business-family-003": 0,
+        "v3-train-general-family-042": 1,
+        "v3-train-technical-family-001": 2,
+        "v3-train-operations-family-029": 3,
+        "v3-train-general-family-012": 0,
+        "v3-train-operations-family-014": 1,
+        "v3-train-technical-family-087": 2,
+        "v3-train-technical-family-059": 3,
+        "v3-train-technical-family-032": 0,
+        "v3-train-technical-family-066": 1,
+        "v3-train-general-family-001": 2,
+        "v3-train-operations-family-087": 3,
+        "v3-train-business-family-013": 0,
+        "v3-train-technical-family-008": 1,
+        "v3-train-operations-family-058": 2,
+        "v3-train-general-family-019": 3,
+        "v3-train-general-family-011": 0,
+        "v3-train-business-family-047": 1,
+        "v3-train-business-family-015": 2,
+        "v3-train-business-family-016": 3,
+        "v3-train-operations-family-016": 0,
+        "v3-train-technical-family-002": 1,
+        "v3-train-business-family-044": 2,
+        "v3-train-operations-family-079": 3,
+        "v3-train-technical-family-096": 0,
+        "v3-train-technical-family-046": 1,
+        "v3-train-business-family-052": 2,
+        "v3-train-technical-family-077": 3,
+        "v3-train-business-family-071": 0,
+        "v3-train-general-family-014": 1,
+        "v3-train-general-family-025": 2,
+        "v3-train-general-family-040": 3,
+        "v3-train-technical-family-079": 0,
+        "v3-train-business-family-012": 1,
+        "v3-train-business-family-057": 2,
+        "v3-train-technical-family-027": 3
+      }
+    },
+    "coverage": {
+      "sha256": "12743bfaed0e187be4908007a6c173395ffcee163f013b9a0e8a3c0455ab0fc6",
+      "rows": 192,
+      "normalized": 192,
+      "requests": 192,
+      "conversations": 192,
+      "families": 24,
+      "known_version_chains": 0,
+      "task_clear_known": 0,
+      "history": 0,
+      "actions": {
+        "skip": 96,
+        "retrieve": 48,
+        "clarify": 48
+      },
+      "aux": {
+        "unique": {
+          "None": 192
+        },
+        "user_missing": {
+          "None": 192
+        },
+        "belongs": {
+          "None": 192
+        },
+        "sufficient": {
+          "None": 192
+        },
+        "valid": {
+          "None": 192
+        }
+      },
+      "transition": {
+        "fixed_q": {
+          "retrieve>retrieve": 0,
+          "retrieve>skip": 0,
+          "retrieve>clarify": 0,
+          "skip>retrieve": 0,
+          "skip>skip": 0,
+          "skip>clarify": 0,
+          "clarify>retrieve": 0,
+          "clarify>skip": 0,
+          "clarify>clarify": 0
+        },
+        "fixed_h": {
+          "retrieve>retrieve": 0,
+          "retrieve>skip": 0,
+          "retrieve>clarify": 0,
+          "skip>retrieve": 0,
+          "skip>skip": 0,
+          "skip>clarify": 0,
+          "clarify>retrieve": 0,
+          "clarify>skip": 0,
+          "clarify>clarify": 0
+        }
+      },
+      "changed_queries_per_matched_family": {},
+      "shortcut_hits_unseen": {
+        "prior": [
+          96,
+          0
+        ],
+        "all": [
+          135,
+          88
+        ],
+        "length": [
+          64,
+          8
+        ],
+        "without_length": [
+          128,
+          80
+        ],
+        "punctuation": [
+          96,
+          0
+        ],
+        "without_punctuation": [
+          70,
+          19
+        ],
+        "history": [
+          96,
+          0
+        ],
+        "without_history": [
+          135,
+          88
+        ],
+        "id_position": [
+          48,
+          0
+        ],
+        "without_id_position": [
+          119,
+          80
+        ],
+        "punctuation_sequence": [
+          120,
+          72
+        ],
+        "without_punctuation_sequence": [
+          70,
+          19
+        ]
+      },
+      "fold": {
+        "coverage-live_tool-4": 0,
+        "coverage-clarify-6": 1,
+        "coverage-retrieve-1": 2,
+        "coverage-retrieve-6": 3,
+        "coverage-live_tool-2": 0,
+        "coverage-direct-5": 1,
+        "coverage-live_tool-6": 2,
+        "coverage-direct-6": 3,
+        "coverage-live_tool-3": 0,
+        "coverage-live_tool-5": 1,
+        "coverage-clarify-2": 2,
+        "coverage-live_tool-1": 3,
+        "coverage-retrieve-4": 0,
+        "coverage-direct-1": 1,
+        "coverage-direct-4": 2,
+        "coverage-clarify-3": 3,
+        "coverage-retrieve-5": 0,
+        "coverage-clarify-5": 1,
+        "coverage-retrieve-2": 2,
+        "coverage-direct-2": 3,
+        "coverage-direct-3": 0,
+        "coverage-clarify-1": 1,
+        "coverage-clarify-4": 2,
+        "coverage-retrieve-3": 3
+      }
+    },
+    "long_train": {
+      "sha256": "165985b5c47515a0f023974db5de3da6baf475f2c97b4e214b41c3ee8b1e247a",
+      "rows": 930,
+      "normalized": 563,
+      "requests": 200,
+      "conversations": 200,
+      "families": 200,
+      "known_version_chains": 0,
+      "task_clear_known": 0,
+      "history": 0,
+      "actions": {
+        "skip": 306,
+        "retrieve": 312,
+        "clarify": 312
+      },
+      "aux": {
+        "unique": {
+          "None": 930
+        },
+        "user_missing": {
+          "None": 930
+        },
+        "belongs": {
+          "None": 930
+        },
+        "sufficient": {
+          "None": 930
+        },
+        "valid": {
+          "None": 930
+        }
+      },
+      "transition": {
+        "fixed_q": {
+          "retrieve>retrieve": 0,
+          "retrieve>skip": 0,
+          "retrieve>clarify": 0,
+          "skip>retrieve": 0,
+          "skip>skip": 0,
+          "skip>clarify": 0,
+          "clarify>retrieve": 0,
+          "clarify>skip": 0,
+          "clarify>clarify": 0
+        },
+        "fixed_h": {
+          "retrieve>retrieve": 0,
+          "retrieve>skip": 0,
+          "retrieve>clarify": 0,
+          "skip>retrieve": 0,
+          "skip>skip": 0,
+          "skip>clarify": 0,
+          "clarify>retrieve": 0,
+          "clarify>skip": 0,
+          "clarify>clarify": 0
+        }
+      },
+      "changed_queries_per_matched_family": {},
+      "shortcut_hits_unseen": {
+        "prior": [
+          267,
+          0
+        ],
+        "all": [
+          930,
+          0
+        ],
+        "length": [
+          588,
+          0
+        ],
+        "without_length": [
+          930,
+          0
+        ],
+        "punctuation": [
+          588,
+          0
+        ],
+        "without_punctuation": [
+          930,
+          0
+        ],
+        "history": [
+          267,
+          0
+        ],
+        "without_history": [
+          930,
+          0
+        ],
+        "id_position": [
+          579,
+          0
+        ],
+        "without_id_position": [
+          930,
+          0
+        ],
+        "punctuation_sequence": [
+          930,
+          0
+        ],
+        "without_punctuation_sequence": [
+          930,
+          0
+        ]
+      },
+      "fold": {
+        "v3-long-train-066": 0,
+        "v3-long-train-187": 1,
+        "v3-long-train-101": 2,
+        "v3-long-train-193": 3,
+        "v3-long-train-111": 0,
+        "v3-long-train-121": 1,
+        "v3-long-train-013": 2,
+        "v3-long-train-002": 3,
+        "v3-long-train-064": 0,
+        "v3-long-train-044": 1,
+        "v3-long-train-136": 2,
+        "v3-long-train-170": 3,
+        "v3-long-train-128": 0,
+        "v3-long-train-076": 1,
+        "v3-long-train-158": 2,
+        "v3-long-train-167": 3,
+        "v3-long-train-045": 0,
+        "v3-long-train-130": 1,
+        "v3-long-train-030": 2,
+        "v3-long-train-003": 3,
+        "v3-long-train-159": 0,
+        "v3-long-train-015": 1,
+        "v3-long-train-042": 2,
+        "v3-long-train-126": 3,
+        "v3-long-train-186": 0,
+        "v3-long-train-162": 1,
+        "v3-long-train-047": 2,
+        "v3-long-train-110": 3,
+        "v3-long-train-005": 0,
+        "v3-long-train-194": 1,
+        "v3-long-train-037": 2,
+        "v3-long-train-122": 3,
+        "v3-long-train-012": 0,
+        "v3-long-train-036": 1,
+        "v3-long-train-153": 2,
+        "v3-long-train-069": 3,
+        "v3-long-train-061": 0,
+        "v3-long-train-195": 1,
+        "v3-long-train-032": 2,
+        "v3-long-train-172": 3,
+        "v3-long-train-171": 0,
+        "v3-long-train-060": 1,
+        "v3-long-train-010": 2,
+        "v3-long-train-144": 3,
+        "v3-long-train-160": 0,
+        "v3-long-train-052": 1,
+        "v3-long-train-125": 2,
+        "v3-long-train-106": 3,
+        "v3-long-train-073": 0,
+        "v3-long-train-113": 1,
+        "v3-long-train-105": 2,
+        "v3-long-train-095": 3,
+        "v3-long-train-103": 0,
+        "v3-long-train-145": 1,
+        "v3-long-train-043": 2,
+        "v3-long-train-000": 3,
+        "v3-long-train-161": 0,
+        "v3-long-train-192": 1,
+        "v3-long-train-016": 2,
+        "v3-long-train-080": 3,
+        "v3-long-train-102": 0,
+        "v3-long-train-038": 1,
+        "v3-long-train-156": 2,
+        "v3-long-train-176": 3,
+        "v3-long-train-135": 0,
+        "v3-long-train-078": 1,
+        "v3-long-train-115": 2,
+        "v3-long-train-019": 3,
+        "v3-long-train-014": 0,
+        "v3-long-train-177": 1,
+        "v3-long-train-146": 2,
+        "v3-long-train-179": 3,
+        "v3-long-train-065": 0,
+        "v3-long-train-084": 1,
+        "v3-long-train-165": 2,
+        "v3-long-train-046": 3,
+        "v3-long-train-104": 0,
+        "v3-long-train-079": 1,
+        "v3-long-train-054": 2,
+        "v3-long-train-196": 3,
+        "v3-long-train-085": 0,
+        "v3-long-train-118": 1,
+        "v3-long-train-109": 2,
+        "v3-long-train-133": 3,
+        "v3-long-train-142": 0,
+        "v3-long-train-033": 1,
+        "v3-long-train-018": 2,
+        "v3-long-train-140": 3,
+        "v3-long-train-123": 0,
+        "v3-long-train-175": 1,
+        "v3-long-train-063": 2,
+        "v3-long-train-083": 3,
+        "v3-long-train-148": 0,
+        "v3-long-train-100": 1,
+        "v3-long-train-155": 2,
+        "v3-long-train-072": 3,
+        "v3-long-train-027": 0,
+        "v3-long-train-184": 1,
+        "v3-long-train-112": 2,
+        "v3-long-train-051": 3,
+        "v3-long-train-174": 0,
+        "v3-long-train-004": 1,
+        "v3-long-train-029": 2,
+        "v3-long-train-183": 3,
+        "v3-long-train-099": 0,
+        "v3-long-train-098": 1,
+        "v3-long-train-131": 2,
+        "v3-long-train-124": 3,
+        "v3-long-train-198": 0,
+        "v3-long-train-134": 1,
+        "v3-long-train-178": 2,
+        "v3-long-train-120": 3,
+        "v3-long-train-034": 0,
+        "v3-long-train-048": 1,
+        "v3-long-train-169": 2,
+        "v3-long-train-138": 3,
+        "v3-long-train-149": 0,
+        "v3-long-train-132": 1,
+        "v3-long-train-127": 2,
+        "v3-long-train-021": 3,
+        "v3-long-train-081": 0,
+        "v3-long-train-077": 1,
+        "v3-long-train-009": 2,
+        "v3-long-train-082": 3,
+        "v3-long-train-164": 0,
+        "v3-long-train-119": 1,
+        "v3-long-train-089": 2,
+        "v3-long-train-068": 3,
+        "v3-long-train-053": 0,
+        "v3-long-train-090": 1,
+        "v3-long-train-094": 2,
+        "v3-long-train-041": 3,
+        "v3-long-train-093": 0,
+        "v3-long-train-116": 1,
+        "v3-long-train-199": 2,
+        "v3-long-train-157": 3,
+        "v3-long-train-025": 0,
+        "v3-long-train-180": 1,
+        "v3-long-train-147": 2,
+        "v3-long-train-074": 3,
+        "v3-long-train-058": 0,
+        "v3-long-train-152": 1,
+        "v3-long-train-017": 2,
+        "v3-long-train-049": 3,
+        "v3-long-train-092": 0,
+        "v3-long-train-075": 1,
+        "v3-long-train-141": 2,
+        "v3-long-train-020": 3,
+        "v3-long-train-096": 0,
+        "v3-long-train-031": 1,
+        "v3-long-train-137": 2,
+        "v3-long-train-117": 3,
+        "v3-long-train-011": 0,
+        "v3-long-train-067": 1,
+        "v3-long-train-088": 2,
+        "v3-long-train-091": 3,
+        "v3-long-train-024": 0,
+        "v3-long-train-097": 1,
+        "v3-long-train-182": 2,
+        "v3-long-train-190": 3,
+        "v3-long-train-086": 0,
+        "v3-long-train-181": 1,
+        "v3-long-train-039": 2,
+        "v3-long-train-168": 3,
+        "v3-long-train-087": 0,
+        "v3-long-train-185": 1,
+        "v3-long-train-040": 2,
+        "v3-long-train-001": 3,
+        "v3-long-train-071": 0,
+        "v3-long-train-150": 1,
+        "v3-long-train-114": 2,
+        "v3-long-train-056": 3,
+        "v3-long-train-107": 0,
+        "v3-long-train-191": 1,
+        "v3-long-train-166": 2,
+        "v3-long-train-050": 3,
+        "v3-long-train-143": 0,
+        "v3-long-train-197": 1,
+        "v3-long-train-154": 2,
+        "v3-long-train-129": 3,
+        "v3-long-train-059": 0,
+        "v3-long-train-055": 1,
+        "v3-long-train-023": 2,
+        "v3-long-train-007": 3,
+        "v3-long-train-008": 0,
+        "v3-long-train-108": 1,
+        "v3-long-train-151": 2,
+        "v3-long-train-022": 3,
+        "v3-long-train-139": 0,
+        "v3-long-train-173": 1,
+        "v3-long-train-026": 2,
+        "v3-long-train-188": 3,
+        "v3-long-train-035": 0,
+        "v3-long-train-057": 1,
+        "v3-long-train-062": 2,
+        "v3-long-train-070": 3,
+        "v3-long-train-189": 0,
+        "v3-long-train-006": 1,
+        "v3-long-train-028": 2,
+        "v3-long-train-163": 3
+      }
+    },
+    "C_train": {
+      "sha256": "d768380b0ee48d3936014b02a054f49f0e0e15e9897475aa58bd9f9645149e40",
+      "rows": 32,
+      "normalized": 32,
+      "requests": 32,
+      "conversations": 32,
+      "families": 8,
+      "known_version_chains": 0,
+      "task_clear_known": 0,
+      "history": 32,
+      "actions": {
+        "clarify": 16,
+        "retrieve": 8,
+        "skip": 8
+      },
+      "aux": {
+        "unique": {
+          "0": 16,
+          "1": 16
+        },
+        "user_missing": {
+          "1": 16,
+          "0": 16
+        },
+        "belongs": {
+          "None": 32
+        },
+        "sufficient": {
+          "None": 16,
+          "0": 8,
+          "1": 8
+        },
+        "valid": {
+          "None": 32
+        }
+      },
+      "transition": {
+        "fixed_q": {
+          "retrieve>retrieve": 0,
+          "retrieve>skip": 8,
+          "retrieve>clarify": 0,
+          "skip>retrieve": 0,
+          "skip>skip": 0,
+          "skip>clarify": 0,
+          "clarify>retrieve": 16,
+          "clarify>skip": 16,
+          "clarify>clarify": 8
+        },
+        "fixed_h": {
+          "retrieve>retrieve": 0,
+          "retrieve>skip": 0,
+          "retrieve>clarify": 0,
+          "skip>retrieve": 0,
+          "skip>skip": 0,
+          "skip>clarify": 0,
+          "clarify>retrieve": 0,
+          "clarify>skip": 0,
+          "clarify>clarify": 0
+        }
+      },
+      "changed_queries_per_matched_family": {
+        "1": 8
+      },
+      "shortcut_hits_unseen": {
+        "prior": [
+          16,
+          0
+        ],
+        "all": [
+          16,
+          8
+        ],
+        "length": [
+          16,
+          0
+        ],
+        "without_length": [
+          16,
+          8
+        ],
+        "punctuation": [
+          16,
+          8
+        ],
+        "without_punctuation": [
+          16,
+          0
+        ],
+        "history": [
+          16,
+          0
+        ],
+        "without_history": [
+          16,
+          8
+        ],
+        "id_position": [
+          16,
+          0
+        ],
+        "without_id_position": [
+          16,
+          8
+        ],
+        "punctuation_sequence": [
+          16,
+          8
+        ],
+        "without_punctuation_sequence": [
+          16,
+          0
+        ]
+      },
+      "fold": {
+        "C_train-3": 0,
+        "C_train-4": 1,
+        "C_train-6": 2,
+        "C_train-7": 3,
+        "C_train-2": 0,
+        "C_train-5": 1,
+        "C_train-0": 2,
+        "C_train-1": 3
+      }
+    },
+    "N_train": {
+      "sha256": "08b7d4c1cc7294a37bedebcb8cfd8d93ca32d9a3ea6a826eb4f6e60fdd63269f",
+      "rows": 64,
+      "normalized": 64,
+      "requests": 64,
+      "conversations": 64,
+      "families": 8,
+      "known_version_chains": 8,
+      "task_clear_known": 0,
+      "history": 64,
+      "actions": {
+        "skip": 32,
+        "retrieve": 24,
+        "clarify": 8
+      },
+      "aux": {
+        "unique": {
+          "1": 56,
+          "0": 8
+        },
+        "user_missing": {
+          "0": 56,
+          "1": 8
+        },
+        "belongs": {
+          "None": 64
+        },
+        "sufficient": {
+          "1": 32,
+          "0": 24,
+          "None": 8
+        },
+        "valid": {
+          "None": 64
+        }
+      },
+      "transition": {
+        "fixed_q": {
+          "retrieve>retrieve": 24,
+          "retrieve>skip": 16,
+          "retrieve>clarify": 16,
+          "skip>retrieve": 80,
+          "skip>skip": 48,
+          "skip>clarify": 32,
+          "clarify>retrieve": 8,
+          "clarify>skip": 0,
+          "clarify>clarify": 0
+        },
+        "fixed_h": {
+          "retrieve>retrieve": 0,
+          "retrieve>skip": 0,
+          "retrieve>clarify": 0,
+          "skip>retrieve": 0,
+          "skip>skip": 0,
+          "skip>clarify": 0,
+          "clarify>retrieve": 0,
+          "clarify>skip": 0,
+          "clarify>clarify": 0
+        }
+      },
+      "changed_queries_per_matched_family": {
+        "1": 8
+      },
+      "shortcut_hits_unseen": {
+        "prior": [
+          32,
+          0
+        ],
+        "all": [
+          32,
+          0
+        ],
+        "length": [
+          32,
+          0
+        ],
+        "without_length": [
+          32,
+          0
+        ],
+        "punctuation": [
+          32,
+          0
+        ],
+        "without_punctuation": [
+          32,
+          0
+        ],
+        "history": [
+          32,
+          0
+        ],
+        "without_history": [
+          32,
+          0
+        ],
+        "id_position": [
+          32,
+          0
+        ],
+        "without_id_position": [
+          32,
+          0
+        ],
+        "punctuation_sequence": [
+          32,
+          0
+        ],
+        "without_punctuation_sequence": [
+          32,
+          0
+        ]
+      },
+      "fold": {
+        "N-libraries": 0,
+        "N-looms": 1,
+        "N-seals": 2,
+        "N-tags": 3,
+        "N-dining": 0,
+        "N-paths": 1,
+        "N-batches": 2,
+        "N-cabinets": 3
+      }
+    },
+    "context": {
+      "sha256": "ede6e23722160479903a1095e251ef8cc1b59dd2ba7aef77b9ba3d9ad590110b",
+      "rows": 108,
+      "normalized": 108,
+      "requests": 108,
+      "conversations": 108,
+      "families": 42,
+      "known_version_chains": 0,
+      "task_clear_known": 0,
+      "history": 108,
+      "actions": {
+        "skip": 36,
+        "retrieve": 36,
+        "clarify": 36
+      },
+      "aux": {
+        "unique": {
+          "None": 108
+        },
+        "user_missing": {
+          "None": 108
+        },
+        "belongs": {
+          "None": 108
+        },
+        "sufficient": {
+          "None": 108
+        },
+        "valid": {
+          "None": 108
+        }
+      },
+      "transition": {
+        "fixed_q": {
+          "retrieve>retrieve": 0,
+          "retrieve>skip": 24,
+          "retrieve>clarify": 30,
+          "skip>retrieve": 6,
+          "skip>skip": 0,
+          "skip>clarify": 30,
+          "clarify>retrieve": 0,
+          "clarify>skip": 0,
+          "clarify>clarify": 0
+        },
+        "fixed_h": {
+          "retrieve>retrieve": 0,
+          "retrieve>skip": 0,
+          "retrieve>clarify": 0,
+          "skip>retrieve": 0,
+          "skip>skip": 0,
+          "skip>clarify": 0,
+          "clarify>retrieve": 0,
+          "clarify>skip": 0,
+          "clarify>clarify": 0
+        }
+      },
+      "changed_queries_per_matched_family": {
+        "1": 42
+      },
+      "shortcut_hits_unseen": {
+        "prior": [
+          33,
+          0
+        ],
+        "all": [
+          42,
+          20
+        ],
+        "length": [
+          42,
+          0
+        ],
+        "without_length": [
+          33,
+          12
+        ],
+        "punctuation": [
+          33,
+          0
+        ],
+        "without_punctuation": [
+          42,
+          3
+        ],
+        "history": [
+          33,
+          0
+        ],
+        "without_history": [
+          42,
+          20
+        ],
+        "id_position": [
+          33,
+          3
+        ],
+        "without_id_position": [
+          42,
+          17
+        ],
+        "punctuation_sequence": [
+          33,
+          6
+        ],
+        "without_punctuation_sequence": [
+          42,
+          3
+        ]
+      },
+      "fold": {
+        "context-train-paintline": 0,
+        "context-train-cooling": 1,
+        "context-train-printer": 2,
+        "fit_group_offer": 3,
+        "fit_reinspection": 0,
+        "fit_agent_delayed": 1,
+        "fit_shift_record": 2,
+        "fit_frame": 3,
+        "context-train-dock": 0,
+        "fit_mount": 1,
+        "fit_event_photo": 2,
+        "context-train-reservation": 3,
+        "fit_invoice_color": 0,
+        "fit_cover": 1,
+        "context-train-returnbin": 2,
+        "fit_floor": 3,
+        "fit_postal_set": 0,
+        "fit_receipt_heading": 1,
+        "fit_memory": 2,
+        "context-train-review_doc": 3,
+        "fit_firmware": 0,
+        "fit_clock": 1,
+        "fit_image": 2,
+        "fit_sample": 3,
+        "fit_latency": 0,
+        "fit_badge": 1,
+        "context-train-timecard": 2,
+        "fit_transfer_route": 3,
+        "fit_partner_intro": 0,
+        "fit_meeting_access": 1,
+        "context-train-capacity": 2,
+        "context-train-claims": 3,
+        "fit_humidity": 0,
+        "context-train-license": 1,
+        "context-train-loan": 2,
+        "context-train-packtype": 3,
+        "context-train-review_kind": 0,
+        "context-train-signage": 1,
+        "context-train-tutorial": 2,
+        "context-train-carton": 3,
+        "context-train-maintenance": 0,
+        "fit_signin": 1
+      }
+    },
+    "relation": {
+      "sha256": "fad665dcf2a51ee4cefe4ab6ef87a72aed633963aaf0ae78bd953f07294b17d4",
+      "rows": 336,
+      "normalized": 288,
+      "requests": 72,
+      "conversations": 72,
+      "families": 24,
+      "known_version_chains": 0,
+      "task_clear_known": 0,
+      "history": 336,
+      "actions": {
+        "retrieve": 114,
+        "clarify": 108,
+        "skip": 114
+      },
+      "aux": {
+        "unique": {
+          "None": 336
+        },
+        "user_missing": {
+          "None": 336
+        },
+        "belongs": {
+          "None": 336
+        },
+        "sufficient": {
+          "None": 336
+        },
+        "valid": {
+          "None": 336
+        }
+      },
+      "transition": {
+        "fixed_q": {
+          "retrieve>retrieve": 126,
+          "retrieve>skip": 12,
+          "retrieve>clarify": 15,
+          "skip>retrieve": 12,
+          "skip>skip": 126,
+          "skip>clarify": 9,
+          "clarify>retrieve": 9,
+          "clarify>skip": 15,
+          "clarify>clarify": 120
+        },
+        "fixed_h": {
+          "retrieve>retrieve": 63,
+          "retrieve>skip": 102,
+          "retrieve>clarify": 113,
+          "skip>retrieve": 111,
+          "skip>skip": 72,
+          "skip>clarify": 83,
+          "clarify>retrieve": 80,
+          "clarify>skip": 92,
+          "clarify>clarify": 70
+        }
+      },
+      "changed_queries_per_matched_family": {
+        "1": 24
+      },
+      "shortcut_hits_unseen": {
+        "prior": [
+          96,
+          0
+        ],
+        "all": [
+          204,
+          18
+        ],
+        "length": [
+          162,
+          0
+        ],
+        "without_length": [
+          210,
+          18
+        ],
+        "punctuation": [
+          96,
+          0
+        ],
+        "without_punctuation": [
+          162,
+          3
+        ],
+        "history": [
+          96,
+          0
+        ],
+        "without_history": [
+          204,
+          18
+        ],
+        "id_position": [
+          138,
+          3
+        ],
+        "without_id_position": [
+          216,
+          15
+        ],
+        "punctuation_sequence": [
+          162,
+          12
+        ],
+        "without_punctuation_sequence": [
+          162,
+          3
+        ]
+      },
+      "fold": {
+        "fit_mount": 0,
+        "fit_firmware": 1,
+        "fit_receipt_heading": 2,
+        "fit_transfer_route": 3,
+        "fit_meeting_access": 0,
+        "fit_image": 1,
+        "fit_postal_set": 2,
+        "fit_invoice_color": 3,
+        "fit_memory": 0,
+        "fit_partner_intro": 1,
+        "fit_badge": 2,
+        "fit_latency": 3,
+        "fit_shift_record": 0,
+        "fit_floor": 1,
+        "fit_humidity": 2,
+        "fit_clock": 3,
+        "fit_signin": 0,
+        "fit_event_photo": 1,
+        "fit_reinspection": 2,
+        "fit_frame": 3,
+        "fit_group_offer": 0,
+        "fit_agent_delayed": 1,
+        "fit_cover": 2,
+        "fit_sample": 3
+      }
+    }
+  },
+  "packing": {
+    "long": {
+      "matched_text": 80
+    },
+    "independent": {
+      "matched_text": 72
+    },
+    "data_projected": {
+      "max_tokens": 65,
+      "over256": 0,
+      "over128": 0
+    },
+    "data-v2_projected": {
+      "max_tokens": 67,
+      "over256": 0,
+      "over128": 0
+    },
+    "data-v3_projected": {
+      "max_tokens": 84,
+      "over256": 0,
+      "over128": 0
+    },
+    "coverage_projected": {
+      "max_tokens": 47,
+      "over256": 0,
+      "over128": 0
+    },
+    "long_train_projected": {
+      "max_tokens": 39,
+      "over256": 0,
+      "over128": 0
+    },
+    "C_train_projected": {
+      "max_tokens": 87,
+      "over256": 0,
+      "over128": 0
+    },
+    "N_train_projected": {
+      "max_tokens": 115,
+      "over256": 0,
+      "over128": 0
+    },
+    "context_projected": {
+      "max_tokens": 86,
+      "over256": 0,
+      "over128": 0
+    },
+    "relation_projected": {
+      "max_tokens": 101,
+      "over256": 0,
+      "over128": 0
+    },
+    "short_projected": {
+      "max_tokens": 86,
+      "over256": 0,
+      "over128": 0
+    },
+    "long_projected": {
+      "max_tokens": 39,
+      "over256": 0,
+      "over128": 0
+    },
+    "binding_projected": {
+      "max_tokens": 106,
+      "over256": 0,
+      "over128": 0
+    },
+    "free_projected": {
+      "max_tokens": 75,
+      "over256": 0,
+      "over128": 0
+    },
+    "independent_projected": {
+      "max_tokens": 98,
+      "over256": 0,
+      "over128": 0
+    },
+    "direct_projected": {
+      "max_tokens": 63,
+      "over256": 0,
+      "over128": 0
+    },
+    "language_projected": {
+      "max_tokens": 51,
+      "over256": 0,
+      "over128": 0
+    }
+  },
+  "ceilings": {
+    "short": {
+      "errors": {
+        "ok": 103,
+        "extra": 76,
+        "miss": 36,
+        "swap": 25
+      },
+      "focus": null,
+      "upper": {
+        "W": {
+          "1": 103
+        },
+        "miss": {
+          "1": 139
+        },
+        "extra": {
+          "1": 179
+        },
+        "swap": {
+          "1": 128
+        },
+        "miss+extra": {
+          "1": 215
+        },
+        "miss+swap": {
+          "1": 164
+        },
+        "extra+swap": {
+          "1": 204
+        },
+        "miss+extra+swap": {
+          "1": 240
+        }
+      }
+    },
+    "long": {
+      "errors": {
+        "ok": 191,
+        "extra": 17,
+        "swap": 54,
+        "miss": 108
+      },
+      "focus": null,
+      "upper": {
+        "W": {
+          "counts": {
+            "2": 27,
+            "4": 27,
+            "8": 26
+          },
+          "correct": {
+            "2": 8,
+            "4": 3,
+            "8": 2
+          },
+          "target": {
+            "2": 22,
+            "4": 22,
+            "8": 21
+          },
+          "deficits": {
+            "2": 14,
+            "4": 19,
+            "8": 19
+          },
+          "required": 52,
+          "fallback_budget": 8,
+          "min_first_pass_net_gain": 44
+        },
+        "miss": {
+          "counts": {
+            "2": 27,
+            "4": 27,
+            "8": 26
+          },
+          "correct": {
+            "2": 21,
+            "4": 13,
+            "8": 10
+          },
+          "target": {
+            "2": 22,
+            "4": 22,
+            "8": 21
+          },
+          "deficits": {
+            "2": 1,
+            "4": 9,
+            "8": 11
+          },
+          "required": 21,
+          "fallback_budget": 8,
+          "min_first_pass_net_gain": 13
+        },
+        "extra": {
+          "counts": {
+            "2": 27,
+            "4": 27,
+            "8": 26
+          },
+          "correct": {
+            "2": 9,
+            "4": 3,
+            "8": 2
+          },
+          "target": {
+            "2": 22,
+            "4": 22,
+            "8": 21
+          },
+          "deficits": {
+            "2": 13,
+            "4": 19,
+            "8": 19
+          },
+          "required": 51,
+          "fallback_budget": 8,
+          "min_first_pass_net_gain": 43
+        },
+        "swap": {
+          "counts": {
+            "2": 27,
+            "4": 27,
+            "8": 26
+          },
+          "correct": {
+            "2": 11,
+            "4": 5,
+            "8": 4
+          },
+          "target": {
+            "2": 22,
+            "4": 22,
+            "8": 21
+          },
+          "deficits": {
+            "2": 11,
+            "4": 17,
+            "8": 17
+          },
+          "required": 45,
+          "fallback_budget": 8,
+          "min_first_pass_net_gain": 37
+        },
+        "miss+extra": {
+          "counts": {
+            "2": 27,
+            "4": 27,
+            "8": 26
+          },
+          "correct": {
+            "2": 23,
+            "4": 15,
+            "8": 13
+          },
+          "target": {
+            "2": 22,
+            "4": 22,
+            "8": 21
+          },
+          "deficits": {
+            "2": 0,
+            "4": 7,
+            "8": 8
+          },
+          "required": 15,
+          "fallback_budget": 8,
+          "min_first_pass_net_gain": 7
+        },
+        "miss+swap": {
+          "counts": {
+            "2": 27,
+            "4": 27,
+            "8": 26
+          },
+          "correct": {
+            "2": 25,
+            "4": 22,
+            "8": 19
+          },
+          "target": {
+            "2": 22,
+            "4": 22,
+            "8": 21
+          },
+          "deficits": {
+            "2": 0,
+            "4": 0,
+            "8": 2
+          },
+          "required": 2,
+          "fallback_budget": 8,
+          "min_first_pass_net_gain": 0
+        },
+        "extra+swap": {
+          "counts": {
+            "2": 27,
+            "4": 27,
+            "8": 26
+          },
+          "correct": {
+            "2": 12,
+            "4": 7,
+            "8": 5
+          },
+          "target": {
+            "2": 22,
+            "4": 22,
+            "8": 21
+          },
+          "deficits": {
+            "2": 10,
+            "4": 15,
+            "8": 16
+          },
+          "required": 41,
+          "fallback_budget": 8,
+          "min_first_pass_net_gain": 33
+        },
+        "miss+extra+swap": {
+          "counts": {
+            "2": 27,
+            "4": 27,
+            "8": 26
+          },
+          "correct": {
+            "2": 27,
+            "4": 27,
+            "8": 26
+          },
+          "target": {
+            "2": 22,
+            "4": 22,
+            "8": 21
+          },
+          "deficits": {
+            "2": 0,
+            "4": 0,
+            "8": 0
+          },
+          "required": 0,
+          "fallback_budget": 8,
+          "min_first_pass_net_gain": 0
+        }
+      }
+    },
+    "binding": {
+      "errors": {
+        "ok": 177,
+        "swap": 97,
+        "miss": 51,
+        "extra": 59
+      },
+      "focus": null,
+      "upper": {
+        "W": {
+          "1": 177
+        },
+        "miss": {
+          "1": 228
+        },
+        "extra": {
+          "1": 236
+        },
+        "swap": {
+          "1": 274
+        },
+        "miss+extra": {
+          "1": 287
+        },
+        "miss+swap": {
+          "1": 325
+        },
+        "extra+swap": {
+          "1": 333
+        },
+        "miss+extra+swap": {
+          "1": 384
+        }
+      }
+    },
+    "free": {
+      "errors": {
+        "ok": 31,
+        "swap": 20,
+        "miss": 10,
+        "extra": 3
+      },
+      "focus": null,
+      "upper": {
+        "W": {
+          "1": 31
+        },
+        "miss": {
+          "1": 41
+        },
+        "extra": {
+          "1": 34
+        },
+        "swap": {
+          "1": 51
+        },
+        "miss+extra": {
+          "1": 44
+        },
+        "miss+swap": {
+          "1": 61
+        },
+        "extra+swap": {
+          "1": 54
+        },
+        "miss+extra+swap": {
+          "1": 64
+        }
+      }
+    },
+    "independent": {
+      "errors": {
+        "ok": 306,
+        "extra": 19,
+        "swap": 8,
+        "miss": 3
+      },
+      "focus": {
+        "1": 72
+      },
+      "upper": {
+        "W": {
+          "counts": {
+            "2": 24,
+            "4": 24,
+            "8": 24
+          },
+          "correct": {
+            "2": 15,
+            "4": 18,
+            "8": 13
+          },
+          "target": {
+            "2": 20,
+            "4": 20,
+            "8": 20
+          },
+          "deficits": {
+            "2": 5,
+            "4": 2,
+            "8": 7
+          },
+          "required": 14,
+          "fallback_budget": 7,
+          "min_first_pass_net_gain": 7
+        },
+        "miss": {
+          "counts": {
+            "2": 24,
+            "4": 24,
+            "8": 24
+          },
+          "correct": {
+            "2": 16,
+            "4": 18,
+            "8": 14
+          },
+          "target": {
+            "2": 20,
+            "4": 20,
+            "8": 20
+          },
+          "deficits": {
+            "2": 4,
+            "4": 2,
+            "8": 6
+          },
+          "required": 12,
+          "fallback_budget": 7,
+          "min_first_pass_net_gain": 5
+        },
+        "extra": {
+          "counts": {
+            "2": 24,
+            "4": 24,
+            "8": 24
+          },
+          "correct": {
+            "2": 21,
+            "4": 22,
+            "8": 18
+          },
+          "target": {
+            "2": 20,
+            "4": 20,
+            "8": 20
+          },
+          "deficits": {
+            "2": 0,
+            "4": 0,
+            "8": 2
+          },
+          "required": 2,
+          "fallback_budget": 7,
+          "min_first_pass_net_gain": 0
+        },
+        "swap": {
+          "counts": {
+            "2": 24,
+            "4": 24,
+            "8": 24
+          },
+          "correct": {
+            "2": 17,
+            "4": 20,
+            "8": 16
+          },
+          "target": {
+            "2": 20,
+            "4": 20,
+            "8": 20
+          },
+          "deficits": {
+            "2": 3,
+            "4": 0,
+            "8": 4
+          },
+          "required": 7,
+          "fallback_budget": 7,
+          "min_first_pass_net_gain": 0
+        },
+        "miss+extra": {
+          "counts": {
+            "2": 24,
+            "4": 24,
+            "8": 24
+          },
+          "correct": {
+            "2": 22,
+            "4": 22,
+            "8": 20
+          },
+          "target": {
+            "2": 20,
+            "4": 20,
+            "8": 20
+          },
+          "deficits": {
+            "2": 0,
+            "4": 0,
+            "8": 0
+          },
+          "required": 0,
+          "fallback_budget": 7,
+          "min_first_pass_net_gain": 0
+        },
+        "miss+swap": {
+          "counts": {
+            "2": 24,
+            "4": 24,
+            "8": 24
+          },
+          "correct": {
+            "2": 18,
+            "4": 20,
+            "8": 17
+          },
+          "target": {
+            "2": 20,
+            "4": 20,
+            "8": 20
+          },
+          "deficits": {
+            "2": 2,
+            "4": 0,
+            "8": 3
+          },
+          "required": 5,
+          "fallback_budget": 7,
+          "min_first_pass_net_gain": 0
+        },
+        "extra+swap": {
+          "counts": {
+            "2": 24,
+            "4": 24,
+            "8": 24
+          },
+          "correct": {
+            "2": 23,
+            "4": 24,
+            "8": 22
+          },
+          "target": {
+            "2": 20,
+            "4": 20,
+            "8": 20
+          },
+          "deficits": {
+            "2": 0,
+            "4": 0,
+            "8": 0
+          },
+          "required": 0,
+          "fallback_budget": 7,
+          "min_first_pass_net_gain": 0
+        },
+        "miss+extra+swap": {
+          "counts": {
+            "2": 24,
+            "4": 24,
+            "8": 24
+          },
+          "correct": {
+            "2": 24,
+            "4": 24,
+            "8": 24
+          },
+          "target": {
+            "2": 20,
+            "4": 20,
+            "8": 20
+          },
+          "deficits": {
+            "2": 0,
+            "4": 0,
+            "8": 0
+          },
+          "required": 0,
+          "fallback_budget": 7,
+          "min_first_pass_net_gain": 0
+        }
+      }
+    },
+    "direct": {
+      "errors": {
+        "ok": 22,
+        "swap": 3,
+        "extra": 3
+      },
+      "focus": null,
+      "upper": {
+        "W": {
+          "counts": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "correct": {
+            "2": 1,
+            "4": 1,
+            "8": 1
+          },
+          "target": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "deficits": {
+            "2": 1,
+            "4": 1,
+            "8": 1
+          },
+          "required": 3,
+          "fallback_budget": 0,
+          "min_first_pass_net_gain": 3
+        },
+        "miss": {
+          "counts": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "correct": {
+            "2": 1,
+            "4": 1,
+            "8": 1
+          },
+          "target": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "deficits": {
+            "2": 1,
+            "4": 1,
+            "8": 1
+          },
+          "required": 3,
+          "fallback_budget": 0,
+          "min_first_pass_net_gain": 3
+        },
+        "extra": {
+          "counts": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "correct": {
+            "2": 1,
+            "4": 1,
+            "8": 1
+          },
+          "target": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "deficits": {
+            "2": 1,
+            "4": 1,
+            "8": 1
+          },
+          "required": 3,
+          "fallback_budget": 0,
+          "min_first_pass_net_gain": 3
+        },
+        "swap": {
+          "counts": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "correct": {
+            "2": 2,
+            "4": 1,
+            "8": 1
+          },
+          "target": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "deficits": {
+            "2": 0,
+            "4": 1,
+            "8": 1
+          },
+          "required": 2,
+          "fallback_budget": 0,
+          "min_first_pass_net_gain": 2
+        },
+        "miss+extra": {
+          "counts": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "correct": {
+            "2": 1,
+            "4": 1,
+            "8": 1
+          },
+          "target": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "deficits": {
+            "2": 1,
+            "4": 1,
+            "8": 1
+          },
+          "required": 3,
+          "fallback_budget": 0,
+          "min_first_pass_net_gain": 3
+        },
+        "miss+swap": {
+          "counts": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "correct": {
+            "2": 2,
+            "4": 1,
+            "8": 1
+          },
+          "target": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "deficits": {
+            "2": 0,
+            "4": 1,
+            "8": 1
+          },
+          "required": 2,
+          "fallback_budget": 0,
+          "min_first_pass_net_gain": 2
+        },
+        "extra+swap": {
+          "counts": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "correct": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "target": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "deficits": {
+            "2": 0,
+            "4": 0,
+            "8": 0
+          },
+          "required": 0,
+          "fallback_budget": 0,
+          "min_first_pass_net_gain": 0
+        },
+        "miss+extra+swap": {
+          "counts": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "correct": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "target": {
+            "2": 2,
+            "4": 2,
+            "8": 2
+          },
+          "deficits": {
+            "2": 0,
+            "4": 0,
+            "8": 0
+          },
+          "required": 0,
+          "fallback_budget": 0,
+          "min_first_pass_net_gain": 0
+        }
+      }
+    }
+  }
+}

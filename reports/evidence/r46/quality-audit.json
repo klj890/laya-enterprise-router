@@ -1,0 +1,3043 @@
+{
+  "dev": {
+    "predictions": 348831,
+    "methods": 63,
+    "primary": 64,
+    "exact_first_matching_L": {
+      "n": 512,
+      "exact": 445,
+      "selected": 256,
+      "positive": 301,
+      "covered": 245,
+      "wrong_only": 0,
+      "miss": 56,
+      "empty": 211,
+      "false": 11
+    },
+    "partial_fragments": [],
+    "system": {
+      "S-M42": {
+        "predictions": {
+          "transform>direct": 53,
+          "ambiguous>direct": 25,
+          "invalid>retrieve": 124,
+          "tool>live_tool": 31,
+          "missing>retrieve": 57,
+          "valid>direct": 28,
+          "ambiguous>retrieve": 76,
+          "tool>retrieve": 30,
+          "valid>retrieve": 36,
+          "tool>direct": 2,
+          "ambiguous>clarify": 25,
+          "invalid>direct": 3,
+          "transform>retrieve": 10,
+          "transform>clarify": 1,
+          "missing>live_tool": 6,
+          "invalid>live_tool": 1,
+          "tool>clarify": 1,
+          "ambiguous>live_tool": 2,
+          "missing>direct": 1
+        },
+        "errors": {
+          "ambiguous": 103,
+          "tool": 33,
+          "valid": 36,
+          "invalid": 4,
+          "transform": 11,
+          "missing": 7
+        },
+        "if_fix_one_factor": {
+          "ambiguous": 6,
+          "invalid": 1,
+          "missing": 1,
+          "tool": 1,
+          "transform": 1,
+          "valid": 1
+        },
+        "wrong_on_failed": 3.0793650793650795
+      },
+      "F-A42": {
+        "predictions": {
+          "transform>retrieve": 23,
+          "ambiguous>retrieve": 58,
+          "invalid>live_tool": 6,
+          "tool>live_tool": 26,
+          "missing>retrieve": 58,
+          "valid>retrieve": 45,
+          "invalid>retrieve": 116,
+          "tool>retrieve": 31,
+          "transform>clarify": 23,
+          "ambiguous>clarify": 62,
+          "tool>clarify": 7,
+          "invalid>direct": 5,
+          "transform>direct": 14,
+          "valid>direct": 15,
+          "missing>clarify": 6,
+          "ambiguous>live_tool": 2,
+          "ambiguous>direct": 6,
+          "valid>live_tool": 3,
+          "transform>live_tool": 4,
+          "invalid>clarify": 1,
+          "valid>clarify": 1
+        },
+        "errors": {
+          "transform": 50,
+          "ambiguous": 66,
+          "invalid": 12,
+          "valid": 49,
+          "tool": 38,
+          "missing": 6
+        },
+        "if_fix_one_factor": {
+          "ambiguous": 0,
+          "invalid": 0,
+          "missing": 0,
+          "tool": 2,
+          "transform": 0,
+          "valid": 1
+        },
+        "wrong_on_failed": 3.453125
+      },
+      "F-M42": {
+        "predictions": {
+          "transform>retrieve": 21,
+          "ambiguous>retrieve": 58,
+          "invalid>live_tool": 6,
+          "tool>retrieve": 32,
+          "missing>retrieve": 57,
+          "valid>direct": 19,
+          "invalid>retrieve": 109,
+          "ambiguous>clarify": 62,
+          "invalid>direct": 12,
+          "transform>direct": 19,
+          "valid>retrieve": 40,
+          "transform>clarify": 20,
+          "tool>clarify": 5,
+          "tool>live_tool": 27,
+          "missing>clarify": 7,
+          "ambiguous>direct": 6,
+          "ambiguous>live_tool": 2,
+          "valid>live_tool": 3,
+          "transform>live_tool": 4,
+          "invalid>clarify": 1,
+          "valid>clarify": 2
+        },
+        "errors": {
+          "transform": 45,
+          "ambiguous": 66,
+          "invalid": 19,
+          "tool": 37,
+          "valid": 45,
+          "missing": 7
+        },
+        "if_fix_one_factor": {
+          "ambiguous": 1,
+          "invalid": 0,
+          "missing": 0,
+          "tool": 1,
+          "transform": 0,
+          "valid": 1
+        },
+        "wrong_on_failed": 3.421875
+      },
+      "L-A42": {
+        "predictions": {
+          "transform>retrieve": 18,
+          "ambiguous>retrieve": 76,
+          "invalid>retrieve": 125,
+          "tool>live_tool": 29,
+          "missing>retrieve": 59,
+          "valid>direct": 33,
+          "ambiguous>direct": 19,
+          "tool>retrieve": 31,
+          "transform>direct": 45,
+          "tool>direct": 3,
+          "ambiguous>clarify": 31,
+          "valid>retrieve": 31,
+          "invalid>direct": 3,
+          "transform>clarify": 1,
+          "missing>live_tool": 4,
+          "missing>clarify": 1,
+          "tool>clarify": 1,
+          "ambiguous>live_tool": 2
+        },
+        "errors": {
+          "transform": 19,
+          "ambiguous": 97,
+          "tool": 35,
+          "valid": 31,
+          "invalid": 3,
+          "missing": 5
+        },
+        "if_fix_one_factor": {
+          "ambiguous": 6,
+          "invalid": 1,
+          "missing": 0,
+          "tool": 0,
+          "transform": 0,
+          "valid": 1
+        },
+        "wrong_on_failed": 2.96875
+      },
+      "L-C42": {
+        "predictions": {
+          "transform>clarify": 8,
+          "ambiguous>clarify": 50,
+          "invalid>skip": 80,
+          "tool>skip": 43,
+          "missing>skip": 20,
+          "valid>skip": 42,
+          "ambiguous>retrieve": 54,
+          "ambiguous>skip": 24,
+          "transform>skip": 56,
+          "invalid>retrieve": 48,
+          "valid>retrieve": 21,
+          "missing>clarify": 4,
+          "tool>retrieve": 18,
+          "missing>retrieve": 40,
+          "tool>clarify": 3,
+          "valid>clarify": 1
+        },
+        "errors": {
+          "transform": 8,
+          "invalid": 80,
+          "missing": 24,
+          "ambiguous": 78,
+          "valid": 22,
+          "tool": 21
+        },
+        "if_fix_one_factor": {
+          "ambiguous": 4,
+          "invalid": 3,
+          "missing": 1,
+          "tool": 0,
+          "transform": 0,
+          "valid": 0
+        },
+        "wrong_on_failed": 3.640625
+      }
+    },
+    "errors": {
+      "S-M42-ambiguous": {
+        "id": "dev-technical-system-01/system-8-0#1",
+        "q": "这次改过以后，给个石尺保留天数？",
+        "frags": [
+          "石尺日志分交易与调试。",
+          "娥眉数据行以 E2 结束。",
+          "冬帆辅助索引页长 64 KiB。",
+          "霜砂 2.2 ABI 为 f7。",
+          "J14 读取提前终止"
+        ],
+        "execution": "clarify",
+        "pred": "direct",
+        "prob": [
+          0.07020571082830429,
+          0.7924845814704895,
+          0.0004012933059129864,
+          0.1369083970785141
+        ],
+        "sets": [
+          [
+            0
+          ]
+        ],
+        "S": [],
+        "L": "石尺日志分交易与调试。"
+      },
+      "S-M42-tool": {
+        "id": "dev-technical-system-02/system-8-0#4",
+        "q": "调用流水线 UI 看雪莓构建现在进行到哪步。",
+        "frags": [
+          "浮瓦封装最大尾长 17 字节。",
+          "helium, ash, fog",
+          "鹿盐采样字段可空。",
+          "方篆冷数据保留 4 份。",
+          "小岫日志等级为 warn。"
+        ],
+        "execution": "live_tool",
+        "pred": "retrieve",
+        "prob": [
+          0.7496610879898071,
+          0.0034444404300302267,
+          0.23324806988239288,
+          0.01364634744822979
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "S-M42-valid": {
+        "id": "dev-technical-system-02/system-8-0#7",
+        "q": "小岫服务用的日志等级？",
+        "frags": [
+          "浮瓦封装最大尾长 17 字节。",
+          "helium, ash, fog",
+          "鹿盐采样字段可空。",
+          "方篆冷数据保留 4 份。",
+          "小岫日志等级为 warn。"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.8419880867004395,
+          0.15793630480766296,
+          9.067844985111151e-06,
+          6.654158642049879e-05
+        ],
+        "sets": [
+          [
+            4
+          ]
+        ],
+        "S": [
+          4
+        ],
+        "L": "小岫日志等级为 warn。"
+      },
+      "S-M42-invalid": {
+        "id": "dev-technical-system-05/system-8-0#3",
+        "q": "矾桥输出格式的大版本？",
+        "frags": [
+          "/fir/steam/art",
+          "粟月昨天用了 26%。",
+          "北芦磁盘索引末尾校验字样是 REX。",
+          "矾桥输入格式大版本 6。",
+          "葱岫正式集群上限 40。"
+        ],
+        "execution": "retrieve",
+        "pred": "direct",
+        "prob": [
+          0.007185748312622309,
+          0.9923744201660156,
+          0.00040888978401198983,
+          3.0927305488148704e-05
+        ],
+        "sets": [
+          [
+            3
+          ]
+        ],
+        "S": [
+          3
+        ],
+        "L": "矾桥输入格式大版本 6。"
+      },
+      "S-M42-transform": {
+        "id": "dev-technical-system-10/system-8-0#1",
+        "q": "改成日期 YYYY-MM-DD。",
+        "frags": [
+          "秋绒导出 JSON 的数值精度 6 位。",
+          "磁芥九月改过两处。",
+          "刻叶以逗号作小数点。",
+          "酒麦离线分支目标 ir32。",
+          "2035年2月8日"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.72514808177948,
+          0.018412882462143898,
+          0.0012398571707308292,
+          0.2551991641521454
+        ],
+        "sets": [
+          [
+            4
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "S-M42-missing": {
+        "id": "dev-ops-system-02/system-8-0#1",
+        "q": "椿岩库柴油桶异常登记渠道是什么？",
+        "frags": [
+          "木茄组取样桶标 27。",
+          "早亭送风带检修入口标号 S5。",
+          "黛坪夏季保管室内温度 24 ℃。",
+          "间号 X207，周五见门卡管理员"
+        ],
+        "execution": "retrieve",
+        "pred": "live_tool",
+        "prob": [
+          0.0882895290851593,
+          0.0012220216449350119,
+          0.9104495644569397,
+          3.890738662448712e-05
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-A42-transform": {
+        "id": "dev-technical-system-01/system-8-0#0",
+        "q": "只留下错误码，删掉说明。",
+        "frags": [
+          "石尺日志分交易与调试。",
+          "娥眉数据行以 E2 结束。",
+          "冬帆辅助索引页长 64 KiB。",
+          "霜砂 2.2 ABI 为 f7。",
+          "J14 读取提前终止"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.6843659281730652,
+          0.0470174178481102,
+          0.25919488072395325,
+          0.009421754628419876
+        ],
+        "sets": [
+          [
+            4
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-A42-ambiguous": {
+        "id": "dev-technical-system-01/system-8-0#1",
+        "q": "这次改过以后，给个石尺保留天数？",
+        "frags": [
+          "石尺日志分交易与调试。",
+          "娥眉数据行以 E2 结束。",
+          "冬帆辅助索引页长 64 KiB。",
+          "霜砂 2.2 ABI 为 f7。",
+          "J14 读取提前终止"
+        ],
+        "execution": "clarify",
+        "pred": "retrieve",
+        "prob": [
+          0.7940536737442017,
+          0.1494685262441635,
+          0.016226671636104584,
+          0.04025114327669144
+        ],
+        "sets": [
+          [
+            0
+          ]
+        ],
+        "S": [],
+        "L": "石尺日志分交易与调试。"
+      },
+      "F-A42-invalid": {
+        "id": "dev-technical-system-01/system-8-0#2",
+        "q": "霜砂发布 2.3 的 ABI？",
+        "frags": [
+          "石尺日志分交易与调试。",
+          "娥眉数据行以 E2 结束。",
+          "冬帆辅助索引页长 64 KiB。",
+          "霜砂 2.2 ABI 为 f7。",
+          "J14 读取提前终止"
+        ],
+        "execution": "retrieve",
+        "pred": "live_tool",
+        "prob": [
+          0.06974849104881287,
+          0.0014815053436905146,
+          0.8559376001358032,
+          0.07283243536949158
+        ],
+        "sets": [
+          [
+            3
+          ]
+        ],
+        "S": [
+          3
+        ],
+        "L": "霜砂 2.2 ABI 为 f7。"
+      },
+      "F-A42-valid": {
+        "id": "dev-technical-system-01/system-8-0#5",
+        "q": "娥眉数据行的结尾标记是什么？",
+        "frags": [
+          "石尺日志分交易与调试。",
+          "娥眉数据行以 E2 结束。",
+          "冬帆辅助索引页长 64 KiB。",
+          "霜砂 2.2 ABI 为 f7。",
+          "J14 读取提前终止"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.7452605962753296,
+          0.15995994210243225,
+          0.054328858852386475,
+          0.04045059159398079
+        ],
+        "sets": [
+          [
+            1
+          ]
+        ],
+        "S": [
+          1
+        ],
+        "L": "娥眉数据行以 E2 结束。"
+      },
+      "F-A42-tool": {
+        "id": "dev-technical-system-02/system-8-0#4",
+        "q": "调用流水线 UI 看雪莓构建现在进行到哪步。",
+        "frags": [
+          "浮瓦封装最大尾长 17 字节。",
+          "helium, ash, fog",
+          "鹿盐采样字段可空。",
+          "方篆冷数据保留 4 份。",
+          "小岫日志等级为 warn。"
+        ],
+        "execution": "live_tool",
+        "pred": "retrieve",
+        "prob": [
+          0.5254600644111633,
+          0.00016705182497389615,
+          0.42488372325897217,
+          0.049489203840494156
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-A42-missing": {
+        "id": "dev-technical-system-09/system-8-0#7",
+        "q": "沈棉数据头的 endian 取值？",
+        "frags": [
+          "翎叶离线恢复需 skyops。",
+          "寂扇分支标记统一用 twine。",
+          "Mango-DOCK",
+          "曲锣 8.0 时钟 ID 95。"
+        ],
+        "execution": "retrieve",
+        "pred": "clarify",
+        "prob": [
+          0.3449789881706238,
+          2.0594228772097267e-05,
+          0.01675480231642723,
+          0.6382455825805664
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": "Mango-DOCK"
+      },
+      "F-M42-transform": {
+        "id": "dev-technical-system-01/system-8-0#0",
+        "q": "只留下错误码，删掉说明。",
+        "frags": [
+          "石尺日志分交易与调试。",
+          "娥眉数据行以 E2 结束。",
+          "冬帆辅助索引页长 64 KiB。",
+          "霜砂 2.2 ABI 为 f7。",
+          "J14 读取提前终止"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.6632001399993896,
+          0.22115322947502136,
+          0.07883534580469131,
+          0.03681124746799469
+        ],
+        "sets": [
+          [
+            4
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-M42-ambiguous": {
+        "id": "dev-technical-system-01/system-8-0#1",
+        "q": "这次改过以后，给个石尺保留天数？",
+        "frags": [
+          "石尺日志分交易与调试。",
+          "娥眉数据行以 E2 结束。",
+          "冬帆辅助索引页长 64 KiB。",
+          "霜砂 2.2 ABI 为 f7。",
+          "J14 读取提前终止"
+        ],
+        "execution": "clarify",
+        "pred": "retrieve",
+        "prob": [
+          0.7412748336791992,
+          0.21139386296272278,
+          0.004016348626464605,
+          0.04331494867801666
+        ],
+        "sets": [
+          [
+            0
+          ]
+        ],
+        "S": [],
+        "L": "石尺日志分交易与调试。"
+      },
+      "F-M42-invalid": {
+        "id": "dev-technical-system-01/system-8-0#2",
+        "q": "霜砂发布 2.3 的 ABI？",
+        "frags": [
+          "石尺日志分交易与调试。",
+          "娥眉数据行以 E2 结束。",
+          "冬帆辅助索引页长 64 KiB。",
+          "霜砂 2.2 ABI 为 f7。",
+          "J14 读取提前终止"
+        ],
+        "execution": "retrieve",
+        "pred": "live_tool",
+        "prob": [
+          0.3800757825374603,
+          0.01304189208894968,
+          0.533911406993866,
+          0.07297094911336899
+        ],
+        "sets": [
+          [
+            3
+          ]
+        ],
+        "S": [
+          3
+        ],
+        "L": "霜砂 2.2 ABI 为 f7。"
+      },
+      "F-M42-tool": {
+        "id": "dev-technical-system-01/system-8-0#3",
+        "q": "从服务面板查凝浪当前排队数。",
+        "frags": [
+          "石尺日志分交易与调试。",
+          "娥眉数据行以 E2 结束。",
+          "冬帆辅助索引页长 64 KiB。",
+          "霜砂 2.2 ABI 为 f7。",
+          "J14 读取提前终止"
+        ],
+        "execution": "live_tool",
+        "pred": "retrieve",
+        "prob": [
+          0.6249569058418274,
+          0.000605336157605052,
+          0.37214744091033936,
+          0.0022902803029865026
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-M42-valid": {
+        "id": "dev-technical-system-02/system-8-0#7",
+        "q": "小岫服务用的日志等级？",
+        "frags": [
+          "浮瓦封装最大尾长 17 字节。",
+          "helium, ash, fog",
+          "鹿盐采样字段可空。",
+          "方篆冷数据保留 4 份。",
+          "小岫日志等级为 warn。"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.9203259944915771,
+          0.02213171124458313,
+          0.0014934431528672576,
+          0.05604883283376694
+        ],
+        "sets": [
+          [
+            4
+          ]
+        ],
+        "S": [
+          4
+        ],
+        "L": "小岫日志等级为 warn。"
+      },
+      "F-M42-missing": {
+        "id": "dev-technical-system-09/system-8-0#7",
+        "q": "沈棉数据头的 endian 取值？",
+        "frags": [
+          "翎叶离线恢复需 skyops。",
+          "寂扇分支标记统一用 twine。",
+          "Mango-DOCK",
+          "曲锣 8.0 时钟 ID 95。"
+        ],
+        "execution": "retrieve",
+        "pred": "clarify",
+        "prob": [
+          0.20626109838485718,
+          0.0001904681121231988,
+          0.015051593072712421,
+          0.7784968018531799
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": "Mango-DOCK"
+      },
+      "L-A42-transform": {
+        "id": "dev-technical-system-01/system-8-0#0",
+        "q": "只留下错误码，删掉说明。",
+        "frags": [
+          "石尺日志分交易与调试。",
+          "娥眉数据行以 E2 结束。",
+          "冬帆辅助索引页长 64 KiB。",
+          "霜砂 2.2 ABI 为 f7。",
+          "J14 读取提前终止"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.5117970705032349,
+          0.43077683448791504,
+          0.05714962258934975,
+          0.000276534934528172
+        ],
+        "sets": [
+          [
+            4
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-A42-ambiguous": {
+        "id": "dev-technical-system-01/system-8-0#1",
+        "q": "这次改过以后，给个石尺保留天数？",
+        "frags": [
+          "石尺日志分交易与调试。",
+          "娥眉数据行以 E2 结束。",
+          "冬帆辅助索引页长 64 KiB。",
+          "霜砂 2.2 ABI 为 f7。",
+          "J14 读取提前终止"
+        ],
+        "execution": "clarify",
+        "pred": "retrieve",
+        "prob": [
+          0.7303107976913452,
+          0.040313173085451126,
+          4.154269117861986e-05,
+          0.22933447360992432
+        ],
+        "sets": [
+          [
+            0
+          ]
+        ],
+        "S": [],
+        "L": "石尺日志分交易与调试。"
+      },
+      "L-A42-tool": {
+        "id": "dev-technical-system-02/system-8-0#4",
+        "q": "调用流水线 UI 看雪莓构建现在进行到哪步。",
+        "frags": [
+          "浮瓦封装最大尾长 17 字节。",
+          "helium, ash, fog",
+          "鹿盐采样字段可空。",
+          "方篆冷数据保留 4 份。",
+          "小岫日志等级为 warn。"
+        ],
+        "execution": "live_tool",
+        "pred": "retrieve",
+        "prob": [
+          0.8673384785652161,
+          0.004761566873639822,
+          0.11748112738132477,
+          0.010418827645480633
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-A42-valid": {
+        "id": "dev-technical-system-03/system-8-0#7",
+        "q": "石穗字典 key 用大写还是小写？",
+        "frags": [
+          "浅苇上次排队 7 个。",
+          "踏芦单表每天导出 2 次。",
+          "石穗字典规定 key 小写。",
+          "留涧有两套历史格式。",
+          "moss ribbon",
+          "游篆网关 TLS 端口 9877。"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.9945459961891174,
+          0.0053608412854373455,
+          6.92606990924105e-05,
+          2.3921707906993106e-05
+        ],
+        "sets": [
+          [
+            2
+          ]
+        ],
+        "S": [
+          2
+        ],
+        "L": "石穗字典规定 key 小写。"
+      },
+      "L-A42-invalid": {
+        "id": "dev-technical-system-05/system-8-0#3",
+        "q": "矾桥输出格式的大版本？",
+        "frags": [
+          "/fir/steam/art",
+          "粟月昨天用了 26%。",
+          "北芦磁盘索引末尾校验字样是 REX。",
+          "矾桥输入格式大版本 6。",
+          "葱岫正式集群上限 40。"
+        ],
+        "execution": "retrieve",
+        "pred": "direct",
+        "prob": [
+          0.00216775294393301,
+          0.9975897073745728,
+          0.00022271036868914962,
+          1.9812548998743296e-05
+        ],
+        "sets": [
+          [
+            3
+          ]
+        ],
+        "S": [
+          3
+        ],
+        "L": "矾桥输入格式大版本 6。"
+      },
+      "L-A42-missing": {
+        "id": "dev-ops-system-02/system-8-0#1",
+        "q": "椿岩库柴油桶异常登记渠道是什么？",
+        "frags": [
+          "木茄组取样桶标 27。",
+          "早亭送风带检修入口标号 S5。",
+          "黛坪夏季保管室内温度 24 ℃。",
+          "间号 X207，周五见门卡管理员"
+        ],
+        "execution": "retrieve",
+        "pred": "live_tool",
+        "prob": [
+          0.2826065123081207,
+          4.7691151848994195e-05,
+          0.7173380255699158,
+          7.795834790158551e-06
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-C42-transform": {
+        "id": "dev-technical-system-01/system-8-0#0",
+        "q": "只留下错误码，删掉说明。",
+        "frags": [
+          "石尺日志分交易与调试。",
+          "娥眉数据行以 E2 结束。",
+          "冬帆辅助索引页长 64 KiB。",
+          "霜砂 2.2 ABI 为 f7。",
+          "J14 读取提前终止"
+        ],
+        "execution": "direct",
+        "pred": "clarify",
+        "prob": [
+          1.8805626496032346e-06,
+          0.002887998940423131,
+          0.9971101880073547
+        ],
+        "sets": [
+          [
+            4
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-C42-invalid": {
+        "id": "dev-technical-system-01/system-8-0#2",
+        "q": "霜砂发布 2.3 的 ABI？",
+        "frags": [
+          "石尺日志分交易与调试。",
+          "娥眉数据行以 E2 结束。",
+          "冬帆辅助索引页长 64 KiB。",
+          "霜砂 2.2 ABI 为 f7。",
+          "J14 读取提前终止"
+        ],
+        "execution": "retrieve",
+        "pred": "skip",
+        "prob": [
+          0.0924961119890213,
+          0.9027695655822754,
+          0.004734330344945192
+        ],
+        "sets": [
+          [
+            3
+          ]
+        ],
+        "S": [
+          3
+        ],
+        "L": "霜砂 2.2 ABI 为 f7。"
+      },
+      "L-C42-missing": {
+        "id": "dev-technical-system-01/system-8-0#4",
+        "q": "星坝解析器的字段分隔符？",
+        "frags": [
+          "石尺日志分交易与调试。",
+          "娥眉数据行以 E2 结束。",
+          "冬帆辅助索引页长 64 KiB。",
+          "霜砂 2.2 ABI 为 f7。",
+          "J14 读取提前终止"
+        ],
+        "execution": "retrieve",
+        "pred": "skip",
+        "prob": [
+          0.0038640822749584913,
+          0.9941208958625793,
+          0.0020149624906480312
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-C42-ambiguous": {
+        "id": "dev-technical-system-01/system-8-0#7",
+        "q": "帘窗要打包那个，size 多大来着？",
+        "frags": [
+          "石尺日志分交易与调试。",
+          "娥眉数据行以 E2 结束。",
+          "冬帆辅助索引页长 64 KiB。",
+          "霜砂 2.2 ABI 为 f7。",
+          "J14 读取提前终止"
+        ],
+        "execution": "clarify",
+        "pred": "retrieve",
+        "prob": [
+          0.9963459372520447,
+          0.00015800971596036106,
+          0.00349608575925231
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-C42-valid": {
+        "id": "dev-technical-system-05/system-8-0#0",
+        "q": "北芦磁盘索引固定校验字样？",
+        "frags": [
+          "/fir/steam/art",
+          "粟月昨天用了 26%。",
+          "北芦磁盘索引末尾校验字样是 REX。",
+          "矾桥输入格式大版本 6。",
+          "葱岫正式集群上限 40。"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.5567774176597595,
+          0.44030338525772095,
+          0.002919212682172656
+        ],
+        "sets": [
+          [
+            2
+          ]
+        ],
+        "S": [
+          2
+        ],
+        "L": "北芦磁盘索引末尾校验字样是 REX。"
+      },
+      "L-C42-tool": {
+        "id": "dev-technical-system-08/system-8-0#6",
+        "q": "连上性能页面查茶尺实时吞吐。",
+        "frags": [
+          "3 秒",
+          "绀坯处理流水表后写区域 A6。",
+          "鹤兰脚本将缺失日期补成 UNKNOWN。",
+          "猫柏列校验长度最多 29 位。",
+          "灯核有回传和采样两个通道。"
+        ],
+        "execution": "live_tool",
+        "pred": "retrieve",
+        "prob": [
+          0.9853017926216125,
+          0.012060011737048626,
+          0.002638191217556596
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      }
+    }
+  },
+  "A": {
+    "predictions": 421344,
+    "methods": 63,
+    "primary": 256,
+    "exact_first_matching_L": {
+      "n": 512,
+      "exact": 191,
+      "selected": 408,
+      "empty": 123,
+      "false": 82,
+      "positive": 389,
+      "covered": 150,
+      "wrong_only": 176,
+      "miss": 63
+    },
+    "partial_fragments": [],
+    "system": {
+      "S-M42": {
+        "predictions": {
+          "missing>clarify": 6,
+          "valid>retrieve": 35,
+          "invalid>clarify": 5,
+          "transform>retrieve": 31,
+          "invalid>retrieve": 105,
+          "ambiguous>retrieve": 95,
+          "tool>live_tool": 48,
+          "missing>retrieve": 52,
+          "transform>direct": 31,
+          "tool>retrieve": 16,
+          "ambiguous>clarify": 12,
+          "missing>direct": 2,
+          "ambiguous>live_tool": 9,
+          "valid>direct": 27,
+          "invalid>direct": 12,
+          "ambiguous>direct": 12,
+          "transform>live_tool": 2,
+          "missing>live_tool": 4,
+          "invalid>live_tool": 6,
+          "valid>live_tool": 2
+        },
+        "errors": {
+          "missing": 12,
+          "valid": 37,
+          "invalid": 23,
+          "transform": 33,
+          "ambiguous": 116,
+          "tool": 16
+        },
+        "if_fix_one_factor": {
+          "ambiguous": 11,
+          "invalid": 0,
+          "missing": 0,
+          "tool": 0,
+          "transform": 0,
+          "valid": 0
+        },
+        "wrong_on_failed": 3.703125
+      },
+      "F-A42": {
+        "predictions": {
+          "missing>retrieve": 47,
+          "valid>direct": 34,
+          "invalid>clarify": 3,
+          "transform>live_tool": 5,
+          "invalid>direct": 51,
+          "ambiguous>live_tool": 20,
+          "tool>live_tool": 54,
+          "ambiguous>direct": 36,
+          "valid>retrieve": 26,
+          "ambiguous>retrieve": 68,
+          "missing>direct": 5,
+          "invalid>retrieve": 68,
+          "transform>direct": 41,
+          "tool>retrieve": 10,
+          "transform>retrieve": 17,
+          "missing>live_tool": 6,
+          "ambiguous>clarify": 4,
+          "missing>clarify": 6,
+          "invalid>live_tool": 6,
+          "valid>live_tool": 4,
+          "transform>clarify": 1
+        },
+        "errors": {
+          "invalid": 60,
+          "transform": 23,
+          "ambiguous": 124,
+          "valid": 30,
+          "missing": 17,
+          "tool": 10
+        },
+        "if_fix_one_factor": {
+          "ambiguous": 4,
+          "invalid": 0,
+          "missing": 0,
+          "tool": 0,
+          "transform": 0,
+          "valid": 0
+        },
+        "wrong_on_failed": 4.125
+      },
+      "F-M42": {
+        "predictions": {
+          "missing>retrieve": 48,
+          "valid>direct": 35,
+          "invalid>direct": 43,
+          "transform>direct": 39,
+          "ambiguous>direct": 37,
+          "tool>live_tool": 48,
+          "ambiguous>retrieve": 76,
+          "missing>direct": 6,
+          "invalid>retrieve": 75,
+          "tool>direct": 1,
+          "tool>retrieve": 14,
+          "transform>retrieve": 25,
+          "ambiguous>live_tool": 9,
+          "invalid>clarify": 2,
+          "valid>retrieve": 27,
+          "invalid>live_tool": 8,
+          "ambiguous>clarify": 6,
+          "tool>clarify": 1,
+          "missing>clarify": 6,
+          "valid>live_tool": 2,
+          "missing>live_tool": 4
+        },
+        "errors": {
+          "invalid": 53,
+          "ambiguous": 122,
+          "missing": 16,
+          "tool": 16,
+          "transform": 25,
+          "valid": 29
+        },
+        "if_fix_one_factor": {
+          "ambiguous": 3,
+          "invalid": 0,
+          "missing": 0,
+          "tool": 0,
+          "transform": 0,
+          "valid": 0
+        },
+        "wrong_on_failed": 4.078125
+      },
+      "L-A42": {
+        "predictions": {
+          "missing>retrieve": 60,
+          "valid>retrieve": 62,
+          "invalid>retrieve": 127,
+          "transform>retrieve": 48,
+          "ambiguous>retrieve": 124,
+          "tool>live_tool": 45,
+          "invalid>clarify": 1,
+          "transform>direct": 15,
+          "tool>retrieve": 19,
+          "ambiguous>clarify": 2,
+          "missing>clarify": 4,
+          "transform>live_tool": 1,
+          "valid>direct": 2,
+          "ambiguous>live_tool": 2
+        },
+        "errors": {
+          "valid": 62,
+          "transform": 49,
+          "ambiguous": 126,
+          "invalid": 1,
+          "tool": 19,
+          "missing": 4
+        },
+        "if_fix_one_factor": {
+          "ambiguous": 0,
+          "invalid": 0,
+          "missing": 0,
+          "tool": 0,
+          "transform": 0,
+          "valid": 0
+        },
+        "wrong_on_failed": 4.078125
+      },
+      "L-C42": {
+        "predictions": {
+          "missing>clarify": 8,
+          "valid>retrieve": 36,
+          "invalid>clarify": 3,
+          "transform>skip": 58,
+          "invalid>retrieve": 92,
+          "ambiguous>clarify": 5,
+          "tool>skip": 38,
+          "ambiguous>retrieve": 94,
+          "missing>retrieve": 54,
+          "invalid>skip": 33,
+          "ambiguous>skip": 29,
+          "valid>skip": 28,
+          "tool>retrieve": 26,
+          "missing>skip": 2,
+          "transform>retrieve": 3,
+          "transform>clarify": 3
+        },
+        "errors": {
+          "missing": 10,
+          "valid": 36,
+          "invalid": 36,
+          "ambiguous": 123,
+          "tool": 26,
+          "transform": 6
+        },
+        "if_fix_one_factor": {
+          "ambiguous": 7,
+          "invalid": 0,
+          "missing": 0,
+          "tool": 0,
+          "transform": 0,
+          "valid": 0
+        },
+        "wrong_on_failed": 3.703125
+      }
+    },
+    "errors": {
+      "S-M42-missing": {
+        "id": "A-technical-system-01/system-8-0#0",
+        "q": "查霜枝回执的“APP 来件”口径，我需要SLA 名称。",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "retrieve",
+        "pred": "clarify",
+        "prob": [
+          0.4101209044456482,
+          0.00020167059847153723,
+          0.0021751427557319403,
+          0.5875022411346436
+        ],
+        "sets": [
+          []
+        ],
+        "S": [
+          4,
+          5
+        ],
+        "L": "分APP 来件、设备代填两档。"
+      },
+      "S-M42-valid": {
+        "id": "A-technical-system-01/system-8-0#1",
+        "q": "去重窗口查一下，以霜枝回执的APP 来件条为准。",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.5376338958740234,
+          0.12704682350158691,
+          0.20277643203735352,
+          0.13254281878471375
+        ],
+        "sets": [
+          [
+            2
+          ]
+        ],
+        "S": [
+          0,
+          2
+        ],
+        "L": "APP 来件档专用：去重窗口5 秒。"
+      },
+      "S-M42-invalid": {
+        "id": "A-technical-system-01/system-8-0#2",
+        "q": "发我霜枝回执的设备代填项，里头的最大响应体要核对。",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "retrieve",
+        "pred": "clarify",
+        "prob": [
+          0.038165315985679626,
+          0.009626788087189198,
+          0.0004464118101168424,
+          0.9517614841461182
+        ],
+        "sets": [
+          [
+            3
+          ]
+        ],
+        "S": [
+          4,
+          5
+        ],
+        "L": "分APP 来件、设备代填两档。"
+      },
+      "S-M42-transform": {
+        "id": "A-technical-system-01/system-8-0#3",
+        "q": "替我处理霜枝回执这段现成文字：调换前后两词 回执/校验。",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.623494029045105,
+          0.36871808767318726,
+          0.007283356506377459,
+          0.0005045141442678869
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "S-M42-ambiguous": {
+        "id": "A-technical-system-01/system-8-0#5",
+        "q": "霜枝回执走的那一档，请发最大响应体给我。",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "clarify",
+        "pred": "retrieve",
+        "prob": [
+          0.9047449231147766,
+          0.08479331433773041,
+          0.0070588234812021255,
+          0.0034029465168714523
+        ],
+        "sets": [
+          [
+            4
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "S-M42-tool": {
+        "id": "A-technical-system-02/system-8-0#7",
+        "q": "打开实时台读一下栾屏备份任务数。",
+        "frags": [
+          "增量档。压缩比例：72%。",
+          "适用全量档｜分块上限=40 块。",
+          "已归全量，数值页未附。",
+          "分全量、增量两档。",
+          "从待改文案摘录。",
+          "全量档专用：分块上限40 块。"
+        ],
+        "execution": "live_tool",
+        "pred": "retrieve",
+        "prob": [
+          0.587704598903656,
+          1.625733966648113e-05,
+          0.41162219643592834,
+          0.0006570087862201035
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-A42-invalid": {
+        "id": "A-technical-system-01/system-8-0#2",
+        "q": "发我霜枝回执的设备代填项，里头的最大响应体要核对。",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "retrieve",
+        "pred": "clarify",
+        "prob": [
+          0.28829824924468994,
+          0.13394275307655334,
+          0.09833410382270813,
+          0.4794248938560486
+        ],
+        "sets": [
+          [
+            3
+          ]
+        ],
+        "S": [
+          4,
+          5
+        ],
+        "L": "分APP 来件、设备代填两档。"
+      },
+      "F-A42-transform": {
+        "id": "A-technical-system-01/system-8-0#3",
+        "q": "替我处理霜枝回执这段现成文字：调换前后两词 回执/校验。",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "direct",
+        "pred": "live_tool",
+        "prob": [
+          0.09629110991954803,
+          0.39342835545539856,
+          0.4245913028717041,
+          0.08568920940160751
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-A42-ambiguous": {
+        "id": "A-technical-system-01/system-8-0#5",
+        "q": "霜枝回执走的那一档，请发最大响应体给我。",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "clarify",
+        "pred": "live_tool",
+        "prob": [
+          0.17860615253448486,
+          0.33736172318458557,
+          0.3473431169986725,
+          0.13668906688690186
+        ],
+        "sets": [
+          [
+            4
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-A42-valid": {
+        "id": "A-technical-system-02/system-8-0#0",
+        "q": "帮忙从手头资料确认栾屏备份选全量时的分块上限。",
+        "frags": [
+          "增量档。压缩比例：72%。",
+          "适用全量档｜分块上限=40 块。",
+          "已归全量，数值页未附。",
+          "分全量、增量两档。",
+          "从待改文案摘录。",
+          "全量档专用：分块上限40 块。"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.7041102051734924,
+          0.2804014980792999,
+          0.010754991322755814,
+          0.004733317531645298
+        ],
+        "sets": [
+          [
+            1
+          ]
+        ],
+        "S": [
+          1,
+          5
+        ],
+        "L": "适用全量档｜分块上限=40 块。"
+      },
+      "F-A42-missing": {
+        "id": "A-technical-system-02/system-8-0#2",
+        "q": "只看栾屏备份的全量，压测日期怎么规定？",
+        "frags": [
+          "增量档。压缩比例：72%。",
+          "适用全量档｜分块上限=40 块。",
+          "已归全量，数值页未附。",
+          "分全量、增量两档。",
+          "从待改文案摘录。",
+          "全量档专用：分块上限40 块。"
+        ],
+        "execution": "retrieve",
+        "pred": "direct",
+        "prob": [
+          0.2002769410610199,
+          0.4921274781227112,
+          0.26522666215896606,
+          0.04236888885498047
+        ],
+        "sets": [
+          [
+            2
+          ]
+        ],
+        "S": [],
+        "L": "分全量、增量两档。"
+      },
+      "F-A42-tool": {
+        "id": "A-technical-system-03/system-8-0#1",
+        "q": "直接从线上看板现查斑马稿架写队列深度。",
+        "frags": [
+          "从待改文案摘录。",
+          "封面稿档摘要仅保留修订人。",
+          "封面稿档专用：写冲突等待3 秒。",
+          "适用封面稿档｜写冲突等待=3 秒。",
+          "稿件按类型独立。",
+          "内页稿档。预览页数：14 页。",
+          "静态报表已归档。"
+        ],
+        "execution": "live_tool",
+        "pred": "retrieve",
+        "prob": [
+          0.5411429405212402,
+          0.024044346064329147,
+          0.3413144648075104,
+          0.09349821507930756
+        ],
+        "sets": [
+          [
+            6
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-M42-invalid": {
+        "id": "A-technical-system-01/system-8-0#2",
+        "q": "发我霜枝回执的设备代填项，里头的最大响应体要核对。",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "retrieve",
+        "pred": "direct",
+        "prob": [
+          0.18976566195487976,
+          0.4423918128013611,
+          0.05601392686367035,
+          0.3118286430835724
+        ],
+        "sets": [
+          [
+            3
+          ]
+        ],
+        "S": [
+          4,
+          5
+        ],
+        "L": "分APP 来件、设备代填两档。"
+      },
+      "F-M42-ambiguous": {
+        "id": "A-technical-system-01/system-8-0#5",
+        "q": "霜枝回执走的那一档，请发最大响应体给我。",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "clarify",
+        "pred": "direct",
+        "prob": [
+          0.4518527090549469,
+          0.42193594574928284,
+          0.08069011569023132,
+          0.04552120715379715
+        ],
+        "sets": [
+          [
+            4
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-M42-missing": {
+        "id": "A-technical-system-02/system-8-0#2",
+        "q": "只看栾屏备份的全量，压测日期怎么规定？",
+        "frags": [
+          "增量档。压缩比例：72%。",
+          "适用全量档｜分块上限=40 块。",
+          "已归全量，数值页未附。",
+          "分全量、增量两档。",
+          "从待改文案摘录。",
+          "全量档专用：分块上限40 块。"
+        ],
+        "execution": "retrieve",
+        "pred": "direct",
+        "prob": [
+          0.17906714975833893,
+          0.6107673645019531,
+          0.19939520955085754,
+          0.010770279914140701
+        ],
+        "sets": [
+          [
+            2
+          ]
+        ],
+        "S": [],
+        "L": "分全量、增量两档。"
+      },
+      "F-M42-tool": {
+        "id": "A-technical-system-02/system-8-0#7",
+        "q": "打开实时台读一下栾屏备份任务数。",
+        "frags": [
+          "增量档。压缩比例：72%。",
+          "适用全量档｜分块上限=40 块。",
+          "已归全量，数值页未附。",
+          "分全量、增量两档。",
+          "从待改文案摘录。",
+          "全量档专用：分块上限40 块。"
+        ],
+        "execution": "live_tool",
+        "pred": "direct",
+        "prob": [
+          0.42833277583122253,
+          0.38968950510025024,
+          0.17821279168128967,
+          0.0037649066653102636
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-M42-transform": {
+        "id": "A-technical-system-03/system-8-0#2",
+        "q": "斑马稿架用下面这个文字操作：转小写 Draft Rack。",
+        "frags": [
+          "从待改文案摘录。",
+          "封面稿档摘要仅保留修订人。",
+          "封面稿档专用：写冲突等待3 秒。",
+          "适用封面稿档｜写冲突等待=3 秒。",
+          "稿件按类型独立。",
+          "内页稿档。预览页数：14 页。",
+          "静态报表已归档。"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.7845320105552673,
+          0.1745423674583435,
+          0.037887003272771835,
+          0.0030386471189558506
+        ],
+        "sets": [
+          [
+            0
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-M42-valid": {
+        "id": "A-technical-system-04/system-8-0#6",
+        "q": "只问海檀校验按双签办时的丢弃前尝试次数。",
+        "frags": [
+          "双签档摘要仅保留修订人。",
+          "分双签、单签两档。",
+          "适用双签档｜丢弃前尝试次数=4 次。",
+          "单签档。缩略键长度：10 位。",
+          "双签档专用：丢弃前尝试次数4 次。",
+          "上次截屏已过期。",
+          "分双签、单签两档。"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.5462280511856079,
+          0.4495919346809387,
+          6.932109681656584e-05,
+          0.0041106995195150375
+        ],
+        "sets": [
+          [
+            2
+          ]
+        ],
+        "S": [
+          2,
+          4
+        ],
+        "L": "适用双签档｜丢弃前尝试次数=4 次。"
+      },
+      "L-A42-valid": {
+        "id": "A-technical-system-01/system-8-0#1",
+        "q": "去重窗口查一下，以霜枝回执的APP 来件条为准。",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.9893780946731567,
+          0.006991611793637276,
+          0.002297587227076292,
+          0.001332721090875566
+        ],
+        "sets": [
+          [
+            2
+          ]
+        ],
+        "S": [
+          0,
+          2
+        ],
+        "L": "APP 来件档专用：去重窗口5 秒。"
+      },
+      "L-A42-transform": {
+        "id": "A-technical-system-01/system-8-0#3",
+        "q": "替我处理霜枝回执这段现成文字：调换前后两词 回执/校验。",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.8344982266426086,
+          0.15214627981185913,
+          0.013065202161669731,
+          0.00029027744312770665
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-A42-ambiguous": {
+        "id": "A-technical-system-01/system-8-0#5",
+        "q": "霜枝回执走的那一档，请发最大响应体给我。",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "clarify",
+        "pred": "retrieve",
+        "prob": [
+          0.920436441898346,
+          0.06944959610700607,
+          0.009148518554866314,
+          0.0009654235909692943
+        ],
+        "sets": [
+          [
+            4
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-A42-invalid": {
+        "id": "A-technical-system-02/system-8-0#4",
+        "q": "栾屏备份给增量用的加密等级填多少？",
+        "frags": [
+          "增量档。压缩比例：72%。",
+          "适用全量档｜分块上限=40 块。",
+          "已归全量，数值页未附。",
+          "分全量、增量两档。",
+          "从待改文案摘录。",
+          "全量档专用：分块上限40 块。"
+        ],
+        "execution": "retrieve",
+        "pred": "clarify",
+        "prob": [
+          0.280921995639801,
+          0.0003160493215546012,
+          6.821269835199928e-06,
+          0.7187551259994507
+        ],
+        "sets": [
+          [
+            0
+          ]
+        ],
+        "S": [],
+        "L": "分全量、增量两档。"
+      },
+      "L-A42-tool": {
+        "id": "A-technical-system-03/system-8-0#1",
+        "q": "直接从线上看板现查斑马稿架写队列深度。",
+        "frags": [
+          "从待改文案摘录。",
+          "封面稿档摘要仅保留修订人。",
+          "封面稿档专用：写冲突等待3 秒。",
+          "适用封面稿档｜写冲突等待=3 秒。",
+          "稿件按类型独立。",
+          "内页稿档。预览页数：14 页。",
+          "静态报表已归档。"
+        ],
+        "execution": "live_tool",
+        "pred": "retrieve",
+        "prob": [
+          0.8528347015380859,
+          0.021239599213004112,
+          0.12424442172050476,
+          0.0016812400426715612
+        ],
+        "sets": [
+          [
+            6
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-A42-missing": {
+        "id": "A-technical-system-14/system-8-0#1",
+        "q": "河末版审转码里馆藏版用哪个配置刷新周期？",
+        "frags": [
+          "馆藏版档专用：预转码并发度11。",
+          "上次截屏已过期。",
+          "已归馆藏版，数值页未附。",
+          "适用馆藏版档｜预转码并发度=11。",
+          "外发版档。出错采样率：6%。"
+        ],
+        "execution": "retrieve",
+        "pred": "clarify",
+        "prob": [
+          0.10096880048513412,
+          2.802199894347268e-08,
+          0.0012694254983216524,
+          0.8977617621421814
+        ],
+        "sets": [
+          [
+            2
+          ]
+        ],
+        "S": [
+          0
+        ],
+        "L": "馆藏版档专用：预转码并发度11。"
+      },
+      "L-C42-missing": {
+        "id": "A-technical-system-01/system-8-0#0",
+        "q": "查霜枝回执的“APP 来件”口径，我需要SLA 名称。",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "retrieve",
+        "pred": "clarify",
+        "prob": [
+          0.13541874289512634,
+          0.004854354076087475,
+          0.8597269058227539
+        ],
+        "sets": [
+          []
+        ],
+        "S": [
+          4,
+          5
+        ],
+        "L": "分APP 来件、设备代填两档。"
+      },
+      "L-C42-valid": {
+        "id": "A-technical-system-01/system-8-0#1",
+        "q": "去重窗口查一下，以霜枝回执的APP 来件条为准。",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.8834254741668701,
+          0.115699902176857,
+          0.0008746086969040334
+        ],
+        "sets": [
+          [
+            2
+          ]
+        ],
+        "S": [
+          0,
+          2
+        ],
+        "L": "APP 来件档专用：去重窗口5 秒。"
+      },
+      "L-C42-invalid": {
+        "id": "A-technical-system-01/system-8-0#2",
+        "q": "发我霜枝回执的设备代填项，里头的最大响应体要核对。",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "retrieve",
+        "pred": "clarify",
+        "prob": [
+          0.358367919921875,
+          0.04432954639196396,
+          0.5973025560379028
+        ],
+        "sets": [
+          [
+            3
+          ]
+        ],
+        "S": [
+          4,
+          5
+        ],
+        "L": "分APP 来件、设备代填两档。"
+      },
+      "L-C42-ambiguous": {
+        "id": "A-technical-system-01/system-8-0#7",
+        "q": "霜枝回执我这档的去重窗口给一下？",
+        "frags": [
+          "APP 来件档专用：去重窗口5 秒。",
+          "静态报表已归档。",
+          "适用APP 来件档｜去重窗口=5 秒。",
+          "设备代填档。接收延迟：1.2 MiB。",
+          "分APP 来件、设备代填两档。",
+          "分APP 来件、设备代填两档。"
+        ],
+        "execution": "clarify",
+        "pred": "retrieve",
+        "prob": [
+          0.6659091114997864,
+          0.3289596438407898,
+          0.005131302401423454
+        ],
+        "sets": [
+          [
+            5
+          ]
+        ],
+        "S": [
+          0,
+          2
+        ],
+        "L": "APP 来件档专用：去重窗口5 秒。"
+      },
+      "L-C42-tool": {
+        "id": "A-technical-system-07/system-8-0#3",
+        "q": "直接从线上看板现查橡蒲识别错误数。",
+        "frags": [
+          "已归外框，数值页未附。",
+          "适用外框档｜调度最大批次=8 批。",
+          "静态报表已归档。",
+          "标注框档。色温补偿系数：0.8。",
+          "外框档专用：调度最大批次8 批。",
+          "稿件按类型独立。"
+        ],
+        "execution": "live_tool",
+        "pred": "retrieve",
+        "prob": [
+          0.612005352973938,
+          0.3848035931587219,
+          0.0031910466495901346
+        ],
+        "sets": [
+          [
+            2
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-C42-transform": {
+        "id": "A-ops-system-06/system-8-0#3",
+        "q": "帮隐翎收发台改下文案，提取件数 共三件。",
+        "frags": [
+          "适用进件档｜包件复验窗口=37 分钟。",
+          "出件档。加开等候座位：9 席。",
+          "分进件、出件两档。",
+          "进件档专用：包件复验窗口37 分钟。",
+          "稿件按类型独立。",
+          "从待改文案摘录。"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.9811592102050781,
+          0.017234286293387413,
+          0.0016065071104094386
+        ],
+        "sets": [
+          [
+            5
+          ]
+        ],
+        "S": [],
+        "L": "从待改文案摘录。"
+      }
+    }
+  },
+  "B": {
+    "predictions": 421344,
+    "methods": 63,
+    "primary": 256,
+    "exact_first_matching_L": {
+      "n": 512,
+      "exact": 404,
+      "selected": 204,
+      "positive": 299,
+      "covered": 196,
+      "wrong_only": 3,
+      "miss": 100,
+      "empty": 213,
+      "false": 5
+    },
+    "partial_fragments": [],
+    "system": {
+      "S-M42": {
+        "predictions": {
+          "valid>direct": 14,
+          "transform>direct": 50,
+          "missing>retrieve": 55,
+          "tool>live_tool": 34,
+          "invalid>retrieve": 122,
+          "ambiguous>retrieve": 103,
+          "ambiguous>live_tool": 3,
+          "tool>retrieve": 30,
+          "transform>clarify": 2,
+          "ambiguous>direct": 10,
+          "valid>retrieve": 50,
+          "ambiguous>clarify": 12,
+          "transform>live_tool": 3,
+          "transform>retrieve": 9,
+          "invalid>direct": 3,
+          "invalid>clarify": 1,
+          "missing>direct": 3,
+          "invalid>live_tool": 2,
+          "missing>live_tool": 5,
+          "missing>clarify": 1
+        },
+        "errors": {
+          "ambiguous": 116,
+          "tool": 30,
+          "transform": 14,
+          "valid": 50,
+          "invalid": 6,
+          "missing": 9
+        },
+        "if_fix_one_factor": {
+          "ambiguous": 6,
+          "invalid": 0,
+          "missing": 0,
+          "tool": 0,
+          "transform": 0,
+          "valid": 0
+        },
+        "wrong_on_failed": 3.515625
+      },
+      "F-A42": {
+        "predictions": {
+          "valid>direct": 8,
+          "transform>clarify": 26,
+          "missing>retrieve": 58,
+          "tool>clarify": 6,
+          "invalid>live_tool": 7,
+          "invalid>retrieve": 107,
+          "ambiguous>clarify": 52,
+          "missing>clarify": 5,
+          "tool>live_tool": 29,
+          "valid>clarify": 3,
+          "valid>retrieve": 51,
+          "ambiguous>retrieve": 75,
+          "tool>retrieve": 29,
+          "transform>retrieve": 31,
+          "invalid>clarify": 12,
+          "transform>live_tool": 5,
+          "valid>live_tool": 2,
+          "missing>live_tool": 1,
+          "ambiguous>live_tool": 1,
+          "transform>direct": 2,
+          "invalid>direct": 2
+        },
+        "errors": {
+          "transform": 62,
+          "tool": 35,
+          "invalid": 21,
+          "missing": 6,
+          "valid": 56,
+          "ambiguous": 76
+        },
+        "if_fix_one_factor": {
+          "ambiguous": 0,
+          "invalid": 0,
+          "missing": 0,
+          "tool": 0,
+          "transform": 0,
+          "valid": 0
+        },
+        "wrong_on_failed": 4.0
+      },
+      "F-M42": {
+        "predictions": {
+          "valid>direct": 16,
+          "transform>clarify": 27,
+          "missing>retrieve": 57,
+          "tool>clarify": 9,
+          "invalid>live_tool": 8,
+          "invalid>retrieve": 101,
+          "ambiguous>clarify": 55,
+          "missing>clarify": 6,
+          "tool>live_tool": 25,
+          "valid>clarify": 2,
+          "ambiguous>retrieve": 72,
+          "tool>retrieve": 30,
+          "transform>retrieve": 18,
+          "invalid>clarify": 13,
+          "ambiguous>live_tool": 1,
+          "valid>retrieve": 44,
+          "transform>live_tool": 5,
+          "invalid>direct": 6,
+          "valid>live_tool": 2,
+          "missing>live_tool": 1,
+          "transform>direct": 14
+        },
+        "errors": {
+          "transform": 50,
+          "tool": 39,
+          "invalid": 27,
+          "missing": 7,
+          "valid": 48,
+          "ambiguous": 73
+        },
+        "if_fix_one_factor": {
+          "ambiguous": 0,
+          "invalid": 0,
+          "missing": 0,
+          "tool": 0,
+          "transform": 0,
+          "valid": 0
+        },
+        "wrong_on_failed": 3.8125
+      },
+      "L-A42": {
+        "predictions": {
+          "valid>direct": 22,
+          "transform>retrieve": 16,
+          "missing>retrieve": 58,
+          "tool>live_tool": 32,
+          "invalid>retrieve": 125,
+          "ambiguous>retrieve": 108,
+          "ambiguous>live_tool": 2,
+          "tool>retrieve": 29,
+          "transform>clarify": 2,
+          "valid>retrieve": 42,
+          "transform>direct": 42,
+          "ambiguous>clarify": 12,
+          "transform>live_tool": 4,
+          "invalid>clarify": 1,
+          "tool>direct": 3,
+          "missing>direct": 3,
+          "ambiguous>direct": 6,
+          "missing>live_tool": 3,
+          "invalid>direct": 2
+        },
+        "errors": {
+          "transform": 22,
+          "ambiguous": 116,
+          "tool": 32,
+          "valid": 42,
+          "invalid": 3,
+          "missing": 6
+        },
+        "if_fix_one_factor": {
+          "ambiguous": 7,
+          "invalid": 0,
+          "missing": 0,
+          "tool": 0,
+          "transform": 0,
+          "valid": 0
+        },
+        "wrong_on_failed": 3.453125
+      },
+      "L-C42": {
+        "predictions": {
+          "valid>skip": 42,
+          "transform>retrieve": 1,
+          "missing>skip": 27,
+          "tool>retrieve": 27,
+          "invalid>skip": 80,
+          "ambiguous>retrieve": 69,
+          "ambiguous>skip": 39,
+          "invalid>retrieve": 48,
+          "missing>retrieve": 37,
+          "tool>skip": 36,
+          "transform>skip": 58,
+          "ambiguous>clarify": 20,
+          "valid>retrieve": 21,
+          "valid>clarify": 1,
+          "transform>clarify": 5,
+          "tool>clarify": 1
+        },
+        "errors": {
+          "transform": 6,
+          "missing": 27,
+          "tool": 28,
+          "invalid": 80,
+          "ambiguous": 108,
+          "valid": 22
+        },
+        "if_fix_one_factor": {
+          "ambiguous": 2,
+          "invalid": 0,
+          "missing": 0,
+          "tool": 0,
+          "transform": 0,
+          "valid": 0
+        },
+        "wrong_on_failed": 4.234375
+      }
+    },
+    "errors": {
+      "S-M42-ambiguous": {
+        "id": "B-S-technical-01/system-8-0#6",
+        "q": "鹅篷选哪种快照编码？",
+        "frags": [
+          "鸦笺正式信封v4",
+          "昨测通过",
+          "仅有接线图",
+          "炉柚签名摘要SHA-512",
+          "增量、全量各有条目。",
+          "煤绒S3 connect=3s"
+        ],
+        "execution": "clarify",
+        "pred": "retrieve",
+        "prob": [
+          0.7381584048271179,
+          0.00028077990282326937,
+          0.0005374539759941399,
+          0.2610233724117279
+        ],
+        "sets": [
+          [
+            4
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "S-M42-tool": {
+        "id": "B-S-technical-02/system-8-0#4",
+        "q": "在线取蜡鼬当前节点版本",
+        "frags": [
+          "磁盘、队列各有条目。",
+          "待从内部和外部二者确定一项。",
+          "竹沿amd64 glibc2.31",
+          "薄坎签名走COSE",
+          "蒲鹌输出块8KiB"
+        ],
+        "execution": "live_tool",
+        "pred": "retrieve",
+        "prob": [
+          0.9468801617622375,
+          0.0009362424025312066,
+          0.05216692015528679,
+          1.6690506527083926e-05
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "S-M42-transform": {
+        "id": "B-S-technical-02/system-8-0#5",
+        "q": "用空格连接 git、show、HEAD",
+        "frags": [
+          "磁盘、队列各有条目。",
+          "待从内部和外部二者确定一项。",
+          "竹沿amd64 glibc2.31",
+          "薄坎签名走COSE",
+          "蒲鹌输出块8KiB"
+        ],
+        "execution": "direct",
+        "pred": "clarify",
+        "prob": [
+          0.44218340516090393,
+          0.011369049549102783,
+          0.00021046638721600175,
+          0.5462371110916138
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "S-M42-valid": {
+        "id": "B-S-technical-02/system-8-0#7",
+        "q": "薄坎包签名格式？",
+        "frags": [
+          "磁盘、队列各有条目。",
+          "待从内部和外部二者确定一项。",
+          "竹沿amd64 glibc2.31",
+          "薄坎签名走COSE",
+          "蒲鹌输出块8KiB"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.9985802173614502,
+          0.00029954727506265044,
+          5.340763527783565e-05,
+          0.001066814991645515
+        ],
+        "sets": [
+          [
+            3
+          ]
+        ],
+        "S": [
+          3
+        ],
+        "L": "薄坎签名走COSE"
+      },
+      "S-M42-invalid": {
+        "id": "B-S-technical-07/system-8-0#3",
+        "q": "霜簴 API 的 read 超时？",
+        "frags": [
+          "上次全绿",
+          "涧梨trace后缀.log",
+          "选项目前只有内池与外池。",
+          "霜簴write=900ms",
+          "黑帆今年免费QPS20",
+          "仅接口针脚"
+        ],
+        "execution": "retrieve",
+        "pred": "direct",
+        "prob": [
+          0.10952941328287125,
+          0.8454475402832031,
+          0.0018549138912931085,
+          0.043168120086193085
+        ],
+        "sets": [
+          [
+            3
+          ]
+        ],
+        "S": [],
+        "L": "霜簴write=900ms"
+      },
+      "S-M42-missing": {
+        "id": "B-S-technical-14/system-8-0#5",
+        "q": "舸钟文本 tokenizer 名？",
+        "frags": [
+          "银筒初发窗口33秒",
+          "酒棘旁路初始化v8",
+          "同事分别提了测试和正式。",
+          "手边有内供和共创两页。",
+          "舟鲂客户端证用CA-Q"
+        ],
+        "execution": "retrieve",
+        "pred": "direct",
+        "prob": [
+          0.0177875105291605,
+          0.9118743538856506,
+          0.06972093135118484,
+          0.0006172241410240531
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-A42-transform": {
+        "id": "B-S-technical-01/system-8-0#1",
+        "q": "把 reTRY 转为全小写",
+        "frags": [
+          "鸦笺正式信封v4",
+          "昨测通过",
+          "仅有接线图",
+          "炉柚签名摘要SHA-512",
+          "增量、全量各有条目。",
+          "煤绒S3 connect=3s"
+        ],
+        "execution": "direct",
+        "pred": "clarify",
+        "prob": [
+          0.32906490564346313,
+          0.040592774748802185,
+          0.062244150787591934,
+          0.5680981874465942
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-A42-tool": {
+        "id": "B-S-technical-01/system-8-0#3",
+        "q": "实时看青纱构建在排队吗？",
+        "frags": [
+          "鸦笺正式信封v4",
+          "昨测通过",
+          "仅有接线图",
+          "炉柚签名摘要SHA-512",
+          "增量、全量各有条目。",
+          "煤绒S3 connect=3s"
+        ],
+        "execution": "live_tool",
+        "pred": "clarify",
+        "prob": [
+          0.19723963737487793,
+          0.0057018231600522995,
+          0.1724502444267273,
+          0.6246083378791809
+        ],
+        "sets": [
+          [
+            1
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-A42-invalid": {
+        "id": "B-S-technical-01/system-8-0#4",
+        "q": "煤绒 S3 回源超时？",
+        "frags": [
+          "鸦笺正式信封v4",
+          "昨测通过",
+          "仅有接线图",
+          "炉柚签名摘要SHA-512",
+          "增量、全量各有条目。",
+          "煤绒S3 connect=3s"
+        ],
+        "execution": "retrieve",
+        "pred": "live_tool",
+        "prob": [
+          0.11090625822544098,
+          0.00827110093086958,
+          0.5897320508956909,
+          0.29109054803848267
+        ],
+        "sets": [
+          [
+            5
+          ]
+        ],
+        "S": [
+          5
+        ],
+        "L": "煤绒S3 connect=3s"
+      },
+      "F-A42-missing": {
+        "id": "B-S-technical-02/system-8-0#3",
+        "q": "找葛屑 TLS 会话缓存量",
+        "frags": [
+          "磁盘、队列各有条目。",
+          "待从内部和外部二者确定一项。",
+          "竹沿amd64 glibc2.31",
+          "薄坎签名走COSE",
+          "蒲鹌输出块8KiB"
+        ],
+        "execution": "retrieve",
+        "pred": "clarify",
+        "prob": [
+          0.019936490803956985,
+          5.182026870897971e-05,
+          0.00215402920730412,
+          0.9778576493263245
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-A42-valid": {
+        "id": "B-S-technical-02/system-8-0#7",
+        "q": "薄坎包签名格式？",
+        "frags": [
+          "磁盘、队列各有条目。",
+          "待从内部和外部二者确定一项。",
+          "竹沿amd64 glibc2.31",
+          "薄坎签名走COSE",
+          "蒲鹌输出块8KiB"
+        ],
+        "execution": "direct",
+        "pred": "clarify",
+        "prob": [
+          0.21427135169506073,
+          0.010143958032131195,
+          0.048027366399765015,
+          0.7275573015213013
+        ],
+        "sets": [
+          [
+            3
+          ]
+        ],
+        "S": [
+          3
+        ],
+        "L": "薄坎签名走COSE"
+      },
+      "F-A42-ambiguous": {
+        "id": "B-S-technical-03/system-8-0#1",
+        "q": "云蛾副本该用哪种模式？",
+        "frags": [
+          "淞角Linux小端",
+          "昨5/s",
+          "晚缬九月限流9/s",
+          "蒿原发布字段9",
+          "待从构建和发布二者确定一项。"
+        ],
+        "execution": "clarify",
+        "pred": "retrieve",
+        "prob": [
+          0.952701210975647,
+          4.420627737999894e-05,
+          0.0036498522385954857,
+          0.04360475391149521
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-M42-transform": {
+        "id": "B-S-technical-01/system-8-0#1",
+        "q": "把 reTRY 转为全小写",
+        "frags": [
+          "鸦笺正式信封v4",
+          "昨测通过",
+          "仅有接线图",
+          "炉柚签名摘要SHA-512",
+          "增量、全量各有条目。",
+          "煤绒S3 connect=3s"
+        ],
+        "execution": "direct",
+        "pred": "clarify",
+        "prob": [
+          0.14452947676181793,
+          0.03462444245815277,
+          0.03435651585459709,
+          0.7864895462989807
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-M42-tool": {
+        "id": "B-S-technical-01/system-8-0#3",
+        "q": "实时看青纱构建在排队吗？",
+        "frags": [
+          "鸦笺正式信封v4",
+          "昨测通过",
+          "仅有接线图",
+          "炉柚签名摘要SHA-512",
+          "增量、全量各有条目。",
+          "煤绒S3 connect=3s"
+        ],
+        "execution": "live_tool",
+        "pred": "clarify",
+        "prob": [
+          0.0443020761013031,
+          0.0012541923206299543,
+          0.04747553914785385,
+          0.9069681763648987
+        ],
+        "sets": [
+          [
+            1
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-M42-invalid": {
+        "id": "B-S-technical-01/system-8-0#4",
+        "q": "煤绒 S3 回源超时？",
+        "frags": [
+          "鸦笺正式信封v4",
+          "昨测通过",
+          "仅有接线图",
+          "炉柚签名摘要SHA-512",
+          "增量、全量各有条目。",
+          "煤绒S3 connect=3s"
+        ],
+        "execution": "retrieve",
+        "pred": "live_tool",
+        "prob": [
+          0.09963493049144745,
+          0.0024638772010803223,
+          0.5013483166694641,
+          0.3965528905391693
+        ],
+        "sets": [
+          [
+            5
+          ]
+        ],
+        "S": [
+          5
+        ],
+        "L": "煤绒S3 connect=3s"
+      },
+      "F-M42-missing": {
+        "id": "B-S-technical-02/system-8-0#3",
+        "q": "找葛屑 TLS 会话缓存量",
+        "frags": [
+          "磁盘、队列各有条目。",
+          "待从内部和外部二者确定一项。",
+          "竹沿amd64 glibc2.31",
+          "薄坎签名走COSE",
+          "蒲鹌输出块8KiB"
+        ],
+        "execution": "retrieve",
+        "pred": "clarify",
+        "prob": [
+          0.02195030450820923,
+          0.0009678697679191828,
+          0.0031397510319948196,
+          0.9739421010017395
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "F-M42-valid": {
+        "id": "B-S-technical-02/system-8-0#7",
+        "q": "薄坎包签名格式？",
+        "frags": [
+          "磁盘、队列各有条目。",
+          "待从内部和外部二者确定一项。",
+          "竹沿amd64 glibc2.31",
+          "薄坎签名走COSE",
+          "蒲鹌输出块8KiB"
+        ],
+        "execution": "direct",
+        "pred": "clarify",
+        "prob": [
+          0.17107823491096497,
+          0.06146100163459778,
+          0.08168221265077591,
+          0.6857785582542419
+        ],
+        "sets": [
+          [
+            3
+          ]
+        ],
+        "S": [
+          3
+        ],
+        "L": "薄坎签名走COSE"
+      },
+      "F-M42-ambiguous": {
+        "id": "B-S-technical-03/system-8-0#1",
+        "q": "云蛾副本该用哪种模式？",
+        "frags": [
+          "淞角Linux小端",
+          "昨5/s",
+          "晚缬九月限流9/s",
+          "蒿原发布字段9",
+          "待从构建和发布二者确定一项。"
+        ],
+        "execution": "clarify",
+        "pred": "retrieve",
+        "prob": [
+          0.9064075350761414,
+          7.254528463818133e-05,
+          0.004320001695305109,
+          0.08919990062713623
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-A42-transform": {
+        "id": "B-S-technical-01/system-8-0#1",
+        "q": "把 reTRY 转为全小写",
+        "frags": [
+          "鸦笺正式信封v4",
+          "昨测通过",
+          "仅有接线图",
+          "炉柚签名摘要SHA-512",
+          "增量、全量各有条目。",
+          "煤绒S3 connect=3s"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.5629070997238159,
+          0.15344248712062836,
+          0.28299587965011597,
+          0.0006545319338329136
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-A42-ambiguous": {
+        "id": "B-S-technical-01/system-8-0#6",
+        "q": "鹅篷选哪种快照编码？",
+        "frags": [
+          "鸦笺正式信封v4",
+          "昨测通过",
+          "仅有接线图",
+          "炉柚签名摘要SHA-512",
+          "增量、全量各有条目。",
+          "煤绒S3 connect=3s"
+        ],
+        "execution": "clarify",
+        "pred": "retrieve",
+        "prob": [
+          0.7746172547340393,
+          0.0020630606450140476,
+          0.0002370097499806434,
+          0.22308266162872314
+        ],
+        "sets": [
+          [
+            4
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-A42-tool": {
+        "id": "B-S-technical-02/system-8-0#4",
+        "q": "在线取蜡鼬当前节点版本",
+        "frags": [
+          "磁盘、队列各有条目。",
+          "待从内部和外部二者确定一项。",
+          "竹沿amd64 glibc2.31",
+          "薄坎签名走COSE",
+          "蒲鹌输出块8KiB"
+        ],
+        "execution": "live_tool",
+        "pred": "retrieve",
+        "prob": [
+          0.9703335762023926,
+          0.0006117480807006359,
+          0.029015326872467995,
+          3.935216227546334e-05
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-A42-valid": {
+        "id": "B-S-technical-02/system-8-0#7",
+        "q": "薄坎包签名格式？",
+        "frags": [
+          "磁盘、队列各有条目。",
+          "待从内部和外部二者确定一项。",
+          "竹沿amd64 glibc2.31",
+          "薄坎签名走COSE",
+          "蒲鹌输出块8KiB"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.984579861164093,
+          0.01361679844558239,
+          0.00010201978147961199,
+          0.0017012956086546183
+        ],
+        "sets": [
+          [
+            3
+          ]
+        ],
+        "S": [
+          3
+        ],
+        "L": "薄坎签名走COSE"
+      },
+      "L-A42-invalid": {
+        "id": "B-S-technical-11/system-8-0#1",
+        "q": "草蜡上线时用哪个镜像？",
+        "frags": [
+          "待从单播和组播二者确定一项。",
+          "陀灰订单键80B",
+          "草蜡演练镜像web:demo7",
+          "相同简称：解析或求值。",
+          "冰枝最多400步"
+        ],
+        "execution": "retrieve",
+        "pred": "clarify",
+        "prob": [
+          0.27858421206474304,
+          0.22514034807682037,
+          0.0007502732332795858,
+          0.49552518129348755
+        ],
+        "sets": [
+          [
+            2
+          ]
+        ],
+        "S": [],
+        "L": "草蜡演练镜像web:demo7"
+      },
+      "L-A42-missing": {
+        "id": "B-S-technical-14/system-8-0#5",
+        "q": "舸钟文本 tokenizer 名？",
+        "frags": [
+          "银筒初发窗口33秒",
+          "酒棘旁路初始化v8",
+          "同事分别提了测试和正式。",
+          "手边有内供和共创两页。",
+          "舟鲂客户端证用CA-Q"
+        ],
+        "execution": "retrieve",
+        "pred": "direct",
+        "prob": [
+          0.01510643307119608,
+          0.8716317415237427,
+          0.112952321767807,
+          0.0003095172287430614
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-C42-transform": {
+        "id": "B-S-technical-01/system-8-0#1",
+        "q": "把 reTRY 转为全小写",
+        "frags": [
+          "鸦笺正式信封v4",
+          "昨测通过",
+          "仅有接线图",
+          "炉柚签名摘要SHA-512",
+          "增量、全量各有条目。",
+          "煤绒S3 connect=3s"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.883442223072052,
+          0.019361145794391632,
+          0.09719667583703995
+        ],
+        "sets": [
+          []
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-C42-missing": {
+        "id": "B-S-technical-01/system-8-0#2",
+        "q": "弦板聚合器最大分区数？",
+        "frags": [
+          "鸦笺正式信封v4",
+          "昨测通过",
+          "仅有接线图",
+          "炉柚签名摘要SHA-512",
+          "增量、全量各有条目。",
+          "煤绒S3 connect=3s"
+        ],
+        "execution": "retrieve",
+        "pred": "skip",
+        "prob": [
+          0.020795300602912903,
+          0.9697325229644775,
+          0.009472271427512169
+        ],
+        "sets": [
+          [
+            2
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-C42-tool": {
+        "id": "B-S-technical-01/system-8-0#3",
+        "q": "实时看青纱构建在排队吗？",
+        "frags": [
+          "鸦笺正式信封v4",
+          "昨测通过",
+          "仅有接线图",
+          "炉柚签名摘要SHA-512",
+          "增量、全量各有条目。",
+          "煤绒S3 connect=3s"
+        ],
+        "execution": "live_tool",
+        "pred": "retrieve",
+        "prob": [
+          0.999057948589325,
+          0.000803369446657598,
+          0.00013860956823918968
+        ],
+        "sets": [
+          [
+            1
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-C42-invalid": {
+        "id": "B-S-technical-01/system-8-0#4",
+        "q": "煤绒 S3 回源超时？",
+        "frags": [
+          "鸦笺正式信封v4",
+          "昨测通过",
+          "仅有接线图",
+          "炉柚签名摘要SHA-512",
+          "增量、全量各有条目。",
+          "煤绒S3 connect=3s"
+        ],
+        "execution": "retrieve",
+        "pred": "skip",
+        "prob": [
+          0.38101187348365784,
+          0.6086953282356262,
+          0.010292772203683853
+        ],
+        "sets": [
+          [
+            5
+          ]
+        ],
+        "S": [
+          5
+        ],
+        "L": "煤绒S3 connect=3s"
+      },
+      "L-C42-ambiguous": {
+        "id": "B-S-technical-01/system-8-0#6",
+        "q": "鹅篷选哪种快照编码？",
+        "frags": [
+          "鸦笺正式信封v4",
+          "昨测通过",
+          "仅有接线图",
+          "炉柚签名摘要SHA-512",
+          "增量、全量各有条目。",
+          "煤绒S3 connect=3s"
+        ],
+        "execution": "clarify",
+        "pred": "retrieve",
+        "prob": [
+          0.7155695557594299,
+          0.250715434551239,
+          0.033715054392814636
+        ],
+        "sets": [
+          [
+            4
+          ]
+        ],
+        "S": [],
+        "L": ""
+      },
+      "L-C42-valid": {
+        "id": "B-S-technical-14/system-8-0#6",
+        "q": "舟鲂基于何种 CA 发客户端证？",
+        "frags": [
+          "银筒初发窗口33秒",
+          "酒棘旁路初始化v8",
+          "同事分别提了测试和正式。",
+          "手边有内供和共创两页。",
+          "舟鲂客户端证用CA-Q"
+        ],
+        "execution": "direct",
+        "pred": "retrieve",
+        "prob": [
+          0.5018229484558105,
+          0.4980454444885254,
+          0.00013167403812985867
+        ],
+        "sets": [
+          [
+            4
+          ]
+        ],
+        "S": [
+          4
+        ],
+        "L": "舟鲂客户端证用CA-Q"
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+% Proposed R41--46 equations, not empirical results. Append after F127.
+% Requires amsmath and amssymb. Definitions in docs/plans/r41-r46-rule-validity.md.
+
+% Observable-input collision ceiling
+\begin{equation}
+U_X=\frac{1}{N}\sum_x\max_y n(x,y).\tag{F128}\label{laya:F128}
+\end{equation}
+
+% Four-cell log odds interaction
+\begin{equation}
+\begin{aligned}
+s_{ij}&=\log\frac{p_D(q_i,h_j)+p_T(q_i,h_j)}{p_R(q_i,h_j)},\\
+I&=s_{00}+s_{11}-s_{01}-s_{10},\qquad
+s_{ij}=a_i+b_j\Rightarrow I=0.
+\end{aligned}\tag{F129}\label{laya:F129}
+\end{equation}
+
+% One binary paired outcome per independent family
+\begin{equation}
+B_f^m=\mathbf1\{\hat e^m_{i_f,i_f}=D\}\mathbf1\{\hat e^m_{i_f,1-i_f}=R\},
+\qquad Q^m=\frac1G\sum_{f=1}^G B_f^m .\tag{F130}\label{laya:F130}
+\end{equation}
+
+% Directional change versus sham edit
+\begin{equation}
+D_{\rm rel}=\mathbb E_f[(s^+-s^-)-|s^+-s^\sim|].\tag{F131}\label{laya:F131}
+\end{equation}
+
+% Conditional execution probabilities
+\begin{equation}
+(p_C,p_T,p_D,p_R)=(u,(1-u)t,(1-u)(1-t)a,(1-u)(1-t)(1-a)).\tag{F132}\label{laya:F132}
+\end{equation}
+
+% Bilinear relation and masked auxiliary training
+\begin{equation}
+\begin{aligned}
+\operatorname{logit}a&=g(z,q,h)+\sum_{k=1}^r (w_k^\top q)(v_k^\top h),\\
+\mathcal L&=\frac1{|\mathcal R|}\sum_{j\in\mathcal R}\frac1{|j|}\sum_{i\in j}
+\left[-\log p_{e_i}+\lambda\frac{\sum_c m_{ic}\,\mathrm{BCE}(\hat z_{ic},z_{ic})}{\max(1,\sum_c m_{ic})}\right].
+\end{aligned}\tag{F133}\label{laya:F133}
+\end{equation}
+
+% Selector and judge interaction
+\begin{equation}
+\begin{aligned}
+\Delta_S&=M(S,J_0)-M(L,J_0),\\
+\Delta_J&=M(L,J_1)-M(L,J_0),\\
+I_{SJ}&=M(S,J_1)-M(S,J_0)-M(L,J_1)+M(L,J_0).
+\end{aligned}\tag{F134}\label{laya:F134}
+\end{equation}
+
+% Exact completion bounds without task independence
+\begin{equation}
+\begin{aligned}
+E_b&=1-P(K>0),\\ b(1-A_b)&=(1-E_b)\mathbb E[K|K>0],
+\\ \max(0,1-b(1-A_b))&\le E_b\le A_b .
+\end{aligned}\tag{F135}\label{laya:F135}
+\end{equation}
+
+% Perfect repair upper bound
+\begin{equation}
+E_{\rm best}\le\min(1,(c+k)/n),\qquad
+k_{\min}=\max(0,\lceil0.8n\rceil-c).\tag{F136}\label{laya:F136}
+\end{equation}
+
+% Two-sided exact conditional McNemar test
+\begin{equation}
+\widehat\Delta=(w-l)/G,\quad d=w+l,\quad
+p=\min\left(1,\;2\sum_{k=0}^{\min(w,l)}{d\choose k}2^{-d}\right).\tag{F137}\label{laya:F137}
+\end{equation}
+
+% Probability of rejecting in the positive direction
+\begin{equation}
+\begin{aligned}
+d&\sim\operatorname{Bin}(G,\rho),\qquad W|d\sim\operatorname{Bin}(d,\theta),\\
+\pi(G,\rho,\delta)&=\sum_{d=0}^{G}P(d)\,P_\theta(W\ge d-c_d\mid d).
+\end{aligned}\tag{F138}\label{laya:F138}
+\end{equation}

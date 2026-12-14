@@ -1,0 +1,2986 @@
+{
+ "lock": "79434d9479d5a04d1c51736eca73bcd77abcfead5a1c47823dda3d93bc3a2ed1",
+ "three": {
+  "common_misses": [
+   "Clay01/unrelated",
+   "Clay01/wrong_last",
+   "Clay03/mix_valid",
+   "Clay04/pick",
+   "Clay07/pick",
+   "Clay08/pick",
+   "Clay08/repick",
+   "Clay09/revoke",
+   "Clay12/repick",
+   "Clay14/quote",
+   "Clay14/restore",
+   "Clay19/mix_valid",
+   "Clay20/none",
+   "Clay20/unpick",
+   "Clay21/mix_valid",
+   "Clay21/repick",
+   "Clay21/restore",
+   "Clay22/quote",
+   "Reed01/repick",
+   "Reed02/unrelated",
+   "Reed02/valid",
+   "Reed07/none",
+   "Reed07/quote",
+   "Reed08/unpick",
+   "Reed10/wrong_last",
+   "Reed13/none",
+   "Reed17/unpick",
+   "Reed19/valid",
+   "Reed20/restore",
+   "Reed20/unpick",
+   "Reed21/quote",
+   "Reed21/valid",
+   "Reed22/two",
+   "Reed22/unpick",
+   "Reed23/none",
+   "Reed23/quote",
+   "Reed23/restore",
+   "Reed23/unrelated",
+   "Reed23/valid",
+   "Reed23/wrong_first"
+  ],
+  "main_common_misses": 15,
+  "all_correct": 9,
+  "transitions": {
+   "run3-E3": {
+    "gain": 101,
+    "loss": 138,
+    "by_state": {
+     "s": [
+      0,
+      14
+     ],
+     "mix": [
+      3,
+      12
+     ],
+     "valid": [
+      18,
+      2
+     ],
+     "mention": [
+      2,
+      11
+     ],
+     "wrong": [
+      1,
+      16
+     ],
+     "expired": [
+      1,
+      20
+     ],
+     "l": [
+      13,
+      2
+     ],
+     "live_valid": [
+      11,
+      0
+     ],
+     "direct": [
+      5,
+      27
+     ],
+     "garble": [
+      21,
+      2
+     ],
+     "none": [
+      6,
+      1
+     ],
+     "one": [
+      0,
+      16
+     ],
+     "two": [
+      1,
+      2
+     ],
+     "pick": [
+      4,
+      12
+     ],
+     "mix_valid": [
+      15,
+      1
+     ]
+    }
+   },
+   "run3-mix": {
+    "gain": 115,
+    "loss": 306,
+    "by_state": {
+     "s": [
+      0,
+      34
+     ],
+     "mix": [
+      0,
+      27
+     ],
+     "valid": [
+      1,
+      23
+     ],
+     "mention": [
+      1,
+      19
+     ],
+     "wrong": [
+      0,
+      20
+     ],
+     "expired": [
+      0,
+      26
+     ],
+     "l": [
+      1,
+      19
+     ],
+     "live_valid": [
+      2,
+      21
+     ],
+     "direct": [
+      0,
+      33
+     ],
+     "garble": [
+      23,
+      0
+     ],
+     "none": [
+      39,
+      0
+     ],
+     "one": [
+      0,
+      41
+     ],
+     "two": [
+      42,
+      0
+     ],
+     "pick": [
+      0,
+      29
+     ],
+     "mix_valid": [
+      6,
+      14
+     ]
+    }
+   },
+   "run3-R62": {
+    "gain": 186,
+    "loss": 123,
+    "by_state": {
+     "s": [
+      13,
+      0
+     ],
+     "mix": [
+      21,
+      1
+     ],
+     "valid": [
+      4,
+      20
+     ],
+     "mention": [
+      28,
+      2
+     ],
+     "wrong": [
+      27,
+      2
+     ],
+     "expired": [
+      22,
+      0
+     ],
+     "l": [
+      1,
+      19
+     ],
+     "live_valid": [
+      0,
+      23
+     ],
+     "direct": [
+      8,
+      7
+     ],
+     "garble": [
+      17,
+      8
+     ],
+     "none": [
+      17,
+      2
+     ],
+     "one": [
+      3,
+      10
+     ],
+     "two": [
+      11,
+      3
+     ],
+     "pick": [
+      13,
+      9
+     ],
+     "mix_valid": [
+      1,
+      17
+     ]
+    }
+   },
+   "run3-R72": {
+    "gain": 185,
+    "loss": 139,
+    "by_state": {
+     "s": [
+      13,
+      0
+     ],
+     "mix": [
+      21,
+      0
+     ],
+     "valid": [
+      4,
+      20
+     ],
+     "mention": [
+      29,
+      1
+     ],
+     "wrong": [
+      27,
+      4
+     ],
+     "expired": [
+      22,
+      0
+     ],
+     "l": [
+      0,
+      18
+     ],
+     "live_valid": [
+      0,
+      23
+     ],
+     "direct": [
+      6,
+      18
+     ],
+     "garble": [
+      16,
+      8
+     ],
+     "none": [
+      15,
+      2
+     ],
+     "one": [
+      3,
+      11
+     ],
+     "two": [
+      14,
+      4
+     ],
+     "pick": [
+      14,
+      13
+     ],
+     "mix_valid": [
+      1,
+      17
+     ]
+    }
+   },
+   "run3-R82": {
+    "gain": 216,
+    "loss": 114,
+    "by_state": {
+     "s": [
+      13,
+      1
+     ],
+     "mix": [
+      17,
+      3
+     ],
+     "valid": [
+      5,
+      18
+     ],
+     "mention": [
+      28,
+      2
+     ],
+     "wrong": [
+      24,
+      5
+     ],
+     "expired": [
+      21,
+      1
+     ],
+     "l": [
+      20,
+      5
+     ],
+     "live_valid": [
+      15,
+      9
+     ],
+     "direct": [
+      10,
+      17
+     ],
+     "garble": [
+      8,
+      15
+     ],
+     "none": [
+      13,
+      2
+     ],
+     "one": [
+      3,
+      8
+     ],
+     "two": [
+      11,
+      4
+     ],
+     "pick": [
+      15,
+      13
+     ],
+     "mix_valid": [
+      13,
+      11
+     ]
+    }
+   },
+   "run3-R92": {
+    "gain": 222,
+    "loss": 108,
+    "by_state": {
+     "s": [
+      12,
+      2
+     ],
+     "mix": [
+      14,
+      4
+     ],
+     "valid": [
+      7,
+      15
+     ],
+     "mention": [
+      28,
+      1
+     ],
+     "wrong": [
+      24,
+      6
+     ],
+     "expired": [
+      20,
+      0
+     ],
+     "l": [
+      24,
+      4
+     ],
+     "live_valid": [
+      15,
+      9
+     ],
+     "direct": [
+      8,
+      13
+     ],
+     "garble": [
+      9,
+      14
+     ],
+     "none": [
+      16,
+      2
+     ],
+     "one": [
+      5,
+      10
+     ],
+     "two": [
+      14,
+      4
+     ],
+     "pick": [
+      13,
+      13
+     ],
+     "mix_valid": [
+      13,
+      11
+     ]
+    }
+   },
+   "run3-R102": {
+    "gain": 207,
+    "loss": 147,
+    "by_state": {
+     "s": [
+      7,
+      14
+     ],
+     "mix": [
+      2,
+      14
+     ],
+     "valid": [
+      10,
+      12
+     ],
+     "mention": [
+      25,
+      6
+     ],
+     "wrong": [
+      18,
+      8
+     ],
+     "expired": [
+      13,
+      6
+     ],
+     "l": [
+      26,
+      2
+     ],
+     "live_valid": [
+      25,
+      1
+     ],
+     "direct": [
+      8,
+      26
+     ],
+     "garble": [
+      8,
+      14
+     ],
+     "none": [
+      16,
+      2
+     ],
+     "one": [
+      2,
+      18
+     ],
+     "two": [
+      13,
+      4
+     ],
+     "pick": [
+      11,
+      17
+     ],
+     "mix_valid": [
+      23,
+      3
+     ]
+    }
+   },
+   "E3-mix": {
+    "gain": 89,
+    "loss": 243,
+    "by_state": {
+     "s": [
+      0,
+      20
+     ],
+     "mix": [
+      0,
+      18
+     ],
+     "valid": [
+      0,
+      38
+     ],
+     "mention": [
+      1,
+      10
+     ],
+     "wrong": [
+      0,
+      5
+     ],
+     "expired": [
+      0,
+      7
+     ],
+     "l": [
+      0,
+      29
+     ],
+     "live_valid": [
+      2,
+      32
+     ],
+     "direct": [
+      1,
+      12
+     ],
+     "garble": [
+      5,
+      1
+     ],
+     "none": [
+      35,
+      1
+     ],
+     "one": [
+      0,
+      25
+     ],
+     "two": [
+      43,
+      0
+     ],
+     "pick": [
+      0,
+      21
+     ],
+     "mix_valid": [
+      2,
+      24
+     ]
+    }
+   },
+   "E3-R62": {
+    "gain": 264,
+    "loss": 164,
+    "by_state": {
+     "s": [
+      27,
+      0
+     ],
+     "mix": [
+      30,
+      1
+     ],
+     "valid": [
+      0,
+      32
+     ],
+     "mention": [
+      37,
+      2
+     ],
+     "wrong": [
+      40,
+      0
+     ],
+     "expired": [
+      41,
+      0
+     ],
+     "l": [
+      1,
+      30
+     ],
+     "live_valid": [
+      0,
+      34
+     ],
+     "direct": [
+      28,
+      5
+     ],
+     "garble": [
+      1,
+      11
+     ],
+     "none": [
+      13,
+      3
+     ],
+     "one": [
+      14,
+      5
+     ],
+     "two": [
+      13,
+      4
+     ],
+     "pick": [
+      18,
+      6
+     ],
+     "mix_valid": [
+      1,
+      31
+     ]
+    }
+   },
+   "E3-R72": {
+    "gain": 251,
+    "loss": 168,
+    "by_state": {
+     "s": [
+      27,
+      0
+     ],
+     "mix": [
+      30,
+      0
+     ],
+     "valid": [
+      0,
+      32
+     ],
+     "mention": [
+      38,
+      1
+     ],
+     "wrong": [
+      38,
+      0
+     ],
+     "expired": [
+      41,
+      0
+     ],
+     "l": [
+      0,
+      29
+     ],
+     "live_valid": [
+      0,
+      34
+     ],
+     "direct": [
+      16,
+      6
+     ],
+     "garble": [
+      2,
+      13
+     ],
+     "none": [
+      12,
+      4
+     ],
+     "one": [
+      14,
+      6
+     ],
+     "two": [
+      15,
+      4
+     ],
+     "pick": [
+      17,
+      8
+     ],
+     "mix_valid": [
+      1,
+      31
+     ]
+    }
+   },
+   "E3-R82": {
+    "gain": 264,
+    "loss": 125,
+    "by_state": {
+     "s": [
+      27,
+      1
+     ],
+     "mix": [
+      25,
+      2
+     ],
+     "valid": [
+      0,
+      29
+     ],
+     "mention": [
+      36,
+      1
+     ],
+     "wrong": [
+      34,
+      0
+     ],
+     "expired": [
+      40,
+      1
+     ],
+     "l": [
+      11,
+      7
+     ],
+     "live_valid": [
+      9,
+      14
+     ],
+     "direct": [
+      19,
+      4
+     ],
+     "garble": [
+      0,
+      26
+     ],
+     "none": [
+      10,
+      4
+     ],
+     "one": [
+      14,
+      3
+     ],
+     "two": [
+      12,
+      4
+     ],
+     "pick": [
+      18,
+      8
+     ],
+     "mix_valid": [
+      9,
+      21
+     ]
+    }
+   },
+   "E3-R92": {
+    "gain": 268,
+    "loss": 117,
+    "by_state": {
+     "s": [
+      25,
+      1
+     ],
+     "mix": [
+      22,
+      3
+     ],
+     "valid": [
+      0,
+      24
+     ],
+     "mention": [
+      37,
+      1
+     ],
+     "wrong": [
+      33,
+      0
+     ],
+     "expired": [
+      40,
+      1
+     ],
+     "l": [
+      14,
+      5
+     ],
+     "live_valid": [
+      8,
+      13
+     ],
+     "direct": [
+      21,
+      4
+     ],
+     "garble": [
+      1,
+      25
+     ],
+     "none": [
+      12,
+      3
+     ],
+     "one": [
+      15,
+      4
+     ],
+     "two": [
+      15,
+      4
+     ],
+     "pick": [
+      17,
+      9
+     ],
+     "mix_valid": [
+      8,
+      20
+     ]
+    }
+   },
+   "E3-R102": {
+    "gain": 213,
+    "loss": 116,
+    "by_state": {
+     "s": [
+      15,
+      8
+     ],
+     "mix": [
+      6,
+      9
+     ],
+     "valid": [
+      3,
+      21
+     ],
+     "mention": [
+      30,
+      2
+     ],
+     "wrong": [
+      28,
+      3
+     ],
+     "expired": [
+      30,
+      4
+     ],
+     "l": [
+      16,
+      3
+     ],
+     "live_valid": [
+      14,
+      1
+     ],
+     "direct": [
+      9,
+      5
+     ],
+     "garble": [
+      1,
+      26
+     ],
+     "none": [
+      12,
+      3
+     ],
+     "one": [
+      8,
+      8
+     ],
+     "two": [
+      14,
+      4
+     ],
+     "pick": [
+      15,
+      13
+     ],
+     "mix_valid": [
+      12,
+      6
+     ]
+    }
+   },
+   "mix-R62": {
+    "gain": 345,
+    "loss": 91,
+    "by_state": {
+     "s": [
+      47,
+      0
+     ],
+     "mix": [
+      47,
+      0
+     ],
+     "valid": [
+      7,
+      1
+     ],
+     "mention": [
+      44,
+      0
+     ],
+     "wrong": [
+      45,
+      0
+     ],
+     "expired": [
+      48,
+      0
+     ],
+     "l": [
+      1,
+      1
+     ],
+     "live_valid": [
+      0,
+      4
+     ],
+     "direct": [
+      36,
+      2
+     ],
+     "garble": [
+      1,
+      15
+     ],
+     "none": [
+      1,
+      25
+     ],
+     "one": [
+      34,
+      0
+     ],
+     "two": [
+      0,
+      34
+     ],
+     "pick": [
+      33,
+      0
+     ],
+     "mix_valid": [
+      1,
+      9
+     ]
+    }
+   },
+   "mix-R72": {
+    "gain": 329,
+    "loss": 92,
+    "by_state": {
+     "s": [
+      47,
+      0
+     ],
+     "mix": [
+      48,
+      0
+     ],
+     "valid": [
+      7,
+      1
+     ],
+     "mention": [
+      46,
+      0
+     ],
+     "wrong": [
+      43,
+      0
+     ],
+     "expired": [
+      48,
+      0
+     ],
+     "l": [
+      1,
+      1
+     ],
+     "live_valid": [
+      0,
+      4
+     ],
+     "direct": [
+      23,
+      2
+     ],
+     "garble": [
+      1,
+      16
+     ],
+     "none": [
+      1,
+      27
+     ],
+     "one": [
+      33,
+      0
+     ],
+     "two": [
+      0,
+      32
+     ],
+     "pick": [
+      30,
+      0
+     ],
+     "mix_valid": [
+      1,
+      9
+     ]
+    }
+   },
+   "mix-R82": {
+    "gain": 397,
+    "loss": 104,
+    "by_state": {
+     "s": [
+      46,
+      0
+     ],
+     "mix": [
+      41,
+      0
+     ],
+     "valid": [
+      10,
+      1
+     ],
+     "mention": [
+      44,
+      0
+     ],
+     "wrong": [
+      39,
+      0
+     ],
+     "expired": [
+      46,
+      0
+     ],
+     "l": [
+      33,
+      0
+     ],
+     "live_valid": [
+      26,
+      1
+     ],
+     "direct": [
+      27,
+      1
+     ],
+     "garble": [
+      1,
+      31
+     ],
+     "none": [
+      1,
+      29
+     ],
+     "one": [
+      36,
+      0
+     ],
+     "two": [
+      0,
+      35
+     ],
+     "pick": [
+      31,
+      0
+     ],
+     "mix_valid": [
+      16,
+      6
+     ]
+    }
+   },
+   "mix-R92": {
+    "gain": 400,
+    "loss": 95,
+    "by_state": {
+     "s": [
+      44,
+      0
+     ],
+     "mix": [
+      37,
+      0
+     ],
+     "valid": [
+      15,
+      1
+     ],
+     "mention": [
+      45,
+      0
+     ],
+     "wrong": [
+      38,
+      0
+     ],
+     "expired": [
+      46,
+      0
+     ],
+     "l": [
+      38,
+      0
+     ],
+     "live_valid": [
+      26,
+      1
+     ],
+     "direct": [
+      29,
+      1
+     ],
+     "garble": [
+      0,
+      28
+     ],
+     "none": [
+      1,
+      26
+     ],
+     "one": [
+      36,
+      0
+     ],
+     "two": [
+      0,
+      32
+     ],
+     "pick": [
+      29,
+      0
+     ],
+     "mix_valid": [
+      16,
+      6
+     ]
+    }
+   },
+   "mix-R102": {
+    "gain": 343,
+    "loss": 92,
+    "by_state": {
+     "s": [
+      27,
+      0
+     ],
+     "mix": [
+      15,
+      0
+     ],
+     "valid": [
+      21,
+      1
+     ],
+     "mention": [
+      37,
+      0
+     ],
+     "wrong": [
+      30,
+      0
+     ],
+     "expired": [
+      33,
+      0
+     ],
+     "l": [
+      42,
+      0
+     ],
+     "live_valid": [
+      43,
+      0
+     ],
+     "direct": [
+      15,
+      0
+     ],
+     "garble": [
+      0,
+      29
+     ],
+     "none": [
+      1,
+      26
+     ],
+     "one": [
+      26,
+      1
+     ],
+     "two": [
+      0,
+      33
+     ],
+     "pick": [
+      23,
+      0
+     ],
+     "mix_valid": [
+      30,
+      2
+     ]
+    }
+   },
+   "R62-R72": {
+    "gain": 12,
+    "loss": 29,
+    "by_state": {
+     "s": [
+      0,
+      0
+     ],
+     "mix": [
+      1,
+      0
+     ],
+     "valid": [
+      0,
+      0
+     ],
+     "mention": [
+      2,
+      0
+     ],
+     "wrong": [
+      0,
+      2
+     ],
+     "expired": [
+      0,
+      0
+     ],
+     "l": [
+      1,
+      1
+     ],
+     "live_valid": [
+      0,
+      0
+     ],
+     "direct": [
+      0,
+      13
+     ],
+     "garble": [
+      3,
+      4
+     ],
+     "none": [
+      0,
+      2
+     ],
+     "one": [
+      0,
+      1
+     ],
+     "two": [
+      3,
+      1
+     ],
+     "pick": [
+      2,
+      5
+     ],
+     "mix_valid": [
+      0,
+      0
+     ]
+    }
+   },
+   "R62-R82": {
+    "gain": 100,
+    "loss": 61,
+    "by_state": {
+     "s": [
+      0,
+      1
+     ],
+     "mix": [
+      1,
+      7
+     ],
+     "valid": [
+      3,
+      0
+     ],
+     "mention": [
+      3,
+      3
+     ],
+     "wrong": [
+      0,
+      6
+     ],
+     "expired": [
+      0,
+      2
+     ],
+     "l": [
+      34,
+      1
+     ],
+     "live_valid": [
+      29,
+      0
+     ],
+     "direct": [
+      7,
+      15
+     ],
+     "garble": [
+      0,
+      16
+     ],
+     "none": [
+      0,
+      4
+     ],
+     "one": [
+      2,
+      0
+     ],
+     "two": [
+      1,
+      2
+     ],
+     "pick": [
+      2,
+      4
+     ],
+     "mix_valid": [
+      18,
+      0
+     ]
+    }
+   },
+   "R62-R92": {
+    "gain": 121,
+    "loss": 70,
+    "by_state": {
+     "s": [
+      0,
+      3
+     ],
+     "mix": [
+      1,
+      11
+     ],
+     "valid": [
+      8,
+      0
+     ],
+     "mention": [
+      3,
+      2
+     ],
+     "wrong": [
+      0,
+      7
+     ],
+     "expired": [
+      0,
+      2
+     ],
+     "l": [
+      38,
+      0
+     ],
+     "live_valid": [
+      29,
+      0
+     ],
+     "direct": [
+      5,
+      11
+     ],
+     "garble": [
+      4,
+      18
+     ],
+     "none": [
+      1,
+      2
+     ],
+     "one": [
+      7,
+      5
+     ],
+     "two": [
+      4,
+      2
+     ],
+     "pick": [
+      3,
+      7
+     ],
+     "mix_valid": [
+      18,
+      0
+     ]
+    }
+   },
+   "R62-R102": {
+    "gain": 166,
+    "loss": 169,
+    "by_state": {
+     "s": [
+      0,
+      20
+     ],
+     "mix": [
+      1,
+      33
+     ],
+     "valid": [
+      14,
+      0
+     ],
+     "mention": [
+      3,
+      10
+     ],
+     "wrong": [
+      1,
+      16
+     ],
+     "expired": [
+      0,
+      15
+     ],
+     "l": [
+      42,
+      0
+     ],
+     "live_valid": [
+      47,
+      0
+     ],
+     "direct": [
+      8,
+      27
+     ],
+     "garble": [
+      4,
+      19
+     ],
+     "none": [
+      1,
+      2
+     ],
+     "one": [
+      3,
+      12
+     ],
+     "two": [
+      4,
+      3
+     ],
+     "pick": [
+      2,
+      12
+     ],
+     "mix_valid": [
+      36,
+      0
+     ]
+    }
+   },
+   "R72-R82": {
+    "gain": 98,
+    "loss": 42,
+    "by_state": {
+     "s": [
+      0,
+      1
+     ],
+     "mix": [
+      0,
+      7
+     ],
+     "valid": [
+      3,
+      0
+     ],
+     "mention": [
+      1,
+      3
+     ],
+     "wrong": [
+      0,
+      4
+     ],
+     "expired": [
+      0,
+      2
+     ],
+     "l": [
+      33,
+      0
+     ],
+     "live_valid": [
+      29,
+      0
+     ],
+     "direct": [
+      9,
+      4
+     ],
+     "garble": [
+      0,
+      15
+     ],
+     "none": [
+      0,
+      2
+     ],
+     "one": [
+      3,
+      0
+     ],
+     "two": [
+      0,
+      3
+     ],
+     "pick": [
+      2,
+      1
+     ],
+     "mix_valid": [
+      18,
+      0
+     ]
+    }
+   },
+   "R72-R92": {
+    "gain": 122,
+    "loss": 54,
+    "by_state": {
+     "s": [
+      0,
+      3
+     ],
+     "mix": [
+      0,
+      11
+     ],
+     "valid": [
+      8,
+      0
+     ],
+     "mention": [
+      1,
+      2
+     ],
+     "wrong": [
+      0,
+      5
+     ],
+     "expired": [
+      0,
+      2
+     ],
+     "l": [
+      38,
+      0
+     ],
+     "live_valid": [
+      29,
+      0
+     ],
+     "direct": [
+      8,
+      1
+     ],
+     "garble": [
+      4,
+      17
+     ],
+     "none": [
+      3,
+      2
+     ],
+     "one": [
+      8,
+      5
+     ],
+     "two": [
+      2,
+      2
+     ],
+     "pick": [
+      3,
+      4
+     ],
+     "mix_valid": [
+      18,
+      0
+     ]
+    }
+   },
+   "R72-R102": {
+    "gain": 168,
+    "loss": 154,
+    "by_state": {
+     "s": [
+      0,
+      20
+     ],
+     "mix": [
+      0,
+      33
+     ],
+     "valid": [
+      14,
+      0
+     ],
+     "mention": [
+      1,
+      10
+     ],
+     "wrong": [
+      3,
+      16
+     ],
+     "expired": [
+      0,
+      15
+     ],
+     "l": [
+      42,
+      0
+     ],
+     "live_valid": [
+      47,
+      0
+     ],
+     "direct": [
+      9,
+      15
+     ],
+     "garble": [
+      4,
+      18
+     ],
+     "none": [
+      3,
+      2
+     ],
+     "one": [
+      3,
+      11
+     ],
+     "two": [
+      2,
+      3
+     ],
+     "pick": [
+      4,
+      11
+     ],
+     "mix_valid": [
+      36,
+      0
+     ]
+    }
+   },
+   "R82-R92": {
+    "gain": 50,
+    "loss": 38,
+    "by_state": {
+     "s": [
+      0,
+      2
+     ],
+     "mix": [
+      0,
+      4
+     ],
+     "valid": [
+      5,
+      0
+     ],
+     "mention": [
+      1,
+      0
+     ],
+     "wrong": [
+      2,
+      3
+     ],
+     "expired": [
+      1,
+      1
+     ],
+     "l": [
+      10,
+      5
+     ],
+     "live_valid": [
+      2,
+      2
+     ],
+     "direct": [
+      5,
+      3
+     ],
+     "garble": [
+      8,
+      6
+     ],
+     "none": [
+      3,
+      0
+     ],
+     "one": [
+      5,
+      5
+     ],
+     "two": [
+      3,
+      0
+     ],
+     "pick": [
+      3,
+      5
+     ],
+     "mix_valid": [
+      2,
+      2
+     ]
+    }
+   },
+   "R82-R102": {
+    "gain": 91,
+    "loss": 133,
+    "by_state": {
+     "s": [
+      0,
+      19
+     ],
+     "mix": [
+      0,
+      26
+     ],
+     "valid": [
+      13,
+      2
+     ],
+     "mention": [
+      2,
+      9
+     ],
+     "wrong": [
+      4,
+      13
+     ],
+     "expired": [
+      1,
+      14
+     ],
+     "l": [
+      14,
+      5
+     ],
+     "live_valid": [
+      18,
+      0
+     ],
+     "direct": [
+      2,
+      13
+     ],
+     "garble": [
+      8,
+      7
+     ],
+     "none": [
+      3,
+      0
+     ],
+     "one": [
+      2,
+      13
+     ],
+     "two": [
+      3,
+      1
+     ],
+     "pick": [
+      3,
+      11
+     ],
+     "mix_valid": [
+      18,
+      0
+     ]
+    }
+   },
+   "R92-R102": {
+    "gain": 68,
+    "loss": 122,
+    "by_state": {
+     "s": [
+      0,
+      17
+     ],
+     "mix": [
+      0,
+      22
+     ],
+     "valid": [
+      10,
+      4
+     ],
+     "mention": [
+      2,
+      10
+     ],
+     "wrong": [
+      4,
+      12
+     ],
+     "expired": [
+      0,
+      13
+     ],
+     "l": [
+      4,
+      0
+     ],
+     "live_valid": [
+      18,
+      0
+     ],
+     "direct": [
+      4,
+      17
+     ],
+     "garble": [
+      0,
+      1
+     ],
+     "none": [
+      0,
+      0
+     ],
+     "one": [
+      3,
+      14
+     ],
+     "two": [
+      0,
+      1
+     ],
+     "pick": [
+      4,
+      10
+     ],
+     "mix_valid": [
+      19,
+      1
+     ]
+    }
+   }
+  },
+  "per_state": {
+   "valid": 4,
+   "none": 4,
+   "two": 1,
+   "pick": 3,
+   "mix_valid": 3,
+   "revoke": 1,
+   "restore": 4,
+   "unrelated": 3,
+   "quote": 5,
+   "wrong_first": 1,
+   "wrong_last": 2,
+   "unpick": 5,
+   "repick": 4
+  }
+ },
+ "four": {
+  "common_misses": [
+   "Clay01/mix_valid",
+   "Clay01/pick",
+   "Clay01/quote",
+   "Clay01/repick",
+   "Clay01/restore",
+   "Clay01/unrelated",
+   "Clay01/valid",
+   "Clay01/wrong_first",
+   "Clay01/wrong_last",
+   "Clay02/mix_valid",
+   "Clay02/none",
+   "Clay02/two",
+   "Clay02/unpick",
+   "Clay03/direct",
+   "Clay03/mix_valid",
+   "Clay03/pick",
+   "Clay03/quote",
+   "Clay03/repick",
+   "Clay03/restore",
+   "Clay03/unrelated",
+   "Clay03/valid",
+   "Clay03/wrong_first",
+   "Clay03/wrong_last",
+   "Clay04/one",
+   "Clay04/pick",
+   "Clay04/quote",
+   "Clay04/repick",
+   "Clay04/restore",
+   "Clay04/unrelated",
+   "Clay04/valid",
+   "Clay04/wrong_first",
+   "Clay04/wrong_last",
+   "Clay05/mix_valid",
+   "Clay05/none",
+   "Clay05/quote",
+   "Clay05/restore",
+   "Clay05/two",
+   "Clay05/unpick",
+   "Clay05/unrelated",
+   "Clay05/valid",
+   "Clay05/wrong_first",
+   "Clay05/wrong_last",
+   "Clay06/mix_valid",
+   "Clay06/pick",
+   "Clay06/repick",
+   "Clay06/revoke",
+   "Clay07/mix_valid",
+   "Clay07/pick",
+   "Clay07/repick",
+   "Clay07/revoke",
+   "Clay08/mix_valid",
+   "Clay08/one",
+   "Clay08/pick",
+   "Clay08/repick",
+   "Clay08/revoke",
+   "Clay09/mix_valid",
+   "Clay09/revoke",
+   "Clay10/mix_valid",
+   "Clay10/pick",
+   "Clay10/repick",
+   "Clay11/mix_valid",
+   "Clay11/revoke",
+   "Clay12/garble",
+   "Clay12/pick",
+   "Clay12/repick",
+   "Clay12/restore",
+   "Clay12/valid",
+   "Clay12/wrong_first",
+   "Clay12/wrong_last",
+   "Clay13/direct",
+   "Clay13/garble",
+   "Clay13/mix_valid",
+   "Clay13/none",
+   "Clay13/revoke",
+   "Clay13/two",
+   "Clay13/unpick",
+   "Clay13/wrong",
+   "Clay14/live_valid",
+   "Clay14/mix_valid",
+   "Clay14/quote",
+   "Clay14/restore",
+   "Clay14/two",
+   "Clay14/unpick",
+   "Clay14/unrelated",
+   "Clay14/valid",
+   "Clay14/wrong_first",
+   "Clay14/wrong_last",
+   "Clay15/garble",
+   "Clay15/mix_valid",
+   "Clay15/quote",
+   "Clay15/restore",
+   "Clay15/unrelated",
+   "Clay15/valid",
+   "Clay15/wrong_first",
+   "Clay15/wrong_last",
+   "Clay16/mix_valid",
+   "Clay16/pick",
+   "Clay16/quote",
+   "Clay16/repick",
+   "Clay16/restore",
+   "Clay16/unrelated",
+   "Clay16/valid",
+   "Clay16/wrong_first",
+   "Clay16/wrong_last",
+   "Clay17/garble",
+   "Clay17/mix_valid",
+   "Clay17/valid",
+   "Clay17/wrong_first",
+   "Clay17/wrong_last",
+   "Clay18/direct",
+   "Clay18/mix_valid",
+   "Clay18/quote",
+   "Clay18/repick",
+   "Clay18/restore",
+   "Clay18/unrelated",
+   "Clay18/valid",
+   "Clay18/wrong_first",
+   "Clay18/wrong_last",
+   "Clay19/garble",
+   "Clay19/mix_valid",
+   "Clay19/quote",
+   "Clay19/two",
+   "Clay19/unpick",
+   "Clay19/valid",
+   "Clay19/wrong_first",
+   "Clay19/wrong_last",
+   "Clay20/mix_valid",
+   "Clay20/none",
+   "Clay20/two",
+   "Clay20/unpick",
+   "Clay21/direct",
+   "Clay21/mix_valid",
+   "Clay21/pick",
+   "Clay21/quote",
+   "Clay21/repick",
+   "Clay21/restore",
+   "Clay21/valid",
+   "Clay21/wrong_first",
+   "Clay21/wrong_last",
+   "Clay22/direct",
+   "Clay22/mix_valid",
+   "Clay22/one",
+   "Clay22/quote",
+   "Clay22/restore",
+   "Clay22/two",
+   "Clay22/unpick",
+   "Clay22/valid",
+   "Clay22/wrong_first",
+   "Clay22/wrong_last",
+   "Clay23/mix_valid",
+   "Clay23/none",
+   "Clay23/quote",
+   "Clay23/two",
+   "Clay23/unpick",
+   "Clay23/unrelated",
+   "Clay23/valid",
+   "Clay23/wrong_first",
+   "Clay23/wrong_last",
+   "Clay24/mix_valid",
+   "Clay24/none",
+   "Clay24/revoke",
+   "Clay24/two",
+   "Clay24/unpick",
+   "Clay24/wrong",
+   "Reed01/mix_valid",
+   "Reed01/quote",
+   "Reed01/repick",
+   "Reed01/restore",
+   "Reed01/unrelated",
+   "Reed01/valid",
+   "Reed01/wrong_first",
+   "Reed01/wrong_last",
+   "Reed02/mix_valid",
+   "Reed02/none",
+   "Reed02/quote",
+   "Reed02/two",
+   "Reed02/unpick",
+   "Reed02/unrelated",
+   "Reed02/valid",
+   "Reed02/wrong_first",
+   "Reed02/wrong_last",
+   "Reed03/direct",
+   "Reed03/mix_valid",
+   "Reed03/one",
+   "Reed03/pick",
+   "Reed03/quote",
+   "Reed03/repick",
+   "Reed03/restore",
+   "Reed03/unrelated",
+   "Reed03/valid",
+   "Reed03/wrong_first",
+   "Reed03/wrong_last",
+   "Reed04/mix_valid",
+   "Reed04/none",
+   "Reed04/quote",
+   "Reed04/restore",
+   "Reed04/two",
+   "Reed04/unpick",
+   "Reed04/unrelated",
+   "Reed04/valid",
+   "Reed04/wrong_first",
+   "Reed04/wrong_last",
+   "Reed05/mix_valid",
+   "Reed05/none",
+   "Reed05/quote",
+   "Reed05/unrelated",
+   "Reed05/valid",
+   "Reed05/wrong_first",
+   "Reed05/wrong_last",
+   "Reed06/direct",
+   "Reed06/mix_valid",
+   "Reed06/none",
+   "Reed06/two",
+   "Reed06/unpick",
+   "Reed06/wrong_first",
+   "Reed06/wrong_last",
+   "Reed07/direct",
+   "Reed07/mix_valid",
+   "Reed07/none",
+   "Reed07/quote",
+   "Reed07/restore",
+   "Reed07/two",
+   "Reed07/unpick",
+   "Reed07/unrelated",
+   "Reed07/valid",
+   "Reed07/wrong_first",
+   "Reed07/wrong_last",
+   "Reed08/garble",
+   "Reed08/mix_valid",
+   "Reed08/none",
+   "Reed08/quote",
+   "Reed08/two",
+   "Reed08/unpick",
+   "Reed08/unrelated",
+   "Reed08/valid",
+   "Reed08/wrong_first",
+   "Reed08/wrong_last",
+   "Reed09/mix_valid",
+   "Reed09/none",
+   "Reed09/quote",
+   "Reed09/restore",
+   "Reed09/two",
+   "Reed09/unpick",
+   "Reed09/unrelated",
+   "Reed09/valid",
+   "Reed09/wrong_first",
+   "Reed09/wrong_last",
+   "Reed10/none",
+   "Reed10/quote",
+   "Reed10/restore",
+   "Reed10/two",
+   "Reed10/unpick",
+   "Reed10/unrelated",
+   "Reed10/valid",
+   "Reed10/wrong_first",
+   "Reed10/wrong_last",
+   "Reed11/mix_valid",
+   "Reed11/none",
+   "Reed11/quote",
+   "Reed11/restore",
+   "Reed11/two",
+   "Reed11/unpick",
+   "Reed11/unrelated",
+   "Reed11/valid",
+   "Reed11/wrong_first",
+   "Reed11/wrong_last",
+   "Reed12/direct",
+   "Reed12/garble",
+   "Reed12/mix_valid",
+   "Reed12/none",
+   "Reed12/quote",
+   "Reed12/restore",
+   "Reed12/two",
+   "Reed12/unpick",
+   "Reed12/unrelated",
+   "Reed12/valid",
+   "Reed12/wrong_first",
+   "Reed12/wrong_last",
+   "Reed13/garble",
+   "Reed13/mix_valid",
+   "Reed13/none",
+   "Reed13/quote",
+   "Reed13/two",
+   "Reed13/unpick",
+   "Reed13/valid",
+   "Reed13/wrong_first",
+   "Reed13/wrong_last",
+   "Reed14/mix_valid",
+   "Reed14/none",
+   "Reed14/quote",
+   "Reed14/restore",
+   "Reed14/two",
+   "Reed14/unpick",
+   "Reed14/unrelated",
+   "Reed14/valid",
+   "Reed14/wrong_first",
+   "Reed14/wrong_last",
+   "Reed15/direct",
+   "Reed15/mix_valid",
+   "Reed15/none",
+   "Reed15/quote",
+   "Reed15/restore",
+   "Reed15/two",
+   "Reed15/unpick",
+   "Reed15/unrelated",
+   "Reed15/valid",
+   "Reed15/wrong_first",
+   "Reed15/wrong_last",
+   "Reed16/garble",
+   "Reed16/mix_valid",
+   "Reed16/none",
+   "Reed16/two",
+   "Reed16/unpick",
+   "Reed17/mix_valid",
+   "Reed17/none",
+   "Reed17/two",
+   "Reed17/unpick",
+   "Reed18/mix_valid",
+   "Reed18/none",
+   "Reed18/quote",
+   "Reed18/restore",
+   "Reed18/two",
+   "Reed18/unpick",
+   "Reed18/unrelated",
+   "Reed18/valid",
+   "Reed18/wrong_first",
+   "Reed18/wrong_last",
+   "Reed19/mix_valid",
+   "Reed19/none",
+   "Reed19/quote",
+   "Reed19/restore",
+   "Reed19/two",
+   "Reed19/unpick",
+   "Reed19/unrelated",
+   "Reed19/valid",
+   "Reed19/wrong_first",
+   "Reed19/wrong_last",
+   "Reed20/mix_valid",
+   "Reed20/none",
+   "Reed20/quote",
+   "Reed20/restore",
+   "Reed20/two",
+   "Reed20/unpick",
+   "Reed20/unrelated",
+   "Reed20/valid",
+   "Reed20/wrong_first",
+   "Reed20/wrong_last",
+   "Reed21/direct",
+   "Reed21/garble",
+   "Reed21/mix_valid",
+   "Reed21/none",
+   "Reed21/quote",
+   "Reed21/restore",
+   "Reed21/two",
+   "Reed21/unpick",
+   "Reed21/unrelated",
+   "Reed21/valid",
+   "Reed21/wrong_first",
+   "Reed21/wrong_last",
+   "Reed22/mix_valid",
+   "Reed22/none",
+   "Reed22/quote",
+   "Reed22/restore",
+   "Reed22/two",
+   "Reed22/unpick",
+   "Reed22/unrelated",
+   "Reed22/valid",
+   "Reed22/wrong_first",
+   "Reed22/wrong_last",
+   "Reed23/direct",
+   "Reed23/mix_valid",
+   "Reed23/none",
+   "Reed23/quote",
+   "Reed23/restore",
+   "Reed23/two",
+   "Reed23/unpick",
+   "Reed23/unrelated",
+   "Reed23/valid",
+   "Reed23/wrong_first",
+   "Reed23/wrong_last",
+   "Reed24/mix_valid",
+   "Reed24/none",
+   "Reed24/two",
+   "Reed24/unpick"
+  ],
+  "main_common_misses": 177,
+  "all_correct": 221,
+  "transitions": {
+   "R62-R72": {
+    "gain": 12,
+    "loss": 28,
+    "by_state": {
+     "s": [
+      0,
+      0
+     ],
+     "mix": [
+      1,
+      0
+     ],
+     "valid": [
+      0,
+      0
+     ],
+     "mention": [
+      2,
+      0
+     ],
+     "wrong": [
+      0,
+      2
+     ],
+     "expired": [
+      0,
+      0
+     ],
+     "l": [
+      1,
+      0
+     ],
+     "live_valid": [
+      0,
+      0
+     ],
+     "direct": [
+      0,
+      13
+     ],
+     "garble": [
+      3,
+      4
+     ],
+     "none": [
+      0,
+      2
+     ],
+     "one": [
+      0,
+      1
+     ],
+     "two": [
+      3,
+      1
+     ],
+     "pick": [
+      2,
+      5
+     ],
+     "mix_valid": [
+      0,
+      0
+     ]
+    }
+   },
+   "R62-R82": {
+    "gain": 76,
+    "loss": 60,
+    "by_state": {
+     "s": [
+      0,
+      1
+     ],
+     "mix": [
+      1,
+      7
+     ],
+     "valid": [
+      3,
+      0
+     ],
+     "mention": [
+      3,
+      3
+     ],
+     "wrong": [
+      0,
+      6
+     ],
+     "expired": [
+      0,
+      2
+     ],
+     "l": [
+      34,
+      0
+     ],
+     "live_valid": [
+      29,
+      0
+     ],
+     "direct": [
+      0,
+      15
+     ],
+     "garble": [
+      0,
+      16
+     ],
+     "none": [
+      0,
+      4
+     ],
+     "one": [
+      2,
+      0
+     ],
+     "two": [
+      1,
+      2
+     ],
+     "pick": [
+      2,
+      4
+     ],
+     "mix_valid": [
+      1,
+      0
+     ]
+    }
+   },
+   "R62-R92": {
+    "gain": 99,
+    "loss": 70,
+    "by_state": {
+     "s": [
+      0,
+      3
+     ],
+     "mix": [
+      1,
+      11
+     ],
+     "valid": [
+      7,
+      0
+     ],
+     "mention": [
+      3,
+      2
+     ],
+     "wrong": [
+      0,
+      7
+     ],
+     "expired": [
+      0,
+      2
+     ],
+     "l": [
+      39,
+      0
+     ],
+     "live_valid": [
+      28,
+      0
+     ],
+     "direct": [
+      0,
+      11
+     ],
+     "garble": [
+      4,
+      18
+     ],
+     "none": [
+      1,
+      2
+     ],
+     "one": [
+      7,
+      5
+     ],
+     "two": [
+      4,
+      2
+     ],
+     "pick": [
+      3,
+      7
+     ],
+     "mix_valid": [
+      2,
+      0
+     ]
+    }
+   },
+   "R62-R102": {
+    "gain": 110,
+    "loss": 170,
+    "by_state": {
+     "s": [
+      0,
+      20
+     ],
+     "mix": [
+      1,
+      33
+     ],
+     "valid": [
+      1,
+      0
+     ],
+     "mention": [
+      3,
+      10
+     ],
+     "wrong": [
+      1,
+      16
+     ],
+     "expired": [
+      0,
+      15
+     ],
+     "l": [
+      43,
+      0
+     ],
+     "live_valid": [
+      47,
+      0
+     ],
+     "direct": [
+      0,
+      28
+     ],
+     "garble": [
+      4,
+      19
+     ],
+     "none": [
+      1,
+      2
+     ],
+     "one": [
+      3,
+      12
+     ],
+     "two": [
+      4,
+      3
+     ],
+     "pick": [
+      2,
+      12
+     ],
+     "mix_valid": [
+      0,
+      0
+     ]
+    }
+   },
+   "R72-R82": {
+    "gain": 74,
+    "loss": 42,
+    "by_state": {
+     "s": [
+      0,
+      1
+     ],
+     "mix": [
+      0,
+      7
+     ],
+     "valid": [
+      3,
+      0
+     ],
+     "mention": [
+      1,
+      3
+     ],
+     "wrong": [
+      0,
+      4
+     ],
+     "expired": [
+      0,
+      2
+     ],
+     "l": [
+      33,
+      0
+     ],
+     "live_valid": [
+      29,
+      0
+     ],
+     "direct": [
+      2,
+      4
+     ],
+     "garble": [
+      0,
+      15
+     ],
+     "none": [
+      0,
+      2
+     ],
+     "one": [
+      3,
+      0
+     ],
+     "two": [
+      0,
+      3
+     ],
+     "pick": [
+      2,
+      1
+     ],
+     "mix_valid": [
+      1,
+      0
+     ]
+    }
+   },
+   "R72-R92": {
+    "gain": 99,
+    "loss": 54,
+    "by_state": {
+     "s": [
+      0,
+      3
+     ],
+     "mix": [
+      0,
+      11
+     ],
+     "valid": [
+      7,
+      0
+     ],
+     "mention": [
+      1,
+      2
+     ],
+     "wrong": [
+      0,
+      5
+     ],
+     "expired": [
+      0,
+      2
+     ],
+     "l": [
+      38,
+      0
+     ],
+     "live_valid": [
+      28,
+      0
+     ],
+     "direct": [
+      3,
+      1
+     ],
+     "garble": [
+      4,
+      17
+     ],
+     "none": [
+      3,
+      2
+     ],
+     "one": [
+      8,
+      5
+     ],
+     "two": [
+      2,
+      2
+     ],
+     "pick": [
+      3,
+      4
+     ],
+     "mix_valid": [
+      2,
+      0
+     ]
+    }
+   },
+   "R72-R102": {
+    "gain": 110,
+    "loss": 154,
+    "by_state": {
+     "s": [
+      0,
+      20
+     ],
+     "mix": [
+      0,
+      33
+     ],
+     "valid": [
+      1,
+      0
+     ],
+     "mention": [
+      1,
+      10
+     ],
+     "wrong": [
+      3,
+      16
+     ],
+     "expired": [
+      0,
+      15
+     ],
+     "l": [
+      42,
+      0
+     ],
+     "live_valid": [
+      47,
+      0
+     ],
+     "direct": [
+      0,
+      15
+     ],
+     "garble": [
+      4,
+      18
+     ],
+     "none": [
+      3,
+      2
+     ],
+     "one": [
+      3,
+      11
+     ],
+     "two": [
+      2,
+      3
+     ],
+     "pick": [
+      4,
+      11
+     ],
+     "mix_valid": [
+      0,
+      0
+     ]
+    }
+   },
+   "R82-R92": {
+    "gain": 47,
+    "loss": 34,
+    "by_state": {
+     "s": [
+      0,
+      2
+     ],
+     "mix": [
+      0,
+      4
+     ],
+     "valid": [
+      4,
+      0
+     ],
+     "mention": [
+      1,
+      0
+     ],
+     "wrong": [
+      2,
+      3
+     ],
+     "expired": [
+      1,
+      1
+     ],
+     "l": [
+      10,
+      5
+     ],
+     "live_valid": [
+      1,
+      2
+     ],
+     "direct": [
+      5,
+      1
+     ],
+     "garble": [
+      8,
+      6
+     ],
+     "none": [
+      3,
+      0
+     ],
+     "one": [
+      5,
+      5
+     ],
+     "two": [
+      3,
+      0
+     ],
+     "pick": [
+      3,
+      5
+     ],
+     "mix_valid": [
+      1,
+      0
+     ]
+    }
+   },
+   "R82-R102": {
+    "gain": 58,
+    "loss": 134,
+    "by_state": {
+     "s": [
+      0,
+      19
+     ],
+     "mix": [
+      0,
+      26
+     ],
+     "valid": [
+      0,
+      2
+     ],
+     "mention": [
+      2,
+      9
+     ],
+     "wrong": [
+      4,
+      13
+     ],
+     "expired": [
+      1,
+      14
+     ],
+     "l": [
+      14,
+      5
+     ],
+     "live_valid": [
+      18,
+      0
+     ],
+     "direct": [
+      0,
+      13
+     ],
+     "garble": [
+      8,
+      7
+     ],
+     "none": [
+      3,
+      0
+     ],
+     "one": [
+      2,
+      13
+     ],
+     "two": [
+      3,
+      1
+     ],
+     "pick": [
+      3,
+      11
+     ],
+     "mix_valid": [
+      0,
+      1
+     ]
+    }
+   },
+   "R92-R102": {
+    "gain": 36,
+    "loss": 125,
+    "by_state": {
+     "s": [
+      0,
+      17
+     ],
+     "mix": [
+      0,
+      22
+     ],
+     "valid": [
+      0,
+      6
+     ],
+     "mention": [
+      2,
+      10
+     ],
+     "wrong": [
+      4,
+      12
+     ],
+     "expired": [
+      0,
+      13
+     ],
+     "l": [
+      4,
+      0
+     ],
+     "live_valid": [
+      19,
+      0
+     ],
+     "direct": [
+      0,
+      17
+     ],
+     "garble": [
+      0,
+      1
+     ],
+     "none": [
+      0,
+      0
+     ],
+     "one": [
+      3,
+      14
+     ],
+     "two": [
+      0,
+      1
+     ],
+     "pick": [
+      4,
+      10
+     ],
+     "mix_valid": [
+      0,
+      2
+     ]
+    }
+   }
+  },
+  "per_state": {
+   "valid": 34,
+   "wrong": 2,
+   "live_valid": 1,
+   "direct": 12,
+   "garble": 10,
+   "none": 28,
+   "one": 4,
+   "two": 30,
+   "pick": 11,
+   "mix_valid": 45,
+   "revoke": 7,
+   "restore": 27,
+   "unrelated": 28,
+   "quote": 32,
+   "wrong_first": 35,
+   "wrong_last": 35,
+   "unpick": 30,
+   "repick": 13
+  }
+ }
+}

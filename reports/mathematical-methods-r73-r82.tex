@@ -1,0 +1,80 @@
+% R73--82. Requires amsmath, amssymb. F146--147, F155, F166--174 reused.
+% t(q) is the regex bit, u the tool label. Count once per distinct query.
+\begin{equation}
+ N_{tu}=\sum_{q\in\mathcal Q_{\rm unique}}\mathbf1\{t(q)=t,U(q)=u\},
+ \quad N_{\rm base}=\begin{pmatrix}1152&0\\0&128\end{pmatrix},
+ \quad N_{\rm cross}=\begin{pmatrix}1200&48\\48&176\end{pmatrix}.
+ \tag{F175}\label{laya:F175}
+\end{equation}
+% Original and augmented rows. Full epochs take 40 or 46 batches.
+% Both sizes are integer multiples of 128. 240 updates are fixed.
+\begin{equation}
+ N_{\rm add}=48\cdot4\cdot4=768,\quad
+ E_{\rm base}=\frac{240\cdot128}{5120}=6,\quad
+ E_{\rm aug}=\frac{240\cdot128}{5888}=\frac{120}{23}.
+ \tag{F176}\label{laya:F176}
+\end{equation}
+% Exposure is a mean; the last augmented epoch is incomplete.
+% j(q) is an instance/event regex. Only the explicit time coordinate is replaced.
+\begin{equation}
+ t_{\rm keep}=t(q),\quad t_{\rm mask}=0,\quad
+ t_{\rm inter}=t(q)j(q),\quad x=[Q(q),{\rm repeat}_{16}(b,\beta)].
+ \tag{F177}\label{laya:F177}
+\end{equation}
+% b is F167's 50-dimensional lexical vector after the time intervention.
+% s is bigram recall of the reduced query; l,r use its first/last four characters.
+% v is an assertion or value cue, a absence of stale and negative cues, e substring.
+\begin{equation}
+ \begin{aligned}
+ b_i^*&=(s_i,\min(l_i,r_i),l_ir_i,|l_i-r_i|,e_i,v_i,a_i,a_is_i,\\
+ &\quad a_il_ir_iv_i,a_iv_is_i,a_ie_iv_i,a_ir_i,a_il_i),\\
+ \beta_j&=\max_{i\in{\rm Top}_3} b^*_{ij},\quad
+ d_{\rm bind}=768+16(50+13)=1776 .
+ \end{aligned}
+ \tag{F178}\label{laya:F178}
+\end{equation}
+% No history yields zero; maxima may originate in different segments.
+% h=m means mention only, S and L denote static and live queries.
+\begin{equation}
+ A_f=\prod_{t=0}^1\mathbf1\{\hat y_{f,S_t,m}=R\}
+                       \mathbf1\{\hat y_{f,L_t,m}=T\},\qquad
+ B_f=\prod_{h\in\{v,m,w,e\}}\mathbf1\{\hat y_{f,S_1,h}=y_h\},
+ \quad y=(D,R,R,R).
+ \tag{F179}\label{laya:F179}
+\end{equation}
+% Paired sign test conditional on discordance. Joint success needs both tests.
+\begin{equation}
+ \Delta_j=\frac{W_j-L_j}{48},\quad
+ p_j=\min\left(1,2^{1-W_j-L_j}
+ \sum_{i=0}^{\min(W_j,L_j)}{W_j+L_j\choose i}\right),\quad
+ p_{\rm joint}=\max(p_A,p_B).
+ \tag{F180}\label{laya:F180}
+\end{equation}
+% The effect-size and replication gates remain separate.
+\begin{equation}
+ \Delta_j^{*(b)}=\frac{1}{48}\sum_{g=1}^{8}\sum_{i=1}^{6}
+ (Y_{1,j,F_{gi}^{(b)}}-Y_{0,j,F_{gi}^{(b)}}),\quad
+ F_{gi}^{(b)}\overset{\rm iid}{\sim}{\rm Unif}(\mathcal F_g).
+ \tag{F181}\label{laya:F181}
+\end{equation}
+% Sample within each author-domain cell, 10000 draws. Percentile limits 0.025,0.975.
+\begin{equation}
+ \bar\delta_c=\frac1{6}\sum_{s\in\{42,17,73\}}\sum_{b=0}^1
+ [Y({\rm cross},c,b,s)-Y({\rm repeat},c,b,s)] .
+ \tag{F182}\label{laya:F182}
+\end{equation}
+% Counts, not independent replicates. These last two equations are exploratory.
+\begin{equation}
+ v(S)=\sum_{f,t,h}\mathbf1\{\hat y_{f,S_t,h}(x^S)=T\},\qquad
+ x^S_i=\begin{cases}x_i^{\rm code}&i\in S\\x_i^{\rm latin}&i\notin S.\end{cases}
+ \tag{F183}\label{laya:F183}
+\end{equation}
+% Three blocks Q, L, I for embedding, other lexical features and time interaction.
+\begin{equation}
+ \phi_i=\frac1{6}\sum_{\pi\in\mathfrak S_3}
+ [v(P^\pi_i\cup\{i\})-v(P^\pi_i)],\qquad
+ \sum_i\phi_i=v(\{Q,L,I\})-v(\varnothing).
+ \tag{F184}\label{laya:F184}
+\end{equation}
+% P contains the predecessors of i under a permutation. Hybrid inputs need not be
+% natural utterances. These attributions depend on the chosen baseline and blocks.

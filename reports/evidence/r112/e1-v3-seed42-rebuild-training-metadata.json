@@ -1,0 +1,108 @@
+{
+  "method": "supervised_cross_entropy_not_RLCD",
+  "arguments": {
+    "base_model": "checkpoints/run-3",
+    "data_dir": "data-v3",
+    "schema": "schema.json",
+    "output": "/Users/wangtao/claude_project/laya-enterprise-router/checkpoints/r112/rebuild/e1-v3-seed42-rebuild",
+    "device": "mps",
+    "epochs": 12,
+    "batch_size": 4,
+    "accumulation": 4,
+    "max_len": 256,
+    "head_max_len": 128,
+    "lr": 5e-05,
+    "seed": 42,
+    "patience": 3,
+    "clip_grad": 1.0,
+    "balanced_loss": false,
+    "calibrate_only": false,
+    "candidate_only": true,
+    "unfreeze_last_encoder_layers": 0,
+    "max_steps": 0,
+    "requests_per_step": null
+  },
+  "trainable_parameters": 14770945,
+  "optimizer_steps": 450,
+  "best_validation_nll": 0.7388874292373657,
+  "best_epoch": 3,
+  "validation_history": [
+    {
+      "epoch": 1,
+      "validation_nll": 0.8206573128700256,
+      "validation_accuracy": 0.5625
+    },
+    {
+      "epoch": 2,
+      "validation_nll": 0.7490633130073547,
+      "validation_accuracy": 0.637499988079071
+    },
+    {
+      "epoch": 3,
+      "validation_nll": 0.7388874292373657,
+      "validation_accuracy": 0.7041666507720947
+    },
+    {
+      "epoch": 4,
+      "validation_nll": 0.8156977295875549,
+      "validation_accuracy": 0.7333333492279053
+    },
+    {
+      "epoch": 5,
+      "validation_nll": 0.9099422097206116,
+      "validation_accuracy": 0.75
+    },
+    {
+      "epoch": 6,
+      "validation_nll": 1.0846421718597412,
+      "validation_accuracy": 0.7333333492279053
+    }
+  ],
+  "train_size": 1200,
+  "split_sizes": {
+    "train": 1200,
+    "validation": 240
+  },
+  "class_counts": {
+    "train": {
+      "retrieve": 400,
+      "skip": 400,
+      "clarify": 400
+    },
+    "validation": {
+      "retrieve": 80,
+      "skip": 80,
+      "clarify": 80
+    }
+  },
+  "class_weights": null,
+  "calibration": null,
+  "temperature": 1.0,
+  "test_used": false,
+  "labels": [
+    "retrieve",
+    "skip",
+    "clarify"
+  ],
+  "inference_precision": "fp32",
+  "policy_rounding": "Agent_4_decimals",
+  "training_mode": "candidate_only",
+  "experiment": "E1",
+  "dataset_version": 3,
+  "deployment_ready": false,
+  "calibration_used": false,
+  "selection_metric": "request_weighted_validation_nll",
+  "selection_temperature": 1.0,
+  "source_checkpoint": {
+    "path": "/Users/wangtao/claude_project/laya-enterprise-router/checkpoints/run-3",
+    "sha256": {
+      "model.safetensors": "bcef88d944f676adfe4f53b1d4d570142c36887954466cd3a6bfc94d4bf880d9",
+      "rl_agent_config.json": "01b0d6eaa128129adfb4ec242c2302e9b870103d4e32bdcad0d2c4e4befcf408"
+    }
+  },
+  "challenge_used": false,
+  "unfreeze_last_encoder_layers": 0,
+  "unfrozen_encoder_parameter_names": [],
+  "run_wall_seconds": 341.7044754160015,
+  "wall_seconds": 341.7044754160015
+}

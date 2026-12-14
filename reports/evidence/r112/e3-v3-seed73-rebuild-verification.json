@@ -1,0 +1,52 @@
+{
+  "experiment": "E3",
+  "candidate": "/Users/wangtao/claude_project/laya-enterprise-router/checkpoints/r112/rebuild/e3-v3-seed73-rebuild",
+  "source": "/Users/wangtao/claude_project/laya-enterprise-router/checkpoints/r112/rebuild/e1-v3-seed42-rebuild",
+  "data_scope": "data-v3 validation only; calibration/test/challenge not read",
+  "device": "mps",
+  "precision": "fp32",
+  "validation_rows": 240,
+  "recomputed_validation_nll": 0.6842584013938904,
+  "metadata_best_validation_nll": 0.6842584013938904,
+  "validation_accuracy": 0.7875000238418579,
+  "confusion_actual_rows_predicted_columns": [
+    [
+      80,
+      0,
+      0
+    ],
+    [
+      12,
+      63,
+      5
+    ],
+    [
+      2,
+      32,
+      46
+    ]
+  ],
+  "per_class_recall": {
+    "retrieve": 1.0,
+    "skip": 0.7875000238418579,
+    "clarify": 0.574999988079071
+  },
+  "target_encoder_tensors": 6,
+  "target_encoder_tensors_changed": 6,
+  "frozen_tensors": 132,
+  "frozen_tensors_changed": 0,
+  "decision_tensors": 32,
+  "decision_tensors_changed": 31,
+  "reload_logits_finite": true,
+  "forward_batches": 60,
+  "deployment_blocked": true,
+  "best_epoch": 2,
+  "epochs_executed": 5,
+  "optimizer_steps": 375,
+  "run_wall_seconds": 429.5663254999963,
+  "mps_allocated_peak_mb": 1489.384765625,
+  "mps_driver_peak_mb": 5464.828125,
+  "calibration_used": false,
+  "test_used": false,
+  "challenge_used": false
+}

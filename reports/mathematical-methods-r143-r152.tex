@@ -1,0 +1,76 @@
+% R143--152. Inherit F242--253 for views, scores, counts and latency.
+% F254: inner group cross-fitted retrieval margin. Both outer and inner held-out
+% families are excluded from the fit used for mining.
+\begin{equation}
+ t_i=u_{iR}-\max(u_{iS},u_{iC}),\qquad
+ u_i=f^{\rm ridge}_{\mathcal T\setminus (F_{\rm outer}\cup F(i))}(x_i).
+ \tag{F254}\label{laya:F254}
+\end{equation}
+% Base mass w is uniform by row or balanced by source (F244). H contains the top
+% ceil(n/4) margins separately for each source and non-R class. H is empty in plain.
+\begin{equation}
+ B_i=\{j:d_j=d_i,\ y_j=y_i\},\quad h_i=1+2{\bf1}\{i\in H\},\quad
+ \tilde w_i=w_i h_i\frac{\sum_{j\in B_i}w_j}{\sum_{j\in B_i}w_j h_j}.
+ \tag{F255}\label{laya:F255}
+\end{equation}
+% F256: full-state features as in F243. Three logits, unpenalized intercept.
+\begin{equation}
+ z_i=W^\top x_i+b,\quad
+ L_{\rm ce}=\sum_i\tilde w_i\left(\log\sum_a\exp z_{ia}-z_{iy_i}\right).
+ \tag{F256}\label{laya:F256}
+\end{equation}
+% Smooth one-vs-rest log odds for the auxiliary training objective.
+\begin{equation}
+ d_i=z_{iR}-\log(\exp z_{iS}+\exp z_{iC}),\qquad
+ p_j^\pm=\tilde w_j/\sum_{\ell\in I_\pm}\tilde w_\ell,\quad j\in I_\pm.
+ \tag{F257}\label{laya:F257}
+\end{equation}
+% I+ is R, I- is S union C. Negative draws fixed across optimizer steps.
+\begin{equation}
+ L_{\rm pair}=\sum_{i\in I_+}\frac{p_i^+}{64}
+ \sum_{j=1}^{64}\log(1+\exp(d_{J_{ij}}-d_i)),\qquad J_{ij}\sim p^- .
+ \tag{F258}\label{laya:F258}
+\end{equation}
+\begin{equation}
+ L=L_{\rm ce}+\alpha L_{\rm pair}+5\cdot10^{-5}\|W\|_F^2,\qquad
+ \alpha\in\{0,0.5\}.
+ \tag{F259}\label{laya:F259}
+\end{equation}
+% G_d is F248 evaluated within a source using held-out training folds only.
+\begin{equation}
+ \hat t=\arg\min_{t\in\{-80,\ldots,80\}/20}^{\rm lex}
+ \left(\max_d G_d(t),-\tfrac12(A_{\rm V2}(t)+A_{\rm V3}(t)),|t|,t\right).
+ \tag{F260}\label{laya:F260}
+\end{equation}
+% Exact action boundary, distinct from d_i. Adding t does not reorder margins.
+\begin{equation}
+ m_i=z_{iR}-\max(z_{iS},z_{iC}),\qquad
+ a_i(t)=R\iff m_i+t\ge0,\qquad
+ (m_i+t)-(m_j+t)=m_i-m_j.
+ \tag{F261}\label{laya:F261}
+\end{equation}
+% Descending positive margins. Include all ties.
+\begin{equation}
+ B(r)=\frac1{n_-}\sum_{i\in I_-}{\bf1}\{m_i\ge m^+_{(\lceil r n_+\rceil)}\},
+ \qquad \Delta=B_{\rm main}(.95)-B_{\rm R142}(.95).
+ \tag{F262}\label{laya:F262}
+\end{equation}
+% Paired resampling: stratify by domain and true class for singles,
+% by domain for intact history families. Recompute both order statistics per draw.
+\begin{equation}
+ \Delta^*_b=B^*_{{\rm main},b}(.95)-B^*_{{\rm R142},b}(.95),\quad
+ I_{95}=[Q_{.025}(\Delta^*),Q_{.975}(\Delta^*)],\quad b=1,\ldots,10000 .
+ \tag{F263}\label{laya:F263}
+\end{equation}
+% Conditional effects for each fixed configuration c of the other factors.
+\begin{equation}
+ E_j(c)=B_{j=1,c}(.95)-B_{j=0,c}(.95),\qquad
+ E_{j,k}=E_j(k=1)-E_j(k=0).
+ \tag{F264}\label{laya:F264}
+\end{equation}
+% Post-hoc deletion sensitivity. n_- changes if a negative item is left out.
+\begin{equation}
+ \Delta_{-i}=B_{{\rm main},-i}(.95)-B_{{\rm R142},-i}(.95),\quad
+ S=[\min_i\Delta_{-i},\max_i\Delta_{-i}].
+ \tag{F265}\label{laya:F265}
+\end{equation}

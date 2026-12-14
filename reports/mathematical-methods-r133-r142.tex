@@ -1,0 +1,76 @@
+% R133--R142, supplementary equations. Requires amsmath and amssymb.
+% R,S,C denote retrieve, skip and clarify. U is excluded from fitting and point scores.
+% F242 identifies a finite-sample upper bound for a deterministic classifier on view v.
+\begin{equation}
+ A^*(v)=\frac{1}{N}\sum_{x}\max_{a\in\{R,S,C\}}
+ \sum_i {\bf1}\{v(s_i)=x,\ y_i=a\}.
+ \tag{F242}\label{laya:F242}
+\end{equation}
+% s_i is role-serialized visible text. m is the attention mask including special tokens.
+\begin{equation}
+ h_i=\frac{\sum_j m_{ij}H_{ij}}{\sum_j m_{ij}},\qquad
+ x_i=\frac{h_i}{\max(10^{-9},\|h_i\|_2)}.
+ \tag{F243}\label{laya:F243}
+\end{equation}
+% Equal source mass vs a pooled empirical distribution.
+\begin{equation}
+ w_i^{\rm equal}=\frac1{2n_{d(i)}},\quad w_i^{\rm pool}=\frac1N,\quad
+ \sum_i w_i=1.
+ \tag{F244}\label{laya:F244}
+\end{equation}
+% Targets e_i are one-hot. Bias is unpenalized.
+\begin{equation}
+ \min_{W,b}\sum_i w_i\|x_i^\top W+b^\top-e_i^\top\|_2^2
+ +10^{-3}\|W\|_F^2 .
+ \tag{F245}\label{laya:F245}
+\end{equation}
+% Subscript c indicates centering using weighted means.
+\begin{equation}
+ D={\rm diag}(w),\quad W=(X_c^\top D X_c+10^{-3}I)^{-1}X_c^\top D Y_c,
+ \quad b=\bar e-W^\top\bar x.
+ \tag{F246}\label{laya:F246}
+\end{equation}
+% Scores are not calibrated probabilities. Ties follow schema order.
+\begin{equation}
+ z_i=W^\top x_i+b,\quad
+ a_i(t)=\arg\max_{a\in(R,S,C)}(z_{ia}+t{\bf1}\{a=R\}).
+ \tag{F247}\label{laya:F247}
+\end{equation}
+% Readout-only group OOF grid j/40, j=-12,...,12. Minimize lexicographically.
+\begin{equation}
+ G(t)=[0.95-r_R(t)]_+ + [f_R(t)-0.10]_+ + [0.90-r_C(t)]_+,
+ \quad \hat t=\arg\min_t^{\rm lex}(G(t),-A(t),|t|,t).
+ \tag{F248}\label{laya:F248}
+\end{equation}
+% Unresolved tasks are never assigned a new truth label. Bounds count all possibilities.
+\begin{equation}
+ A_{\rm all}\in [c/(n+u),(c+u)/(n+u)],\qquad n=112,\ u=8.
+ \tag{F249}\label{laya:F249}
+\end{equation}
+% Wins w, losses l against frozen baseline, exact two-sided paired binomial test.
+\begin{equation}
+ \Delta=(w-l)/n,\quad p=\min\left(1,2^{1-w-l}
+ \sum_{j=0}^{\min(w,l)}\binom{w+l}{j}\right).
+ \tag{F250}\label{laya:F250}
+\end{equation}
+% Each family has constant size within the scored panel. B=10000. Domain d, family g.
+\begin{equation}
+ M_d^*\sim{\rm Multinomial}(G_d,{\bf1}/G_d),\quad
+ \Delta^*=\frac1n\sum_d\sum_g M_{dg}^*
+ \sum_{i\in g}\left({\bf1}\{a_i=y_i\}-{\bf1}\{a_i^{(0)}=y_i\}\right),
+ \quad I_{95}=[Q_{.025},Q_{.975}](\Delta^*).
+ \tag{F251}\label{laya:F251}
+\end{equation}
+% Post-hoc feasibility of one shared shift with tie blocks. m^+,m^- sorted descending.
+\begin{equation}
+ m_i=z_{iR}-\max(z_{iS},z_{iC}),\quad
+ k=\lceil.95n_+\rceil,\quad j=\lfloor.10n_-\rfloor,\quad
+ {\rm FP}_{\min}=\sum_{i:y_i\ne R}{\bf1}\{m_i\ge m^+_{(k)}\},
+ \quad {\rm TP}_{\max}=\sum_{i:y_i=R}{\bf1}\{m_i>m^-_{(j+1)}\}.
+ \tag{F252}\label{laya:F252}
+\end{equation}
+% Latency L in ms. Throughput is for a serial stream.
+\begin{equation}
+ L_p=Q_p(L_1,\ldots,L_n),\qquad {\rm req/s}=1000n/\sum_i L_i.
+ \tag{F253}\label{laya:F253}
+\end{equation}

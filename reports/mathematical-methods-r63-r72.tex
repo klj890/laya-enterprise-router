@@ -1,0 +1,65 @@
+% R63--72. Requires amsmath, amssymb. See F146, F147, F153, F155, F157.
+% k=2 after ordering by the fixed F157 score. A candidate may be empty.
+\begin{equation}
+ J_k=\operatorname{Top}_k\{(j,S_j): S_j>0\},\qquad
+ A=\{j\in J_2:\neg (n_j\lor o_j\lor d_j)\}.
+ \tag{F166}\label{laya:F166}
+\end{equation}
+% n,o,d denote a missing-value cue, stale cue or disjoint nonempty date sets.
+% An empty set produces an empty input to the historical signals. No external abstention.
+\begin{equation}
+ x=[Q(q),{\rm repeat}_{16}(b(q,H_A),v(q,h_{A_1}),g(q,H_{J_2}))],
+ \quad \dim x=768+16(30+14+6)=1568.
+ \tag{F167}\label{laya:F167}
+\end{equation}
+% v is zero when A is empty. g summarizes only positive-overlap candidates.
+% All disabled factors retain a row with the original label and history.
+\begin{equation}
+ N=3840+256_D+512_M+256_N+256_R=5120,\qquad
+ E_N=240\cdot128/N.
+ \tag{F168}\label{laya:F168}
+\end{equation}
+% E_N = 24,12,6 at quarter, half and full scale. Mean factorial change in counts.
+\begin{equation}
+ \hat\tau_M=\frac{1}{12}\sum_{s\in\{42,17,73\}}
+ \sum_{d,n\in\{0,1\}}(Y_{d1n,s}-Y_{d0n,s}).
+ \tag{F169}\label{laya:F169}
+\end{equation}
+% Repeat by permuting factor indices. The 12 contrasts share data.
+% A = applicable, M = mention, W = incompatible, X = expired. D direct, R retrieve.
+\begin{equation}
+ C_f={\bf1}\{\hat y_{f,A}=D\}\prod_{j\in\{M,W,X\}}{\bf1}\{\hat y_{f,j}=R\},
+ \quad U_f=\tfrac13\sum_{j\in\{M,W,X\}}{\bf1}\{\hat y_{f,j}\in\{D,T\}\}.
+ \tag{F170}\label{laya:F170}
+\end{equation}
+% T is a tool action. For family f let a and b be the two complementary segments.
+\begin{equation}
+ C^{\rm split}_f=I_D(a,b) I_D(b,a) I_R(a) I_R(b),\quad
+ C^{\rm revoke}_f=I_D(A) I_R(c,A) I_R(A,c).
+ \tag{F171}\label{laya:F171}
+\end{equation}
+% I is correctness for the specified action and ordered evidence; c is a correction.
+\begin{equation}
+ \Delta=\tfrac1{96}\sum_f(C_f^{\rm new}-C_f^{\rm old}),\quad
+ \Delta^*=\tfrac1{96}\sum_{s=1}^2\sum_{d=1}^4\sum_{j=1}^{12}
+ (C^{\rm new}_{I_{sdj}}-C^{\rm old}_{I_{sdj}}).
+ \tag{F172}\label{laya:F172}
+\end{equation}
+% Draw I within each source by domain cell, with replacement. Exact test F153.
+% Post hoc: t is the observed cue bit, y the tool indicator on distinct fit questions.
+\begin{equation}
+ \widehat P(y=1\mid t=1)=128/128,\quad
+ \widehat P(y=1\mid t=0)=0/1152,\quad
+ \widehat H(y\mid t)=-\sum_{t,y}\widehat P(t,y)\log_2\widehat P(y\mid t)=0 .
+ \tag{F173}\label{laya:F173}
+\end{equation}
+% Terms with zero joint count contribute zero. This empirical conditional entropy
+% measures perfect alignment on this partition, not a universal semantic property.
+\begin{equation}
+ \Delta_{\rm off}(G)=\frac{1}{|G|}\sum_{i\in G}
+ \left[{\bf1}\{\hat y_i(x_{i,-t},0)=T\}-
+ {\bf1}\{\hat y_i(x_{i,-t},t_i)=T\}\right].
+ \tag{F174}\label{laya:F174}
+\end{equation}
+% Only the designated bit and its repeated copies change before normalization.
+% This is an in-model ablation, not a randomized intervention on human utterances.
