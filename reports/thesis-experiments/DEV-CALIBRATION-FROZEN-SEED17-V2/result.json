@@ -1,0 +1,986 @@
+{
+  "status": "completed",
+  "calibration": {
+    "status": "development_only",
+    "final_deployment_policy": false,
+    "test_used": false,
+    "rows": 320,
+    "folds": [
+      {
+        "scoring_fold": 0,
+        "policy_fold": 1,
+        "temperature_families": [
+          "v4-calibration-administrative-family-002",
+          "v4-calibration-administrative-family-003",
+          "v4-calibration-administrative-family-004",
+          "v4-calibration-administrative-family-005",
+          "v4-calibration-administrative-family-009",
+          "v4-calibration-administrative-family-011",
+          "v4-calibration-administrative-family-012",
+          "v4-calibration-administrative-family-013",
+          "v4-calibration-administrative-family-015",
+          "v4-calibration-administrative-family-019",
+          "v4-calibration-business-family-000",
+          "v4-calibration-business-family-001",
+          "v4-calibration-business-family-002",
+          "v4-calibration-business-family-007",
+          "v4-calibration-business-family-010",
+          "v4-calibration-business-family-015",
+          "v4-calibration-business-family-016",
+          "v4-calibration-business-family-017",
+          "v4-calibration-business-family-018",
+          "v4-calibration-business-family-019",
+          "v4-calibration-operations-family-001",
+          "v4-calibration-operations-family-005",
+          "v4-calibration-operations-family-006",
+          "v4-calibration-operations-family-007",
+          "v4-calibration-operations-family-012",
+          "v4-calibration-operations-family-013",
+          "v4-calibration-operations-family-014",
+          "v4-calibration-operations-family-015",
+          "v4-calibration-operations-family-016",
+          "v4-calibration-operations-family-019",
+          "v4-calibration-technical-family-000",
+          "v4-calibration-technical-family-001",
+          "v4-calibration-technical-family-002",
+          "v4-calibration-technical-family-003",
+          "v4-calibration-technical-family-005",
+          "v4-calibration-technical-family-008",
+          "v4-calibration-technical-family-010",
+          "v4-calibration-technical-family-011",
+          "v4-calibration-technical-family-016",
+          "v4-calibration-technical-family-019"
+        ],
+        "policy_families": [
+          "v4-calibration-administrative-family-000",
+          "v4-calibration-administrative-family-008",
+          "v4-calibration-administrative-family-010",
+          "v4-calibration-administrative-family-016",
+          "v4-calibration-administrative-family-018",
+          "v4-calibration-business-family-003",
+          "v4-calibration-business-family-005",
+          "v4-calibration-business-family-011",
+          "v4-calibration-business-family-013",
+          "v4-calibration-business-family-014",
+          "v4-calibration-operations-family-008",
+          "v4-calibration-operations-family-009",
+          "v4-calibration-operations-family-011",
+          "v4-calibration-operations-family-017",
+          "v4-calibration-operations-family-018",
+          "v4-calibration-technical-family-004",
+          "v4-calibration-technical-family-007",
+          "v4-calibration-technical-family-012",
+          "v4-calibration-technical-family-017",
+          "v4-calibration-technical-family-018"
+        ],
+        "scoring_families": [
+          "v4-calibration-administrative-family-001",
+          "v4-calibration-administrative-family-006",
+          "v4-calibration-administrative-family-007",
+          "v4-calibration-administrative-family-014",
+          "v4-calibration-administrative-family-017",
+          "v4-calibration-business-family-004",
+          "v4-calibration-business-family-006",
+          "v4-calibration-business-family-008",
+          "v4-calibration-business-family-009",
+          "v4-calibration-business-family-012",
+          "v4-calibration-operations-family-000",
+          "v4-calibration-operations-family-002",
+          "v4-calibration-operations-family-003",
+          "v4-calibration-operations-family-004",
+          "v4-calibration-operations-family-010",
+          "v4-calibration-technical-family-006",
+          "v4-calibration-technical-family-009",
+          "v4-calibration-technical-family-013",
+          "v4-calibration-technical-family-014",
+          "v4-calibration-technical-family-015"
+        ],
+        "scoring_labels": [
+          "clarify",
+          "retrieve",
+          "skip"
+        ],
+        "temperature": 2.9700000286102295,
+        "raw": {
+          "fit_gate_status": "exploratory_not_gate_passing",
+          "thresholds": {
+            "retrieve": 0.0,
+            "skip": 0.0,
+            "clarify": 0.0
+          }
+        },
+        "scaled": {
+          "fit_gate_status": "exploratory_not_gate_passing",
+          "thresholds": {
+            "retrieve": 0.0,
+            "skip": 0.0,
+            "clarify": 0.0
+          }
+        }
+      },
+      {
+        "scoring_fold": 1,
+        "policy_fold": 2,
+        "temperature_families": [
+          "v4-calibration-administrative-family-001",
+          "v4-calibration-administrative-family-003",
+          "v4-calibration-administrative-family-006",
+          "v4-calibration-administrative-family-007",
+          "v4-calibration-administrative-family-011",
+          "v4-calibration-administrative-family-012",
+          "v4-calibration-administrative-family-014",
+          "v4-calibration-administrative-family-015",
+          "v4-calibration-administrative-family-017",
+          "v4-calibration-administrative-family-019",
+          "v4-calibration-business-family-000",
+          "v4-calibration-business-family-001",
+          "v4-calibration-business-family-002",
+          "v4-calibration-business-family-004",
+          "v4-calibration-business-family-006",
+          "v4-calibration-business-family-008",
+          "v4-calibration-business-family-009",
+          "v4-calibration-business-family-012",
+          "v4-calibration-business-family-015",
+          "v4-calibration-business-family-016",
+          "v4-calibration-operations-family-000",
+          "v4-calibration-operations-family-002",
+          "v4-calibration-operations-family-003",
+          "v4-calibration-operations-family-004",
+          "v4-calibration-operations-family-005",
+          "v4-calibration-operations-family-006",
+          "v4-calibration-operations-family-010",
+          "v4-calibration-operations-family-013",
+          "v4-calibration-operations-family-014",
+          "v4-calibration-operations-family-016",
+          "v4-calibration-technical-family-000",
+          "v4-calibration-technical-family-001",
+          "v4-calibration-technical-family-005",
+          "v4-calibration-technical-family-006",
+          "v4-calibration-technical-family-008",
+          "v4-calibration-technical-family-009",
+          "v4-calibration-technical-family-013",
+          "v4-calibration-technical-family-014",
+          "v4-calibration-technical-family-015",
+          "v4-calibration-technical-family-019"
+        ],
+        "policy_families": [
+          "v4-calibration-administrative-family-002",
+          "v4-calibration-administrative-family-004",
+          "v4-calibration-administrative-family-005",
+          "v4-calibration-administrative-family-009",
+          "v4-calibration-administrative-family-013",
+          "v4-calibration-business-family-007",
+          "v4-calibration-business-family-010",
+          "v4-calibration-business-family-017",
+          "v4-calibration-business-family-018",
+          "v4-calibration-business-family-019",
+          "v4-calibration-operations-family-001",
+          "v4-calibration-operations-family-007",
+          "v4-calibration-operations-family-012",
+          "v4-calibration-operations-family-015",
+          "v4-calibration-operations-family-019",
+          "v4-calibration-technical-family-002",
+          "v4-calibration-technical-family-003",
+          "v4-calibration-technical-family-010",
+          "v4-calibration-technical-family-011",
+          "v4-calibration-technical-family-016"
+        ],
+        "scoring_families": [
+          "v4-calibration-administrative-family-000",
+          "v4-calibration-administrative-family-008",
+          "v4-calibration-administrative-family-010",
+          "v4-calibration-administrative-family-016",
+          "v4-calibration-administrative-family-018",
+          "v4-calibration-business-family-003",
+          "v4-calibration-business-family-005",
+          "v4-calibration-business-family-011",
+          "v4-calibration-business-family-013",
+          "v4-calibration-business-family-014",
+          "v4-calibration-operations-family-008",
+          "v4-calibration-operations-family-009",
+          "v4-calibration-operations-family-011",
+          "v4-calibration-operations-family-017",
+          "v4-calibration-operations-family-018",
+          "v4-calibration-technical-family-004",
+          "v4-calibration-technical-family-007",
+          "v4-calibration-technical-family-012",
+          "v4-calibration-technical-family-017",
+          "v4-calibration-technical-family-018"
+        ],
+        "scoring_labels": [
+          "clarify",
+          "retrieve",
+          "skip"
+        ],
+        "temperature": 3.4100000858306885,
+        "raw": {
+          "fit_gate_status": "exploratory_not_gate_passing",
+          "thresholds": {
+            "retrieve": 0.0,
+            "skip": 0.0,
+            "clarify": 0.0
+          }
+        },
+        "scaled": {
+          "fit_gate_status": "exploratory_not_gate_passing",
+          "thresholds": {
+            "retrieve": 0.0,
+            "skip": 0.0,
+            "clarify": 0.0
+          }
+        }
+      },
+      {
+        "scoring_fold": 2,
+        "policy_fold": 3,
+        "temperature_families": [
+          "v4-calibration-administrative-family-000",
+          "v4-calibration-administrative-family-001",
+          "v4-calibration-administrative-family-006",
+          "v4-calibration-administrative-family-007",
+          "v4-calibration-administrative-family-008",
+          "v4-calibration-administrative-family-010",
+          "v4-calibration-administrative-family-014",
+          "v4-calibration-administrative-family-016",
+          "v4-calibration-administrative-family-017",
+          "v4-calibration-administrative-family-018",
+          "v4-calibration-business-family-003",
+          "v4-calibration-business-family-004",
+          "v4-calibration-business-family-005",
+          "v4-calibration-business-family-006",
+          "v4-calibration-business-family-008",
+          "v4-calibration-business-family-009",
+          "v4-calibration-business-family-011",
+          "v4-calibration-business-family-012",
+          "v4-calibration-business-family-013",
+          "v4-calibration-business-family-014",
+          "v4-calibration-operations-family-000",
+          "v4-calibration-operations-family-002",
+          "v4-calibration-operations-family-003",
+          "v4-calibration-operations-family-004",
+          "v4-calibration-operations-family-008",
+          "v4-calibration-operations-family-009",
+          "v4-calibration-operations-family-010",
+          "v4-calibration-operations-family-011",
+          "v4-calibration-operations-family-017",
+          "v4-calibration-operations-family-018",
+          "v4-calibration-technical-family-004",
+          "v4-calibration-technical-family-006",
+          "v4-calibration-technical-family-007",
+          "v4-calibration-technical-family-009",
+          "v4-calibration-technical-family-012",
+          "v4-calibration-technical-family-013",
+          "v4-calibration-technical-family-014",
+          "v4-calibration-technical-family-015",
+          "v4-calibration-technical-family-017",
+          "v4-calibration-technical-family-018"
+        ],
+        "policy_families": [
+          "v4-calibration-administrative-family-003",
+          "v4-calibration-administrative-family-011",
+          "v4-calibration-administrative-family-012",
+          "v4-calibration-administrative-family-015",
+          "v4-calibration-administrative-family-019",
+          "v4-calibration-business-family-000",
+          "v4-calibration-business-family-001",
+          "v4-calibration-business-family-002",
+          "v4-calibration-business-family-015",
+          "v4-calibration-business-family-016",
+          "v4-calibration-operations-family-005",
+          "v4-calibration-operations-family-006",
+          "v4-calibration-operations-family-013",
+          "v4-calibration-operations-family-014",
+          "v4-calibration-operations-family-016",
+          "v4-calibration-technical-family-000",
+          "v4-calibration-technical-family-001",
+          "v4-calibration-technical-family-005",
+          "v4-calibration-technical-family-008",
+          "v4-calibration-technical-family-019"
+        ],
+        "scoring_families": [
+          "v4-calibration-administrative-family-002",
+          "v4-calibration-administrative-family-004",
+          "v4-calibration-administrative-family-005",
+          "v4-calibration-administrative-family-009",
+          "v4-calibration-administrative-family-013",
+          "v4-calibration-business-family-007",
+          "v4-calibration-business-family-010",
+          "v4-calibration-business-family-017",
+          "v4-calibration-business-family-018",
+          "v4-calibration-business-family-019",
+          "v4-calibration-operations-family-001",
+          "v4-calibration-operations-family-007",
+          "v4-calibration-operations-family-012",
+          "v4-calibration-operations-family-015",
+          "v4-calibration-operations-family-019",
+          "v4-calibration-technical-family-002",
+          "v4-calibration-technical-family-003",
+          "v4-calibration-technical-family-010",
+          "v4-calibration-technical-family-011",
+          "v4-calibration-technical-family-016"
+        ],
+        "scoring_labels": [
+          "clarify",
+          "retrieve",
+          "skip"
+        ],
+        "temperature": 3.8299999237060547,
+        "raw": {
+          "fit_gate_status": "exploratory_not_gate_passing",
+          "thresholds": {
+            "retrieve": 0.0,
+            "skip": 0.0,
+            "clarify": 0.65
+          }
+        },
+        "scaled": {
+          "fit_gate_status": "exploratory_not_gate_passing",
+          "thresholds": {
+            "retrieve": 0.0,
+            "skip": 0.0,
+            "clarify": 0.55
+          }
+        }
+      },
+      {
+        "scoring_fold": 3,
+        "policy_fold": 0,
+        "temperature_families": [
+          "v4-calibration-administrative-family-000",
+          "v4-calibration-administrative-family-002",
+          "v4-calibration-administrative-family-004",
+          "v4-calibration-administrative-family-005",
+          "v4-calibration-administrative-family-008",
+          "v4-calibration-administrative-family-009",
+          "v4-calibration-administrative-family-010",
+          "v4-calibration-administrative-family-013",
+          "v4-calibration-administrative-family-016",
+          "v4-calibration-administrative-family-018",
+          "v4-calibration-business-family-003",
+          "v4-calibration-business-family-005",
+          "v4-calibration-business-family-007",
+          "v4-calibration-business-family-010",
+          "v4-calibration-business-family-011",
+          "v4-calibration-business-family-013",
+          "v4-calibration-business-family-014",
+          "v4-calibration-business-family-017",
+          "v4-calibration-business-family-018",
+          "v4-calibration-business-family-019",
+          "v4-calibration-operations-family-001",
+          "v4-calibration-operations-family-007",
+          "v4-calibration-operations-family-008",
+          "v4-calibration-operations-family-009",
+          "v4-calibration-operations-family-011",
+          "v4-calibration-operations-family-012",
+          "v4-calibration-operations-family-015",
+          "v4-calibration-operations-family-017",
+          "v4-calibration-operations-family-018",
+          "v4-calibration-operations-family-019",
+          "v4-calibration-technical-family-002",
+          "v4-calibration-technical-family-003",
+          "v4-calibration-technical-family-004",
+          "v4-calibration-technical-family-007",
+          "v4-calibration-technical-family-010",
+          "v4-calibration-technical-family-011",
+          "v4-calibration-technical-family-012",
+          "v4-calibration-technical-family-016",
+          "v4-calibration-technical-family-017",
+          "v4-calibration-technical-family-018"
+        ],
+        "policy_families": [
+          "v4-calibration-administrative-family-001",
+          "v4-calibration-administrative-family-006",
+          "v4-calibration-administrative-family-007",
+          "v4-calibration-administrative-family-014",
+          "v4-calibration-administrative-family-017",
+          "v4-calibration-business-family-004",
+          "v4-calibration-business-family-006",
+          "v4-calibration-business-family-008",
+          "v4-calibration-business-family-009",
+          "v4-calibration-business-family-012",
+          "v4-calibration-operations-family-000",
+          "v4-calibration-operations-family-002",
+          "v4-calibration-operations-family-003",
+          "v4-calibration-operations-family-004",
+          "v4-calibration-operations-family-010",
+          "v4-calibration-technical-family-006",
+          "v4-calibration-technical-family-009",
+          "v4-calibration-technical-family-013",
+          "v4-calibration-technical-family-014",
+          "v4-calibration-technical-family-015"
+        ],
+        "scoring_families": [
+          "v4-calibration-administrative-family-003",
+          "v4-calibration-administrative-family-011",
+          "v4-calibration-administrative-family-012",
+          "v4-calibration-administrative-family-015",
+          "v4-calibration-administrative-family-019",
+          "v4-calibration-business-family-000",
+          "v4-calibration-business-family-001",
+          "v4-calibration-business-family-002",
+          "v4-calibration-business-family-015",
+          "v4-calibration-business-family-016",
+          "v4-calibration-operations-family-005",
+          "v4-calibration-operations-family-006",
+          "v4-calibration-operations-family-013",
+          "v4-calibration-operations-family-014",
+          "v4-calibration-operations-family-016",
+          "v4-calibration-technical-family-000",
+          "v4-calibration-technical-family-001",
+          "v4-calibration-technical-family-005",
+          "v4-calibration-technical-family-008",
+          "v4-calibration-technical-family-019"
+        ],
+        "scoring_labels": [
+          "clarify",
+          "retrieve",
+          "skip"
+        ],
+        "temperature": 3.440000057220459,
+        "raw": {
+          "fit_gate_status": "exploratory_not_gate_passing",
+          "thresholds": {
+            "retrieve": 0.0,
+            "skip": 0.0,
+            "clarify": 0.0
+          }
+        },
+        "scaled": {
+          "fit_gate_status": "exploratory_not_gate_passing",
+          "thresholds": {
+            "retrieve": 0.0,
+            "skip": 0.0,
+            "clarify": 0.0
+          }
+        }
+      }
+    ],
+    "raw_probabilities": {
+      "nll": 0.5588167981697894,
+      "multiclass_brier": 0.15659404487244116,
+      "top_label_ece": 0.06741735031828283,
+      "reliability_nonempty_bins": [
+        {
+          "bin_index": 5,
+          "count": 7,
+          "mean_confidence": 0.557633638381958,
+          "correct": 5
+        },
+        {
+          "bin_index": 6,
+          "count": 6,
+          "mean_confidence": 0.6399915913740793,
+          "correct": 4
+        },
+        {
+          "bin_index": 7,
+          "count": 3,
+          "mean_confidence": 0.7548202474912008,
+          "correct": 1
+        },
+        {
+          "bin_index": 8,
+          "count": 13,
+          "mean_confidence": 0.8541473929698651,
+          "correct": 9
+        },
+        {
+          "bin_index": 9,
+          "count": 291,
+          "mean_confidence": 0.9963868014591256,
+          "correct": 273
+        }
+      ],
+      "fixed_threshold_coverage_and_risk": [
+        {
+          "threshold": 0,
+          "accepted": 320,
+          "total": 320,
+          "wrong": 28,
+          "selective_risk": 0.0875
+        },
+        {
+          "threshold": 0.5,
+          "accepted": 320,
+          "total": 320,
+          "wrong": 28,
+          "selective_risk": 0.0875
+        },
+        {
+          "threshold": 0.7,
+          "accepted": 307,
+          "total": 320,
+          "wrong": 24,
+          "selective_risk": 0.0781758957654723
+        },
+        {
+          "threshold": 0.8,
+          "accepted": 304,
+          "total": 320,
+          "wrong": 22,
+          "selective_risk": 0.07236842105263158
+        },
+        {
+          "threshold": 0.9,
+          "accepted": 291,
+          "total": 320,
+          "wrong": 18,
+          "selective_risk": 0.061855670103092786
+        },
+        {
+          "threshold": 0.95,
+          "accepted": 284,
+          "total": 320,
+          "wrong": 16,
+          "selective_risk": 0.056338028169014086
+        },
+        {
+          "threshold": 0.99,
+          "accepted": 265,
+          "total": 320,
+          "wrong": 8,
+          "selective_risk": 0.03018867924528302
+        }
+      ]
+    },
+    "cross_fitted_temperature": {
+      "nll": 0.28361969656366726,
+      "multiclass_brier": 0.1394425081183481,
+      "top_label_ece": 0.03363453820347784,
+      "reliability_nonempty_bins": [
+        {
+          "bin_index": 4,
+          "count": 1,
+          "mean_confidence": 0.4481636881828308,
+          "correct": 1
+        },
+        {
+          "bin_index": 5,
+          "count": 20,
+          "mean_confidence": 0.5431281566619873,
+          "correct": 12
+        },
+        {
+          "bin_index": 6,
+          "count": 20,
+          "mean_confidence": 0.6533125907182693,
+          "correct": 14
+        },
+        {
+          "bin_index": 7,
+          "count": 20,
+          "mean_confidence": 0.7688620924949646,
+          "correct": 13
+        },
+        {
+          "bin_index": 8,
+          "count": 44,
+          "mean_confidence": 0.857013928619298,
+          "correct": 40
+        },
+        {
+          "bin_index": 9,
+          "count": 215,
+          "mean_confidence": 0.9699004467143569,
+          "correct": 212
+        }
+      ],
+      "fixed_threshold_coverage_and_risk": [
+        {
+          "threshold": 0,
+          "accepted": 320,
+          "total": 320,
+          "wrong": 28,
+          "selective_risk": 0.0875
+        },
+        {
+          "threshold": 0.5,
+          "accepted": 319,
+          "total": 320,
+          "wrong": 28,
+          "selective_risk": 0.0877742946708464
+        },
+        {
+          "threshold": 0.7,
+          "accepted": 279,
+          "total": 320,
+          "wrong": 14,
+          "selective_risk": 0.05017921146953405
+        },
+        {
+          "threshold": 0.8,
+          "accepted": 259,
+          "total": 320,
+          "wrong": 7,
+          "selective_risk": 0.02702702702702703
+        },
+        {
+          "threshold": 0.9,
+          "accepted": 215,
+          "total": 320,
+          "wrong": 3,
+          "selective_risk": 0.013953488372093023
+        },
+        {
+          "threshold": 0.95,
+          "accepted": 163,
+          "total": 320,
+          "wrong": 0,
+          "selective_risk": 0.0
+        },
+        {
+          "threshold": 0.99,
+          "accepted": 71,
+          "total": 320,
+          "wrong": 0,
+          "selective_risk": 0.0
+        }
+      ]
+    },
+    "raw_actions": {
+      "correct": 292,
+      "abstained": 0,
+      "metrics": {
+        "retrieve_recall": {
+          "numerator": 99,
+          "denominator": 108,
+          "estimate": 0.9166666666666666,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 96,
+          "denominator": 108,
+          "estimate": 0.8888888888888888,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 3,
+          "denominator": 108,
+          "estimate": 0.027777777777777776,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 9,
+          "denominator": 108,
+          "estimate": 0.08333333333333333,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 97,
+          "denominator": 104,
+          "estimate": 0.9326923076923077,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 1,
+          "denominator": 104,
+          "estimate": 0.009615384615384616,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 4,
+          "denominator": 212,
+          "estimate": 0.018867924528301886,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 320,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 0,
+          "denominator": 320,
+          "estimate": 0.0,
+          "status": "ok"
+        }
+      },
+      "gate_results": {
+        "retrieve_recall": {
+          "passed": false,
+          "estimate": 0.9166666666666666,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": false,
+          "estimate": 0.8888888888888888,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": true,
+          "estimate": 0.027777777777777776,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": true,
+          "estimate": 0.08333333333333333,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": true,
+          "estimate": 0.9326923076923077,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": true,
+          "estimate": 0.009615384615384616,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": true,
+          "estimate": 0.018867924528301886,
+          "maximum": 0.1
+        },
+        "fallback_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "unfinished_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        }
+      }
+    },
+    "cross_fitted_raw_thresholds": {
+      "correct": 291,
+      "abstained": 1,
+      "metrics": {
+        "retrieve_recall": {
+          "numerator": 99,
+          "denominator": 108,
+          "estimate": 0.9166666666666666,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 96,
+          "denominator": 108,
+          "estimate": 0.8888888888888888,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 3,
+          "denominator": 108,
+          "estimate": 0.027777777777777776,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 9,
+          "denominator": 108,
+          "estimate": 0.08333333333333333,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 96,
+          "denominator": 104,
+          "estimate": 0.9230769230769231,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 1,
+          "denominator": 104,
+          "estimate": 0.009615384615384616,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 4,
+          "denominator": 212,
+          "estimate": 0.018867924528301886,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 320,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 1,
+          "denominator": 320,
+          "estimate": 0.003125,
+          "status": "ok"
+        }
+      },
+      "gate_results": {
+        "retrieve_recall": {
+          "passed": false,
+          "estimate": 0.9166666666666666,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": false,
+          "estimate": 0.8888888888888888,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": true,
+          "estimate": 0.027777777777777776,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": true,
+          "estimate": 0.08333333333333333,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": true,
+          "estimate": 0.9230769230769231,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": true,
+          "estimate": 0.009615384615384616,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": true,
+          "estimate": 0.018867924528301886,
+          "maximum": 0.1
+        },
+        "fallback_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "unfinished_rate": {
+          "passed": true,
+          "estimate": 0.003125,
+          "maximum": 0.1
+        }
+      }
+    },
+    "cross_fitted_scaled_thresholds": {
+      "correct": 291,
+      "abstained": 1,
+      "metrics": {
+        "retrieve_recall": {
+          "numerator": 99,
+          "denominator": 108,
+          "estimate": 0.9166666666666666,
+          "status": "ok"
+        },
+        "skip_correct": {
+          "numerator": 96,
+          "denominator": 108,
+          "estimate": 0.8888888888888888,
+          "status": "ok"
+        },
+        "skip_rag_misfire": {
+          "numerator": 3,
+          "denominator": 108,
+          "estimate": 0.027777777777777776,
+          "status": "ok"
+        },
+        "skip_wrong_clarify": {
+          "numerator": 9,
+          "denominator": 108,
+          "estimate": 0.08333333333333333,
+          "status": "ok"
+        },
+        "clarify_recall": {
+          "numerator": 96,
+          "denominator": 104,
+          "estimate": 0.9230769230769231,
+          "status": "ok"
+        },
+        "clarify_rag_misfire": {
+          "numerator": 1,
+          "denominator": 104,
+          "estimate": 0.009615384615384616,
+          "status": "ok"
+        },
+        "nonrag_rag_misfire": {
+          "numerator": 4,
+          "denominator": 212,
+          "estimate": 0.018867924528301886,
+          "status": "ok"
+        },
+        "fallback_rate": {
+          "numerator": 0,
+          "denominator": 320,
+          "estimate": 0.0,
+          "status": "ok"
+        },
+        "unfinished_rate": {
+          "numerator": 1,
+          "denominator": 320,
+          "estimate": 0.003125,
+          "status": "ok"
+        }
+      },
+      "gate_results": {
+        "retrieve_recall": {
+          "passed": false,
+          "estimate": 0.9166666666666666,
+          "minimum": 0.95
+        },
+        "skip_correct": {
+          "passed": false,
+          "estimate": 0.8888888888888888,
+          "minimum": 0.9
+        },
+        "skip_rag_misfire": {
+          "passed": true,
+          "estimate": 0.027777777777777776,
+          "maximum": 0.1
+        },
+        "skip_wrong_clarify": {
+          "passed": true,
+          "estimate": 0.08333333333333333,
+          "maximum": 0.1
+        },
+        "clarify_recall": {
+          "passed": true,
+          "estimate": 0.9230769230769231,
+          "minimum": 0.9
+        },
+        "clarify_rag_misfire": {
+          "passed": true,
+          "estimate": 0.009615384615384616,
+          "maximum": 0.1
+        },
+        "nonrag_rag_misfire": {
+          "passed": true,
+          "estimate": 0.018867924528301886,
+          "maximum": 0.1
+        },
+        "fallback_rate": {
+          "passed": true,
+          "estimate": 0.0,
+          "maximum": 0.1
+        },
+        "unfinished_rate": {
+          "passed": true,
+          "estimate": 0.003125,
+          "maximum": 0.1
+        }
+      }
+    }
+  },
+  "checkpoint_identity_before": {
+    "format": "laya",
+    "artifacts": {
+      "model.safetensors": "dab147ff91e4802cc2d567a06f16d4c93a3d544a3c845de8c55471b84a8bf29f",
+      "schema.json": "7dcf45a71655f0e2a6b336cf88d701aab79bb7b51090cf05333f27a37950e4ea",
+      "rl_agent_config.json": "a40ca19905dcac2f11c055f821af059eaa4174fdb38134e55d0039bee84e7493",
+      "encoder/config.json": "83f6916d13ef0f556ac461f28308dc2bffa7ebeadee8ec9e2db5812020ea5bb4",
+      "tokenizer/tokenizer.json": "609d8f4c067cd3950f88594c5a802616cea245823836ef5848ee4fc40aab5b6f",
+      "tokenizer/tokenizer_config.json": "6c6b2d8e3c84ce0e671c129cd6b374b235d6f9863042a5836358d00a89bbb5a1"
+    }
+  },
+  "checkpoint_identity_after": {
+    "format": "laya",
+    "artifacts": {
+      "model.safetensors": "dab147ff91e4802cc2d567a06f16d4c93a3d544a3c845de8c55471b84a8bf29f",
+      "schema.json": "7dcf45a71655f0e2a6b336cf88d701aab79bb7b51090cf05333f27a37950e4ea",
+      "rl_agent_config.json": "a40ca19905dcac2f11c055f821af059eaa4174fdb38134e55d0039bee84e7493",
+      "encoder/config.json": "83f6916d13ef0f556ac461f28308dc2bffa7ebeadee8ec9e2db5812020ea5bb4",
+      "tokenizer/tokenizer.json": "609d8f4c067cd3950f88594c5a802616cea245823836ef5848ee4fc40aab5b6f",
+      "tokenizer/tokenizer_config.json": "6c6b2d8e3c84ce0e671c129cd6b374b235d6f9863042a5836358d00a89bbb5a1"
+    }
+  },
+  "blocked_file_accesses": [],
+  "test_used": false
+}

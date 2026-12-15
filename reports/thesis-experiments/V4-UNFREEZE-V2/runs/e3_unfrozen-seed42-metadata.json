@@ -1,0 +1,151 @@
+{
+  "experiment": "E3_unfrozen",
+  "seed": 42,
+  "source": "checkpoints/thesis-v4-e1-seed42",
+  "checkpoint": "checkpoints/thesis-v4-e3_unfrozen-seed42",
+  "max_steps": 900,
+  "patience": 12,
+  "unfreeze_last_encoder_layers": 1,
+  "status": "completed",
+  "best_validation_nll": 0.04078036546707153,
+  "training_metadata": {
+    "method": "supervised_cross_entropy_not_RLCD",
+    "arguments": {
+      "base_model": "checkpoints/thesis-v4-e1-seed42",
+      "data_dir": "data-v4",
+      "schema": "schema.json",
+      "output": "checkpoints/thesis-v4-e3_unfrozen-seed42",
+      "device": "mps",
+      "epochs": 12,
+      "batch_size": 4,
+      "accumulation": 4,
+      "max_len": 256,
+      "head_max_len": 128,
+      "lr": 5e-05,
+      "seed": 42,
+      "patience": 12,
+      "clip_grad": 1.0,
+      "balanced_loss": false,
+      "calibrate_only": false,
+      "candidate_only": true,
+      "unfreeze_last_encoder_layers": 1,
+      "max_steps": 900,
+      "requests_per_step": null
+    },
+    "trainable_parameters": 19785985,
+    "optimizer_steps": 900,
+    "best_validation_nll": 0.04078036546707153,
+    "best_epoch": 9,
+    "validation_history": [
+      {
+        "epoch": 1,
+        "validation_nll": 0.22442643344402313,
+        "validation_accuracy": 0.9281250238418579
+      },
+      {
+        "epoch": 2,
+        "validation_nll": 0.17438873648643494,
+        "validation_accuracy": 0.9468749761581421
+      },
+      {
+        "epoch": 3,
+        "validation_nll": 0.25710228085517883,
+        "validation_accuracy": 0.925000011920929
+      },
+      {
+        "epoch": 4,
+        "validation_nll": 0.09892383962869644,
+        "validation_accuracy": 0.981249988079071
+      },
+      {
+        "epoch": 5,
+        "validation_nll": 0.06329494714736938,
+        "validation_accuracy": 0.987500011920929
+      },
+      {
+        "epoch": 6,
+        "validation_nll": 0.09705273061990738,
+        "validation_accuracy": 0.9750000238418579
+      },
+      {
+        "epoch": 7,
+        "validation_nll": 0.06189873069524765,
+        "validation_accuracy": 0.984375
+      },
+      {
+        "epoch": 8,
+        "validation_nll": 0.067220039665699,
+        "validation_accuracy": 0.971875011920929
+      },
+      {
+        "epoch": 9,
+        "validation_nll": 0.04078036546707153,
+        "validation_accuracy": 0.981249988079071
+      }
+    ],
+    "train_size": 1600,
+    "split_sizes": {
+      "train": 1600,
+      "validation": 320
+    },
+    "class_counts": {
+      "train": {
+        "retrieve": 536,
+        "skip": 532,
+        "clarify": 532
+      },
+      "validation": {
+        "retrieve": 108,
+        "skip": 108,
+        "clarify": 104
+      }
+    },
+    "class_weights": null,
+    "calibration": null,
+    "temperature": 1.0,
+    "test_used": false,
+    "labels": [
+      "retrieve",
+      "skip",
+      "clarify"
+    ],
+    "inference_precision": "fp32",
+    "policy_rounding": "Agent_4_decimals",
+    "training_mode": "candidate_only",
+    "experiment": "E3",
+    "dataset_version": 3,
+    "deployment_ready": false,
+    "calibration_used": false,
+    "selection_metric": "request_weighted_validation_nll",
+    "selection_temperature": 1.0,
+    "source_checkpoint": {
+      "path": "/Users/wangtao/claude_project/laya-enterprise-router/checkpoints/thesis-v4-e1-seed42",
+      "sha256": {
+        "model.safetensors": "022a953e8cb39737174a782f2d6c253534c00c77a3985316ee9850bd70abc430",
+        "rl_agent_config.json": "f6038cfd31618ae22fe021e009c21dff0b4c07515db19030ef786e02305006e7"
+      }
+    },
+    "challenge_used": false,
+    "unfreeze_last_encoder_layers": 1,
+    "unfrozen_encoder_parameter_names": [
+      "encoder.layers.21.attn_norm.weight",
+      "encoder.layers.21.attn.Wqkv.weight",
+      "encoder.layers.21.attn.Wo.weight",
+      "encoder.layers.21.mlp_norm.weight",
+      "encoder.layers.21.mlp.Wi.weight",
+      "encoder.layers.21.mlp.Wo.weight"
+    ],
+    "run_wall_seconds": 762.4729489169986,
+    "wall_seconds": 762.4729489169986
+  },
+  "test_used": false,
+  "weight_audit": {
+    "target_encoder_tensors": 6,
+    "target_encoder_tensors_changed": 6,
+    "frozen_tensors": 132,
+    "frozen_tensors_changed": 0,
+    "decision_tensors": 32,
+    "decision_tensors_changed": 31
+  },
+  "recomputed_validation_nll": 0.04078036546707153
+}

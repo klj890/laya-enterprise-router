@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+set -euo pipefail
+PYTHONPATH=src HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 .venv/bin/python scripts/run_thesis_performance.py --data-dir data-v4 --device mps --levels 1,4,8 --limit 32 --output /Users/wangtao/claude_project/laya-enterprise-router/reports/thesis-experiments/PERFORMANCE-V2-REPLAY --model run3=checkpoints/run-3 --model e1=checkpoints/thesis-v4-e1-seed42 --model e2=checkpoints/thesis-v4-e2-seed73 --model frozen73=checkpoints/thesis-v4-e3_frozen-seed73 --model unfrozen42=checkpoints/thesis-v4-e3_unfrozen-seed42 --model unfrozen17=checkpoints/thesis-v4-e3_unfrozen-seed17 --model unfrozen73=checkpoints/thesis-v4-e3_unfrozen-seed73 --rag-result reports/thesis-experiments/RAG-E2E-V3/result.json

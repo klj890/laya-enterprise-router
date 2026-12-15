@@ -1,0 +1,135 @@
+{
+  "experiment": "V4-STRUCTURE",
+  "data_dir": "/Users/wangtao/claude_project/laya-enterprise-router/data-v4",
+  "device": "mps",
+  "precision": "fp32",
+  "plan": [
+    {
+      "experiment": "E1",
+      "seed": 42,
+      "checkpoint": "checkpoints/thesis-v4-e1-seed42",
+      "training_arguments": {
+        "base_model": "checkpoints/run-3",
+        "data_dir": "data-v4",
+        "schema": "schema.json",
+        "output": "checkpoints/thesis-v4-e1-seed42",
+        "device": "mps",
+        "epochs": 12,
+        "patience": 3,
+        "batch_size": 4,
+        "accumulation": 4,
+        "max_len": 256,
+        "head_max_len": 128,
+        "lr": 5e-05,
+        "clip_grad": 1.0,
+        "seed": 42
+      }
+    },
+    {
+      "experiment": "E2",
+      "seed": 42,
+      "checkpoint": "checkpoints/thesis-v4-e2-seed42",
+      "training_arguments": {
+        "base_model": "checkpoints/run-3",
+        "data_dir": "data-v4",
+        "schema": "schema.json",
+        "output": "checkpoints/thesis-v4-e2-seed42",
+        "device": "mps",
+        "epochs": 12,
+        "patience": 3,
+        "batch_size": 4,
+        "accumulation": 4,
+        "max_len": 256,
+        "head_max_len": 128,
+        "lr": 5e-05,
+        "clip_grad": 1.0,
+        "seed": 42
+      }
+    },
+    {
+      "experiment": "E1",
+      "seed": 17,
+      "checkpoint": "checkpoints/thesis-v4-e1-seed17",
+      "training_arguments": {
+        "base_model": "checkpoints/run-3",
+        "data_dir": "data-v4",
+        "schema": "schema.json",
+        "output": "checkpoints/thesis-v4-e1-seed17",
+        "device": "mps",
+        "epochs": 12,
+        "patience": 3,
+        "batch_size": 4,
+        "accumulation": 4,
+        "max_len": 256,
+        "head_max_len": 128,
+        "lr": 5e-05,
+        "clip_grad": 1.0,
+        "seed": 17
+      }
+    },
+    {
+      "experiment": "E2",
+      "seed": 17,
+      "checkpoint": "checkpoints/thesis-v4-e2-seed17",
+      "training_arguments": {
+        "base_model": "checkpoints/run-3",
+        "data_dir": "data-v4",
+        "schema": "schema.json",
+        "output": "checkpoints/thesis-v4-e2-seed17",
+        "device": "mps",
+        "epochs": 12,
+        "patience": 3,
+        "batch_size": 4,
+        "accumulation": 4,
+        "max_len": 256,
+        "head_max_len": 128,
+        "lr": 5e-05,
+        "clip_grad": 1.0,
+        "seed": 17
+      }
+    },
+    {
+      "experiment": "E1",
+      "seed": 73,
+      "checkpoint": "checkpoints/thesis-v4-e1-seed73",
+      "training_arguments": {
+        "base_model": "checkpoints/run-3",
+        "data_dir": "data-v4",
+        "schema": "schema.json",
+        "output": "checkpoints/thesis-v4-e1-seed73",
+        "device": "mps",
+        "epochs": 12,
+        "patience": 3,
+        "batch_size": 4,
+        "accumulation": 4,
+        "max_len": 256,
+        "head_max_len": 128,
+        "lr": 5e-05,
+        "clip_grad": 1.0,
+        "seed": 73
+      }
+    },
+    {
+      "experiment": "E2",
+      "seed": 73,
+      "checkpoint": "checkpoints/thesis-v4-e2-seed73",
+      "training_arguments": {
+        "base_model": "checkpoints/run-3",
+        "data_dir": "data-v4",
+        "schema": "schema.json",
+        "output": "checkpoints/thesis-v4-e2-seed73",
+        "device": "mps",
+        "epochs": 12,
+        "patience": 3,
+        "batch_size": 4,
+        "accumulation": 4,
+        "max_len": 256,
+        "head_max_len": 128,
+        "lr": 5e-05,
+        "clip_grad": 1.0,
+        "seed": 73
+      }
+    }
+  ],
+  "test_used": false
+}

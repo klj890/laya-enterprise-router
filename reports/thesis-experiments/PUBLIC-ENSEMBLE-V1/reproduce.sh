@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+set -euo pipefail
+PYTHONPATH=src:scripts .venv/bin/python scripts/run_thesis_public_ensemble.py --group E2=reports/thesis-experiments/PUBLIC-E2-SEED42-V3/result.json,reports/thesis-experiments/PUBLIC-E2-SEED17-V3/result.json,reports/thesis-experiments/PUBLIC-E2-SEED73-V3/result.json --group E3_unfrozen=reports/thesis-experiments/PUBLIC-UNFROZEN-SEED42-V3/result.json,reports/thesis-experiments/PUBLIC-UNFROZEN-SEED17-V3/result.json,reports/thesis-experiments/PUBLIC-UNFROZEN-SEED73-V3/result.json --output /Users/wangtao/claude_project/laya-enterprise-router/reports/thesis-experiments/PUBLIC-ENSEMBLE-V1-REPLAY

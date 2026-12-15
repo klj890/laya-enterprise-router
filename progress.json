@@ -59,10 +59,10 @@
   ],
   "research_report": "reports/research-report-2026-12-12.md",
   "research_log": "reports/experiment-log.md",
-  "updated": "2026-12-13",
-  "research_outcome": "synthetic_development_no_deployment",
-  "research_status": "paused_after_round_162_review_complete",
-  "latest_development_report": "reports/r153-r162-positive.md",
+  "updated": "2026-12-14",
+  "research_outcome": "history_surface_shortcut_confirmed",
+  "research_status": "evidence_history_complete",
+  "latest_development_report": "reports/evidence-history-baseline-summary.md",
   "mathematical_methods": "reports/mathematical-methods.md",
   "equation_source": "reports/mathematical-methods-r30.tex",
   "equation_supplements": [
@@ -116,10 +116,10 @@
     "reports/mathematical-methods-r153-r162.tex"
   ],
   "research_notebook": "reports/experiment-log.md",
-  "latest_replay": "reports/evidence/r162/review.json",
-  "latest_development_checks": "reports/evidence/r162/checks.json",
+  "latest_replay": "reports/thesis-experiments/V4-DATA-V3/result.json",
+  "latest_development_checks": "reports/thesis-experiments/.evidence-history-final-regression.json",
   "clarification_only_ceiling": "reports/evidence/clarification-ceiling-2026-12-12.json",
-  "next_research_step": "R163–172 proposed. Evaluate matched training pairs and correct action boundaries. Review at R172.",
+  "next_research_step": "Pre-register retrieval-recall, public-distribution and calibration-stability experiments; keep short test sealed until candidates stabilize.",
   "deployment_ready": false,
   "default_checkpoint": "checkpoints/run-3",
   "candidate_router": {
@@ -706,5 +706,196 @@
     "timing": "reports/evidence/r162/trials.json",
     "scores": "reports/evidence/r162/metrics.json",
     "evidence_manifest": "reports/evidence/r153-r162-manifest.json"
+  },
+  "v4_optimization_v3": {
+    "status": "complete",
+    "synthetic": true,
+    "train_rows": 1600,
+    "validation_rows": 320,
+    "calibration_rows": 320,
+    "families": 560,
+    "canonical_cross_split_duplicates": 0,
+    "structure_selected": "E2",
+    "structure_mean_accuracy": {
+      "E1": 0.44375,
+      "E2": 0.5229167
+    },
+    "structure_paired_accuracy_delta": [
+      0.0791667,
+      0.0197917,
+      0.1354167
+    ],
+    "unfreeze_source": "checkpoints/thesis-v4-e1-seed73",
+    "unfreeze_mean_accuracy": {
+      "frozen": 0.4791667,
+      "unfrozen": 0.565625
+    },
+    "unfreeze_paired_accuracy_delta": [
+      0.0864583,
+      0.04375,
+      0.1270833
+    ],
+    "unfreeze_mean_nll_delta": 0.121082,
+    "downstream_candidates": {
+      "structure": "checkpoints/thesis-v4-e2-seed42",
+      "unfreeze": "checkpoints/thesis-v4-e3_unfrozen-seed17"
+    },
+    "development_regression": {
+      "ran": 695,
+      "passed": 692,
+      "skipped": 3
+    },
+    "calibration_failed_gates_per_arm": [
+      4,
+      6
+    ],
+    "rag": {
+      "oracle_answer_correct": 0.65625,
+      "unfreeze_answer_correct": 0.4166667,
+      "structure_answer_correct": 0.3697917,
+      "run3_answer_correct": 0.1458333,
+      "text2vec_top3_evidence_hits": [
+        2,
+        64
+      ]
+    },
+    "best_warm_p95_ms": 53.05,
+    "experiment_integrity_directories": 79,
+    "short_test": "sealed",
+    "human_review": "pending_human",
+    "summary": "reports/thesis-optimization-summary.md"
+  },
+  "v4_optimization_v2_intermediate": {
+    "status": "superseded_structural_clones_v3_rerun_in_progress",
+    "synthetic": true,
+    "train_rows": 1600,
+    "validation_rows": 320,
+    "calibration_rows": 320,
+    "families": 560,
+    "structure_selected": "E2",
+    "structure_mean_accuracy": {
+      "E1": 0.8333333,
+      "E2": 0.9520833
+    },
+    "structure_paired_accuracy_delta": [
+      0.11875,
+      0.084375,
+      0.153125
+    ],
+    "unfreeze_mean_accuracy": {
+      "frozen": 0.9177083,
+      "unfrozen": 0.9885417
+    },
+    "unfreeze_paired_accuracy_delta": [
+      0.0708333,
+      0.0479167,
+      0.0958333
+    ],
+    "unfreeze_mean_nll_delta": -0.3001647,
+    "rag_oracle_answer_correct": 0.65625,
+    "rag_unfreeze_answer_correct": 0.375,
+    "text2vec_top3_evidence_hits": [
+      2,
+      64
+    ],
+    "best_warm_p95_ms": 54.16,
+    "regression": {
+      "ran": 681,
+      "passed": 678,
+      "skipped": 3
+    },
+    "experiment_integrity_directories": 55,
+    "short_test": "sealed",
+    "final_acceptance": "not_run",
+    "human_review": "pending_human",
+    "summary": "reports/thesis-optimization-summary.md"
+  },
+  "retrieval_ensemble_stage": {
+    "status": "complete",
+    "synthetic": true,
+    "oracle_recall_at_3": {
+      "dense": [2, 64],
+      "valid_dense": [5, 64],
+      "lexical": [64, 64],
+      "hybrid": [27, 64]
+    },
+    "stress_recall_at_3": {
+      "dense": [29, 32],
+      "valid_dense": [30, 32],
+      "lexical": [32, 32],
+      "hybrid": [32, 32]
+    },
+    "ensemble_validation_accuracy": {
+      "E2": 0.540625,
+      "E3_unfrozen": 0.61875
+    },
+    "public_ambigqa_family_all_correct": {
+      "E2": [0, 45],
+      "E3_unfrozen": [3, 45]
+    },
+    "regression": {
+      "ran": 720,
+      "passed": 717,
+      "skipped": 3
+    },
+    "experiment_integrity_directories": 92,
+    "short_test": "sealed",
+    "human_review": "pending_human",
+    "summary": "reports/thesis-next-stage-summary.md"
+  },
+  "weak_overlap_stage": {
+    "status": "complete",
+    "synthetic": true,
+    "requests": 32,
+    "documents": 96,
+    "previous_mean_lexical_cosine": 0.2713207895,
+    "weak_mean_lexical_cosine": 0.025727310630401685,
+    "recall_at_3": {
+      "dense": [12, 32],
+      "valid_dense": [12, 32],
+      "lexical": [14, 32],
+      "hybrid": [15, 32]
+    },
+    "cross_language_english_bridge_requests": {
+      "v1": 6,
+      "v2": 0
+    },
+    "cross_language_recall_at_3": {
+      "dense": [1, 8],
+      "lexical": [0, 8],
+      "hybrid": [2, 8]
+    },
+    "dense_lexical_union": [15, 32],
+    "regression": {
+      "ran": 731,
+      "passed": 728,
+      "skipped": 3
+    },
+    "experiment_integrity_directories": 100,
+    "short_test": "sealed",
+    "human_review": "pending_human",
+    "summary": "reports/weak-overlap-summary.md"
+  },
+  "evidence_history_stage": {
+    "status": "complete",
+    "history_only_validation_accuracy": 0.875,
+    "history_only_validation_all_four": 0.60,
+    "history_only_calibration_accuracy": 0.825,
+    "history_only_calibration_all_four": 0.45,
+    "final_only_validation_accuracy": 0.28125,
+    "model_all_four": {
+      "E1": 0.0333333,
+      "E2": 0.0416667,
+      "E3_unfrozen": 0.0958333
+    },
+    "regression": {
+      "ran": 741,
+      "passed": 738,
+      "skipped": 3
+    },
+    "experiment_integrity_directories": 110,
+    "short_test": "sealed",
+    "human_review": "pending_human",
+    "summary": "reports/evidence-history-baseline-summary.md"
   }
 }

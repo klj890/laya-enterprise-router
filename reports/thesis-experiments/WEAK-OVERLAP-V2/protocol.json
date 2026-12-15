@@ -1,0 +1,28 @@
+{
+  "experiment": "WEAK-OVERLAP-V2",
+  "data_manifest_sha256": "72de4fda1cd1ad50e100de2a91e47f65d9ed57f3a29cf5998838415dfc2d4986",
+  "stress_types": "cross_lingual/misleading_surface/paraphrase_zh",
+  "methods": [
+    "dense",
+    "valid_dense",
+    "lexical",
+    "hybrid"
+  ],
+  "rrf": {
+    "constant": 60,
+    "dense_weight": 1,
+    "lexical_weight": 1
+  },
+  "requests": 32,
+  "documents": 96,
+  "device": "mps",
+  "precision": "fp32",
+  "text2vec_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+  "generator_type": "deterministic_evidence_renderer",
+  "test_used": false,
+  "metadata_correction": "scenario_author/generation_batch only; state text and labels unchanged",
+  "as_of": "2026-12-14",
+  "input_artifacts": {
+    "weak_overlap_manifest": "72de4fda1cd1ad50e100de2a91e47f65d9ed57f3a29cf5998838415dfc2d4986"
+  }
+}

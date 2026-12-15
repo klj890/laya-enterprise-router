@@ -1,0 +1,97 @@
+{
+  "experiment": "E2",
+  "seed": 73,
+  "checkpoint": "checkpoints/thesis-v4-e2-seed73",
+  "training_arguments": {
+    "base_model": "checkpoints/run-3",
+    "data_dir": "data-v4",
+    "schema": "schema.json",
+    "output": "checkpoints/thesis-v4-e2-seed73",
+    "device": "mps",
+    "epochs": 12,
+    "patience": 3,
+    "batch_size": 4,
+    "accumulation": 4,
+    "max_len": 256,
+    "head_max_len": 128,
+    "lr": 5e-05,
+    "clip_grad": 1.0,
+    "seed": 73
+  },
+  "status": "completed",
+  "best_validation_nll": 1.0328515768051147,
+  "training_metadata": {
+    "experiment": "E2",
+    "training_mode": "factorized_candidate_only",
+    "method": "request_equal_clear_plus_masked_knowledge_bce",
+    "arguments": {
+      "base_model": "checkpoints/run-3",
+      "data_dir": "data-v4",
+      "schema": "schema.json",
+      "output": "checkpoints/thesis-v4-e2-seed73",
+      "device": "mps",
+      "epochs": 12,
+      "batch_size": 4,
+      "accumulation": 4,
+      "max_len": 256,
+      "head_max_len": 128,
+      "lr": 5e-05,
+      "seed": 73,
+      "patience": 3,
+      "clip_grad": 1.0
+    },
+    "source_checkpoint": {
+      "path": "/Users/wangtao/claude_project/laya-enterprise-router/checkpoints/run-3",
+      "sha256": {
+        "model.safetensors": "bcef88d944f676adfe4f53b1d4d570142c36887954466cd3a6bfc94d4bf880d9",
+        "rl_agent_config.json": "01b0d6eaa128129adfb4ec242c2302e9b870103d4e32bdcad0d2c4e4befcf408"
+      }
+    },
+    "trainable_parameters": 14191874,
+    "readout_trainable_parameters": 13826,
+    "optimizer_steps": 400,
+    "best_epoch": 1,
+    "best_validation_nll": 1.0328515768051147,
+    "validation_history": [
+      {
+        "epoch": 1,
+        "validation_nll": 1.0328515768051147,
+        "validation_accuracy": 0.5249999761581421
+      },
+      {
+        "epoch": 2,
+        "validation_nll": 1.4836673736572266,
+        "validation_accuracy": 0.5406249761581421
+      },
+      {
+        "epoch": 3,
+        "validation_nll": 2.4300894737243652,
+        "validation_accuracy": 0.574999988079071
+      },
+      {
+        "epoch": 4,
+        "validation_nll": 2.6052377223968506,
+        "validation_accuracy": 0.5718749761581421
+      }
+    ],
+    "split_sizes": {
+      "train": 1600,
+      "validation": 320
+    },
+    "selection_metric": "request_weighted_joint_validation_nll",
+    "selection_temperature": 1.0,
+    "labels": [
+      "retrieve",
+      "skip",
+      "clarify"
+    ],
+    "device": "mps",
+    "precision": "fp32",
+    "calibration_used": false,
+    "test_used": false,
+    "challenge_used": false,
+    "deployment_ready": false,
+    "run_wall_seconds": 351.09820870800104
+  },
+  "test_used": false
+}

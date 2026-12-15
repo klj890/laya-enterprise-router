@@ -1,0 +1,144 @@
+{
+  "experiment": "E3_frozen",
+  "seed": 42,
+  "source": "checkpoints/thesis-v4-e1-seed73",
+  "checkpoint": "checkpoints/thesis-v4-e3_frozen-seed42",
+  "max_steps": 900,
+  "patience": 12,
+  "unfreeze_last_encoder_layers": 0,
+  "status": "completed",
+  "best_validation_nll": 1.2903400659561157,
+  "training_metadata": {
+    "method": "supervised_cross_entropy_not_RLCD",
+    "arguments": {
+      "base_model": "checkpoints/thesis-v4-e1-seed73",
+      "data_dir": "data-v4",
+      "schema": "schema.json",
+      "output": "checkpoints/thesis-v4-e3_frozen-seed42",
+      "device": "mps",
+      "epochs": 12,
+      "batch_size": 4,
+      "accumulation": 4,
+      "max_len": 256,
+      "head_max_len": 128,
+      "lr": 5e-05,
+      "seed": 42,
+      "patience": 12,
+      "clip_grad": 1.0,
+      "balanced_loss": false,
+      "calibrate_only": false,
+      "candidate_only": true,
+      "unfreeze_last_encoder_layers": 0,
+      "max_steps": 900,
+      "requests_per_step": null
+    },
+    "trainable_parameters": 14770945,
+    "optimizer_steps": 900,
+    "best_validation_nll": 1.2903400659561157,
+    "best_epoch": 1,
+    "validation_history": [
+      {
+        "epoch": 1,
+        "validation_nll": 1.2903400659561157,
+        "validation_accuracy": 0.46875
+      },
+      {
+        "epoch": 2,
+        "validation_nll": 1.443305253982544,
+        "validation_accuracy": 0.503125011920929
+      },
+      {
+        "epoch": 3,
+        "validation_nll": 1.859002709388733,
+        "validation_accuracy": 0.5218750238418579
+      },
+      {
+        "epoch": 4,
+        "validation_nll": 2.1154115200042725,
+        "validation_accuracy": 0.534375011920929
+      },
+      {
+        "epoch": 5,
+        "validation_nll": 3.131404399871826,
+        "validation_accuracy": 0.484375
+      },
+      {
+        "epoch": 6,
+        "validation_nll": 3.4638638496398926,
+        "validation_accuracy": 0.528124988079071
+      },
+      {
+        "epoch": 7,
+        "validation_nll": 4.673643589019775,
+        "validation_accuracy": 0.48750001192092896
+      },
+      {
+        "epoch": 8,
+        "validation_nll": 4.28801965713501,
+        "validation_accuracy": 0.5218750238418579
+      },
+      {
+        "epoch": 9,
+        "validation_nll": 4.408782005310059,
+        "validation_accuracy": 0.5062500238418579
+      }
+    ],
+    "train_size": 1600,
+    "split_sizes": {
+      "train": 1600,
+      "validation": 320
+    },
+    "class_counts": {
+      "train": {
+        "retrieve": 536,
+        "skip": 532,
+        "clarify": 532
+      },
+      "validation": {
+        "retrieve": 104,
+        "skip": 108,
+        "clarify": 108
+      }
+    },
+    "class_weights": null,
+    "calibration": null,
+    "temperature": 1.0,
+    "test_used": false,
+    "labels": [
+      "retrieve",
+      "skip",
+      "clarify"
+    ],
+    "inference_precision": "fp32",
+    "policy_rounding": "Agent_4_decimals",
+    "training_mode": "candidate_only",
+    "experiment": "E1",
+    "dataset_version": 3,
+    "deployment_ready": false,
+    "calibration_used": false,
+    "selection_metric": "request_weighted_validation_nll",
+    "selection_temperature": 1.0,
+    "source_checkpoint": {
+      "path": "/Users/wangtao/claude_project/laya-enterprise-router/checkpoints/thesis-v4-e1-seed73",
+      "sha256": {
+        "model.safetensors": "af9f8d3b2f36b0dd0ba62533a5ba66e42bd0c74642805f7138da339d2092a9ed",
+        "rl_agent_config.json": "736008a7ec4424ae6468f0a2d5e53b22cbb26e90866a338a586c03f2658b5d6a"
+      }
+    },
+    "challenge_used": false,
+    "unfreeze_last_encoder_layers": 0,
+    "unfrozen_encoder_parameter_names": [],
+    "run_wall_seconds": 759.2073359999995,
+    "wall_seconds": 759.2073359999995
+  },
+  "test_used": false,
+  "weight_audit": {
+    "target_encoder_tensors": 0,
+    "target_encoder_tensors_changed": 0,
+    "frozen_tensors": 138,
+    "frozen_tensors_changed": 0,
+    "decision_tensors": 32,
+    "decision_tensors_changed": 31
+  },
+  "recomputed_validation_nll": 1.2903400659561157
+}

@@ -1,0 +1,152 @@
+{
+  "experiment": "E1",
+  "seed": 73,
+  "checkpoint": "checkpoints/thesis-v4-e1-seed73",
+  "training_arguments": {
+    "base_model": "checkpoints/run-3",
+    "data_dir": "data-v4",
+    "schema": "schema.json",
+    "output": "checkpoints/thesis-v4-e1-seed73",
+    "device": "mps",
+    "epochs": 12,
+    "patience": 3,
+    "batch_size": 4,
+    "accumulation": 4,
+    "max_len": 256,
+    "head_max_len": 128,
+    "lr": 5e-05,
+    "clip_grad": 1.0,
+    "seed": 73
+  },
+  "status": "completed",
+  "best_validation_nll": 0.21919290721416473,
+  "training_metadata": {
+    "method": "supervised_cross_entropy_not_RLCD",
+    "arguments": {
+      "base_model": "checkpoints/run-3",
+      "data_dir": "data-v4",
+      "schema": "schema.json",
+      "output": "checkpoints/thesis-v4-e1-seed73",
+      "device": "mps",
+      "epochs": 12,
+      "batch_size": 4,
+      "accumulation": 4,
+      "max_len": 256,
+      "head_max_len": 128,
+      "lr": 5e-05,
+      "seed": 73,
+      "patience": 3,
+      "clip_grad": 1.0,
+      "balanced_loss": false,
+      "calibrate_only": false,
+      "candidate_only": true,
+      "unfreeze_last_encoder_layers": 0,
+      "max_steps": 0,
+      "requests_per_step": null
+    },
+    "trainable_parameters": 14770945,
+    "optimizer_steps": 1000,
+    "best_validation_nll": 0.21919290721416473,
+    "best_epoch": 7,
+    "validation_history": [
+      {
+        "epoch": 1,
+        "validation_nll": 0.6108633875846863,
+        "validation_accuracy": 0.731249988079071
+      },
+      {
+        "epoch": 2,
+        "validation_nll": 0.41695863008499146,
+        "validation_accuracy": 0.856249988079071
+      },
+      {
+        "epoch": 3,
+        "validation_nll": 0.34028857946395874,
+        "validation_accuracy": 0.887499988079071
+      },
+      {
+        "epoch": 4,
+        "validation_nll": 0.3992552161216736,
+        "validation_accuracy": 0.893750011920929
+      },
+      {
+        "epoch": 5,
+        "validation_nll": 0.32209086418151855,
+        "validation_accuracy": 0.9312499761581421
+      },
+      {
+        "epoch": 6,
+        "validation_nll": 0.30907320976257324,
+        "validation_accuracy": 0.940625011920929
+      },
+      {
+        "epoch": 7,
+        "validation_nll": 0.21919290721416473,
+        "validation_accuracy": 0.949999988079071
+      },
+      {
+        "epoch": 8,
+        "validation_nll": 0.2951585650444031,
+        "validation_accuracy": 0.934374988079071
+      },
+      {
+        "epoch": 9,
+        "validation_nll": 0.2719966769218445,
+        "validation_accuracy": 0.9437500238418579
+      },
+      {
+        "epoch": 10,
+        "validation_nll": 0.26021528244018555,
+        "validation_accuracy": 0.9468749761581421
+      }
+    ],
+    "train_size": 1600,
+    "split_sizes": {
+      "train": 1600,
+      "validation": 320
+    },
+    "class_counts": {
+      "train": {
+        "retrieve": 536,
+        "skip": 532,
+        "clarify": 532
+      },
+      "validation": {
+        "retrieve": 108,
+        "skip": 108,
+        "clarify": 104
+      }
+    },
+    "class_weights": null,
+    "calibration": null,
+    "temperature": 1.0,
+    "test_used": false,
+    "labels": [
+      "retrieve",
+      "skip",
+      "clarify"
+    ],
+    "inference_precision": "fp32",
+    "policy_rounding": "Agent_4_decimals",
+    "training_mode": "candidate_only",
+    "experiment": "E1",
+    "dataset_version": 3,
+    "deployment_ready": false,
+    "calibration_used": false,
+    "selection_metric": "request_weighted_validation_nll",
+    "selection_temperature": 1.0,
+    "source_checkpoint": {
+      "path": "/Users/wangtao/claude_project/laya-enterprise-router/checkpoints/run-3",
+      "sha256": {
+        "model.safetensors": "bcef88d944f676adfe4f53b1d4d570142c36887954466cd3a6bfc94d4bf880d9",
+        "rl_agent_config.json": "01b0d6eaa128129adfb4ec242c2302e9b870103d4e32bdcad0d2c4e4befcf408"
+      }
+    },
+    "challenge_used": false,
+    "unfreeze_last_encoder_layers": 0,
+    "unfrozen_encoder_parameter_names": [],
+    "run_wall_seconds": 815.5200034160007,
+    "wall_seconds": 815.5200034160007
+  },
+  "test_used": false
+}

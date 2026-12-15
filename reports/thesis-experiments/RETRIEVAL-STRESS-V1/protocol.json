@@ -1,0 +1,22 @@
+{
+  "experiment": "RETRIEVAL-STRESS-V1",
+  "data_manifest_sha256": "723bbc367beec7e2183240198a5c2a17215a824ecf6fdb26e8b0da81d5939202",
+  "methods": [
+    "dense",
+    "valid_dense",
+    "lexical",
+    "hybrid"
+  ],
+  "rrf": {
+    "constant": 60,
+    "dense_weight": 1,
+    "lexical_weight": 1
+  },
+  "requests": 32,
+  "documents": 64,
+  "device": "mps",
+  "precision": "fp32",
+  "text2vec_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+  "generator_type": "deterministic_evidence_renderer",
+  "test_used": false
+}

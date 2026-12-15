@@ -2,6 +2,30 @@
 
 本项目在 Apple Silicon 本机训练 Laya multilingual 的决策头，输出 `retrieve`（查知识库）、`skip`（直接处理或调用实时工具）、`clarify`（先澄清）。它判断信息来源，不生成业务答案，不负责知识库权限或选择生成模型。
 
+## 2026-12-15 证据链修复与历史表面基线
+
+[阶段总结](reports/evidence-history-baseline-summary.md) · [history-only 实验](reports/thesis-experiments/HISTORY-SURFACE-BASELINE-V1/conclusion.md) · [证据修正](reports/thesis-experiments/EVIDENCE-CORRECTIONS-V1/conclusion.md) · [输入冻结](reports/thesis-experiments/INPUT-FREEZE-V2/conclusion.md) · [原始性能](reports/thesis-experiments/PERFORMANCE-V5/conclusion.md)
+
+V2 平均词法余弦统一为 0.0257273，V1 为 0.0402657；原始 RAG evaluation 明确为开发选择面板，tune 包括检索方法选择。train-only 的 history-only 字符 n-gram 质心基线在 validation 上达到 87.50% 准确率和 60% 整族全对，calibration 为 82.50% 和 45%；E1/E2/解冻的整族全对均值仅为 3.33%/4.17%/9.58%。固定历史措辞可解释大部分表观表现，因此暂停同分布模型追加训练，优先独立作者和非固定动作措辞。原始性能样本已保存请求 ID、总/锁内/队列耗时、轮次、并发级别和同步边界，可独立重算 P95。最终回归执行 741 项，738 项通过、3 项跳过；110 个实验目录通过递归完整性审计。短测试继续封存。
+
+## 2026-12-15 弱词面重合检索研究
+
+[阶段总结](reports/weak-overlap-summary.md) · [V2 主实验](reports/thesis-experiments/WEAK-OVERLAP-V2/conclusion.md) · [设计审计](reports/thesis-experiments/WEAK-OVERLAP-DESIGN-AUDIT-V2-CORRECTED/conclusion.md) · [评审修复](reports/thesis-experiments/WEAK-OVERLAP-REVIEW-FIX-V1/conclusion.md)
+
+弱重合数据将查询与正确文档的平均词法余弦从 0.2713 降至 **0.0257273**。V1 的平均值为 0.0402657，两个版本分开报告。V2 消除英文答案词桥梁后，dense、valid_dense、lexical、hybrid 的 Recall@3 分别为 12/32、12/32、14/32、15/32。跨语言子集中 lexical 为 0/8、hybrid 为 2/8，说明词法收益存在明确边界，RRF 可利用部分互补但绝对检索质量仍不足。V1 仅保留为含英文答案词的混合语言对照。最终回归执行 731 项，728 项通过、3 项跳过；100 个实验目录通过完整性审计。短测试继续封存。
+
+## 2026-12-15 检索机制与种子集成研究
+
+[阶段总结](reports/thesis-next-stage-summary.md) · [回溯](reports/thesis-experiments/RESEARCH-RETROSPECTIVE-V1/conclusion.md) · [检索配对](reports/thesis-experiments/RETRIEVAL-PAIRED-V1/conclusion.md) · [压力验证](reports/thesis-experiments/RETRIEVAL-STRESS-V1/conclusion.md) · [集成](reports/thesis-experiments/ENSEMBLE-V1/conclusion.md)
+
+在不训练新权重、不改变既有路由动作的规则下，词法检索将 oracle Recall@3 从 dense 的 2/64 提升至 64/64，RRF hybrid 为 27/64；32 个无 ID/误导 ID 压力请求上词法和 hybrid 均为 32/32。词法收益是当前合成数据的主要突破，但真实企业语义有效性仍待验证。固定三种子集成改善部分单种子均值，未稳定超过最佳单 seed，公开 AmbigQA 为 E2 0/45、解冻 3/45，不作为默认策略。新阶段回归执行 720 项，717 项通过、3 项跳过；92 个实验目录通过完整性审计。短测试继续封存。
+
+## 2026-12-14 v4 优化阶段结果
+
+[阶段总结](reports/thesis-optimization-summary.md) · [V3 数据](reports/thesis-experiments/V4-DATA-V3/conclusion.md) · [结构](reports/thesis-experiments/V4-STRUCTURE-V3/conclusion.md) · [解冻](reports/thesis-experiments/V4-UNFREEZE-V3/conclusion.md) · [RAG](reports/thesis-experiments/RAG-E2E-V4/conclusion.md) · [性能](reports/thesis-experiments/PERFORMANCE-V3/conclusion.md)
+
+v4 建成 2,240 条上下文反事实请求。终审发现 V2 仍存在跨分区结构同构，因此 V1/V2 模型结果均只保留为缺陷历史。V3 解耦各分区的业务主题、历史写法、挑战组合、末轮模板和保持动作，跨分区规范结构重复为 0，数据复现逐字节一致。三种子结构比较中，E1 平均准确率 44.38%，E2 为 52.29%，配对提升 7.92 点，95% 区间为 1.98–13.54 点。三组同起点、同 900 步配对中，末层解冻将平均准确率由 47.92% 提至 56.56%，提升 8.65 点，95% 区间为 4.38–12.71 点；平均 NLL 增加 0.1211，概率质量并未同步改善。unfrozen seed17 本地 RAG 答案正确率 41.67%，E2 seed42 为 36.98%，run-3 为 14.58%，oracle 为 65.62%；Text2Vec top-3 仅命中 2/64 个正确证据。12 个模型臂的温度均降低 NLL，但均有 4–6 项开发风险门槛未通过。统一 MPS FP32 测量的最低短请求热 P95 为 53.05 ms。最终开发回归执行 695 项，692 项通过、3 项跳过；79 个实验目录通过严格完整性审计。短测试继续封存，未执行最终验收或生产晋级。
+
 ## 研究结论与复现
 
 **已完成第 153–162 轮与第十一次十轮回顾。** [累计回顾](reports/r01-r162-review.md) · [报告](reports/r153-r162-positive.md) · [全表](reports/r162-tables.md) · [复现](reports/r153-r162-reproduction.md) · [公式 F266–275](reports/mathematical-methods-r153-r162.tex) · [设计](docs/plans/r153-r162-positive.md)

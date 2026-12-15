@@ -1,0 +1,48 @@
+{
+  "status": "completed",
+  "reference": {
+    "requests": 32,
+    "mean_cosine": 0.27132078951001143,
+    "min_cosine": 0.13332727287745946,
+    "max_cosine": 0.5792866961750409,
+    "by_stress_type": {
+      "english_no_id": {
+        "requests": 8,
+        "mean_cosine": 0.5196604281618855
+      },
+      "misleading_id": {
+        "requests": 8,
+        "mean_cosine": 0.26628522620636746
+      },
+      "no_id": {
+        "requests": 16,
+        "mean_cosine": 0.14966875183589634
+      }
+    },
+    "cross_language_english_token_overlap_requests": 0,
+    "manifest_sha256": "723bbc367beec7e2183240198a5c2a17215a824ecf6fdb26e8b0da81d5939202"
+  },
+  "candidate": {
+    "requests": 32,
+    "mean_cosine": 0.040265679571036946,
+    "min_cosine": 0.0,
+    "max_cosine": 0.14101479627413252,
+    "by_stress_type": {
+      "cross_lingual": {
+        "requests": 8,
+        "mean_cosine": 0.05815347576254103
+      },
+      "misleading_surface": {
+        "requests": 8,
+        "mean_cosine": 0.0346797752110727
+      },
+      "paraphrase_zh": {
+        "requests": 16,
+        "mean_cosine": 0.03411473365526702
+      }
+    },
+    "cross_language_english_token_overlap_requests": 6,
+    "manifest_sha256": "e171c1481ae195baab2dd625a7b3e130a8a57b2a7c6245b4af1372ca92ef0eec"
+  },
+  "test_used": false
+}

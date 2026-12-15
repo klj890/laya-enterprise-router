@@ -1,0 +1,86 @@
+{
+  "status": "completed",
+  "models": {
+    "frozen": {
+      "sources": {
+        "AmazonScience/XRAG": {
+          "source": "AmazonScience/XRAG",
+          "language": "zh",
+          "diagnostic_axis": "public_evidence_sufficiency",
+          "families": 0,
+          "families_all_correct": 0,
+          "roles": {},
+          "conversion_drops": {
+            "layout_truncation": 94
+          },
+          "all_correct_rate": null,
+          "status": "not_evaluable"
+        },
+        "sewon/ambig_qa": {
+          "source": "sewon/ambig_qa",
+          "language": "en",
+          "diagnostic_axis": "single_interpretation_ambiguity",
+          "families": 45,
+          "families_all_correct": 6,
+          "roles": {
+            "original": {
+              "rows": 45,
+              "correct": 13
+            },
+            "disambiguated": {
+              "rows": 45,
+              "correct": 33
+            }
+          },
+          "conversion_drops": {
+            "no_distinct_annotated_interpretations": 55
+          },
+          "all_correct_rate": 0.13333333333333333,
+          "status": "ok"
+        }
+      },
+      "prediction_evidence": {
+        "device": "mps",
+        "precision": "fp32",
+        "timing": "load and raw forward batches measured separately",
+        "checkpoint_sha256": {
+          "model.safetensors": "b735650d3c1ca117f5f97241b33fd5c7933acaee652ade570b1b21961c585d11",
+          "schema.json": "7dcf45a71655f0e2a6b336cf88d701aab79bb7b51090cf05333f27a37950e4ea",
+          "rl_agent_config.json": "e76c2d45041c7c6683a195b501ebe28757b82a9bccb80510bcd7f1533275f6b3",
+          "encoder/config.json": "83f6916d13ef0f556ac461f28308dc2bffa7ebeadee8ec9e2db5812020ea5bb4",
+          "tokenizer/tokenizer.json": "609d8f4c067cd3950f88594c5a802616cea245823836ef5848ee4fc40aab5b6f",
+          "tokenizer/tokenizer_config.json": "6c6b2d8e3c84ce0e671c129cd6b374b235d6f9863042a5836358d00a89bbb5a1"
+        },
+        "model_load_seconds": 6.184659708000254,
+        "forward_batch_seconds": [
+          0.572817665997718,
+          0.25437445799980196,
+          0.29962283299755654,
+          0.26693100000193226,
+          0.26276291699832655,
+          0.2562473329999193,
+          0.17915316700236872,
+          0.2425704580018646,
+          0.19086683400018956,
+          0.22553591699761455,
+          0.2411605840025004,
+          0.18068070899971644,
+          0.1790797499998007,
+          0.17352754199964693,
+          0.24338691699813353,
+          0.1932407919994148,
+          0.17879241700211423,
+          0.22727845800181967,
+          0.2240170830009447,
+          0.15487141699850326,
+          0.18803254200247466,
+          0.17162604199984344,
+          0.17180670800007647
+        ]
+      },
+      "adapter": "laya_agent"
+    }
+  },
+  "enterprise_acceptance": false,
+  "test_used": false
+}

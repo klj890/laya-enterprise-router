@@ -1,0 +1,78 @@
+{
+  "status": "completed",
+  "sources": [
+    {
+      "source": "AmazonScience/XRAG",
+      "language": "zh",
+      "diagnostic_axis": "public_evidence_sufficiency",
+      "families": 0,
+      "families_all_correct": 0,
+      "roles": {},
+      "conversion_drops": {
+        "layout_truncation": 94
+      },
+      "all_correct_rate": null
+    },
+    {
+      "source": "sewon/ambig_qa",
+      "language": "en",
+      "diagnostic_axis": "single_interpretation_ambiguity",
+      "families": 45,
+      "families_all_correct": 2,
+      "roles": {
+        "original": {
+          "rows": 45,
+          "correct": 6
+        },
+        "disambiguated": {
+          "rows": 45,
+          "correct": 36
+        }
+      },
+      "conversion_drops": {
+        "no_distinct_annotated_interpretations": 55
+      },
+      "all_correct_rate": 0.044444444444444446
+    }
+  ],
+  "prediction_evidence": {
+    "device": "mps",
+    "precision": "fp32",
+    "timing": "load and raw forward batches measured separately",
+    "checkpoint_sha256": {
+      "model.safetensors": "811e2849032c00af97ab78cae1d97cd0411c80023d8132d1bf5b96bed9a23a37",
+      "schema.json": "7dcf45a71655f0e2a6b336cf88d701aab79bb7b51090cf05333f27a37950e4ea",
+      "rl_agent_config.json": "ebd8eb76882768ec8db35232e440c5b814e406fc6f77fd6eda6d513069e93fc8",
+      "encoder/config.json": "83f6916d13ef0f556ac461f28308dc2bffa7ebeadee8ec9e2db5812020ea5bb4",
+      "tokenizer/tokenizer.json": "609d8f4c067cd3950f88594c5a802616cea245823836ef5848ee4fc40aab5b6f",
+      "tokenizer/tokenizer_config.json": "6c6b2d8e3c84ce0e671c129cd6b374b235d6f9863042a5836358d00a89bbb5a1"
+    },
+    "model_load_seconds": 6.326506542000061,
+    "forward_batch_seconds": [
+      0.4074199160004355,
+      0.21747845800018695,
+      0.1929974159993435,
+      0.2087613749990851,
+      0.22035337499983143,
+      0.20648762500059092,
+      0.15922145799959253,
+      0.19292045800102642,
+      0.18143479199898138,
+      0.22353179099991394,
+      0.21717845799867064,
+      0.15485091700065823,
+      0.1667490829986491,
+      0.17066558399892529,
+      0.21950670899968827,
+      0.1636360410011548,
+      0.18139474999952654,
+      0.22627666699918336,
+      0.21303412500128616,
+      0.15966425000078743,
+      0.1648352079992037,
+      0.15014679199884995,
+      0.16116237499954877
+    ]
+  },
+  "test_used": false
+}

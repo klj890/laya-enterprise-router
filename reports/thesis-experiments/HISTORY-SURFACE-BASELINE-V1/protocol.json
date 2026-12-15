@@ -1,0 +1,14 @@
+{
+  "experiment": "HISTORY-SURFACE-BASELINE-V1",
+  "fit": "train-only TF-IDF character 2-4 gram normalized class centroid",
+  "views": [
+    "final_only",
+    "history_only",
+    "full_state"
+  ],
+  "ngram_min": 2,
+  "ngram_max": 4,
+  "evaluation": "validation/calibration unchanged; no tuning",
+  "data_manifest_sha256": "2ab1edb38e992211a8f342ae6bf4d81829a6bb353cd974d907efdafada04bd2f",
+  "test_used": false
+}

@@ -1,0 +1,23 @@
+{
+  "dataset": "AmazonScience/XRAG",
+  "revision": "ead86612ac265e578ffee6f838c2180fec6428d9",
+  "revision_url": "https://huggingface.co/api/datasets/AmazonScience/XRAG/revision/main",
+  "config": "default",
+  "split": "test",
+  "requested_rows": 100,
+  "returned_rows": 94,
+  "duplicate_source_ids_prefer_corrected": 6,
+  "acquisition": {
+    "method": "raw_jsonl_stream_filtered",
+    "url": "https://huggingface.co/datasets/AmazonScience/XRAG/resolve/ead86612ac265e578ffee6f838c2180fec6428d9/xrag.test.jsonl",
+    "filter": {
+      "language": "zh",
+      "crossdoc_type": 0
+    },
+    "scanned_rows": 4332,
+    "fallback_reason": "datasets-server timestamp parsing returned HTTP 501"
+  },
+  "readme_status": "fetched",
+  "rows_sha256": "c2244667e9b6a6690a834ab150faa71574ad6a07f9b19d59a13138c60704fb6e",
+  "readme_sha256": "2faefc29fba027978e39bae5eda3802e86a5ce487ec1e4cbbff2ba958b818fe2"
+}

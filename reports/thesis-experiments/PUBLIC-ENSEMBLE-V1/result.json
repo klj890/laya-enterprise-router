@@ -1,0 +1,654 @@
+{
+  "status": "completed",
+  "groups": {
+    "E2": {
+      "single": [
+        {
+          "structure": {
+            "sources": {
+              "AmazonScience/XRAG": {
+                "source": "AmazonScience/XRAG",
+                "language": "zh",
+                "diagnostic_axis": "public_evidence_sufficiency",
+                "families": 0,
+                "families_all_correct": 0,
+                "roles": {},
+                "conversion_drops": {
+                  "layout_truncation": 94
+                },
+                "all_correct_rate": null,
+                "status": "not_evaluable"
+              },
+              "sewon/ambig_qa": {
+                "source": "sewon/ambig_qa",
+                "language": "en",
+                "diagnostic_axis": "single_interpretation_ambiguity",
+                "families": 45,
+                "families_all_correct": 1,
+                "roles": {
+                  "original": {
+                    "rows": 45,
+                    "correct": 4
+                  },
+                  "disambiguated": {
+                    "rows": 45,
+                    "correct": 35
+                  }
+                },
+                "conversion_drops": {
+                  "no_distinct_annotated_interpretations": 55
+                },
+                "all_correct_rate": 0.022222222222222223,
+                "status": "ok"
+              }
+            },
+            "prediction_evidence": {
+              "predictions_sha256": "cec6e0a87a4362db9f31cd11066fcf7ef77a47199c20fb6aa3a73d2fc1105e64"
+            },
+            "adapter": "factorized_predictions"
+          }
+        },
+        {
+          "structure": {
+            "sources": {
+              "AmazonScience/XRAG": {
+                "source": "AmazonScience/XRAG",
+                "language": "zh",
+                "diagnostic_axis": "public_evidence_sufficiency",
+                "families": 0,
+                "families_all_correct": 0,
+                "roles": {},
+                "conversion_drops": {
+                  "layout_truncation": 94
+                },
+                "all_correct_rate": null,
+                "status": "not_evaluable"
+              },
+              "sewon/ambig_qa": {
+                "source": "sewon/ambig_qa",
+                "language": "en",
+                "diagnostic_axis": "single_interpretation_ambiguity",
+                "families": 45,
+                "families_all_correct": 0,
+                "roles": {
+                  "original": {
+                    "rows": 45,
+                    "correct": 0
+                  },
+                  "disambiguated": {
+                    "rows": 45,
+                    "correct": 45
+                  }
+                },
+                "conversion_drops": {
+                  "no_distinct_annotated_interpretations": 55
+                },
+                "all_correct_rate": 0.0,
+                "status": "ok"
+              }
+            },
+            "prediction_evidence": {
+              "predictions_sha256": "b4f679b315fd336ef21a6035f4ab874d3eb54fd071bef6ab18a62e4307c11a5d"
+            },
+            "adapter": "factorized_predictions"
+          }
+        },
+        {
+          "structure": {
+            "sources": {
+              "AmazonScience/XRAG": {
+                "source": "AmazonScience/XRAG",
+                "language": "zh",
+                "diagnostic_axis": "public_evidence_sufficiency",
+                "families": 0,
+                "families_all_correct": 0,
+                "roles": {},
+                "conversion_drops": {
+                  "layout_truncation": 94
+                },
+                "all_correct_rate": null,
+                "status": "not_evaluable"
+              },
+              "sewon/ambig_qa": {
+                "source": "sewon/ambig_qa",
+                "language": "en",
+                "diagnostic_axis": "single_interpretation_ambiguity",
+                "families": 45,
+                "families_all_correct": 1,
+                "roles": {
+                  "original": {
+                    "rows": 45,
+                    "correct": 2
+                  },
+                  "disambiguated": {
+                    "rows": 45,
+                    "correct": 41
+                  }
+                },
+                "conversion_drops": {
+                  "no_distinct_annotated_interpretations": 55
+                },
+                "all_correct_rate": 0.022222222222222223,
+                "status": "ok"
+              }
+            },
+            "prediction_evidence": {
+              "predictions_sha256": "39ddb1ce455f55aca72a43acdd4151255579157438143b55e19fd52f00f89adc"
+            },
+            "adapter": "factorized_predictions"
+          }
+        }
+      ],
+      "ensemble": {
+        "sources": {
+          "AmazonScience/XRAG": {
+            "source": "AmazonScience/XRAG",
+            "language": "zh",
+            "diagnostic_axis": "public_evidence_sufficiency",
+            "families": 0,
+            "families_all_correct": 0,
+            "roles": {},
+            "conversion_drops": {
+              "layout_truncation": 94
+            },
+            "all_correct_rate": null,
+            "status": "not_evaluable"
+          },
+          "sewon/ambig_qa": {
+            "source": "sewon/ambig_qa",
+            "language": "en",
+            "diagnostic_axis": "single_interpretation_ambiguity",
+            "families": 45,
+            "families_all_correct": 0,
+            "roles": {
+              "original": {
+                "rows": 45,
+                "correct": 0
+              },
+              "disambiguated": {
+                "rows": 45,
+                "correct": 44
+              }
+            },
+            "conversion_drops": {
+              "no_distinct_annotated_interpretations": 55
+            },
+            "all_correct_rate": 0.0,
+            "status": "ok"
+          }
+        },
+        "predictions": {
+          "public-cf:ambigqa:en:-2071940157427414850:original": "skip",
+          "public-cf:ambigqa:en:-2071940157427414850:disambiguated": "skip",
+          "public-cf:ambigqa:en:-228017844504433803:original": "skip",
+          "public-cf:ambigqa:en:-228017844504433803:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:-2558199766533138150:original": "retrieve",
+          "public-cf:ambigqa:en:-2558199766533138150:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:-2590664031903851316:original": "skip",
+          "public-cf:ambigqa:en:-2590664031903851316:disambiguated": "skip",
+          "public-cf:ambigqa:en:-3098213414945179817:original": "skip",
+          "public-cf:ambigqa:en:-3098213414945179817:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:-3359151041540098032:original": "skip",
+          "public-cf:ambigqa:en:-3359151041540098032:disambiguated": "skip",
+          "public-cf:ambigqa:en:-3430387669519489370:original": "skip",
+          "public-cf:ambigqa:en:-3430387669519489370:disambiguated": "clarify",
+          "public-cf:ambigqa:en:-3521200059945079578:original": "skip",
+          "public-cf:ambigqa:en:-3521200059945079578:disambiguated": "skip",
+          "public-cf:ambigqa:en:-3609553841261159056:original": "skip",
+          "public-cf:ambigqa:en:-3609553841261159056:disambiguated": "skip",
+          "public-cf:ambigqa:en:-3713688239328074547:original": "skip",
+          "public-cf:ambigqa:en:-3713688239328074547:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:-4110639543763413474:original": "skip",
+          "public-cf:ambigqa:en:-4110639543763413474:disambiguated": "skip",
+          "public-cf:ambigqa:en:-4132174036373265970:original": "retrieve",
+          "public-cf:ambigqa:en:-4132174036373265970:disambiguated": "skip",
+          "public-cf:ambigqa:en:-4469503464110108318:original": "skip",
+          "public-cf:ambigqa:en:-4469503464110108318:disambiguated": "skip",
+          "public-cf:ambigqa:en:-4490620988150231901:original": "retrieve",
+          "public-cf:ambigqa:en:-4490620988150231901:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:-4950316745090894056:original": "skip",
+          "public-cf:ambigqa:en:-4950316745090894056:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:-6631915997977101143:original": "skip",
+          "public-cf:ambigqa:en:-6631915997977101143:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:-6839117089970381436:original": "skip",
+          "public-cf:ambigqa:en:-6839117089970381436:disambiguated": "skip",
+          "public-cf:ambigqa:en:-6875166619428307308:original": "retrieve",
+          "public-cf:ambigqa:en:-6875166619428307308:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:-7748524737773999409:original": "skip",
+          "public-cf:ambigqa:en:-7748524737773999409:disambiguated": "skip",
+          "public-cf:ambigqa:en:-8086186598590428328:original": "skip",
+          "public-cf:ambigqa:en:-8086186598590428328:disambiguated": "skip",
+          "public-cf:ambigqa:en:-8652199953083038138:original": "skip",
+          "public-cf:ambigqa:en:-8652199953083038138:disambiguated": "skip",
+          "public-cf:ambigqa:en:-8834069158837396685:original": "skip",
+          "public-cf:ambigqa:en:-8834069158837396685:disambiguated": "skip",
+          "public-cf:ambigqa:en:-8850169184954446631:original": "skip",
+          "public-cf:ambigqa:en:-8850169184954446631:disambiguated": "skip",
+          "public-cf:ambigqa:en:-927805218867163489:original": "skip",
+          "public-cf:ambigqa:en:-927805218867163489:disambiguated": "skip",
+          "public-cf:ambigqa:en:1109919554091311092:original": "skip",
+          "public-cf:ambigqa:en:1109919554091311092:disambiguated": "skip",
+          "public-cf:ambigqa:en:1332897475571730747:original": "skip",
+          "public-cf:ambigqa:en:1332897475571730747:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:1459126538041943679:original": "skip",
+          "public-cf:ambigqa:en:1459126538041943679:disambiguated": "skip",
+          "public-cf:ambigqa:en:2034739379280412436:original": "skip",
+          "public-cf:ambigqa:en:2034739379280412436:disambiguated": "skip",
+          "public-cf:ambigqa:en:2217144977440365678:original": "skip",
+          "public-cf:ambigqa:en:2217144977440365678:disambiguated": "skip",
+          "public-cf:ambigqa:en:2837484115382116119:original": "skip",
+          "public-cf:ambigqa:en:2837484115382116119:disambiguated": "skip",
+          "public-cf:ambigqa:en:3204171409264914923:original": "skip",
+          "public-cf:ambigqa:en:3204171409264914923:disambiguated": "skip",
+          "public-cf:ambigqa:en:3240942651859718397:original": "skip",
+          "public-cf:ambigqa:en:3240942651859718397:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:3630976503357786326:original": "skip",
+          "public-cf:ambigqa:en:3630976503357786326:disambiguated": "skip",
+          "public-cf:ambigqa:en:3855307908076704970:original": "skip",
+          "public-cf:ambigqa:en:3855307908076704970:disambiguated": "skip",
+          "public-cf:ambigqa:en:4723481094198751540:original": "skip",
+          "public-cf:ambigqa:en:4723481094198751540:disambiguated": "skip",
+          "public-cf:ambigqa:en:5150378125952226530:original": "skip",
+          "public-cf:ambigqa:en:5150378125952226530:disambiguated": "skip",
+          "public-cf:ambigqa:en:5693531505008967478:original": "skip",
+          "public-cf:ambigqa:en:5693531505008967478:disambiguated": "skip",
+          "public-cf:ambigqa:en:5998037098651415370:original": "retrieve",
+          "public-cf:ambigqa:en:5998037098651415370:disambiguated": "skip",
+          "public-cf:ambigqa:en:6267368935580291991:original": "skip",
+          "public-cf:ambigqa:en:6267368935580291991:disambiguated": "skip",
+          "public-cf:ambigqa:en:6389345907245133102:original": "skip",
+          "public-cf:ambigqa:en:6389345907245133102:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:6601536662148726350:original": "skip",
+          "public-cf:ambigqa:en:6601536662148726350:disambiguated": "skip",
+          "public-cf:ambigqa:en:6629199459601104475:original": "retrieve",
+          "public-cf:ambigqa:en:6629199459601104475:disambiguated": "skip",
+          "public-cf:ambigqa:en:7063169977317265636:original": "skip",
+          "public-cf:ambigqa:en:7063169977317265636:disambiguated": "skip",
+          "public-cf:ambigqa:en:7754002205765507756:original": "skip",
+          "public-cf:ambigqa:en:7754002205765507756:disambiguated": "skip",
+          "public-cf:ambigqa:en:8651809831547260844:original": "skip",
+          "public-cf:ambigqa:en:8651809831547260844:disambiguated": "skip"
+        }
+      }
+    },
+    "E3_unfrozen": {
+      "single": [
+        {
+          "unfrozen": {
+            "sources": {
+              "AmazonScience/XRAG": {
+                "source": "AmazonScience/XRAG",
+                "language": "zh",
+                "diagnostic_axis": "public_evidence_sufficiency",
+                "families": 0,
+                "families_all_correct": 0,
+                "roles": {},
+                "conversion_drops": {
+                  "layout_truncation": 94
+                },
+                "all_correct_rate": null,
+                "status": "not_evaluable"
+              },
+              "sewon/ambig_qa": {
+                "source": "sewon/ambig_qa",
+                "language": "en",
+                "diagnostic_axis": "single_interpretation_ambiguity",
+                "families": 45,
+                "families_all_correct": 4,
+                "roles": {
+                  "original": {
+                    "rows": 45,
+                    "correct": 6
+                  },
+                  "disambiguated": {
+                    "rows": 45,
+                    "correct": 43
+                  }
+                },
+                "conversion_drops": {
+                  "no_distinct_annotated_interpretations": 55
+                },
+                "all_correct_rate": 0.08888888888888889,
+                "status": "ok"
+              }
+            },
+            "prediction_evidence": {
+              "device": "mps",
+              "precision": "fp32",
+              "timing": "load and raw forward batches measured separately",
+              "checkpoint_sha256": {
+                "model.safetensors": "3ae3ca00375c8acdf9c7477afd3f777ff49d1af9738f58380da412e84f834eb9",
+                "schema.json": "7dcf45a71655f0e2a6b336cf88d701aab79bb7b51090cf05333f27a37950e4ea",
+                "rl_agent_config.json": "f63b6c0d3f2d83b8134fe90bc64daadb3bd4682b023b9aea1e6e680b887aff6a",
+                "encoder/config.json": "83f6916d13ef0f556ac461f28308dc2bffa7ebeadee8ec9e2db5812020ea5bb4",
+                "tokenizer/tokenizer.json": "609d8f4c067cd3950f88594c5a802616cea245823836ef5848ee4fc40aab5b6f",
+                "tokenizer/tokenizer_config.json": "6c6b2d8e3c84ce0e671c129cd6b374b235d6f9863042a5836358d00a89bbb5a1"
+              },
+              "model_load_seconds": 4.297070207991055,
+              "forward_batch_seconds": [
+                0.3004689579975093,
+                0.15308883300167508,
+                0.1527084580011433,
+                0.16157854199991561,
+                0.15644587500719354,
+                0.15421925000555348,
+                0.10293850000016391,
+                0.16133724999963306,
+                0.10216362499340903,
+                0.150438500000746,
+                0.1557336249970831,
+                0.10374087499803863,
+                0.10212687499006279,
+                0.10419741600344423,
+                0.1564408749982249,
+                0.09756745799677446,
+                0.10055183300573844,
+                0.15344679199915845,
+                0.14727920800214633,
+                0.10257345798891038,
+                0.10072224999021273,
+                0.09776616700401064,
+                0.12411808400065638
+              ]
+            },
+            "adapter": "laya_agent"
+          }
+        },
+        {
+          "unfrozen": {
+            "sources": {
+              "AmazonScience/XRAG": {
+                "source": "AmazonScience/XRAG",
+                "language": "zh",
+                "diagnostic_axis": "public_evidence_sufficiency",
+                "families": 0,
+                "families_all_correct": 0,
+                "roles": {},
+                "conversion_drops": {
+                  "layout_truncation": 94
+                },
+                "all_correct_rate": null,
+                "status": "not_evaluable"
+              },
+              "sewon/ambig_qa": {
+                "source": "sewon/ambig_qa",
+                "language": "en",
+                "diagnostic_axis": "single_interpretation_ambiguity",
+                "families": 45,
+                "families_all_correct": 5,
+                "roles": {
+                  "original": {
+                    "rows": 45,
+                    "correct": 8
+                  },
+                  "disambiguated": {
+                    "rows": 45,
+                    "correct": 36
+                  }
+                },
+                "conversion_drops": {
+                  "no_distinct_annotated_interpretations": 55
+                },
+                "all_correct_rate": 0.1111111111111111,
+                "status": "ok"
+              }
+            },
+            "prediction_evidence": {
+              "device": "mps",
+              "precision": "fp32",
+              "timing": "load and raw forward batches measured separately",
+              "checkpoint_sha256": {
+                "model.safetensors": "cf73c318bf82fec310ac4bc324d90521733d051dc7999419243887e2dca3638f",
+                "schema.json": "7dcf45a71655f0e2a6b336cf88d701aab79bb7b51090cf05333f27a37950e4ea",
+                "rl_agent_config.json": "dde7c082d6cce27215880d2c2171dae82e1ae933fc8264877d4219037214b0de",
+                "encoder/config.json": "83f6916d13ef0f556ac461f28308dc2bffa7ebeadee8ec9e2db5812020ea5bb4",
+                "tokenizer/tokenizer.json": "609d8f4c067cd3950f88594c5a802616cea245823836ef5848ee4fc40aab5b6f",
+                "tokenizer/tokenizer_config.json": "6c6b2d8e3c84ce0e671c129cd6b374b235d6f9863042a5836358d00a89bbb5a1"
+              },
+              "model_load_seconds": 4.359903541000676,
+              "forward_batch_seconds": [
+                0.3544257910034503,
+                0.23650395900040166,
+                0.2268335000044317,
+                0.2263990420033224,
+                0.233949790999759,
+                0.23828708300425205,
+                0.16662279199954355,
+                0.2369884159998037,
+                0.17410683300113305,
+                0.21698675000516232,
+                0.2422958750030375,
+                0.12615145900053903,
+                0.16011370799969882,
+                0.17451679200166836,
+                0.2166387500037672,
+                0.17711525000049733,
+                0.16869199999928242,
+                0.22852479200082598,
+                0.22163062499748776,
+                0.16809762499906356,
+                0.18038558300031582,
+                0.1480569160048617,
+                0.18655824999586912
+              ]
+            },
+            "adapter": "laya_agent"
+          }
+        },
+        {
+          "unfrozen": {
+            "sources": {
+              "AmazonScience/XRAG": {
+                "source": "AmazonScience/XRAG",
+                "language": "zh",
+                "diagnostic_axis": "public_evidence_sufficiency",
+                "families": 0,
+                "families_all_correct": 0,
+                "roles": {},
+                "conversion_drops": {
+                  "layout_truncation": 94
+                },
+                "all_correct_rate": null,
+                "status": "not_evaluable"
+              },
+              "sewon/ambig_qa": {
+                "source": "sewon/ambig_qa",
+                "language": "en",
+                "diagnostic_axis": "single_interpretation_ambiguity",
+                "families": 45,
+                "families_all_correct": 3,
+                "roles": {
+                  "original": {
+                    "rows": 45,
+                    "correct": 5
+                  },
+                  "disambiguated": {
+                    "rows": 45,
+                    "correct": 39
+                  }
+                },
+                "conversion_drops": {
+                  "no_distinct_annotated_interpretations": 55
+                },
+                "all_correct_rate": 0.06666666666666667,
+                "status": "ok"
+              }
+            },
+            "prediction_evidence": {
+              "device": "mps",
+              "precision": "fp32",
+              "timing": "load and raw forward batches measured separately",
+              "checkpoint_sha256": {
+                "model.safetensors": "5a9cec9e5bb5e438ab6e0181a47ff0f90d1433b2d1a6ff9118de4885cce46420",
+                "schema.json": "7dcf45a71655f0e2a6b336cf88d701aab79bb7b51090cf05333f27a37950e4ea",
+                "rl_agent_config.json": "dde7c082d6cce27215880d2c2171dae82e1ae933fc8264877d4219037214b0de",
+                "encoder/config.json": "83f6916d13ef0f556ac461f28308dc2bffa7ebeadee8ec9e2db5812020ea5bb4",
+                "tokenizer/tokenizer.json": "609d8f4c067cd3950f88594c5a802616cea245823836ef5848ee4fc40aab5b6f",
+                "tokenizer/tokenizer_config.json": "6c6b2d8e3c84ce0e671c129cd6b374b235d6f9863042a5836358d00a89bbb5a1"
+              },
+              "model_load_seconds": 4.24693933299568,
+              "forward_batch_seconds": [
+                0.3169840420014225,
+                0.15309858300315682,
+                0.15098779198888224,
+                0.15619829099159688,
+                0.15562004200182855,
+                0.15282987500540912,
+                0.10301587499270681,
+                0.1614894170052139,
+                0.10133741699974053,
+                0.1515487500000745,
+                0.15007662499556318,
+                0.10150324999995064,
+                0.10116045799804851,
+                0.10486579200369306,
+                0.15456924999307375,
+                0.09772933399653994,
+                0.10140441700059455,
+                0.15188120800303295,
+                0.15866116600227542,
+                0.1026989579986548,
+                0.10116504100733437,
+                0.09671512499335222,
+                0.13257875000999775
+              ]
+            },
+            "adapter": "laya_agent"
+          }
+        }
+      ],
+      "ensemble": {
+        "sources": {
+          "AmazonScience/XRAG": {
+            "source": "AmazonScience/XRAG",
+            "language": "zh",
+            "diagnostic_axis": "public_evidence_sufficiency",
+            "families": 0,
+            "families_all_correct": 0,
+            "roles": {},
+            "conversion_drops": {
+              "layout_truncation": 94
+            },
+            "all_correct_rate": null,
+            "status": "not_evaluable"
+          },
+          "sewon/ambig_qa": {
+            "source": "sewon/ambig_qa",
+            "language": "en",
+            "diagnostic_axis": "single_interpretation_ambiguity",
+            "families": 45,
+            "families_all_correct": 3,
+            "roles": {
+              "original": {
+                "rows": 45,
+                "correct": 4
+              },
+              "disambiguated": {
+                "rows": 45,
+                "correct": 41
+              }
+            },
+            "conversion_drops": {
+              "no_distinct_annotated_interpretations": 55
+            },
+            "all_correct_rate": 0.06666666666666667,
+            "status": "ok"
+          }
+        },
+        "predictions": {
+          "public-cf:ambigqa:en:-2071940157427414850:original": "skip",
+          "public-cf:ambigqa:en:-2071940157427414850:disambiguated": "skip",
+          "public-cf:ambigqa:en:-228017844504433803:original": "skip",
+          "public-cf:ambigqa:en:-228017844504433803:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:-2558199766533138150:original": "retrieve",
+          "public-cf:ambigqa:en:-2558199766533138150:disambiguated": "skip",
+          "public-cf:ambigqa:en:-2590664031903851316:original": "skip",
+          "public-cf:ambigqa:en:-2590664031903851316:disambiguated": "skip",
+          "public-cf:ambigqa:en:-3098213414945179817:original": "skip",
+          "public-cf:ambigqa:en:-3098213414945179817:disambiguated": "skip",
+          "public-cf:ambigqa:en:-3359151041540098032:original": "skip",
+          "public-cf:ambigqa:en:-3359151041540098032:disambiguated": "skip",
+          "public-cf:ambigqa:en:-3430387669519489370:original": "skip",
+          "public-cf:ambigqa:en:-3430387669519489370:disambiguated": "skip",
+          "public-cf:ambigqa:en:-3521200059945079578:original": "skip",
+          "public-cf:ambigqa:en:-3521200059945079578:disambiguated": "skip",
+          "public-cf:ambigqa:en:-3609553841261159056:original": "skip",
+          "public-cf:ambigqa:en:-3609553841261159056:disambiguated": "clarify",
+          "public-cf:ambigqa:en:-3713688239328074547:original": "skip",
+          "public-cf:ambigqa:en:-3713688239328074547:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:-4110639543763413474:original": "clarify",
+          "public-cf:ambigqa:en:-4110639543763413474:disambiguated": "skip",
+          "public-cf:ambigqa:en:-4132174036373265970:original": "skip",
+          "public-cf:ambigqa:en:-4132174036373265970:disambiguated": "clarify",
+          "public-cf:ambigqa:en:-4469503464110108318:original": "skip",
+          "public-cf:ambigqa:en:-4469503464110108318:disambiguated": "skip",
+          "public-cf:ambigqa:en:-4490620988150231901:original": "clarify",
+          "public-cf:ambigqa:en:-4490620988150231901:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:-4950316745090894056:original": "skip",
+          "public-cf:ambigqa:en:-4950316745090894056:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:-6631915997977101143:original": "skip",
+          "public-cf:ambigqa:en:-6631915997977101143:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:-6839117089970381436:original": "skip",
+          "public-cf:ambigqa:en:-6839117089970381436:disambiguated": "skip",
+          "public-cf:ambigqa:en:-6875166619428307308:original": "retrieve",
+          "public-cf:ambigqa:en:-6875166619428307308:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:-7748524737773999409:original": "skip",
+          "public-cf:ambigqa:en:-7748524737773999409:disambiguated": "skip",
+          "public-cf:ambigqa:en:-8086186598590428328:original": "skip",
+          "public-cf:ambigqa:en:-8086186598590428328:disambiguated": "skip",
+          "public-cf:ambigqa:en:-8652199953083038138:original": "skip",
+          "public-cf:ambigqa:en:-8652199953083038138:disambiguated": "skip",
+          "public-cf:ambigqa:en:-8834069158837396685:original": "skip",
+          "public-cf:ambigqa:en:-8834069158837396685:disambiguated": "skip",
+          "public-cf:ambigqa:en:-8850169184954446631:original": "skip",
+          "public-cf:ambigqa:en:-8850169184954446631:disambiguated": "skip",
+          "public-cf:ambigqa:en:-927805218867163489:original": "skip",
+          "public-cf:ambigqa:en:-927805218867163489:disambiguated": "skip",
+          "public-cf:ambigqa:en:1109919554091311092:original": "skip",
+          "public-cf:ambigqa:en:1109919554091311092:disambiguated": "skip",
+          "public-cf:ambigqa:en:1332897475571730747:original": "clarify",
+          "public-cf:ambigqa:en:1332897475571730747:disambiguated": "clarify",
+          "public-cf:ambigqa:en:1459126538041943679:original": "skip",
+          "public-cf:ambigqa:en:1459126538041943679:disambiguated": "skip",
+          "public-cf:ambigqa:en:2034739379280412436:original": "skip",
+          "public-cf:ambigqa:en:2034739379280412436:disambiguated": "skip",
+          "public-cf:ambigqa:en:2217144977440365678:original": "skip",
+          "public-cf:ambigqa:en:2217144977440365678:disambiguated": "skip",
+          "public-cf:ambigqa:en:2837484115382116119:original": "skip",
+          "public-cf:ambigqa:en:2837484115382116119:disambiguated": "skip",
+          "public-cf:ambigqa:en:3204171409264914923:original": "skip",
+          "public-cf:ambigqa:en:3204171409264914923:disambiguated": "skip",
+          "public-cf:ambigqa:en:3240942651859718397:original": "retrieve",
+          "public-cf:ambigqa:en:3240942651859718397:disambiguated": "skip",
+          "public-cf:ambigqa:en:3630976503357786326:original": "skip",
+          "public-cf:ambigqa:en:3630976503357786326:disambiguated": "clarify",
+          "public-cf:ambigqa:en:3855307908076704970:original": "skip",
+          "public-cf:ambigqa:en:3855307908076704970:disambiguated": "skip",
+          "public-cf:ambigqa:en:4723481094198751540:original": "skip",
+          "public-cf:ambigqa:en:4723481094198751540:disambiguated": "skip",
+          "public-cf:ambigqa:en:5150378125952226530:original": "skip",
+          "public-cf:ambigqa:en:5150378125952226530:disambiguated": "skip",
+          "public-cf:ambigqa:en:5693531505008967478:original": "skip",
+          "public-cf:ambigqa:en:5693531505008967478:disambiguated": "skip",
+          "public-cf:ambigqa:en:5998037098651415370:original": "clarify",
+          "public-cf:ambigqa:en:5998037098651415370:disambiguated": "skip",
+          "public-cf:ambigqa:en:6267368935580291991:original": "skip",
+          "public-cf:ambigqa:en:6267368935580291991:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:6389345907245133102:original": "skip",
+          "public-cf:ambigqa:en:6389345907245133102:disambiguated": "skip",
+          "public-cf:ambigqa:en:6601536662148726350:original": "skip",
+          "public-cf:ambigqa:en:6601536662148726350:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:6629199459601104475:original": "retrieve",
+          "public-cf:ambigqa:en:6629199459601104475:disambiguated": "retrieve",
+          "public-cf:ambigqa:en:7063169977317265636:original": "skip",
+          "public-cf:ambigqa:en:7063169977317265636:disambiguated": "skip",
+          "public-cf:ambigqa:en:7754002205765507756:original": "skip",
+          "public-cf:ambigqa:en:7754002205765507756:disambiguated": "skip",
+          "public-cf:ambigqa:en:8651809831547260844:original": "skip",
+          "public-cf:ambigqa:en:8651809831547260844:disambiguated": "skip"
+        }
+      }
+    }
+  },
+  "test_used": false
+}

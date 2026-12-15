@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "retrieve_requests_with_identifier": [
+    64,
+    64
+  ],
+  "identifier_and_validity_links_to_required": [
+    64,
+    64
+  ],
+  "dense_oracle_recall_at_3": [
+    2,
+    64
+  ],
+  "oracle_retrieval_failures": 62,
+  "validation_majority": {
+    "E1": 0.453125,
+    "E2": 0.540625,
+    "E3_frozen": 0.48125,
+    "E3_unfrozen": 0.61875
+  },
+  "seed_bias_examples": {
+    "E2_seed42_retrieve_to_clarify": 55,
+    "E2_seed73_clarify_to_retrieve": 59,
+    "E3_unfrozen_seed42_clarify_to_skip": 51
+  },
+  "design_defects_retained": [
+    "V1 topic-only leakage",
+    "V2 structural clones",
+    "RAG pre-retrieval",
+    "incomplete factorized timing",
+    "replay collisions"
+  ],
+  "test_used": false
+}

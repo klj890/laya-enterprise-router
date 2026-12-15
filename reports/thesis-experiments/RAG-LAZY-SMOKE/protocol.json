@@ -1,0 +1,19 @@
+{
+  "experiment": "RAG-E2E",
+  "device": "mps",
+  "precision": "fp32",
+  "text2vec_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+  "requests": 192,
+  "documents": 96,
+  "generator_type": "deterministic_evidence_renderer",
+  "arms": [
+    "always_retrieve",
+    "always_skip",
+    "oracle",
+    "run3",
+    "structure",
+    "unfreeze"
+  ],
+  "retrieval_execution": "lazy_per_arm",
+  "test_used": false
+}

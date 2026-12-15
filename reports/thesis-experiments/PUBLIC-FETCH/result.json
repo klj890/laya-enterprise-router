@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "rows": {
+    "xrag": 100,
+    "ambigqa": 100
+  },
+  "revisions": {
+    "xrag": "ead86612ac265e578ffee6f838c2180fec6428d9",
+    "ambigqa": "e969d0132f4dd28c2939d55be34f1788c00ccfe7"
+  },
+  "acquisition": {
+    "xrag": {
+      "method": "raw_jsonl_stream",
+      "url": "https://huggingface.co/datasets/AmazonScience/XRAG/resolve/ead86612ac265e578ffee6f838c2180fec6428d9/xrag.test.jsonl",
+      "fallback_reason": "datasets-server timestamp parsing returned HTTP 501"
+    },
+    "ambigqa": {
+      "method": "datasets_server_rows",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=sewon%2Fambig_qa&config=full&split=train&offset=0&length=100"
+    }
+  }
+}

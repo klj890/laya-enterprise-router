@@ -1,0 +1,162 @@
+{
+  "experiment": "E1",
+  "seed": 42,
+  "checkpoint": "checkpoints/thesis-v4-e1-seed42",
+  "training_arguments": {
+    "base_model": "checkpoints/run-3",
+    "data_dir": "data-v4",
+    "schema": "schema.json",
+    "output": "checkpoints/thesis-v4-e1-seed42",
+    "device": "mps",
+    "epochs": 12,
+    "patience": 3,
+    "batch_size": 4,
+    "accumulation": 4,
+    "max_len": 256,
+    "head_max_len": 128,
+    "lr": 5e-05,
+    "clip_grad": 1.0,
+    "seed": 42
+  },
+  "status": "completed",
+  "best_validation_nll": 0.2307773381471634,
+  "training_metadata": {
+    "method": "supervised_cross_entropy_not_RLCD",
+    "arguments": {
+      "base_model": "checkpoints/run-3",
+      "data_dir": "data-v4",
+      "schema": "schema.json",
+      "output": "checkpoints/thesis-v4-e1-seed42",
+      "device": "mps",
+      "epochs": 12,
+      "batch_size": 4,
+      "accumulation": 4,
+      "max_len": 256,
+      "head_max_len": 128,
+      "lr": 5e-05,
+      "seed": 42,
+      "patience": 3,
+      "clip_grad": 1.0,
+      "balanced_loss": false,
+      "calibrate_only": false,
+      "candidate_only": true,
+      "unfreeze_last_encoder_layers": 0,
+      "max_steps": 0,
+      "requests_per_step": null
+    },
+    "trainable_parameters": 14770945,
+    "optimizer_steps": 1200,
+    "best_validation_nll": 0.2307773381471634,
+    "best_epoch": 9,
+    "validation_history": [
+      {
+        "epoch": 1,
+        "validation_nll": 0.5870018601417542,
+        "validation_accuracy": 0.7406250238418579
+      },
+      {
+        "epoch": 2,
+        "validation_nll": 0.44574642181396484,
+        "validation_accuracy": 0.831250011920929
+      },
+      {
+        "epoch": 3,
+        "validation_nll": 0.3186081647872925,
+        "validation_accuracy": 0.8812500238418579
+      },
+      {
+        "epoch": 4,
+        "validation_nll": 0.3710446059703827,
+        "validation_accuracy": 0.903124988079071
+      },
+      {
+        "epoch": 5,
+        "validation_nll": 0.31876862049102783,
+        "validation_accuracy": 0.9312499761581421
+      },
+      {
+        "epoch": 6,
+        "validation_nll": 0.2588658034801483,
+        "validation_accuracy": 0.953125
+      },
+      {
+        "epoch": 7,
+        "validation_nll": 0.2546495795249939,
+        "validation_accuracy": 0.9468749761581421
+      },
+      {
+        "epoch": 8,
+        "validation_nll": 0.25364434719085693,
+        "validation_accuracy": 0.953125
+      },
+      {
+        "epoch": 9,
+        "validation_nll": 0.2307773381471634,
+        "validation_accuracy": 0.956250011920929
+      },
+      {
+        "epoch": 10,
+        "validation_nll": 0.2653101682662964,
+        "validation_accuracy": 0.9593750238418579
+      },
+      {
+        "epoch": 11,
+        "validation_nll": 0.23598623275756836,
+        "validation_accuracy": 0.953125
+      },
+      {
+        "epoch": 12,
+        "validation_nll": 0.23096445202827454,
+        "validation_accuracy": 0.9593750238418579
+      }
+    ],
+    "train_size": 1600,
+    "split_sizes": {
+      "train": 1600,
+      "validation": 320
+    },
+    "class_counts": {
+      "train": {
+        "retrieve": 536,
+        "skip": 532,
+        "clarify": 532
+      },
+      "validation": {
+        "retrieve": 108,
+        "skip": 108,
+        "clarify": 104
+      }
+    },
+    "class_weights": null,
+    "calibration": null,
+    "temperature": 1.0,
+    "test_used": false,
+    "labels": [
+      "retrieve",
+      "skip",
+      "clarify"
+    ],
+    "inference_precision": "fp32",
+    "policy_rounding": "Agent_4_decimals",
+    "training_mode": "candidate_only",
+    "experiment": "E1",
+    "dataset_version": 3,
+    "deployment_ready": false,
+    "calibration_used": false,
+    "selection_metric": "request_weighted_validation_nll",
+    "selection_temperature": 1.0,
+    "source_checkpoint": {
+      "path": "/Users/wangtao/claude_project/laya-enterprise-router/checkpoints/run-3",
+      "sha256": {
+        "model.safetensors": "bcef88d944f676adfe4f53b1d4d570142c36887954466cd3a6bfc94d4bf880d9",
+        "rl_agent_config.json": "01b0d6eaa128129adfb4ec242c2302e9b870103d4e32bdcad0d2c4e4befcf408"
+      }
+    },
+    "challenge_used": false,
+    "unfreeze_last_encoder_layers": 0,
+    "unfrozen_encoder_parameter_names": [],
+    "run_wall_seconds": 1024.4429665829994,
+    "wall_seconds": 1024.4429665829994
+  },
+  "test_used": false
+}

@@ -1,0 +1,102 @@
+{
+  "experiment": "ENSEMBLE-V1",
+  "seeds": [
+    42,
+    17,
+    73
+  ],
+  "groups": {
+    "E2": "checkpoints/thesis-v4-e2-seed{seed}",
+    "E3_unfrozen": "checkpoints/thesis-v4-e3_unfrozen-seed{seed}"
+  },
+  "vote": "majority; ties retrieve",
+  "probability": "arithmetic mean of three softmax probability rows",
+  "calibration": "existing cross-fitted development protocol",
+  "rag_methods": [
+    "dense",
+    "lexical",
+    "hybrid"
+  ],
+  "method_scope_note": "lexical added after the paired retrieval comparison; no retrieval or voting rules changed",
+  "rrf": {
+    "constant": 60,
+    "dense_weight": 1,
+    "lexical_weight": 1
+  },
+  "device": "mps",
+  "precision": "fp32",
+  "text2vec_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+  "generator_type": "deterministic_evidence_renderer",
+  "test_used": false,
+  "as_of": "2026-12-14",
+  "input_artifacts": {
+    "calibration_jsonl": "e3078315cdd8a10070f9694c56b68ad6d2b46e2799d8a19ca0998b637d24c661",
+    "rag_manifest": "79b3f9faea47daabfd53c901276e86485000058d9aed7b2f991d43b11db5dce4",
+    "checkpoints": {
+      "E2-seed42": {
+        "path": "/Users/wangtao/claude_project/laya-enterprise-router/checkpoints/thesis-v4-e2-seed42",
+        "artifact": "factorized_model.safetensors",
+        "sha256": "f84c1769628ea7e0fb1ee2caa3e84167aeb4537ce4d7d7082edff1e4e623a2d2"
+      },
+      "E2-seed17": {
+        "path": "/Users/wangtao/claude_project/laya-enterprise-router/checkpoints/thesis-v4-e2-seed17",
+        "artifact": "factorized_model.safetensors",
+        "sha256": "a94fca11dc76376ba65cf3fa313bcd34d4911839358d98fa220fdd264e5a921d"
+      },
+      "E2-seed73": {
+        "path": "/Users/wangtao/claude_project/laya-enterprise-router/checkpoints/thesis-v4-e2-seed73",
+        "artifact": "factorized_model.safetensors",
+        "sha256": "e1a8ff8bf3a1cfb321645e392756ca3485a611a99a57333160db6703650c26a5"
+      },
+      "E3_unfrozen-seed42": {
+        "path": "/Users/wangtao/claude_project/laya-enterprise-router/checkpoints/thesis-v4-e3_unfrozen-seed42",
+        "artifact": "model.safetensors",
+        "sha256": "3ae3ca00375c8acdf9c7477afd3f777ff49d1af9738f58380da412e84f834eb9"
+      },
+      "E3_unfrozen-seed17": {
+        "path": "/Users/wangtao/claude_project/laya-enterprise-router/checkpoints/thesis-v4-e3_unfrozen-seed17",
+        "artifact": "model.safetensors",
+        "sha256": "cf73c318bf82fec310ac4bc324d90521733d051dc7999419243887e2dca3638f"
+      },
+      "E3_unfrozen-seed73": {
+        "path": "/Users/wangtao/claude_project/laya-enterprise-router/checkpoints/thesis-v4-e3_unfrozen-seed73",
+        "artifact": "model.safetensors",
+        "sha256": "5a9cec9e5bb5e438ab6e0181a47ff0f90d1433b2d1a6ff9118de4885cce46420"
+      }
+    },
+    "single_calibration_results": {
+      "E2-seed42": "8939bcbe08a7814068b0e557809d9681f6febfbdb25ff97f8e4d76a0bf4e110f",
+      "E2-seed17": "b6780371c448ef05945a8a5606ff1fc1ba9fc3db96dbcad627d62973c89b85ed",
+      "E2-seed73": "4805a00abca63cd35b4a67331bbd969e10eb7cc39523f5da8c3e98651c0ceb1a",
+      "UNFROZEN-seed42": "697d620048d4c629e85b4ed83efca1faf625031c33a42810c82933a299a06e44",
+      "UNFROZEN-seed17": "84df2110eaa9c671f70dfbe4d5ac2e6b6aaeb5491292b501299c82eec1dbfc00",
+      "UNFROZEN-seed73": "dac240698182514c9596bc32162d3c9389a131415bb5fa41eecd31338fa473bc"
+    },
+    "validation_predictions": {
+      "E2-seed42": {
+        "path": "/Users/wangtao/claude_project/laya-enterprise-router/reports/thesis-experiments/V4-STRUCTURE-V3/runs/e2-seed42-predictions.jsonl",
+        "sha256": "4ac33644e8ef944e8869430b499d680165d5022c2a5d836cebb6183744cb426e"
+      },
+      "E2-seed17": {
+        "path": "/Users/wangtao/claude_project/laya-enterprise-router/reports/thesis-experiments/V4-STRUCTURE-V3/runs/e2-seed17-predictions.jsonl",
+        "sha256": "41f0e9fb4fba21283e311771d794842c7cd7b5e48b74d3e8fcc08daf48fd95ee"
+      },
+      "E2-seed73": {
+        "path": "/Users/wangtao/claude_project/laya-enterprise-router/reports/thesis-experiments/V4-STRUCTURE-V3/runs/e2-seed73-predictions.jsonl",
+        "sha256": "5a62e40871d27e9804511e0f570fb5838e306e410066716f6bf456b3e7b299fc"
+      },
+      "E3_unfrozen-seed42": {
+        "path": "/Users/wangtao/claude_project/laya-enterprise-router/reports/thesis-experiments/V4-UNFREEZE-V3/runs/e3_unfrozen-seed42-predictions.jsonl",
+        "sha256": "22561f0b5139439a0b0dfb0474b06b1a57f9376fd572535764711dd1bdb38087"
+      },
+      "E3_unfrozen-seed17": {
+        "path": "/Users/wangtao/claude_project/laya-enterprise-router/reports/thesis-experiments/V4-UNFREEZE-V3/runs/e3_unfrozen-seed17-predictions.jsonl",
+        "sha256": "407eed6f225fe045dd92b3644550ac6431105c8555a10720de498ee3c1ab5f39"
+      },
+      "E3_unfrozen-seed73": {
+        "path": "/Users/wangtao/claude_project/laya-enterprise-router/reports/thesis-experiments/V4-UNFREEZE-V3/runs/e3_unfrozen-seed73-predictions.jsonl",
+        "sha256": "3e44680855c53efcbed5648d2ce3ff9e1e96853ede1c43509bbd30cca1d235f5"
+      }
+    }
+  }
+}

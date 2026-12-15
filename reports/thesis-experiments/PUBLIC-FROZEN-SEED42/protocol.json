@@ -1,0 +1,99 @@
+{
+  "experiment": "PUBLIC-DIAGNOSTICS",
+  "scope": "public capability proxies only",
+  "source_manifest": {
+    "xrag": {
+      "dataset": "AmazonScience/XRAG",
+      "revision": "ead86612ac265e578ffee6f838c2180fec6428d9",
+      "revision_url": "https://huggingface.co/api/datasets/AmazonScience/XRAG/revision/main",
+      "config": "default",
+      "split": "test",
+      "requested_rows": 100,
+      "returned_rows": 94,
+      "duplicate_source_ids_prefer_corrected": 6,
+      "acquisition": {
+        "method": "raw_jsonl_stream_filtered",
+        "url": "https://huggingface.co/datasets/AmazonScience/XRAG/resolve/ead86612ac265e578ffee6f838c2180fec6428d9/xrag.test.jsonl",
+        "filter": {
+          "language": "zh",
+          "crossdoc_type": 0
+        },
+        "scanned_rows": 4332,
+        "fallback_reason": "datasets-server timestamp parsing returned HTTP 501"
+      },
+      "readme_status": "fetched",
+      "rows_sha256": "c2244667e9b6a6690a834ab150faa71574ad6a07f9b19d59a13138c60704fb6e",
+      "readme_sha256": "2faefc29fba027978e39bae5eda3802e86a5ce487ec1e4cbbff2ba958b818fe2"
+    },
+    "ambigqa": {
+      "dataset": "sewon/ambig_qa",
+      "revision": "e969d0132f4dd28c2939d55be34f1788c00ccfe7",
+      "revision_url": "https://huggingface.co/api/datasets/sewon/ambig_qa/revision/main",
+      "config": "full",
+      "split": "train",
+      "requested_rows": 100,
+      "returned_rows": 100,
+      "duplicate_source_ids_prefer_corrected": 0,
+      "acquisition": {
+        "method": "datasets_server_rows",
+        "url": "https://datasets-server.huggingface.co/rows?dataset=sewon%2Fambig_qa&config=full&split=train&offset=0&length=100"
+      },
+      "readme_status": "fetched",
+      "rows_sha256": "fb98606c3f9d2a3bf3259eb76abd6b19b6757a0852a9ada7ec09cace56e20ea1",
+      "readme_sha256": "34b75c9dc552ded0d0c1474a8d1194c52e8728ab537e21179a758c07d322763e"
+    }
+  },
+  "prepared_manifests": {
+    "frozen": {
+      "scope": "public_diagnostic_proxy",
+      "enterprise_acceptance": false,
+      "split": "diagnostic",
+      "layout": {
+        "max_len": 256,
+        "head_max_len": 128,
+        "file_sha256": {
+          "rl_agent_config.json": "c63857b6cc1a3fd48d97e8b36c3927097f822ab571fc52ea4eff1ce5c3b1e251",
+          "schema.json": "7dcf45a71655f0e2a6b336cf88d701aab79bb7b51090cf05333f27a37950e4ea",
+          "tokenizer/tokenizer.json": "609d8f4c067cd3950f88594c5a802616cea245823836ef5848ee4fc40aab5b6f",
+          "tokenizer/tokenizer_config.json": "6c6b2d8e3c84ce0e671c129cd6b374b235d6f9863042a5836358d00a89bbb5a1"
+        }
+      },
+      "max_distractor_gap_tokens": 15,
+      "converter_sha256": "21f8cd0e125079bde050f5d67da81332038572990e39570f6e10ba7c6d2f6626",
+      "rows_sha256": "ffb96052c4fb7ab55a8238ade5172ac693c913de28a08ac2034835be8aacecd6",
+      "source_language": [
+        {
+          "source": "AmazonScience/XRAG",
+          "language": "zh",
+          "diagnostic_axis": "public_evidence_sufficiency",
+          "declared_revision": "ead86612ac265e578ffee6f838c2180fec6428d9",
+          "input_sha256": "c2244667e9b6a6690a834ab150faa71574ad6a07f9b19d59a13138c60704fb6e",
+          "input_rows": 94,
+          "rows": 0,
+          "families": 0,
+          "dropped": {
+            "layout_truncation": 94
+          }
+        },
+        {
+          "source": "sewon/ambig_qa",
+          "language": "en",
+          "diagnostic_axis": "single_interpretation_ambiguity",
+          "declared_revision": "e969d0132f4dd28c2939d55be34f1788c00ccfe7",
+          "input_sha256": "fb98606c3f9d2a3bf3259eb76abd6b19b6757a0852a9ada7ec09cace56e20ea1",
+          "input_rows": 100,
+          "rows": 90,
+          "families": 45,
+          "dropped": {
+            "no_distinct_annotated_interpretations": 55
+          }
+        }
+      ]
+    }
+  },
+  "models": [
+    "frozen=checkpoints/thesis-v4-e3_frozen-seed42"
+  ],
+  "device": "mps",
+  "test_used": false
+}

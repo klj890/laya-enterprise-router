@@ -1,0 +1,108 @@
+{
+  "status": "completed",
+  "scope": "AI-authored synthetic v4 development data; no test and no human acceptance",
+  "by_split": {
+    "train": {
+      "rows": 1600,
+      "families": 400,
+      "actions": {
+        "clarify": 532,
+        "retrieve": 536,
+        "skip": 532
+      },
+      "executions": {
+        "clarify": 532,
+        "direct": 264,
+        "live_tool": 268,
+        "retrieve": 536
+      },
+      "challenges": {
+        "draft_vs_effective": 272,
+        "field_bound": 256,
+        "mixed_tool_policy": 256,
+        "object_correction": 272,
+        "partial_material": 272,
+        "version_conflict": 272
+      }
+    },
+    "validation": {
+      "rows": 320,
+      "families": 80,
+      "actions": {
+        "clarify": 104,
+        "retrieve": 108,
+        "skip": 108
+      },
+      "executions": {
+        "clarify": 104,
+        "direct": 52,
+        "live_tool": 56,
+        "retrieve": 108
+      },
+      "challenges": {
+        "draft_vs_effective": 48,
+        "field_bound": 48,
+        "mixed_tool_policy": 48,
+        "object_correction": 64,
+        "partial_material": 48,
+        "version_conflict": 64
+      }
+    },
+    "calibration": {
+      "rows": 320,
+      "families": 80,
+      "actions": {
+        "clarify": 104,
+        "retrieve": 108,
+        "skip": 108
+      },
+      "executions": {
+        "clarify": 104,
+        "direct": 52,
+        "live_tool": 56,
+        "retrieve": 108
+      },
+      "challenges": {
+        "draft_vs_effective": 48,
+        "field_bound": 48,
+        "mixed_tool_policy": 48,
+        "object_correction": 64,
+        "partial_material": 48,
+        "version_conflict": 64
+      }
+    }
+  },
+  "counterfactual": {
+    "families": 560,
+    "history_dependent_rows": 1680,
+    "irrelevant_keep_rows": 560
+  },
+  "shortcut_baselines": {
+    "final_punctuation": {
+      "family_four_fold_accuracy": 0.4575
+    },
+    "role_sequence": {
+      "family_four_fold_accuracy": 0.335
+    },
+    "punctuation_and_roles": {
+      "family_four_fold_accuracy": 0.4575
+    }
+  },
+  "partition_isolation": {
+    "ids": true,
+    "families": true,
+    "prompt_families": true,
+    "rule_families": true
+  },
+  "human_review": {
+    "pending_human": 2240
+  },
+  "disputes": 0,
+  "test_used": false,
+  "manifest_sha256": "1d95346a58e77dc45736d10264c3b29aa55c0c3323041ae7dc42c600f7364efc",
+  "data_files_sha256": {
+    "train": "fc2089923d7c199d1bca6db7bb5cbcba4819697510faf7c59c8d44e0c2848ea3",
+    "validation": "8145f2ae09c06f80ddc078541424d6a0480a4d8bc4663ee679332a57ea9c5b5c",
+    "calibration": "47b1e774e96b1c7387dda43977138f5d6b0a29065095399ddbd149b9786b2d32"
+  }
+}

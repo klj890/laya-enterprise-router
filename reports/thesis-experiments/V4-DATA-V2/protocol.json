@@ -1,0 +1,41 @@
+{
+  "experiment": "V4-DATA",
+  "scope": "synthetic counterfactual train/validation/calibration only",
+  "manifest": {
+    "dataset": "data-v4-counterfactual-disjoint-v2",
+    "synthetic": true,
+    "scope": "development only; no test partition and no customer records",
+    "families": {
+      "train": 400,
+      "validation": 80,
+      "calibration": 80
+    },
+    "counts": {
+      "train": 1600,
+      "validation": 320,
+      "calibration": 320
+    },
+    "expected_families": {
+      "train": 400,
+      "validation": 80,
+      "calibration": 80
+    },
+    "sha256": {
+      "train": "fc2089923d7c199d1bca6db7bb5cbcba4819697510faf7c59c8d44e0c2848ea3",
+      "validation": "8145f2ae09c06f80ddc078541424d6a0480a4d8bc4663ee679332a57ea9c5b5c",
+      "calibration": "47b1e774e96b1c7387dda43977138f5d6b0a29065095399ddbd149b9786b2d32"
+    },
+    "annotation_review": {
+      "status": "pending_human",
+      "families": 560
+    },
+    "test_created": false
+  },
+  "checks": [
+    "family isolation",
+    "same-final-turn actions",
+    "irrelevant keep",
+    "surface baselines",
+    "reserved inputs"
+  ]
+}

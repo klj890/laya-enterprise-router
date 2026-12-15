@@ -1,0 +1,45 @@
+{
+  "scope": "public diagnostic proxy; not enterprise acceptance",
+  "sources": {
+    "xrag": {
+      "dataset": "AmazonScience/XRAG",
+      "revision": "ead86612ac265e578ffee6f838c2180fec6428d9",
+      "revision_url": "https://huggingface.co/api/datasets/AmazonScience/XRAG/revision/main",
+      "config": "default",
+      "split": "test",
+      "requested_rows": 100,
+      "returned_rows": 94,
+      "duplicate_source_ids_prefer_corrected": 6,
+      "acquisition": {
+        "method": "raw_jsonl_stream_filtered",
+        "url": "https://huggingface.co/datasets/AmazonScience/XRAG/resolve/ead86612ac265e578ffee6f838c2180fec6428d9/xrag.test.jsonl",
+        "filter": {
+          "language": "zh",
+          "crossdoc_type": 0
+        },
+        "scanned_rows": 4332,
+        "fallback_reason": "datasets-server timestamp parsing returned HTTP 501"
+      },
+      "readme_status": "fetched",
+      "rows_sha256": "c2244667e9b6a6690a834ab150faa71574ad6a07f9b19d59a13138c60704fb6e",
+      "readme_sha256": "2faefc29fba027978e39bae5eda3802e86a5ce487ec1e4cbbff2ba958b818fe2"
+    },
+    "ambigqa": {
+      "dataset": "sewon/ambig_qa",
+      "revision": "e969d0132f4dd28c2939d55be34f1788c00ccfe7",
+      "revision_url": "https://huggingface.co/api/datasets/sewon/ambig_qa/revision/main",
+      "config": "full",
+      "split": "train",
+      "requested_rows": 100,
+      "returned_rows": 100,
+      "duplicate_source_ids_prefer_corrected": 0,
+      "acquisition": {
+        "method": "datasets_server_rows",
+        "url": "https://datasets-server.huggingface.co/rows?dataset=sewon%2Fambig_qa&config=full&split=train&offset=0&length=100"
+      },
+      "readme_status": "fetched",
+      "rows_sha256": "fb98606c3f9d2a3bf3259eb76abd6b19b6757a0852a9ada7ec09cace56e20ea1",
+      "readme_sha256": "34b75c9dc552ded0d0c1474a8d1194c52e8728ab537e21179a758c07d322763e"
+    }
+  }
+}

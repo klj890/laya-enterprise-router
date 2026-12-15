@@ -1,0 +1,147 @@
+{
+  "experiment": "E1",
+  "seed": 17,
+  "checkpoint": "checkpoints/thesis-v4-e1-seed17",
+  "training_arguments": {
+    "base_model": "checkpoints/run-3",
+    "data_dir": "data-v4",
+    "schema": "schema.json",
+    "output": "checkpoints/thesis-v4-e1-seed17",
+    "device": "mps",
+    "epochs": 12,
+    "patience": 3,
+    "batch_size": 4,
+    "accumulation": 4,
+    "max_len": 256,
+    "head_max_len": 128,
+    "lr": 5e-05,
+    "clip_grad": 1.0,
+    "seed": 17
+  },
+  "status": "completed",
+  "best_validation_nll": 0.2650664448738098,
+  "training_metadata": {
+    "method": "supervised_cross_entropy_not_RLCD",
+    "arguments": {
+      "base_model": "checkpoints/run-3",
+      "data_dir": "data-v4",
+      "schema": "schema.json",
+      "output": "checkpoints/thesis-v4-e1-seed17",
+      "device": "mps",
+      "epochs": 12,
+      "batch_size": 4,
+      "accumulation": 4,
+      "max_len": 256,
+      "head_max_len": 128,
+      "lr": 5e-05,
+      "seed": 17,
+      "patience": 3,
+      "clip_grad": 1.0,
+      "balanced_loss": false,
+      "calibrate_only": false,
+      "candidate_only": true,
+      "unfreeze_last_encoder_layers": 0,
+      "max_steps": 0,
+      "requests_per_step": null
+    },
+    "trainable_parameters": 14770945,
+    "optimizer_steps": 900,
+    "best_validation_nll": 0.2650664448738098,
+    "best_epoch": 6,
+    "validation_history": [
+      {
+        "epoch": 1,
+        "validation_nll": 0.6269383430480957,
+        "validation_accuracy": 0.7250000238418579
+      },
+      {
+        "epoch": 2,
+        "validation_nll": 0.41629233956336975,
+        "validation_accuracy": 0.8374999761581421
+      },
+      {
+        "epoch": 3,
+        "validation_nll": 0.38833779096603394,
+        "validation_accuracy": 0.878125011920929
+      },
+      {
+        "epoch": 4,
+        "validation_nll": 0.5165556073188782,
+        "validation_accuracy": 0.8812500238418579
+      },
+      {
+        "epoch": 5,
+        "validation_nll": 0.3214620053768158,
+        "validation_accuracy": 0.925000011920929
+      },
+      {
+        "epoch": 6,
+        "validation_nll": 0.2650664448738098,
+        "validation_accuracy": 0.953125
+      },
+      {
+        "epoch": 7,
+        "validation_nll": 0.3968069851398468,
+        "validation_accuracy": 0.9375
+      },
+      {
+        "epoch": 8,
+        "validation_nll": 0.3780708312988281,
+        "validation_accuracy": 0.940625011920929
+      },
+      {
+        "epoch": 9,
+        "validation_nll": 0.42746633291244507,
+        "validation_accuracy": 0.953125
+      }
+    ],
+    "train_size": 1600,
+    "split_sizes": {
+      "train": 1600,
+      "validation": 320
+    },
+    "class_counts": {
+      "train": {
+        "retrieve": 536,
+        "skip": 532,
+        "clarify": 532
+      },
+      "validation": {
+        "retrieve": 108,
+        "skip": 108,
+        "clarify": 104
+      }
+    },
+    "class_weights": null,
+    "calibration": null,
+    "temperature": 1.0,
+    "test_used": false,
+    "labels": [
+      "retrieve",
+      "skip",
+      "clarify"
+    ],
+    "inference_precision": "fp32",
+    "policy_rounding": "Agent_4_decimals",
+    "training_mode": "candidate_only",
+    "experiment": "E1",
+    "dataset_version": 3,
+    "deployment_ready": false,
+    "calibration_used": false,
+    "selection_metric": "request_weighted_validation_nll",
+    "selection_temperature": 1.0,
+    "source_checkpoint": {
+      "path": "/Users/wangtao/claude_project/laya-enterprise-router/checkpoints/run-3",
+      "sha256": {
+        "model.safetensors": "bcef88d944f676adfe4f53b1d4d570142c36887954466cd3a6bfc94d4bf880d9",
+        "rl_agent_config.json": "01b0d6eaa128129adfb4ec242c2302e9b870103d4e32bdcad0d2c4e4befcf408"
+      }
+    },
+    "challenge_used": false,
+    "unfreeze_last_encoder_layers": 0,
+    "unfrozen_encoder_parameter_names": [],
+    "run_wall_seconds": 758.3557184170004,
+    "wall_seconds": 758.3557184170004
+  },
+  "test_used": false
+}

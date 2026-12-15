@@ -1,0 +1,35 @@
+{
+  "experiment": "RETRIEVAL-PAIRED-V1",
+  "methods": [
+    "dense",
+    "valid_dense",
+    "lexical",
+    "hybrid"
+  ],
+  "actions_source": "reports/thesis-experiments/RAG-E2E-V4/runs",
+  "router_inference": "reused_saved_actions",
+  "rrf": {
+    "constant": 60,
+    "dense_weight": 1,
+    "lexical_weight": 1
+  },
+  "device": "mps",
+  "precision": "fp32",
+  "text2vec_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+  "requests": 192,
+  "documents": 96,
+  "generator_type": "deterministic_evidence_renderer",
+  "test_used": false,
+  "as_of": "2026-12-14",
+  "input_artifacts": {
+    "rag_manifest": "79b3f9faea47daabfd53c901276e86485000058d9aed7b2f991d43b11db5dce4",
+    "saved_actions": {
+      "always_retrieve": "6879cda71e12363293a5e1292b6da7f586854d19703d7588071c449c4e75df59",
+      "always_skip": "be5df1e5b3707899526b67d5014b8045b2b27ea1450df0bfa40057c7d28e5824",
+      "oracle": "6043cec16c6b25725d4d8791fc93ec3ffffe3a483534231e5a8c730f1880ed14",
+      "run3": "9b70fd50aa9de9034922cbdc8110d8461f632ea0d2a8a6ff435ca5efaf038385",
+      "structure": "eb99907df20af1e06004f4dce7c4034305485c7ce3738da0696a6d75ebf7bb83",
+      "unfreeze": "178653b552338abcb75f61ab960c61ab773543257d2724f023760fd1388f2af7"
+    }
+  }
+}

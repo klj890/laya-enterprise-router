@@ -1,0 +1,23 @@
+{
+  "experiment": "RETRIEVAL-PAIRED-V1",
+  "methods": [
+    "dense",
+    "valid_dense",
+    "lexical",
+    "hybrid"
+  ],
+  "actions_source": "reports/thesis-experiments/RAG-E2E-V4/runs",
+  "router_inference": "reused_saved_actions",
+  "rrf": {
+    "constant": 60,
+    "dense_weight": 1,
+    "lexical_weight": 1
+  },
+  "device": "mps",
+  "precision": "fp32",
+  "text2vec_sha256": "0c855515479137398ce4ea985628548d4e8ed8c5764656dac966d6a24f39e721",
+  "requests": 192,
+  "documents": 96,
+  "generator_type": "deterministic_evidence_renderer",
+  "test_used": false
+}

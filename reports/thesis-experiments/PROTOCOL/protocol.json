@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "scope": "synthetic development optimization; final short test remains sealed",
+  "labels": [
+    "retrieve",
+    "skip",
+    "clarify"
+  ],
+  "v4": {
+    "families": {
+      "train": 400,
+      "validation": 80,
+      "calibration": 80
+    },
+    "rows": {
+      "train": 1600,
+      "validation": 320,
+      "calibration": 320
+    },
+    "domain_families_per_split": {
+      "technical": 0.25,
+      "operations": 0.25,
+      "business": 0.25,
+      "administrative": 0.25
+    },
+    "variants_per_family": [
+      "history_retrieve",
+      "history_skip",
+      "history_clarify",
+      "irrelevant_keep"
+    ],
+    "test_created": false
+  },
+  "model_comparison": {
+    "experiments": [
+      "E1",
+      "E2",
+      "E3_frozen",
+      "E3_unfrozen"
+    ],
+    "seeds": [
+      42,
+      17,
+      73
+    ],
+    "paired_steps": 900,
+    "batch_size": 4,
+    "accumulation": 4,
+    "max_len": 256,
+    "head_max_len": 128,
+    "learning_rate": 5e-05,
+    "precision": "fp32",
+    "selection": "request-weighted validation NLL at temperature one"
+  },
+  "risk_thresholds": {
+    "retrieve_recall": {
+      "minimum": 0.95
+    },
+    "skip_correct": {
+      "minimum": 0.9
+    },
+    "skip_rag_misfire": {
+      "maximum": 0.1
+    },
+    "skip_wrong_clarify": {
+      "maximum": 0.1
+    },
+    "clarify_recall": {
+      "minimum": 0.9
+    },
+    "clarify_rag_misfire": {
+      "maximum": 0.1
+    },
+    "nonrag_rag_misfire": {
+      "maximum": 0.1
+    },
+    "fallback_rate": {
+      "maximum": 0.1
+    },
+    "unfinished_rate": {
+      "maximum": 0.1
+    }
+  },
+  "development_calibration": {
+    "cross_fitted": true,
+    "final_deployment_policy": false,
+    "metrics": [
+      "nll",
+      "multiclass_brier",
+      "top_label_ece",
+      "risk_coverage"
+    ]
+  },
+  "prohibited_training_inputs": [
+    "test/challenge partitions",
+    "scripts/free_dialogue_cases.py",
+    "R162 and prior pressure panels",
+    "public diagnostic rows"
+  ],
+  "stop_rules": [
+    "save a conclusion for every completed, failed or blocked experiment",
+    "do not open the final short test during optimization",
+    "do not tune on public diagnostics or RAG evaluation rows",
+    "report unmet gates and keep the default run-3 checkpoint"
+  ],
+  "test_access": {
+    "data-v3/test.jsonl": {
+      "status": "sealed",
+      "sha256": "31ec5f0962fea090cfeb50c931741eed9ddf5ab45386f2b2af273c9595460dba",
+      "source": "data-v3/manifest.json; test content not read"
+    }
+  },
+  "development_selection_clarification": "Original 192 RAG evaluation rows and subsequent stress panels are development-selection/hypothesis-generation evidence. Tune includes retrieval method selection; they are not independent confirmation tests."
+}

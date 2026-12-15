@@ -1,0 +1,394 @@
+{
+  "status": "completed",
+  "models": {
+    "run3": {
+      "cold_load_seconds": 7.877922874999058,
+      "first_seconds": 0.2273235000029672,
+      "warm": {
+        "samples": 16,
+        "p50_seconds": 0.07946445800189395,
+        "p95_seconds": 0.09439479099819437,
+        "throughput_per_second": 14.332642505428066
+      },
+      "concurrency": {
+        "1": {
+          "level": 1,
+          "requests": 32,
+          "wall_seconds": 1.6350289170004544,
+          "throughput_per_second": 19.571519296860917,
+          "total_p50_seconds": 0.040267249998578336,
+          "total_p95_seconds": 0.09704791699914495,
+          "inside_p95_seconds": 0.09704612499626819,
+          "queue_p95_seconds": 1.7920028767548501e-06
+        },
+        "4": {
+          "level": 4,
+          "requests": 32,
+          "wall_seconds": 1.525914792000549,
+          "throughput_per_second": 20.97102680159908,
+          "total_p50_seconds": 0.1900285410010838,
+          "total_p95_seconds": 0.20976325000083307,
+          "inside_p95_seconds": 0.05828329199721338,
+          "queue_p95_seconds": 0.15864829199563246
+        },
+        "8": {
+          "level": 8,
+          "requests": 32,
+          "wall_seconds": 1.5074702079946292,
+          "throughput_per_second": 21.227616857894155,
+          "total_p50_seconds": 0.37695883400010644,
+          "total_p95_seconds": 0.40098158299952047,
+          "inside_p95_seconds": 0.056773416996293236,
+          "queue_p95_seconds": 0.35527695799828507
+        }
+      },
+      "device": "mps",
+      "precision": "fp32",
+      "mps_allocated_mb": 1227.987060546875,
+      "mps_driver_mb": 1519.265625,
+      "model_artifact_bytes": 1287653720,
+      "trainable_parameters": 14770945,
+      "process_max_rss_mb": 3038.969856
+    },
+    "e1": {
+      "cold_load_seconds": 3.342428124997241,
+      "first_seconds": 0.0613348750048317,
+      "warm": {
+        "samples": 16,
+        "p50_seconds": 0.04596537500037812,
+        "p95_seconds": 0.0530540000036126,
+        "throughput_per_second": 21.918363714034903
+      },
+      "concurrency": {
+        "1": {
+          "level": 1,
+          "requests": 32,
+          "wall_seconds": 1.3965531659996486,
+          "throughput_per_second": 22.91355658994514,
+          "total_p50_seconds": 0.04004066699417308,
+          "total_p95_seconds": 0.05956545800290769,
+          "inside_p95_seconds": 0.05956424999749288,
+          "queue_p95_seconds": 1.8339997041039169e-06
+        },
+        "4": {
+          "level": 4,
+          "requests": 32,
+          "wall_seconds": 1.537082750000991,
+          "throughput_per_second": 20.818657941466956,
+          "total_p50_seconds": 0.1889772089998587,
+          "total_p95_seconds": 0.2108784169977298,
+          "inside_p95_seconds": 0.05699504199583316,
+          "queue_p95_seconds": 0.1609822499958682
+        },
+        "8": {
+          "level": 8,
+          "requests": 32,
+          "wall_seconds": 1.5156653329977416,
+          "throughput_per_second": 21.112840218301464,
+          "total_p50_seconds": 0.3804975830062176,
+          "total_p95_seconds": 0.39835070799745154,
+          "inside_p95_seconds": 0.056930582999484614,
+          "queue_p95_seconds": 0.35594324900012
+        }
+      },
+      "device": "mps",
+      "precision": "fp32",
+      "mps_allocated_mb": 1227.987060546875,
+      "mps_driver_mb": 1519.265625,
+      "model_artifact_bytes": 1287653720,
+      "trainable_parameters": 14770945,
+      "process_max_rss_mb": 3195.53536
+    },
+    "e2": {
+      "cold_load_seconds": 2.6971407090022694,
+      "first_seconds": 0.14374216600117506,
+      "warm": {
+        "samples": 16,
+        "p50_seconds": 0.05344191599579062,
+        "p95_seconds": 0.06487041700165719,
+        "throughput_per_second": 19.59911646244272
+      },
+      "concurrency": {
+        "1": {
+          "level": 1,
+          "requests": 32,
+          "wall_seconds": 1.4411880839979858,
+          "throughput_per_second": 22.203902707292105,
+          "total_p50_seconds": 0.041921625001123175,
+          "total_p95_seconds": 0.05826612500095507,
+          "inside_p95_seconds": 0.058264125000278,
+          "queue_p95_seconds": 2.124994352925569e-06
+        },
+        "4": {
+          "level": 4,
+          "requests": 32,
+          "wall_seconds": 1.5887789159969543,
+          "throughput_per_second": 20.141254190750693,
+          "total_p50_seconds": 0.19829858299635816,
+          "total_p95_seconds": 0.21922258300037356,
+          "inside_p95_seconds": 0.06045987499965122,
+          "queue_p95_seconds": 0.16656295899883844
+        },
+        "8": {
+          "level": 8,
+          "requests": 32,
+          "wall_seconds": 1.613617000002705,
+          "throughput_per_second": 19.831223890146397,
+          "total_p50_seconds": 0.40338004200020805,
+          "total_p95_seconds": 0.43006337500264635,
+          "inside_p95_seconds": 0.061389708003844135,
+          "queue_p95_seconds": 0.388326792002772
+        }
+      },
+      "device": "mps",
+      "precision": "fp32",
+      "mps_allocated_mb": 2473.842529296875,
+      "mps_driver_mb": 2765.28125,
+      "model_artifact_bytes": 1284543592,
+      "trainable_parameters": 14191874,
+      "process_max_rss_mb": 3425.8944
+    },
+    "frozen73": {
+      "cold_load_seconds": 2.3869473750019097,
+      "first_seconds": 0.05610683299892116,
+      "warm": {
+        "samples": 16,
+        "p50_seconds": 0.048695958001189865,
+        "p95_seconds": 0.05755866700201295,
+        "throughput_per_second": 20.69193288175024
+      },
+      "concurrency": {
+        "1": {
+          "level": 1,
+          "requests": 32,
+          "wall_seconds": 1.3831387080062996,
+          "throughput_per_second": 23.135785163677347,
+          "total_p50_seconds": 0.039823790997616015,
+          "total_p95_seconds": 0.05474645799404243,
+          "inside_p95_seconds": 0.054745292000006884,
+          "queue_p95_seconds": 1.500004145782441e-06
+        },
+        "4": {
+          "level": 4,
+          "requests": 32,
+          "wall_seconds": 1.4979767920012819,
+          "throughput_per_second": 21.36214671072996,
+          "total_p50_seconds": 0.18660220799938543,
+          "total_p95_seconds": 0.2068204160023015,
+          "inside_p95_seconds": 0.05569304199889302,
+          "queue_p95_seconds": 0.15611437500047032
+        },
+        "8": {
+          "level": 8,
+          "requests": 32,
+          "wall_seconds": 1.5029506249993574,
+          "throughput_per_second": 21.291451274398106,
+          "total_p50_seconds": 0.3741792919972795,
+          "total_p95_seconds": 0.392545708004036,
+          "inside_p95_seconds": 0.05607237500225892,
+          "queue_p95_seconds": 0.3493330830024206
+        }
+      },
+      "device": "mps",
+      "precision": "fp32",
+      "mps_allocated_mb": 1227.987060546875,
+      "mps_driver_mb": 1519.28125,
+      "model_artifact_bytes": 1287653720,
+      "trainable_parameters": 14770945,
+      "process_max_rss_mb": 4070.1952
+    },
+    "unfrozen42": {
+      "cold_load_seconds": 2.7131004169932567,
+      "first_seconds": 0.05687875000148779,
+      "warm": {
+        "samples": 16,
+        "p50_seconds": 0.04966104200138943,
+        "p95_seconds": 0.05462049999914598,
+        "throughput_per_second": 20.90745650051654
+      },
+      "concurrency": {
+        "1": {
+          "level": 1,
+          "requests": 32,
+          "wall_seconds": 1.381239916998311,
+          "throughput_per_second": 23.167589935817887,
+          "total_p50_seconds": 0.03981820800254354,
+          "total_p95_seconds": 0.05630454100173665,
+          "inside_p95_seconds": 0.05630362500232877,
+          "queue_p95_seconds": 1.4579927665181458e-06
+        },
+        "4": {
+          "level": 4,
+          "requests": 32,
+          "wall_seconds": 1.5054239579985733,
+          "throughput_per_second": 21.25647053109429,
+          "total_p50_seconds": 0.18362716699630255,
+          "total_p95_seconds": 0.2071248749998631,
+          "inside_p95_seconds": 0.05656879200250842,
+          "queue_p95_seconds": 0.15723320799588691
+        },
+        "8": {
+          "level": 8,
+          "requests": 32,
+          "wall_seconds": 1.5207494169953861,
+          "throughput_per_second": 21.042256957246682,
+          "total_p50_seconds": 0.3814955830021063,
+          "total_p95_seconds": 0.39912266700412147,
+          "inside_p95_seconds": 0.05820841599779669,
+          "queue_p95_seconds": 0.35834874900319846
+        }
+      },
+      "device": "mps",
+      "precision": "fp32",
+      "mps_allocated_mb": 1227.987060546875,
+      "mps_driver_mb": 1519.28125,
+      "model_artifact_bytes": 1287653720,
+      "trainable_parameters": 19785985,
+      "process_max_rss_mb": 4070.1952
+    },
+    "unfrozen17": {
+      "cold_load_seconds": 2.9735206670011394,
+      "first_seconds": 0.06515254199621268,
+      "warm": {
+        "samples": 16,
+        "p50_seconds": 0.04949958399811294,
+        "p95_seconds": 0.05573654099862324,
+        "throughput_per_second": 20.822448804798608
+      },
+      "concurrency": {
+        "1": {
+          "level": 1,
+          "requests": 32,
+          "wall_seconds": 1.3886476670013508,
+          "throughput_per_second": 23.044002276762455,
+          "total_p50_seconds": 0.03971804199682083,
+          "total_p95_seconds": 0.05688308300159406,
+          "inside_p95_seconds": 0.056881583004724234,
+          "queue_p95_seconds": 1.500004145782441e-06
+        },
+        "4": {
+          "level": 4,
+          "requests": 32,
+          "wall_seconds": 1.5217122500034748,
+          "throughput_per_second": 21.028942889778886,
+          "total_p50_seconds": 0.19052004200057127,
+          "total_p95_seconds": 0.20786629099893617,
+          "inside_p95_seconds": 0.056943667004816234,
+          "queue_p95_seconds": 0.15700833299342776
+        },
+        "8": {
+          "level": 8,
+          "requests": 32,
+          "wall_seconds": 1.5272808330046246,
+          "throughput_per_second": 20.95226975188728,
+          "total_p50_seconds": 0.3878562499958207,
+          "total_p95_seconds": 0.39962012500473065,
+          "inside_p95_seconds": 0.0580668330003391,
+          "queue_p95_seconds": 0.3572928749927087
+        }
+      },
+      "device": "mps",
+      "precision": "fp32",
+      "mps_allocated_mb": 1227.987060546875,
+      "mps_driver_mb": 1519.28125,
+      "model_artifact_bytes": 1287653720,
+      "trainable_parameters": 19785985,
+      "process_max_rss_mb": 4070.1952
+    },
+    "unfrozen73": {
+      "cold_load_seconds": 2.6404337499989197,
+      "first_seconds": 0.05800729199836496,
+      "warm": {
+        "samples": 16,
+        "p50_seconds": 0.049439458998676855,
+        "p95_seconds": 0.05696233300113818,
+        "throughput_per_second": 20.796943178356813
+      },
+      "concurrency": {
+        "1": {
+          "level": 1,
+          "requests": 32,
+          "wall_seconds": 1.3844871250039432,
+          "throughput_per_second": 23.11325213653313,
+          "total_p50_seconds": 0.03999066600226797,
+          "total_p95_seconds": 0.05499933299870463,
+          "inside_p95_seconds": 0.054998167004669085,
+          "queue_p95_seconds": 1.500004145782441e-06
+        },
+        "4": {
+          "level": 4,
+          "requests": 32,
+          "wall_seconds": 1.5082994170006714,
+          "throughput_per_second": 21.215946674323853,
+          "total_p50_seconds": 0.18805341600091197,
+          "total_p95_seconds": 0.20701158299925737,
+          "inside_p95_seconds": 0.05663716699928045,
+          "queue_p95_seconds": 0.15861987499374663
+        },
+        "8": {
+          "level": 8,
+          "requests": 32,
+          "wall_seconds": 1.5117888750028214,
+          "throughput_per_second": 21.16697677110521,
+          "total_p50_seconds": 0.3772975409956416,
+          "total_p95_seconds": 0.39720666699577123,
+          "inside_p95_seconds": 0.05693045900261495,
+          "queue_p95_seconds": 0.35454412500257604
+        }
+      },
+      "device": "mps",
+      "precision": "fp32",
+      "mps_allocated_mb": 1227.987060546875,
+      "mps_driver_mb": 1519.28125,
+      "model_artifact_bytes": 1287653720,
+      "trainable_parameters": 19785985,
+      "process_max_rss_mb": 4070.1952
+    }
+  },
+  "blocked_file_accesses": [],
+  "test_used": false,
+  "rag": {
+    "always_retrieve": {
+      "routing_seconds_total": 0.0,
+      "retrieval_seconds_total": 63.08203179403063,
+      "retrieval_p95_ms": 432.2073340008501,
+      "render_p50_ms": 0.003207998815923929,
+      "render_p95_ms": 0.003917004505638033
+    },
+    "always_skip": {
+      "routing_seconds_total": 0.0,
+      "retrieval_seconds_total": 0,
+      "retrieval_p95_ms": null,
+      "render_p50_ms": 0.001167005393654108,
+      "render_p95_ms": 0.001624997821636498
+    },
+    "oracle": {
+      "routing_seconds_total": 0.0,
+      "retrieval_seconds_total": 22.835260205996747,
+      "retrieval_p95_ms": 449.96908299799543,
+      "render_p50_ms": 0.001291002263315022,
+      "render_p95_ms": 0.0020410006982274354
+    },
+    "run3": {
+      "routing_seconds_total": 9.245682834000036,
+      "retrieval_seconds_total": 51.075415921004605,
+      "retrieval_p95_ms": 442.6847920040018,
+      "render_p50_ms": 0.0025000044843181968,
+      "render_p95_ms": 0.005999994755256921
+    },
+    "structure": {
+      "routing_seconds_total": 8.392532249999931,
+      "retrieval_seconds_total": 36.827888870975585,
+      "retrieval_p95_ms": 460.45566700195195,
+      "render_p50_ms": 0.0010000003385357559,
+      "render_p95_ms": 0.0015420009731315076
+    },
+    "unfreeze": {
+      "routing_seconds_total": 8.029222999997728,
+      "retrieval_seconds_total": 28.137772621972545,
+      "retrieval_p95_ms": 465.31458400568226,
+      "render_p50_ms": 0.0008749993867240846,
+      "render_p95_ms": 0.0013749959180131555
+    }
+  }
+}

@@ -14,6 +14,10 @@ from enterprise_router.runtime import (LABELS, encode_rows, load_agent,
 from enterprise_router.train import request_weighted_nll
 
 
+def validation_data_scope(data_dir):
+    return f"{Path(data_dir).as_posix()} validation only; calibration/test/challenge not read"
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", default="checkpoints/e1-v3-seed42")
@@ -86,7 +90,7 @@ def main(argv=None):
         "experiment": "E3",
         "candidate": str(candidate),
         "source": str(source),
-        "data_scope": "data-v3 validation only; calibration/test/challenge not read",
+        "data_scope": validation_data_scope(args.data_dir),
         "device": str(agent.device),
         "precision": "fp32",
         "validation_rows": len(rows),
